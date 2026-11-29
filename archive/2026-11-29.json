@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-11-29",
-  "date": "更新于北京时间 2026-11-29 11:15",
+  "date": "更新于北京时间 2026-11-29 11:53",
   "reportDate": "2026-11-29",
-  "updatedAt": "2026-11-29T11:15:45+08:00",
+  "updatedAt": "2026-11-29T11:53:17+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-11-27：7,297.49 点；较 2026-11-25 变化 +114.71 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-11-27：95.44 美元/桶；较 2026-11-25 变化 +0.83 美元/桶。",
           "paragraphs": [],
@@ -45,13 +33,25 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-11-25：4.85 %；较 2026-11-24 变化 -0.06 个百分点。",
+          "title": "标普 500 指数",
+          "summary": "2026-11-27：7,297.49 点；较 2026-11-25 变化 +114.71 点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DGS10"
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-11-27：4.94 %；较 2026-11-25 变化 +0.09 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -80,28 +80,28 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.69 %；变化 +0.08 个百分点",
+          "summary": "4.61 %；变化 -0.02 个百分点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
+            "观测日 2026-11-25；前值 4.63（2026-11-24）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DGS2"
             }
           ]
         },
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.85 %；变化 -0.06 个百分点",
+          "summary": "4.94 %；变化 +0.09 个百分点",
           "paragraphs": [
-            "观测日 2026-11-25；前值 4.91（2026-11-24）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 4.85（2026-11-25）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS10"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -177,6 +177,21 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "一个懂技术，一个懂市场！扎根南京十年，磨出千万营收 - 新华网江苏频道",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-29T03:23:48+00:00；来源：新华网江苏频道。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrekw1VjhVbDR6OU1yM3ZmWnZxdjZMNnk4bzNYY2xvdVgxaEN4SC1zUjdKVUZRSjc4a2x5b1VoOTMxOGZmVjl0N1VPQUNBLWs3c0pGVWRtMmkybkFRT1RzeXZfTWVJb2p0cmE4VUJrei1lRlQy?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫” - 新华网",
           "summary": "",
           "paragraphs": [
@@ -232,6 +247,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TaFhEOUdJNUhtb1dTV1M2ZkNyLVVJVERuVUhleG9MbmZiY1JBVmRpb2QwOEE0NHJYQ2Jxb3M2dW5CZ3UyQXBPVFhOWU1XSTVVc1BmLUVNcEV1ZnFqeG9rQUFMUEVNQ0FtbFc4TlNLcVIwcUtjbHZN?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "内蒙古个体私营企业直播电商孵化培育活动优选展播会举办 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-29T01:50:48+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtOFdLSi1JQXMwZmZRcXVYVlpQNUhYWngxMV9JdDRTRDB1X2lhZ2RQb2F2MUQ0UWpfTlBEcDAwcHBkWmZldXhzb1NrNVdkMzlqcVdxZkZmNXNla1dfLXNfdmZZQXZkWlRWVUZYcF8zX2hDNV91R2c?oc=5"
             }
           ]
         },
@@ -294,36 +324,6 @@
               "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazlfeEQ0SGlqSFBYSDJZTkVlUGZMRWt5T0hBZTBJc09VVGh2TGxKZ2dZXzRNN1dCWkgwNGJiXzdtMTFqN0dNNFNOYzc0WE1uN3NYUGV3MngzQVd3QlctdDZmMUkxVmNVT1ZLTnZUelVvTktSak1iWnJ5RFVrV0lSUEVFYw?oc=5"
             }
           ]
-        },
-        {
-          "type": "explainer",
-          "title": "云南省第十二次党代会特别策划丨新时代“七彩云南”：七个维度里的系统发展逻辑 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-29T01:09:23+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbnhvaDBaeEwwVG9aMmxUTTI3QURuZ29rY0ZFdzdZSE05cV9UbjExcUxqR3U4a3d2cnNHaFc0dTFBaFAzYmE0QWtzcFFEM09FN1FrTnRSck4tYUE2ZE5pQ3BfNHNnVldpX2txblFHeVB6Vkp6ajljbzVR?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "第四届德中经济大会举行 江苏对德合作启新致远 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-29T01:07:41+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SmdRVHJ1Sjc4emVnN2t4aGFKTEVWcUhFbE00OUZrMEgxal9YSXpLWjhHRnVZb1kzUnV6alo4dGZfekxjZzJIZFJsT2JZYjE1Y2ExaUhCTjFmT3ItRDNTRWRGVFpsamZWcTNxSG13M0hYcWt4R2Jn?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -384,8 +384,8 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-11-27"
     },
     {
@@ -394,24 +394,29 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-11-27"
-    },
-    {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-11-27"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-11-27"
     },
     {
-      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
       "asOf": "2026-11-25"
+    },
+    {
+      "title": "一个懂技术，一个懂市场！扎根南京十年，磨出千万营收 - 新华网江苏频道",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrekw1VjhVbDR6OU1yM3ZmWnZxdjZMNnk4bzNYY2xvdVgxaEN4SC1zUjdKVUZRSjc4a2x5b1VoOTMxOGZmVjl0N1VPQUNBLWs3c0pGVWRtMmkybkFRT1RzeXZfTWVJb2p0cmE4VUJrei1lRlQy?oc=5",
+      "asOf": "2026-11-29T03:23:48+00:00"
     },
     {
       "title": "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫” - 新华网",
@@ -434,6 +439,11 @@
       "asOf": "2026-11-29T01:55:45+00:00"
     },
     {
+      "title": "内蒙古个体私营企业直播电商孵化培育活动优选展播会举办 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtOFdLSi1JQXMwZmZRcXVYVlpQNUhYWngxMV9JdDRTRDB1X2lhZ2RQb2F2MUQ0UWpfTlBEcDAwcHBkWmZldXhzb1NrNVdkMzlqcVdxZkZmNXNla1dfLXNfdmZZQXZkWlRWVUZYcF8zX2hDNV91R2c?oc=5",
+      "asOf": "2026-11-29T01:50:48+00:00"
+    },
+    {
       "title": "我国探索全生命周期城市更新规划设计新路径 - 新华网广东",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55LXVDQS1SeTRQcmdFZk1ZYU5naVBzak1TTDVjOUxLeW1jS3R5U2lPdG9fbjNUUkF5Q1FqMkhZNEo2VW10YUJOUzNnVHZ6eGRpNGFpQ1BRMmRuSktIUEh0U2Q1TlhZR3JLdjBzT0t1cEp1NnlE?oc=5",
       "asOf": "2026-11-29T01:32:47+00:00"
@@ -452,19 +462,17 @@
       "title": "三部门部署开展2026年全国“宪法宣传周”活动 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazlfeEQ0SGlqSFBYSDJZTkVlUGZMRWt5T0hBZTBJc09VVGh2TGxKZ2dZXzRNN1dCWkgwNGJiXzdtMTFqN0dNNFNOYzc0WE1uN3NYUGV3MngzQVd3QlctdDZmMUkxVmNVT1ZLTnZUelVvTktSak1iWnJ5RFVrV0lSUEVFYw?oc=5",
       "asOf": "2026-11-29T01:26:28+00:00"
-    },
-    {
-      "title": "云南省第十二次党代会特别策划丨新时代“七彩云南”：七个维度里的系统发展逻辑 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbnhvaDBaeEwwVG9aMmxUTTI3QURuZ29rY0ZFdzdZSE05cV9UbjExcUxqR3U4a3d2cnNHaFc0dTFBaFAzYmE0QWtzcFFEM09FN1FrTnRSck4tYUE2ZE5pQ3BfNHNnVldpX2txblFHeVB6Vkp6ajljbzVR?oc=5",
-      "asOf": "2026-11-29T01:09:23+00:00"
-    },
-    {
-      "title": "第四届德中经济大会举行 江苏对德合作启新致远 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SmdRVHJ1Sjc4emVnN2t4aGFKTEVWcUhFbE00OUZrMEgxal9YSXpLWjhHRnVZb1kzUnV6alo4dGZfekxjZzJIZFJsT2JZYjE1Y2ExaUhCTjFmT3ItRDNTRWRGVFpsamZWcTNxSG13M0hYcWt4R2Jn?oc=5",
-      "asOf": "2026-11-29T01:07:41+00:00"
     }
   ],
   "events": [
+    {
+      "event": "一个懂技术，一个懂市场！扎根南京十年，磨出千万营收 - 新华网江苏频道",
+      "published": "2026-11-29T03:23:48+00:00",
+      "publisher": "新华网江苏频道",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrekw1VjhVbDR6OU1yM3ZmWnZxdjZMNnk4bzNYY2xvdVgxaEN4SC1zUjdKVUZRSjc4a2x5b1VoOTMxOGZmVjl0N1VPQUNBLWs3c0pGVWRtMmkybkFRT1RzeXZfTWVJb2p0cmE4VUJrei1lRlQy?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "一个懂技术，一个懂市场！扎根南京十年，磨出千万营收 - 新华网江苏频道"
+    },
     {
       "event": "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫” - 新华网",
       "published": "2026-11-29T02:47:53+00:00",
@@ -498,6 +506,14 @@
       "originalTitle": "今天，我们格外怀念孔繁森 - 新华网"
     },
     {
+      "event": "内蒙古个体私营企业直播电商孵化培育活动优选展播会举办 - 新华网",
+      "published": "2026-11-29T01:50:48+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtOFdLSi1JQXMwZmZRcXVYVlpQNUhYWngxMV9JdDRTRDB1X2lhZ2RQb2F2MUQ0UWpfTlBEcDAwcHBkWmZldXhzb1NrNVdkMzlqcVdxZkZmNXNla1dfLXNfdmZZQXZkWlRWVUZYcF8zX2hDNV91R2c?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "内蒙古个体私营企业直播电商孵化培育活动优选展播会举办 - 新华网"
+    },
+    {
       "event": "我国探索全生命周期城市更新规划设计新路径 - 新华网广东",
       "published": "2026-11-29T01:32:47+00:00",
       "publisher": "新华网广东",
@@ -528,22 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazlfeEQ0SGlqSFBYSDJZTkVlUGZMRWt5T0hBZTBJc09VVGh2TGxKZ2dZXzRNN1dCWkgwNGJiXzdtMTFqN0dNNFNOYzc0WE1uN3NYUGV3MngzQVd3QlctdDZmMUkxVmNVT1ZLTnZUelVvTktSak1iWnJ5RFVrV0lSUEVFYw?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "三部门部署开展2026年全国“宪法宣传周”活动 - 新华网"
-    },
-    {
-      "event": "云南省第十二次党代会特别策划丨新时代“七彩云南”：七个维度里的系统发展逻辑 - 新华网",
-      "published": "2026-11-29T01:09:23+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbnhvaDBaeEwwVG9aMmxUTTI3QURuZ29rY0ZFdzdZSE05cV9UbjExcUxqR3U4a3d2cnNHaFc0dTFBaFAzYmE0QWtzcFFEM09FN1FrTnRSck4tYUE2ZE5pQ3BfNHNnVldpX2txblFHeVB6Vkp6ajljbzVR?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "云南省第十二次党代会特别策划丨新时代“七彩云南”：七个维度里的系统发展逻辑 - 新华网"
-    },
-    {
-      "event": "第四届德中经济大会举行 江苏对德合作启新致远 - 新华网",
-      "published": "2026-11-29T01:07:41+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SmdRVHJ1Sjc4emVnN2t4aGFKTEVWcUhFbE00OUZrMEgxal9YSXpLWjhHRnVZb1kzUnV6alo4dGZfekxjZzJIZFJsT2JZYjE1Y2ExaUhCTjFmT3ItRDNTRWRGVFpsamZWcTNxSG13M0hYcWt4R2Jn?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "第四届德中经济大会举行 江苏对德合作启新致远 - 新华网"
     }
   ],
   "quality": {
