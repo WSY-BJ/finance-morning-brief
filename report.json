@@ -1,16 +1,16 @@
 {
   "edition": "财经晨报 · 2026-11-29",
-  "date": "更新于北京时间 2026-11-29 10:02",
+  "date": "更新于北京时间 2026-11-29 11:15",
   "reportDate": "2026-11-29",
-  "updatedAt": "2026-11-29T10:02:01+08:00",
+  "updatedAt": "2026-11-29T11:15:45+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
-  "intro": "7 项市场数据 · 0 条正文审核事件 · 5 条待核验线索",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
     "title": "2026-11-29 财经资料（待核验）",
-    "summary": "7 项市场数据 · 0 条正文审核事件 · 5 条待核验线索"
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
     {
@@ -80,14 +80,14 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.61 %；变化 -0.02 个百分点",
+          "summary": "4.69 %；变化 +0.08 个百分点",
           "paragraphs": [
-            "观测日 2026-11-25；前值 4.63（2026-11-24）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS2"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -150,9 +150,9 @@
         {
           "type": "explainer",
           "title": "美元兑人民币",
-          "summary": "6.6449 人民币/美元；变化 -0.0191 人民币/美元",
+          "summary": "6.6640 人民币/美元；变化 +0.0000 人民币/美元",
           "paragraphs": [
-            "观测日 2026-11-28；前值 6.6640（2026-11-27）；来源：Yahoo Finance。"
+            "观测日 2026-11-27；前值 6.6640（2026-11-26）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,77 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "国常会释放多重信号，券商首席解读来了",
+          "title": "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫” - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T21:10:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：会议指出，资本市场事关经济发展大局。要坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机制，实施好存量政策，谋划出台增量政策，促进资本市场平稳健康发展。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/835237"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "江瀚新材：实控人提议公司1.5亿至3亿元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-28T08:22:34+00:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-11-29T02:47:53+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9URlFCQ2xSYU9Ob2pUbTdKa05rVEZKdzFyUFdpVkxnVUpsTGx2dHNOOFVQQ2JyS2dkLURtYkV3Z08yaUszQ3MyNi1RQ2V3SWZpNnlN?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlhhNXY1XzlDZEVrdW80blZNR0FsSDY0UFltOGlvSW5tYWpJbEMza04yM3Zuek5OZ1ZWOG1KY2FaZk9BcTc2VFJCcGNLRUFsVUdnYVF3aUd2YWR5M0FYMnI4RFg2bmlGNEw1NFF5a0x6Q28wdFJoaWhENWxDdzRJTGtB?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "朗坤科技：将实施第三季度10派1元 股权登记日为12月3日 - 上海证券报·中国证券网",
+          "title": "鄂城区发布商贸服务业十大招商场景 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T07:49:19+00:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-11-29T02:46:31+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaVlR6TkhPc2x2NEJ2ekNCR2RIeE9YdkNONk5FS1ZjZEkySzc0bDNYd0NkSTRhaWR2aDF5V3FoUXl3R1RacFJGZXNfQW1ISVZVWXZ4RTFB?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4NzJDOHYzU3N1UXBPR2ZSdDJfNEd5Z1RvWFVYN0hsMlFMbnk3dldUdWp6U2lfaVpfZ1JoOG9ickxnTVJqOHlBTVpYX1FvdzZJaW9JN3d1UE9BZy1ISy1LX0xRU3R6VG9OZlYxdmdkTk1xU3hV?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "翔港科技：拟2000万至3000万元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
+          "title": "以法为光 沁润人心 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T07:41:45+00:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-11-29T02:32:49+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMT3lHS1J3QWJhdVlXeVE4NnRLbWRqdGF1X0JwcXg3WWFHOXJZOWh3STJiRDhPN2xlSGVRS0dQb2J1VGhHREwzNmROOWVhZ201d2Fv?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rdGxrZjJ6b19wRmdfQW5ZRW5CZUltM2VSZVMzMG9hUHdWTVhjMEplaDlhc2EyVVJtOVZJY2hRZWxBbFREZWF5eFRRR09mNGpwczRHeVpDZG1ZaEg3bEdJZEpDWUdQa2dpYkxnZ3VYSzBidmp2SGQ1S2M1bTByTm8?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "*ST卓然：股票被上交所终止上市 将于12月4日摘牌 - 上海证券报·中国证券网",
+          "title": "今天，我们格外怀念孔繁森 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T05:35:45+00:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-11-29T01:55:45+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkelpvcU5rYXJweHdpeW1qMVE2X1Qta0cxYXM5bVJwanZTQ1haS3RkdzNBUHR4bEJZdzIxTVgyTnh3MzNwdHN0YzAzM2dGQzdmNk5zOUl3?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TaFhEOUdJNUhtb1dTV1M2ZkNyLVVJVERuVUhleG9MbmZiY1JBVmRpb2QwOEE0NHJYQ2Jxb3M2dW5CZ3UyQXBPVFhOWU1XSTVVc1BmLUVNcEV1ZnFqeG9rQUFMUEVNQ0FtbFc4TlNLcVIwcUtjbHZN?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "我国探索全生命周期城市更新规划设计新路径 - 新华网广东",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-29T01:32:47+00:00；来源：新华网广东。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55LXVDQS1SeTRQcmdFZk1ZYU5naVBzak1TTDVjOUxLeW1jS3R5U2lPdG9fbjNUUkF5Q1FqMkhZNEo2VW10YUJOUzNnVHZ6eGRpNGFpQ1BRMmRuSktIUEh0U2Q1TlhZR3JLdjBzT0t1cEp1NnlE?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "2026深圳“一带一路”国际音乐季圆满收官 - 新华网广东",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-29T01:31:13+00:00；来源：新华网广东。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdkhZWEhyVFVRcExIZmdjY1BxeXNscHAwNVBaZl9NNjNPV1NKRUtiRnE4cGlodzUwTnZYSG1mV2ItUmEySEVJeXk2bVBHdlMzREtsZENMSmRfWEo4ZjJDM2FUeUE2bHVOU2VDUXRrLVJrWko2?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "江西省下达15.2亿元促进高质量发展激励资金 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-29T01:30:59+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MQzlCYUZMYW0wemZsZlR6ZUdIYUFIVkNWV1lfV19Sd0pMenlUZnBSa1hYTHNWbHpiLVFZUDh6S2ZCWnhlSGFlN1lHelhoamk2WXF0dWgyWlJpMzBfWDNXZU8yX3h6UmdMbndkWkNTaFo5cDl6?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "三部门部署开展2026年全国“宪法宣传周”活动 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-29T01:26:28+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazlfeEQ0SGlqSFBYSDJZTkVlUGZMRWt5T0hBZTBJc09VVGh2TGxKZ2dZXzRNN1dCWkgwNGJiXzdtMTFqN0dNNFNOYzc0WE1uN3NYUGV3MngzQVd3QlctdDZmMUkxVmNVT1ZLTnZUelVvTktSak1iWnJ5RFVrV0lSUEVFYw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "云南省第十二次党代会特别策划丨新时代“七彩云南”：七个维度里的系统发展逻辑 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-29T01:09:23+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbnhvaDBaeEwwVG9aMmxUTTI3QURuZ29rY0ZFdzdZSE05cV9UbjExcUxqR3U4a3d2cnNHaFc0dTFBaFAzYmE0QWtzcFFEM09FN1FrTnRSck4tYUE2ZE5pQ3BfNHNnVldpX2txblFHeVB6Vkp6ajljbzVR?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "第四届德中经济大会举行 江苏对德合作启新致远 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-29T01:07:41+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SmdRVHJ1Sjc4emVnN2t4aGFKTEVWcUhFbE00OUZrMEgxal9YSXpLWjhHRnVZb1kzUnV6alo4dGZfekxjZzJIZFJsT2JZYjE1Y2ExaUhCTjFmT3ItRDNTRWRGVFpsamZWcTNxSG13M0hYcWt4R2Jn?oc=5"
             }
           ]
         }
@@ -305,18 +379,13 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-11-28"
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-11-27"
     },
     {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-11-27"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-11-27"
     },
     {
@@ -325,14 +394,19 @@
       "asOf": "2026-11-27"
     },
     {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-11-27"
+    },
+    {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-11-25"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-11-27"
     },
     {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
@@ -340,93 +414,148 @@
       "asOf": "2026-11-25"
     },
     {
-      "title": "国常会释放多重信号，券商首席解读来了",
-      "url": "https://www.cnstock.com/commonDetail/835237",
-      "asOf": "2026-11-28T21:10:00+08:00"
+      "title": "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlhhNXY1XzlDZEVrdW80blZNR0FsSDY0UFltOGlvSW5tYWpJbEMza04yM3Zuek5OZ1ZWOG1KY2FaZk9BcTc2VFJCcGNLRUFsVUdnYVF3aUd2YWR5M0FYMnI4RFg2bmlGNEw1NFF5a0x6Q28wdFJoaWhENWxDdzRJTGtB?oc=5",
+      "asOf": "2026-11-29T02:47:53+00:00"
     },
     {
-      "title": "江瀚新材：实控人提议公司1.5亿至3亿元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9URlFCQ2xSYU9Ob2pUbTdKa05rVEZKdzFyUFdpVkxnVUpsTGx2dHNOOFVQQ2JyS2dkLURtYkV3Z08yaUszQ3MyNi1RQ2V3SWZpNnlN?oc=5",
-      "asOf": "2026-11-28T08:22:34+00:00"
+      "title": "鄂城区发布商贸服务业十大招商场景 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4NzJDOHYzU3N1UXBPR2ZSdDJfNEd5Z1RvWFVYN0hsMlFMbnk3dldUdWp6U2lfaVpfZ1JoOG9ickxnTVJqOHlBTVpYX1FvdzZJaW9JN3d1UE9BZy1ISy1LX0xRU3R6VG9OZlYxdmdkTk1xU3hV?oc=5",
+      "asOf": "2026-11-29T02:46:31+00:00"
     },
     {
-      "title": "朗坤科技：将实施第三季度10派1元 股权登记日为12月3日 - 上海证券报·中国证券网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaVlR6TkhPc2x2NEJ2ekNCR2RIeE9YdkNONk5FS1ZjZEkySzc0bDNYd0NkSTRhaWR2aDF5V3FoUXl3R1RacFJGZXNfQW1ISVZVWXZ4RTFB?oc=5",
-      "asOf": "2026-11-28T07:49:19+00:00"
+      "title": "以法为光 沁润人心 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rdGxrZjJ6b19wRmdfQW5ZRW5CZUltM2VSZVMzMG9hUHdWTVhjMEplaDlhc2EyVVJtOVZJY2hRZWxBbFREZWF5eFRRR09mNGpwczRHeVpDZG1ZaEg3bEdJZEpDWUdQa2dpYkxnZ3VYSzBidmp2SGQ1S2M1bTByTm8?oc=5",
+      "asOf": "2026-11-29T02:32:49+00:00"
     },
     {
-      "title": "翔港科技：拟2000万至3000万元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMT3lHS1J3QWJhdVlXeVE4NnRLbWRqdGF1X0JwcXg3WWFHOXJZOWh3STJiRDhPN2xlSGVRS0dQb2J1VGhHREwzNmROOWVhZ201d2Fv?oc=5",
-      "asOf": "2026-11-28T07:41:45+00:00"
+      "title": "今天，我们格外怀念孔繁森 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TaFhEOUdJNUhtb1dTV1M2ZkNyLVVJVERuVUhleG9MbmZiY1JBVmRpb2QwOEE0NHJYQ2Jxb3M2dW5CZ3UyQXBPVFhOWU1XSTVVc1BmLUVNcEV1ZnFqeG9rQUFMUEVNQ0FtbFc4TlNLcVIwcUtjbHZN?oc=5",
+      "asOf": "2026-11-29T01:55:45+00:00"
     },
     {
-      "title": "*ST卓然：股票被上交所终止上市 将于12月4日摘牌 - 上海证券报·中国证券网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkelpvcU5rYXJweHdpeW1qMVE2X1Qta0cxYXM5bVJwanZTQ1haS3RkdzNBUHR4bEJZdzIxTVgyTnh3MzNwdHN0YzAzM2dGQzdmNk5zOUl3?oc=5",
-      "asOf": "2026-11-28T05:35:45+00:00"
+      "title": "我国探索全生命周期城市更新规划设计新路径 - 新华网广东",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55LXVDQS1SeTRQcmdFZk1ZYU5naVBzak1TTDVjOUxLeW1jS3R5U2lPdG9fbjNUUkF5Q1FqMkhZNEo2VW10YUJOUzNnVHZ6eGRpNGFpQ1BRMmRuSktIUEh0U2Q1TlhZR3JLdjBzT0t1cEp1NnlE?oc=5",
+      "asOf": "2026-11-29T01:32:47+00:00"
+    },
+    {
+      "title": "2026深圳“一带一路”国际音乐季圆满收官 - 新华网广东",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdkhZWEhyVFVRcExIZmdjY1BxeXNscHAwNVBaZl9NNjNPV1NKRUtiRnE4cGlodzUwTnZYSG1mV2ItUmEySEVJeXk2bVBHdlMzREtsZENMSmRfWEo4ZjJDM2FUeUE2bHVOU2VDUXRrLVJrWko2?oc=5",
+      "asOf": "2026-11-29T01:31:13+00:00"
+    },
+    {
+      "title": "江西省下达15.2亿元促进高质量发展激励资金 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MQzlCYUZMYW0wemZsZlR6ZUdIYUFIVkNWV1lfV19Sd0pMenlUZnBSa1hYTHNWbHpiLVFZUDh6S2ZCWnhlSGFlN1lHelhoamk2WXF0dWgyWlJpMzBfWDNXZU8yX3h6UmdMbndkWkNTaFo5cDl6?oc=5",
+      "asOf": "2026-11-29T01:30:59+00:00"
+    },
+    {
+      "title": "三部门部署开展2026年全国“宪法宣传周”活动 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazlfeEQ0SGlqSFBYSDJZTkVlUGZMRWt5T0hBZTBJc09VVGh2TGxKZ2dZXzRNN1dCWkgwNGJiXzdtMTFqN0dNNFNOYzc0WE1uN3NYUGV3MngzQVd3QlctdDZmMUkxVmNVT1ZLTnZUelVvTktSak1iWnJ5RFVrV0lSUEVFYw?oc=5",
+      "asOf": "2026-11-29T01:26:28+00:00"
+    },
+    {
+      "title": "云南省第十二次党代会特别策划丨新时代“七彩云南”：七个维度里的系统发展逻辑 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbnhvaDBaeEwwVG9aMmxUTTI3QURuZ29rY0ZFdzdZSE05cV9UbjExcUxqR3U4a3d2cnNHaFc0dTFBaFAzYmE0QWtzcFFEM09FN1FrTnRSck4tYUE2ZE5pQ3BfNHNnVldpX2txblFHeVB6Vkp6ajljbzVR?oc=5",
+      "asOf": "2026-11-29T01:09:23+00:00"
+    },
+    {
+      "title": "第四届德中经济大会举行 江苏对德合作启新致远 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SmdRVHJ1Sjc4emVnN2t4aGFKTEVWcUhFbE00OUZrMEgxal9YSXpLWjhHRnVZb1kzUnV6alo4dGZfekxjZzJIZFJsT2JZYjE1Y2ExaUhCTjFmT3ItRDNTRWRGVFpsamZWcTNxSG13M0hYcWt4R2Jn?oc=5",
+      "asOf": "2026-11-29T01:07:41+00:00"
     }
   ],
   "events": [
     {
-      "event": "国常会释放多重信号，券商首席解读来了",
-      "originalTitle": "国常会释放多重信号，券商首席解读来了",
-      "published": "2026-11-28T21:10:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835237",
+      "event": "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫” - 新华网",
+      "published": "2026-11-29T02:47:53+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlhhNXY1XzlDZEVrdW80blZNR0FsSDY0UFltOGlvSW5tYWpJbEMza04yM3Zuek5OZ1ZWOG1KY2FaZk9BcTc2VFJCcGNLRUFsVUdnYVF3aUd2YWR5M0FYMnI4RFg2bmlGNEw1NFF5a0x6Q28wdFJoaWhENWxDdzRJTGtB?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835237",
-        "retrievedAt": "2026-11-29T10:02:01.652129+08:00",
-        "sha256": "59e479e49676d3a98962807f0730d84a519bf4efaaf63187f8ad5f0fc6d5257e",
-        "paragraphCount": 13,
-        "excerpt": "会议指出，资本市场事关经济发展大局。要坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机制，实施好存量政策，谋划出台增量政策，促进资本市场平稳健康发展。"
-      }
+      "originalTitle": "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫” - 新华网"
     },
     {
-      "event": "江瀚新材：实控人提议公司1.5亿至3亿元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
-      "published": "2026-11-28T08:22:34+00:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9URlFCQ2xSYU9Ob2pUbTdKa05rVEZKdzFyUFdpVkxnVUpsTGx2dHNOOFVQQ2JyS2dkLURtYkV3Z08yaUszQ3MyNi1RQ2V3SWZpNnlN?oc=5",
+      "event": "鄂城区发布商贸服务业十大招商场景 - 新华网",
+      "published": "2026-11-29T02:46:31+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4NzJDOHYzU3N1UXBPR2ZSdDJfNEd5Z1RvWFVYN0hsMlFMbnk3dldUdWp6U2lfaVpfZ1JoOG9ickxnTVJqOHlBTVpYX1FvdzZJaW9JN3d1UE9BZy1ISy1LX0xRU3R6VG9OZlYxdmdkTk1xU3hV?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "江瀚新材：实控人提议公司1.5亿至3亿元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网"
+      "originalTitle": "鄂城区发布商贸服务业十大招商场景 - 新华网"
     },
     {
-      "event": "朗坤科技：将实施第三季度10派1元 股权登记日为12月3日 - 上海证券报·中国证券网",
-      "published": "2026-11-28T07:49:19+00:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaVlR6TkhPc2x2NEJ2ekNCR2RIeE9YdkNONk5FS1ZjZEkySzc0bDNYd0NkSTRhaWR2aDF5V3FoUXl3R1RacFJGZXNfQW1ISVZVWXZ4RTFB?oc=5",
+      "event": "以法为光 沁润人心 - 新华网",
+      "published": "2026-11-29T02:32:49+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rdGxrZjJ6b19wRmdfQW5ZRW5CZUltM2VSZVMzMG9hUHdWTVhjMEplaDlhc2EyVVJtOVZJY2hRZWxBbFREZWF5eFRRR09mNGpwczRHeVpDZG1ZaEg3bEdJZEpDWUdQa2dpYkxnZ3VYSzBidmp2SGQ1S2M1bTByTm8?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "朗坤科技：将实施第三季度10派1元 股权登记日为12月3日 - 上海证券报·中国证券网"
+      "originalTitle": "以法为光 沁润人心 - 新华网"
     },
     {
-      "event": "翔港科技：拟2000万至3000万元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
-      "published": "2026-11-28T07:41:45+00:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMT3lHS1J3QWJhdVlXeVE4NnRLbWRqdGF1X0JwcXg3WWFHOXJZOWh3STJiRDhPN2xlSGVRS0dQb2J1VGhHREwzNmROOWVhZ201d2Fv?oc=5",
+      "event": "今天，我们格外怀念孔繁森 - 新华网",
+      "published": "2026-11-29T01:55:45+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TaFhEOUdJNUhtb1dTV1M2ZkNyLVVJVERuVUhleG9MbmZiY1JBVmRpb2QwOEE0NHJYQ2Jxb3M2dW5CZ3UyQXBPVFhOWU1XSTVVc1BmLUVNcEV1ZnFqeG9rQUFMUEVNQ0FtbFc4TlNLcVIwcUtjbHZN?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "翔港科技：拟2000万至3000万元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网"
+      "originalTitle": "今天，我们格外怀念孔繁森 - 新华网"
     },
     {
-      "event": "*ST卓然：股票被上交所终止上市 将于12月4日摘牌 - 上海证券报·中国证券网",
-      "published": "2026-11-28T05:35:45+00:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkelpvcU5rYXJweHdpeW1qMVE2X1Qta0cxYXM5bVJwanZTQ1haS3RkdzNBUHR4bEJZdzIxTVgyTnh3MzNwdHN0YzAzM2dGQzdmNk5zOUl3?oc=5",
+      "event": "我国探索全生命周期城市更新规划设计新路径 - 新华网广东",
+      "published": "2026-11-29T01:32:47+00:00",
+      "publisher": "新华网广东",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55LXVDQS1SeTRQcmdFZk1ZYU5naVBzak1TTDVjOUxLeW1jS3R5U2lPdG9fbjNUUkF5Q1FqMkhZNEo2VW10YUJOUzNnVHZ6eGRpNGFpQ1BRMmRuSktIUEh0U2Q1TlhZR3JLdjBzT0t1cEp1NnlE?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "*ST卓然：股票被上交所终止上市 将于12月4日摘牌 - 上海证券报·中国证券网"
+      "originalTitle": "我国探索全生命周期城市更新规划设计新路径 - 新华网广东"
+    },
+    {
+      "event": "2026深圳“一带一路”国际音乐季圆满收官 - 新华网广东",
+      "published": "2026-11-29T01:31:13+00:00",
+      "publisher": "新华网广东",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdkhZWEhyVFVRcExIZmdjY1BxeXNscHAwNVBaZl9NNjNPV1NKRUtiRnE4cGlodzUwTnZYSG1mV2ItUmEySEVJeXk2bVBHdlMzREtsZENMSmRfWEo4ZjJDM2FUeUE2bHVOU2VDUXRrLVJrWko2?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "2026深圳“一带一路”国际音乐季圆满收官 - 新华网广东"
+    },
+    {
+      "event": "江西省下达15.2亿元促进高质量发展激励资金 - 新华网",
+      "published": "2026-11-29T01:30:59+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MQzlCYUZMYW0wemZsZlR6ZUdIYUFIVkNWV1lfV19Sd0pMenlUZnBSa1hYTHNWbHpiLVFZUDh6S2ZCWnhlSGFlN1lHelhoamk2WXF0dWgyWlJpMzBfWDNXZU8yX3h6UmdMbndkWkNTaFo5cDl6?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "江西省下达15.2亿元促进高质量发展激励资金 - 新华网"
+    },
+    {
+      "event": "三部门部署开展2026年全国“宪法宣传周”活动 - 新华网",
+      "published": "2026-11-29T01:26:28+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazlfeEQ0SGlqSFBYSDJZTkVlUGZMRWt5T0hBZTBJc09VVGh2TGxKZ2dZXzRNN1dCWkgwNGJiXzdtMTFqN0dNNFNOYzc0WE1uN3NYUGV3MngzQVd3QlctdDZmMUkxVmNVT1ZLTnZUelVvTktSak1iWnJ5RFVrV0lSUEVFYw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "三部门部署开展2026年全国“宪法宣传周”活动 - 新华网"
+    },
+    {
+      "event": "云南省第十二次党代会特别策划丨新时代“七彩云南”：七个维度里的系统发展逻辑 - 新华网",
+      "published": "2026-11-29T01:09:23+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYbnhvaDBaeEwwVG9aMmxUTTI3QURuZ29rY0ZFdzdZSE05cV9UbjExcUxqR3U4a3d2cnNHaFc0dTFBaFAzYmE0QWtzcFFEM09FN1FrTnRSck4tYUE2ZE5pQ3BfNHNnVldpX2txblFHeVB6Vkp6ajljbzVR?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "云南省第十二次党代会特别策划丨新时代“七彩云南”：七个维度里的系统发展逻辑 - 新华网"
+    },
+    {
+      "event": "第四届德中经济大会举行 江苏对德合作启新致远 - 新华网",
+      "published": "2026-11-29T01:07:41+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SmdRVHJ1Sjc4emVnN2t4aGFKTEVWcUhFbE00OUZrMEgxal9YSXpLWjhHRnVZb1kzUnV6alo4dGZfekxjZzJIZFJsT2JZYjE1Y2ExaUhCTjFmT3ItRDNTRWRGVFpsamZWcTNxSG13M0hYcWt4R2Jn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "第四届德中经济大会举行 江苏对德合作启新致远 - 新华网"
     }
   ],
   "quality": {
     "mode": "limited",
     "indicatorCount": 7,
-    "news24hCount": 5,
+    "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [],
     "unavailableIndicators": [
       "gold"
     ],
-    "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError"
-    ]
+    "unavailableNewsSources": []
   }
 }
