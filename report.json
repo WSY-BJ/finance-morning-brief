@@ -1,16 +1,16 @@
 {
-  "edition": "财经晨报 · 2026-11-28",
-  "date": "更新于北京时间 2026-11-28 20:59",
-  "reportDate": "2026-11-28",
-  "updatedAt": "2026-11-28T20:59:54+08:00",
+  "edition": "财经晨报 · 2026-11-29",
+  "date": "更新于北京时间 2026-11-29 10:02",
+  "reportDate": "2026-11-29",
+  "updatedAt": "2026-11-29T10:02:01+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
-  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 5 条待核验线索",
   "notification": {
-    "title": "2026-11-28 财经资料（待核验）",
-    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+    "title": "2026-11-29 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 5 条待核验线索"
   },
   "pages": [
     {
@@ -33,13 +33,13 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-11-24：91.80 美元/桶；较 2026-11-23 变化 +0.60 美元/桶。",
+          "title": "Brent 原油期货",
+          "summary": "2026-11-27：95.44 美元/桶；较 2026-11-25 变化 +0.83 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         },
@@ -65,15 +65,15 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "91.80 美元/桶；变化 +0.60 美元/桶",
+          "title": "Brent 原油期货",
+          "summary": "95.44 美元/桶；变化 +0.83 美元/桶",
           "paragraphs": [
-            "观测日 2026-11-24；前值 91.20（2026-11-23）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 94.61（2026-11-25）；来源：Yahoo Finance。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         },
@@ -150,9 +150,9 @@
         {
           "type": "explainer",
           "title": "美元兑人民币",
-          "summary": "6.6640 人民币/美元；变化 +0.0000 人民币/美元",
+          "summary": "6.6449 人民币/美元；变化 -0.0191 人民币/美元",
           "paragraphs": [
-            "观测日 2026-11-27；前值 6.6640（2026-11-26）；来源：Yahoo Finance。"
+            "观测日 2026-11-28；前值 6.6640（2026-11-27）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,77 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "中方参与筹建的塞拉利昂职业教育学院启动二期培训 - 新华网",
+          "title": "国常会释放多重信号，券商首席解读来了",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T12:57:03+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-11-28T21:10:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：会议指出，资本市场事关经济发展大局。要坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机制，实施好存量政策，谋划出台增量政策，促进资本市场平稳健康发展。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43U28zWGRkZ0psUkVhbUlIOXJ3aUZhV0gwaDN2R2xjb0R3V1JXZXc1OHh2R3VaNDM5T0lnY2FwQk9GUHU4ZnRaTzVlNDhQbWNRLVhZcjVvTm1Cb05YY1dYY2QyNTBDNTRyd3NuaGpEMmdlNXlJbE9kOEY5RE9YTnM?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/835237"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "“智造不为替代人” 这座“人才灯塔工厂”这样做 - 新华网",
+          "title": "江瀚新材：实控人提议公司1.5亿至3亿元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T12:29:38+00:00；来源：新华网。",
+            "发布时间：2026-11-28T08:22:34+00:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaVdDQmpqZTBLVmN6ZjA5OVBYZGhUbEYxMk1CYXlEZWc2UTA0a1NEblhnVldkU1BBc05GMXdyU3FxaVZRcmhOS2FTeVE1R2M3cTZrcUlmSjBBZmFRWm5pa3hDbEhUbVdZTnVlYWZhbUpSRUVxSWRZT2dvLVkyT2JuSm9n?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9URlFCQ2xSYU9Ob2pUbTdKa05rVEZKdzFyUFdpVkxnVUpsTGx2dHNOOFVQQ2JyS2dkLURtYkV3Z08yaUszQ3MyNi1RQ2V3SWZpNnlN?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "河北隆化：持续做强风电制造产业 - 新华网",
+          "title": "朗坤科技：将实施第三季度10派1元 股权登记日为12月3日 - 上海证券报·中国证券网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T11:50:45+00:00；来源：新华网。",
+            "发布时间：2026-11-28T07:49:19+00:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iZGFqVFo5b09wRll3VUlrQVV4ejFTS3FicmJ4ZmdzRUNYN29Ncll5d3ljT3VuUWNMdWlWLS1mMHk3ejlhUFlnT2taek5RUEdPUUpXUTdfQVVtb3FBX2FCMk5yOHZTb1pHUXZPaVBBWjY4U3pyX1pEaDh2blBGa0E?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaVlR6TkhPc2x2NEJ2ekNCR2RIeE9YdkNONk5FS1ZjZEkySzc0bDNYd0NkSTRhaWR2aDF5V3FoUXl3R1RacFJGZXNfQW1ISVZVWXZ4RTFB?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "亚太数智赋能创新发展合作平台揭牌并启动建设 - 新华网",
+          "title": "翔港科技：拟2000万至3000万元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T11:37:45+00:00；来源：新华网。",
+            "发布时间：2026-11-28T07:41:45+00:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRVFpNUw0S01PNUpxNTMxSE1ndEd2LWxNUU5CV2lueDMtSEdzOHc3QjVZZWFFcGVtLTBrYXJvRG5QbmdPVndWVHl4a1RSUC10UVFielBKdXRneXg4Y2FmWXVuOFJfTFduaGMzRDQ3VnUtNEdGcS1taERtb2dfbTVtVy1VYw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMT3lHS1J3QWJhdVlXeVE4NnRLbWRqdGF1X0JwcXg3WWFHOXJZOWh3STJiRDhPN2xlSGVRS0dQb2J1VGhHREwzNmROOWVhZ201d2Fv?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 新华网",
+          "title": "*ST卓然：股票被上交所终止上市 将于12月4日摘牌 - 上海证券报·中国证券网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-28T11:29:19+00:00；来源：新华网。",
+            "发布时间：2026-11-28T05:35:45+00:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JTDBuWjAtYVVoSGRnZktFUEhUaFFBUjhNNHl5eXN5cEpSMTVXNjBOSHczakloY2t3M1NwM3NJc2FHR1ktcEY2cWJrSWlMcG9VM2dkaG53cElON0hJYzViUENVa1dubmdlMGJSaDZiMEZQV3pCRXYw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "广州买车补贴来了 总金额5000万 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-28T11:06:48+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lY3pfajB6dnJWS2lDd1NCVi0zcHZFWDN5X1pxWmJ4ZHBCRWtGTy00YzlHZFNmRTdBdDZ5OVZwZlZPZ1ZvV1J0b0FwVTllaXlROFlPdzlTV3FDMXlBbVZ5OEtxQnB4YVpRRXFjUndLamNKR0N4bllXR081Vmc?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "连续三天，直播一个万亿模型怎么训练 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-28T10:47:36+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NGtCel9wamxYTmJQcW5oQ3NfRnhFOWpaa05hWlY1Z2hNSjZrTExQSy14Q1FlUFByT2xUNGp3dDNUdU1yQm04WTlsdU5HajRyUTJCS2hvU2Roa1VIR0oyeXlMUkJjdVRaazkxZ19DRnVOYWk3T1I2SVc4UXI?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华时评丨管行业必须管标准 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-28T10:41:17+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWVvV1psUl91bHJCdHBPcFIybHBwNy1MLU1HTVpWYzlVZGFXLUYxWVYwaG9OSU1wUWx3dVFjRUVQWkdYcjJ6OHNaUXppMDhrNEVleElNaFVxSi1yQzVaUS1KM1Vid3R1VlFManFRZkZqcUdxbmhabW03eHpWVjhHT2UyTQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "展览会议双向赋能 2026上海零部件展即将举办 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-28T10:40:32+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JYmhYanh0clE3bmZ4S0RTQTE3bmE0amhYU2h4MlFsX1N2cVFGR01GaDYwSE0wcXExS09jQ0NxbjVUZy04c1Q4N09VODJDQ0RQWHNsWGZjWHlJYTlNYVU3dFhqakN2dEt6M2h4clo2QTVVazBpZ3huYXZ3a2tfQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "秀我中国丨走进人形机器人的考核现场 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-28T10:35:54+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XT3h4dXd5UkxJcGxlYWxPRXlnWngwOEtpS3ZYU3lXRnd1QWQxMWoyenBNSUtVa1pFRE9DTHZxUWl1T1ZaQ05MT2NzbVFMR0R6Q19YN3R2OGJSeGJ1d3h0VmJENURXV05PMzlpNTMxdWNHM1ZKdnNVMkFOMVlGZw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkelpvcU5rYXJweHdpeW1qMVE2X1Qta0cxYXM5bVJwanZTQ1haS3RkdzNBUHR4bEJZdzIxTVgyTnh3MzNwdHN0YzAzM2dGQzdmNk5zOUl3?oc=5"
             }
           ]
         }
@@ -345,7 +271,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 51 课：情景分析",
+      "title": "第 52 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -381,11 +307,11 @@
     {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-11-27"
     },
     {
@@ -394,14 +320,14 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-11-24"
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-11-27"
     },
     {
       "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
@@ -414,142 +340,84 @@
       "asOf": "2026-11-25"
     },
     {
-      "title": "中方参与筹建的塞拉利昂职业教育学院启动二期培训 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43U28zWGRkZ0psUkVhbUlIOXJ3aUZhV0gwaDN2R2xjb0R3V1JXZXc1OHh2R3VaNDM5T0lnY2FwQk9GUHU4ZnRaTzVlNDhQbWNRLVhZcjVvTm1Cb05YY1dYY2QyNTBDNTRyd3NuaGpEMmdlNXlJbE9kOEY5RE9YTnM?oc=5",
-      "asOf": "2026-11-28T12:57:03+00:00"
+      "title": "国常会释放多重信号，券商首席解读来了",
+      "url": "https://www.cnstock.com/commonDetail/835237",
+      "asOf": "2026-11-28T21:10:00+08:00"
     },
     {
-      "title": "“智造不为替代人” 这座“人才灯塔工厂”这样做 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaVdDQmpqZTBLVmN6ZjA5OVBYZGhUbEYxMk1CYXlEZWc2UTA0a1NEblhnVldkU1BBc05GMXdyU3FxaVZRcmhOS2FTeVE1R2M3cTZrcUlmSjBBZmFRWm5pa3hDbEhUbVdZTnVlYWZhbUpSRUVxSWRZT2dvLVkyT2JuSm9n?oc=5",
-      "asOf": "2026-11-28T12:29:38+00:00"
+      "title": "江瀚新材：实控人提议公司1.5亿至3亿元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9URlFCQ2xSYU9Ob2pUbTdKa05rVEZKdzFyUFdpVkxnVUpsTGx2dHNOOFVQQ2JyS2dkLURtYkV3Z08yaUszQ3MyNi1RQ2V3SWZpNnlN?oc=5",
+      "asOf": "2026-11-28T08:22:34+00:00"
     },
     {
-      "title": "河北隆化：持续做强风电制造产业 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iZGFqVFo5b09wRll3VUlrQVV4ejFTS3FicmJ4ZmdzRUNYN29Ncll5d3ljT3VuUWNMdWlWLS1mMHk3ejlhUFlnT2taek5RUEdPUUpXUTdfQVVtb3FBX2FCMk5yOHZTb1pHUXZPaVBBWjY4U3pyX1pEaDh2blBGa0E?oc=5",
-      "asOf": "2026-11-28T11:50:45+00:00"
+      "title": "朗坤科技：将实施第三季度10派1元 股权登记日为12月3日 - 上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaVlR6TkhPc2x2NEJ2ekNCR2RIeE9YdkNONk5FS1ZjZEkySzc0bDNYd0NkSTRhaWR2aDF5V3FoUXl3R1RacFJGZXNfQW1ISVZVWXZ4RTFB?oc=5",
+      "asOf": "2026-11-28T07:49:19+00:00"
     },
     {
-      "title": "亚太数智赋能创新发展合作平台揭牌并启动建设 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRVFpNUw0S01PNUpxNTMxSE1ndEd2LWxNUU5CV2lueDMtSEdzOHc3QjVZZWFFcGVtLTBrYXJvRG5QbmdPVndWVHl4a1RSUC10UVFielBKdXRneXg4Y2FmWXVuOFJfTFduaGMzRDQ3VnUtNEdGcS1taERtb2dfbTVtVy1VYw?oc=5",
-      "asOf": "2026-11-28T11:37:45+00:00"
+      "title": "翔港科技：拟2000万至3000万元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMT3lHS1J3QWJhdVlXeVE4NnRLbWRqdGF1X0JwcXg3WWFHOXJZOWh3STJiRDhPN2xlSGVRS0dQb2J1VGhHREwzNmROOWVhZ201d2Fv?oc=5",
+      "asOf": "2026-11-28T07:41:45+00:00"
     },
     {
-      "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JTDBuWjAtYVVoSGRnZktFUEhUaFFBUjhNNHl5eXN5cEpSMTVXNjBOSHczakloY2t3M1NwM3NJc2FHR1ktcEY2cWJrSWlMcG9VM2dkaG53cElON0hJYzViUENVa1dubmdlMGJSaDZiMEZQV3pCRXYw?oc=5",
-      "asOf": "2026-11-28T11:29:19+00:00"
-    },
-    {
-      "title": "广州买车补贴来了 总金额5000万 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lY3pfajB6dnJWS2lDd1NCVi0zcHZFWDN5X1pxWmJ4ZHBCRWtGTy00YzlHZFNmRTdBdDZ5OVZwZlZPZ1ZvV1J0b0FwVTllaXlROFlPdzlTV3FDMXlBbVZ5OEtxQnB4YVpRRXFjUndLamNKR0N4bllXR081Vmc?oc=5",
-      "asOf": "2026-11-28T11:06:48+00:00"
-    },
-    {
-      "title": "连续三天，直播一个万亿模型怎么训练 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NGtCel9wamxYTmJQcW5oQ3NfRnhFOWpaa05hWlY1Z2hNSjZrTExQSy14Q1FlUFByT2xUNGp3dDNUdU1yQm04WTlsdU5HajRyUTJCS2hvU2Roa1VIR0oyeXlMUkJjdVRaazkxZ19DRnVOYWk3T1I2SVc4UXI?oc=5",
-      "asOf": "2026-11-28T10:47:36+00:00"
-    },
-    {
-      "title": "新华时评丨管行业必须管标准 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWVvV1psUl91bHJCdHBPcFIybHBwNy1MLU1HTVpWYzlVZGFXLUYxWVYwaG9OSU1wUWx3dVFjRUVQWkdYcjJ6OHNaUXppMDhrNEVleElNaFVxSi1yQzVaUS1KM1Vid3R1VlFManFRZkZqcUdxbmhabW03eHpWVjhHT2UyTQ?oc=5",
-      "asOf": "2026-11-28T10:41:17+00:00"
-    },
-    {
-      "title": "展览会议双向赋能 2026上海零部件展即将举办 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JYmhYanh0clE3bmZ4S0RTQTE3bmE0amhYU2h4MlFsX1N2cVFGR01GaDYwSE0wcXExS09jQ0NxbjVUZy04c1Q4N09VODJDQ0RQWHNsWGZjWHlJYTlNYVU3dFhqakN2dEt6M2h4clo2QTVVazBpZ3huYXZ3a2tfQQ?oc=5",
-      "asOf": "2026-11-28T10:40:32+00:00"
-    },
-    {
-      "title": "秀我中国丨走进人形机器人的考核现场 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XT3h4dXd5UkxJcGxlYWxPRXlnWngwOEtpS3ZYU3lXRnd1QWQxMWoyenBNSUtVa1pFRE9DTHZxUWl1T1ZaQ05MT2NzbVFMR0R6Q19YN3R2OGJSeGJ1d3h0VmJENURXV05PMzlpNTMxdWNHM1ZKdnNVMkFOMVlGZw?oc=5",
-      "asOf": "2026-11-28T10:35:54+00:00"
+      "title": "*ST卓然：股票被上交所终止上市 将于12月4日摘牌 - 上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkelpvcU5rYXJweHdpeW1qMVE2X1Qta0cxYXM5bVJwanZTQ1haS3RkdzNBUHR4bEJZdzIxTVgyTnh3MzNwdHN0YzAzM2dGQzdmNk5zOUl3?oc=5",
+      "asOf": "2026-11-28T05:35:45+00:00"
     }
   ],
   "events": [
     {
-      "event": "中方参与筹建的塞拉利昂职业教育学院启动二期培训 - 新华网",
-      "published": "2026-11-28T12:57:03+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43U28zWGRkZ0psUkVhbUlIOXJ3aUZhV0gwaDN2R2xjb0R3V1JXZXc1OHh2R3VaNDM5T0lnY2FwQk9GUHU4ZnRaTzVlNDhQbWNRLVhZcjVvTm1Cb05YY1dYY2QyNTBDNTRyd3NuaGpEMmdlNXlJbE9kOEY5RE9YTnM?oc=5",
+      "event": "国常会释放多重信号，券商首席解读来了",
+      "originalTitle": "国常会释放多重信号，券商首席解读来了",
+      "published": "2026-11-28T21:10:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835237",
       "evidenceLevel": "headline-only",
-      "originalTitle": "中方参与筹建的塞拉利昂职业教育学院启动二期培训 - 新华网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/835237",
+        "retrievedAt": "2026-11-29T10:02:01.652129+08:00",
+        "sha256": "59e479e49676d3a98962807f0730d84a519bf4efaaf63187f8ad5f0fc6d5257e",
+        "paragraphCount": 13,
+        "excerpt": "会议指出，资本市场事关经济发展大局。要坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机制，实施好存量政策，谋划出台增量政策，促进资本市场平稳健康发展。"
+      }
     },
     {
-      "event": "“智造不为替代人” 这座“人才灯塔工厂”这样做 - 新华网",
-      "published": "2026-11-28T12:29:38+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaVdDQmpqZTBLVmN6ZjA5OVBYZGhUbEYxMk1CYXlEZWc2UTA0a1NEblhnVldkU1BBc05GMXdyU3FxaVZRcmhOS2FTeVE1R2M3cTZrcUlmSjBBZmFRWm5pa3hDbEhUbVdZTnVlYWZhbUpSRUVxSWRZT2dvLVkyT2JuSm9n?oc=5",
+      "event": "江瀚新材：实控人提议公司1.5亿至3亿元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
+      "published": "2026-11-28T08:22:34+00:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9URlFCQ2xSYU9Ob2pUbTdKa05rVEZKdzFyUFdpVkxnVUpsTGx2dHNOOFVQQ2JyS2dkLURtYkV3Z08yaUszQ3MyNi1RQ2V3SWZpNnlN?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "“智造不为替代人” 这座“人才灯塔工厂”这样做 - 新华网"
+      "originalTitle": "江瀚新材：实控人提议公司1.5亿至3亿元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网"
     },
     {
-      "event": "河北隆化：持续做强风电制造产业 - 新华网",
-      "published": "2026-11-28T11:50:45+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iZGFqVFo5b09wRll3VUlrQVV4ejFTS3FicmJ4ZmdzRUNYN29Ncll5d3ljT3VuUWNMdWlWLS1mMHk3ejlhUFlnT2taek5RUEdPUUpXUTdfQVVtb3FBX2FCMk5yOHZTb1pHUXZPaVBBWjY4U3pyX1pEaDh2blBGa0E?oc=5",
+      "event": "朗坤科技：将实施第三季度10派1元 股权登记日为12月3日 - 上海证券报·中国证券网",
+      "published": "2026-11-28T07:49:19+00:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaVlR6TkhPc2x2NEJ2ekNCR2RIeE9YdkNONk5FS1ZjZEkySzc0bDNYd0NkSTRhaWR2aDF5V3FoUXl3R1RacFJGZXNfQW1ISVZVWXZ4RTFB?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "河北隆化：持续做强风电制造产业 - 新华网"
+      "originalTitle": "朗坤科技：将实施第三季度10派1元 股权登记日为12月3日 - 上海证券报·中国证券网"
     },
     {
-      "event": "亚太数智赋能创新发展合作平台揭牌并启动建设 - 新华网",
-      "published": "2026-11-28T11:37:45+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRVFpNUw0S01PNUpxNTMxSE1ndEd2LWxNUU5CV2lueDMtSEdzOHc3QjVZZWFFcGVtLTBrYXJvRG5QbmdPVndWVHl4a1RSUC10UVFielBKdXRneXg4Y2FmWXVuOFJfTFduaGMzRDQ3VnUtNEdGcS1taERtb2dfbTVtVy1VYw?oc=5",
+      "event": "翔港科技：拟2000万至3000万元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网",
+      "published": "2026-11-28T07:41:45+00:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMT3lHS1J3QWJhdVlXeVE4NnRLbWRqdGF1X0JwcXg3WWFHOXJZOWh3STJiRDhPN2xlSGVRS0dQb2J1VGhHREwzNmROOWVhZ201d2Fv?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "亚太数智赋能创新发展合作平台揭牌并启动建设 - 新华网"
+      "originalTitle": "翔港科技：拟2000万至3000万元回购股份用于维护公司价值及股东权益 - 上海证券报·中国证券网"
     },
     {
-      "event": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 新华网",
-      "published": "2026-11-28T11:29:19+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JTDBuWjAtYVVoSGRnZktFUEhUaFFBUjhNNHl5eXN5cEpSMTVXNjBOSHczakloY2t3M1NwM3NJc2FHR1ktcEY2cWJrSWlMcG9VM2dkaG53cElON0hJYzViUENVa1dubmdlMGJSaDZiMEZQV3pCRXYw?oc=5",
+      "event": "*ST卓然：股票被上交所终止上市 将于12月4日摘牌 - 上海证券报·中国证券网",
+      "published": "2026-11-28T05:35:45+00:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkelpvcU5rYXJweHdpeW1qMVE2X1Qta0cxYXM5bVJwanZTQ1haS3RkdzNBUHR4bEJZdzIxTVgyTnh3MzNwdHN0YzAzM2dGQzdmNk5zOUl3?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 新华网"
-    },
-    {
-      "event": "广州买车补贴来了 总金额5000万 - 新华网",
-      "published": "2026-11-28T11:06:48+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lY3pfajB6dnJWS2lDd1NCVi0zcHZFWDN5X1pxWmJ4ZHBCRWtGTy00YzlHZFNmRTdBdDZ5OVZwZlZPZ1ZvV1J0b0FwVTllaXlROFlPdzlTV3FDMXlBbVZ5OEtxQnB4YVpRRXFjUndLamNKR0N4bllXR081Vmc?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "广州买车补贴来了 总金额5000万 - 新华网"
-    },
-    {
-      "event": "连续三天，直播一个万亿模型怎么训练 - 新华网",
-      "published": "2026-11-28T10:47:36+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NGtCel9wamxYTmJQcW5oQ3NfRnhFOWpaa05hWlY1Z2hNSjZrTExQSy14Q1FlUFByT2xUNGp3dDNUdU1yQm04WTlsdU5HajRyUTJCS2hvU2Roa1VIR0oyeXlMUkJjdVRaazkxZ19DRnVOYWk3T1I2SVc4UXI?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "连续三天，直播一个万亿模型怎么训练 - 新华网"
-    },
-    {
-      "event": "新华时评丨管行业必须管标准 - 新华网",
-      "published": "2026-11-28T10:41:17+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWVvV1psUl91bHJCdHBPcFIybHBwNy1MLU1HTVpWYzlVZGFXLUYxWVYwaG9OSU1wUWx3dVFjRUVQWkdYcjJ6OHNaUXppMDhrNEVleElNaFVxSi1yQzVaUS1KM1Vid3R1VlFManFRZkZqcUdxbmhabW03eHpWVjhHT2UyTQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华时评丨管行业必须管标准 - 新华网"
-    },
-    {
-      "event": "展览会议双向赋能 2026上海零部件展即将举办 - 新华网",
-      "published": "2026-11-28T10:40:32+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JYmhYanh0clE3bmZ4S0RTQTE3bmE0amhYU2h4MlFsX1N2cVFGR01GaDYwSE0wcXExS09jQ0NxbjVUZy04c1Q4N09VODJDQ0RQWHNsWGZjWHlJYTlNYVU3dFhqakN2dEt6M2h4clo2QTVVazBpZ3huYXZ3a2tfQQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "展览会议双向赋能 2026上海零部件展即将举办 - 新华网"
-    },
-    {
-      "event": "秀我中国丨走进人形机器人的考核现场 - 新华网",
-      "published": "2026-11-28T10:35:54+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XT3h4dXd5UkxJcGxlYWxPRXlnWngwOEtpS3ZYU3lXRnd1QWQxMWoyenBNSUtVa1pFRE9DTHZxUWl1T1ZaQ05MT2NzbVFMR0R6Q19YN3R2OGJSeGJ1d3h0VmJENURXV05PMzlpNTMxdWNHM1ZKdnNVMkFOMVlGZw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "秀我中国丨走进人形机器人的考核现场 - 新华网"
+      "originalTitle": "*ST卓然：股票被上交所终止上市 将于12月4日摘牌 - 上海证券报·中国证券网"
     }
   ],
   "quality": {
     "mode": "limited",
     "indicatorCount": 7,
-    "news24hCount": 10,
+    "news24hCount": 5,
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [],
@@ -557,7 +425,8 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: HTTPError"
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError"
     ]
   }
 }
