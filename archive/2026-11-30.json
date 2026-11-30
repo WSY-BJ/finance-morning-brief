@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-11-30",
-  "date": "更新于北京时间 2026-11-30 17:50",
+  "date": "更新于北京时间 2026-11-30 23:28",
   "reportDate": "2026-11-30",
-  "updatedAt": "2026-11-30T17:50:08+08:00",
+  "updatedAt": "2026-11-30T23:28:10+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-11-27：95.44 美元/桶；较 2026-11-25 变化 +0.83 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "标普 500 指数",
           "summary": "2026-11-27：7,297.49 点；较 2026-11-25 变化 +114.71 点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-11-27：95.44 美元/桶；较 2026-11-25 变化 +0.83 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         },
@@ -80,14 +80,14 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.61 %；变化 -0.02 个百分点",
+          "summary": "4.69 %；变化 +0.08 个百分点",
           "paragraphs": [
-            "观测日 2026-11-25；前值 4.63（2026-11-24）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS2"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：us2y、us10y；缺失：gold"
+          "text": "滞后：us10y；缺失：gold"
         }
       ]
     },
@@ -177,154 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "卓越新能：实控人提议公司1000万至2000万元回购股份",
+          "title": "华勤技术：已斥资约9.62亿元回购约1520.78万股股份",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T17:08:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 11月30日晚间，卓越新能发布公告称，公司董事会于2026年11月30日收到公司实际控制人、董事长、总经理叶活动出具的《关于提议龙岩卓越新能源股份有限公司回购公司股份的函》。叶活动提议公司使用自有资金，通过上海证券交易所交易系统以"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/835563"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "北新路桥：中标约1.06亿元G216线公路改造项目",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T17:08:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-11-30T22:42:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835573"
+              "url": "https://www.cnstock.com/commonDetail/835854"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "南山铝业：已注销12086.04万股回购股份 总股本降至约113.63亿股",
+          "title": "中微公司：已斥资约3.09亿元回购126.20万股股份",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T17:08:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-11-30T22:42:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835569"
+              "url": "https://www.cnstock.com/commonDetail/835892"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "11月制造业PMI回升 经济呈现趋稳态势",
+          "title": "我国对部分腿式机器人相关物项实施出口管制",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T12:26:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯（记者 梁敏）最新出炉的数据显示，11月份，制造业PMI较上月有所回升，非制造业PMI与上月持平，其中建筑业商务活动指数大幅回升，显示经济有趋稳倾向。从行业表现来看，高技术制造业PMI已连续22个月位于扩张区间，相关行业领"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/835482"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T10:51:00+08:00；来源：新华社。",
+            "发布时间：2026-11-30T21:35:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835465"
+              "url": "https://www.cnstock.com/commonDetail/835944"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "习近平对法治宣传教育工作作出重要指示 - 新华网",
+          "title": "两融新规首日！投资者怎么想，怎么做？",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T09:44:03+00:00；来源：新华网。",
+            "发布时间：2026-11-30T21:34:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDdkOEpQeUM2Z3NuWFd4a1VwS1pETnVRUllIZUJnUTdpR3psRTRkU0dfV0ZIYjg0Qjdpa3FmT1kxRFA5b1p5NXo3NkhKYVBqZFRLT2ZJUTlQMWgxa25USEt3MEpLNEVBY1NMZjZGdGRXZjdpWUhsd2ROdTBkX2tXWHlxbGZnaHFiQml4YkV3?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835939"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "华夏银行昆明分行助企发展记③｜金融活水助力畅联乌蒙通途 - 新华网",
+          "title": "锂价“膝斩”，预期现分歧",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T09:41:50+00:00；来源：新华网。",
+            "发布时间：2026-11-30T21:34:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MRzJ1bmc1UUs2WmhVNE04dVpQdHd1anFwMlpsTEVxa1pldC13YTR6MXJFX1pRczVxVmpTX2d5UF9ZczROMVIxMUQtdU82S1JjdVdkZ3VzWWpKSG1TbVZQOXRVMGpHWVZHTnhyQWpCUGRtc1hpWGZrVzFn?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835937"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "科学与健康丨世界艾滋病日：织密“服务网”“关爱网” - 新华网",
+          "title": "华尔街知名投资人，加仓港股",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T09:24:52+00:00；来源：新华网。",
+            "发布时间：2026-11-30T21:34:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWFByMjliZF9aNkNmNkJNTzJ3enBoODhpbGhmNjA2Yi1Ddms2YzBzTTdfakFCU0FWN25rSFNXMGZJSVZCOVppdkdrbDJlamI3VEVOQ3dSNkhWQk5ZUGFsNVZiNTRWRU1rdXU1MGJPNHFPUEw2aU1rai1pQUVadERSTTVkYw?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835934"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华时评｜稳市场才能更好稳预期强信心",
+          "title": "美股盘前：AI交易升温",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T09:06:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/835433"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "浙江余杭经济开发区：以“邻”聚力，深耕产业链协同发展 - 新华网浙江",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T09:02:35+00:00；来源：新华网浙江。",
+            "发布时间：2026-11-30T19:35:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQkctYXFyRVNiTlAtTHpsR1RYc0JYdF9jT2oteGdyYzctc0FBXzdKcm5iMVNPT1oyZXlCdWpaX2dpRFM0bUIyT3JXdG9QaUlpQ3V1OHZ3ODI0b0hnbmxmNzNzVll0MmU3cmdFaTVHT1pmT1lq?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835762"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "11月十大牛股，是TA们",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T17:49:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/835599"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T15:08:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/835531"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "2026中国企业500强出炉，有这些特点 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T14:51:21+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2YydzlaQUUweUh0c1hHOWpFMHBRQjBlZ2VESnZ2SU1aeVJOWDFiZ05rSVhrVklheXUzYl9xRGM2cUh3dFNiX2s4VTdEdnc0VUExNF8yd1pWVUV2RFNsWUJQS1BiMlRLMlI1ZGphbWZLT0hEdWV1RDM0bVFhRFM2Xw?oc=5"
             }
           ]
         }
@@ -382,8 +379,8 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-11-27"
     },
     {
@@ -392,8 +389,13 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-11-27"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-11-27"
     },
     {
@@ -402,14 +404,9 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-11-27"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-11-25"
     },
     {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
@@ -417,157 +414,136 @@
       "asOf": "2026-11-25"
     },
     {
-      "title": "卓越新能：实控人提议公司1000万至2000万元回购股份",
-      "url": "https://www.cnstock.com/commonDetail/835563",
-      "asOf": "2026-11-30T17:08:00+08:00"
+      "title": "华勤技术：已斥资约9.62亿元回购约1520.78万股股份",
+      "url": "https://www.cnstock.com/commonDetail/835854",
+      "asOf": "2026-11-30T22:42:00+08:00"
     },
     {
-      "title": "北新路桥：中标约1.06亿元G216线公路改造项目",
-      "url": "https://www.cnstock.com/commonDetail/835573",
-      "asOf": "2026-11-30T17:08:00+08:00"
+      "title": "中微公司：已斥资约3.09亿元回购126.20万股股份",
+      "url": "https://www.cnstock.com/commonDetail/835892",
+      "asOf": "2026-11-30T22:42:00+08:00"
     },
     {
-      "title": "南山铝业：已注销12086.04万股回购股份 总股本降至约113.63亿股",
-      "url": "https://www.cnstock.com/commonDetail/835569",
-      "asOf": "2026-11-30T17:08:00+08:00"
+      "title": "我国对部分腿式机器人相关物项实施出口管制",
+      "url": "https://www.cnstock.com/commonDetail/835944",
+      "asOf": "2026-11-30T21:35:00+08:00"
     },
     {
-      "title": "11月制造业PMI回升 经济呈现趋稳态势",
-      "url": "https://www.cnstock.com/commonDetail/835482",
-      "asOf": "2026-11-30T12:26:00+08:00"
+      "title": "两融新规首日！投资者怎么想，怎么做？",
+      "url": "https://www.cnstock.com/commonDetail/835939",
+      "asOf": "2026-11-30T21:34:00+08:00"
     },
     {
-      "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "url": "https://www.cnstock.com/commonDetail/835465",
-      "asOf": "2026-11-30T10:51:00+08:00"
+      "title": "锂价“膝斩”，预期现分歧",
+      "url": "https://www.cnstock.com/commonDetail/835937",
+      "asOf": "2026-11-30T21:34:00+08:00"
     },
     {
-      "title": "习近平对法治宣传教育工作作出重要指示 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDdkOEpQeUM2Z3NuWFd4a1VwS1pETnVRUllIZUJnUTdpR3psRTRkU0dfV0ZIYjg0Qjdpa3FmT1kxRFA5b1p5NXo3NkhKYVBqZFRLT2ZJUTlQMWgxa25USEt3MEpLNEVBY1NMZjZGdGRXZjdpWUhsd2ROdTBkX2tXWHlxbGZnaHFiQml4YkV3?oc=5",
-      "asOf": "2026-11-30T09:44:03+00:00"
+      "title": "华尔街知名投资人，加仓港股",
+      "url": "https://www.cnstock.com/commonDetail/835934",
+      "asOf": "2026-11-30T21:34:00+08:00"
     },
     {
-      "title": "华夏银行昆明分行助企发展记③｜金融活水助力畅联乌蒙通途 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MRzJ1bmc1UUs2WmhVNE04dVpQdHd1anFwMlpsTEVxa1pldC13YTR6MXJFX1pRczVxVmpTX2d5UF9ZczROMVIxMUQtdU82S1JjdVdkZ3VzWWpKSG1TbVZQOXRVMGpHWVZHTnhyQWpCUGRtc1hpWGZrVzFn?oc=5",
-      "asOf": "2026-11-30T09:41:50+00:00"
+      "title": "美股盘前：AI交易升温",
+      "url": "https://www.cnstock.com/commonDetail/835762",
+      "asOf": "2026-11-30T19:35:00+08:00"
     },
     {
-      "title": "科学与健康丨世界艾滋病日：织密“服务网”“关爱网” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWFByMjliZF9aNkNmNkJNTzJ3enBoODhpbGhmNjA2Yi1Ddms2YzBzTTdfakFCU0FWN25rSFNXMGZJSVZCOVppdkdrbDJlamI3VEVOQ3dSNkhWQk5ZUGFsNVZiNTRWRU1rdXU1MGJPNHFPUEw2aU1rai1pQUVadERSTTVkYw?oc=5",
-      "asOf": "2026-11-30T09:24:52+00:00"
+      "title": "11月十大牛股，是TA们",
+      "url": "https://www.cnstock.com/commonDetail/835599",
+      "asOf": "2026-11-30T17:49:00+08:00"
     },
     {
-      "title": "新华时评｜稳市场才能更好稳预期强信心",
-      "url": "https://www.cnstock.com/commonDetail/835433",
-      "asOf": "2026-11-30T09:06:00+08:00"
+      "title": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+      "url": "https://www.cnstock.com/commonDetail/835531",
+      "asOf": "2026-11-30T15:08:00+08:00"
     },
     {
-      "title": "浙江余杭经济开发区：以“邻”聚力，深耕产业链协同发展 - 新华网浙江",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQkctYXFyRVNiTlAtTHpsR1RYc0JYdF9jT2oteGdyYzctc0FBXzdKcm5iMVNPT1oyZXlCdWpaX2dpRFM0bUIyT3JXdG9QaUlpQ3V1OHZ3ODI0b0hnbmxmNzNzVll0MmU3cmdFaTVHT1pmT1lq?oc=5",
-      "asOf": "2026-11-30T09:02:35+00:00"
+      "title": "2026中国企业500强出炉，有这些特点 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2YydzlaQUUweUh0c1hHOWpFMHBRQjBlZ2VESnZ2SU1aeVJOWDFiZ05rSVhrVklheXUzYl9xRGM2cUh3dFNiX2s4VTdEdnc0VUExNF8yd1pWVUV2RFNsWUJQS1BiMlRLMlI1ZGphbWZLT0hEdWV1RDM0bVFhRFM2Xw?oc=5",
+      "asOf": "2026-11-30T14:51:21+00:00"
     }
   ],
   "events": [
     {
-      "event": "卓越新能：实控人提议公司1000万至2000万元回购股份",
-      "originalTitle": "卓越新能：实控人提议公司1000万至2000万元回购股份",
-      "published": "2026-11-30T17:08:00+08:00",
+      "event": "华勤技术：已斥资约9.62亿元回购约1520.78万股股份",
+      "originalTitle": "华勤技术：已斥资约9.62亿元回购约1520.78万股股份",
+      "published": "2026-11-30T22:42:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835563",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835563",
-        "retrievedAt": "2026-11-30T17:50:08.877943+08:00",
-        "sha256": "3ea48614bbbfb2e8528548a7b99cd16d6c22cd18b4e435682585828a1b4f98b2",
-        "paragraphCount": 1,
-        "excerpt": "上证智讯 11月30日晚间，卓越新能发布公告称，公司董事会于2026年11月30日收到公司实际控制人、董事长、总经理叶活动出具的《关于提议龙岩卓越新能源股份有限公司回购公司股份的函》。叶活动提议公司使用自有资金，通过上海证券交易所交易系统以"
-      }
-    },
-    {
-      "event": "北新路桥：中标约1.06亿元G216线公路改造项目",
-      "originalTitle": "北新路桥：中标约1.06亿元G216线公路改造项目",
-      "published": "2026-11-30T17:08:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835573",
+      "url": "https://www.cnstock.com/commonDetail/835854",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "南山铝业：已注销12086.04万股回购股份 总股本降至约113.63亿股",
-      "originalTitle": "南山铝业：已注销12086.04万股回购股份 总股本降至约113.63亿股",
-      "published": "2026-11-30T17:08:00+08:00",
+      "event": "中微公司：已斥资约3.09亿元回购126.20万股股份",
+      "originalTitle": "中微公司：已斥资约3.09亿元回购126.20万股股份",
+      "published": "2026-11-30T22:42:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835569",
+      "url": "https://www.cnstock.com/commonDetail/835892",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "11月制造业PMI回升 经济呈现趋稳态势",
-      "originalTitle": "11月制造业PMI回升 经济呈现趋稳态势",
-      "published": "2026-11-30T12:26:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835482",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835482",
-        "retrievedAt": "2026-11-30T17:50:08.877943+08:00",
-        "sha256": "2b9171e1c65960efa24f770fbef88dbd3b69e3e7487ce8c61fdcbbed8b1d6bc3",
-        "paragraphCount": 18,
-        "excerpt": "上证报中国证券网讯（记者 梁敏）最新出炉的数据显示，11月份，制造业PMI较上月有所回升，非制造业PMI与上月持平，其中建筑业商务活动指数大幅回升，显示经济有趋稳倾向。从行业表现来看，高技术制造业PMI已连续22个月位于扩张区间，相关行业领"
-      }
-    },
-    {
-      "event": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "originalTitle": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "published": "2026-11-30T10:51:00+08:00",
+      "event": "我国对部分腿式机器人相关物项实施出口管制",
+      "originalTitle": "我国对部分腿式机器人相关物项实施出口管制",
+      "published": "2026-11-30T21:35:00+08:00",
       "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/835465",
+      "url": "https://www.cnstock.com/commonDetail/835944",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "习近平对法治宣传教育工作作出重要指示 - 新华网",
-      "published": "2026-11-30T09:44:03+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDdkOEpQeUM2Z3NuWFd4a1VwS1pETnVRUllIZUJnUTdpR3psRTRkU0dfV0ZIYjg0Qjdpa3FmT1kxRFA5b1p5NXo3NkhKYVBqZFRLT2ZJUTlQMWgxa25USEt3MEpLNEVBY1NMZjZGdGRXZjdpWUhsd2ROdTBkX2tXWHlxbGZnaHFiQml4YkV3?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "习近平对法治宣传教育工作作出重要指示 - 新华网"
+      "event": "两融新规首日！投资者怎么想，怎么做？",
+      "originalTitle": "两融新规首日！投资者怎么想，怎么做？",
+      "published": "2026-11-30T21:34:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835939",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "华夏银行昆明分行助企发展记③｜金融活水助力畅联乌蒙通途 - 新华网",
-      "published": "2026-11-30T09:41:50+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MRzJ1bmc1UUs2WmhVNE04dVpQdHd1anFwMlpsTEVxa1pldC13YTR6MXJFX1pRczVxVmpTX2d5UF9ZczROMVIxMUQtdU82S1JjdVdkZ3VzWWpKSG1TbVZQOXRVMGpHWVZHTnhyQWpCUGRtc1hpWGZrVzFn?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "华夏银行昆明分行助企发展记③｜金融活水助力畅联乌蒙通途 - 新华网"
+      "event": "锂价“膝斩”，预期现分歧",
+      "originalTitle": "锂价“膝斩”，预期现分歧",
+      "published": "2026-11-30T21:34:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835937",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "科学与健康丨世界艾滋病日：织密“服务网”“关爱网” - 新华网",
-      "published": "2026-11-30T09:24:52+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWFByMjliZF9aNkNmNkJNTzJ3enBoODhpbGhmNjA2Yi1Ddms2YzBzTTdfakFCU0FWN25rSFNXMGZJSVZCOVppdkdrbDJlamI3VEVOQ3dSNkhWQk5ZUGFsNVZiNTRWRU1rdXU1MGJPNHFPUEw2aU1rai1pQUVadERSTTVkYw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "科学与健康丨世界艾滋病日：织密“服务网”“关爱网” - 新华网"
+      "event": "华尔街知名投资人，加仓港股",
+      "originalTitle": "华尔街知名投资人，加仓港股",
+      "published": "2026-11-30T21:34:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835934",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "新华时评｜稳市场才能更好稳预期强信心",
-      "originalTitle": "新华时评｜稳市场才能更好稳预期强信心",
-      "published": "2026-11-30T09:06:00+08:00",
+      "event": "美股盘前：AI交易升温",
+      "originalTitle": "美股盘前：AI交易升温",
+      "published": "2026-11-30T19:35:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835762",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "11月十大牛股，是TA们",
+      "originalTitle": "11月十大牛股，是TA们",
+      "published": "2026-11-30T17:49:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835599",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+      "originalTitle": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+      "published": "2026-11-30T15:08:00+08:00",
       "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/835433",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835433",
-        "retrievedAt": "2026-11-30T17:50:08.877943+08:00",
-        "sha256": "ee803d51e02f5321b7c6cca19689bf6c9f6e2ca28440209c3dae677de0ab1db4",
-        "paragraphCount": 8,
-        "excerpt": "资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
-      }
+      "url": "https://www.cnstock.com/commonDetail/835531",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "浙江余杭经济开发区：以“邻”聚力，深耕产业链协同发展 - 新华网浙江",
-      "published": "2026-11-30T09:02:35+00:00",
-      "publisher": "新华网浙江",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQkctYXFyRVNiTlAtTHpsR1RYc0JYdF9jT2oteGdyYzctc0FBXzdKcm5iMVNPT1oyZXlCdWpaX2dpRFM0bUIyT3JXdG9QaUlpQ3V1OHZ3ODI0b0hnbmxmNzNzVll0MmU3cmdFaTVHT1pmT1lq?oc=5",
+      "event": "2026中国企业500强出炉，有这些特点 - 新华网",
+      "published": "2026-11-30T14:51:21+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2YydzlaQUUweUh0c1hHOWpFMHBRQjBlZ2VESnZ2SU1aeVJOWDFiZ05rSVhrVklheXUzYl9xRGM2cUh3dFNiX2s4VTdEdnc0VUExNF8yd1pWVUV2RFNsWUJQS1BiMlRLMlI1ZGphbWZLT0hEdWV1RDM0bVFhRFM2Xw?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "浙江余杭经济开发区：以“邻”聚力，深耕产业链协同发展 - 新华网浙江"
+      "originalTitle": "2026中国企业500强出炉，有这些特点 - 新华网"
     }
   ],
   "quality": {
@@ -577,13 +553,18 @@
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [
-      "us2y",
       "us10y"
     ],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"
