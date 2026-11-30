@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-11-30",
-  "date": "更新于北京时间 2026-11-30 10:41",
+  "date": "更新于北京时间 2026-11-30 11:42",
   "reportDate": "2026-11-30",
-  "updatedAt": "2026-11-30T10:41:40+08:00",
+  "updatedAt": "2026-11-30T11:42:02+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -80,14 +80,14 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.61 %；变化 -0.02 个百分点",
+          "summary": "4.69 %；变化 +0.08 个百分点",
           "paragraphs": [
-            "观测日 2026-11-25；前值 4.63（2026-11-24）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS2"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：us10y、us2y；缺失：gold"
+          "text": "滞后：us10y；缺失：gold"
         }
       ]
     },
@@ -177,32 +177,31 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "国家统计局：11月份制造业采购经理指数有所回升",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T10:01:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯 据国家统计局11月30日消息，2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读表示，11月份制造业采购经理指数有所回升。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/835450"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T09:51:00+08:00；来源：新华社。",
+            "发布时间：2026-11-30T10:51:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835448"
+              "url": "https://www.cnstock.com/commonDetail/835465"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "国家统计局：11月份制造业采购经理指数有所回升",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T10:01:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/835450"
             }
           ]
         },
@@ -212,12 +211,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-11-30T09:06:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/835433"
             }
           ]
@@ -234,21 +232,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/835432"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "从稳市场转向稳情绪稳预期 拆解过去两个月8500亿元ETF资金流向",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T08:27:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835403"
             }
           ]
         },
@@ -299,31 +282,46 @@
         },
         {
           "type": "explainer",
-          "title": "前10个月青岛经济运行向新向优 - 新华网",
+          "title": "12月起 贴牌食品品牌和代工厂都要担责 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T02:29:06+00:00；来源：新华网。",
+            "发布时间：2026-11-30T03:32:43+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tMGRORWQwVG5XbnlSaUxDRkRPbWxOdHNpWm5yZ1lENXBYRGRubVlDdV90cEo3alEwa1VkZVpHWVVCRENZQW9aZnhxMExkV1dNbDJ1b1o0VXg2bldvbzhhMV96N2VEMFBzMUpzb01WNWlhQWlm?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUnNNcHIwbTZKdU9nZ3hQTHlHb0E3N3JRSzMyMHVTNFJVOHhJSGZGdlU5OTF1bjFXSl9aOGpMOEhkZk1EVlpoWVllaUVBWERSYTJTNV9aWVpwRndQMHU1RFJqV0V3OFppNTh5Q3N4eGhGbXVrZ0x2YUNXbmVMZW8?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社权威快报丨联合国教科文组织第21届非遗大会开幕 - 新华网",
+          "title": "1至10月我国交通运输经济运行总体平稳 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T02:08:29+00:00；来源：新华网。",
+            "发布时间：2026-11-30T03:31:45+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZTVKeGhqRWJDOElhMWFWcmM1SmVSSlR4NTFJWDBRM2VhUS03R0xKTWVtcXluZEJIVU5iWXR4SnpDWDdyTDF2TjVHUm91WjdMRW96andrcGhwQnJ3cXZCdEdYODBnUWRLdDd4RUtuMHNLaFdiUXVzVUF3WVlFTDg?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzV4Q193NkoyOEIydEIwVHRhUUYzVEc0Q3pna0lhZ1Y2QW5TR04wVlNSbGtGQldWYV9WbWdlWEV5ZUhFVk5lU2FzdUF0TWNET0ZLWXpLenV1MDRoUi1kS0h3ekVaV0lOM0xLM1V3V2ZfNV9BaTh6ZkRqbnZpeXQ3Nnh3?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "世少赛32强对阵出炉 中国队将对阵塞尔维亚队 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T03:24:59+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONF9TTXNqblNxNlY1MTlzZVJTZXAxbzVKcjhIdGF3UGZXN1Z4dGRDTmNnRkZfTVYzSWN6VnQyamhMS3l2ZkxVTnFCcnVWeG0tOF90NkExTFlFLURnZGFxWHN5bWJBUlFVR3BtOTRMckx4b3owRnRKaFZvQ0tkVTk1Xw?oc=5"
             }
           ]
         }
@@ -381,13 +379,13 @@
   ],
   "sources": [
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-11-27"
     },
     {
@@ -396,8 +394,8 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-11-27"
     },
     {
@@ -406,24 +404,24 @@
       "asOf": "2026-11-27"
     },
     {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-11-27"
+    },
+    {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "asOf": "2026-11-25"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-11-25"
+      "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+      "url": "https://www.cnstock.com/commonDetail/835465",
+      "asOf": "2026-11-30T10:51:00+08:00"
     },
     {
       "title": "国家统计局：11月份制造业采购经理指数有所回升",
       "url": "https://www.cnstock.com/commonDetail/835450",
       "asOf": "2026-11-30T10:01:00+08:00"
-    },
-    {
-      "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "url": "https://www.cnstock.com/commonDetail/835448",
-      "asOf": "2026-11-30T09:51:00+08:00"
     },
     {
       "title": "新华时评｜稳市场才能更好稳预期强信心",
@@ -434,11 +432,6 @@
       "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
       "url": "https://www.cnstock.com/commonDetail/835432",
       "asOf": "2026-11-30T09:02:00+08:00"
-    },
-    {
-      "title": "从稳市场转向稳情绪稳预期 拆解过去两个月8500亿元ETF资金流向",
-      "url": "https://www.cnstock.com/commonDetail/835403",
-      "asOf": "2026-11-30T08:27:00+08:00"
     },
     {
       "title": "融资保证金比例降至80%今起施行 新老合约同步适用",
@@ -456,38 +449,36 @@
       "asOf": "2026-11-30T08:25:00+08:00"
     },
     {
-      "title": "前10个月青岛经济运行向新向优 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tMGRORWQwVG5XbnlSaUxDRkRPbWxOdHNpWm5yZ1lENXBYRGRubVlDdV90cEo3alEwa1VkZVpHWVVCRENZQW9aZnhxMExkV1dNbDJ1b1o0VXg2bldvbzhhMV96N2VEMFBzMUpzb01WNWlhQWlm?oc=5",
-      "asOf": "2026-11-30T02:29:06+00:00"
+      "title": "12月起 贴牌食品品牌和代工厂都要担责 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUnNNcHIwbTZKdU9nZ3hQTHlHb0E3N3JRSzMyMHVTNFJVOHhJSGZGdlU5OTF1bjFXSl9aOGpMOEhkZk1EVlpoWVllaUVBWERSYTJTNV9aWVpwRndQMHU1RFJqV0V3OFppNTh5Q3N4eGhGbXVrZ0x2YUNXbmVMZW8?oc=5",
+      "asOf": "2026-11-30T03:32:43+00:00"
     },
     {
-      "title": "新华社权威快报丨联合国教科文组织第21届非遗大会开幕 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZTVKeGhqRWJDOElhMWFWcmM1SmVSSlR4NTFJWDBRM2VhUS03R0xKTWVtcXluZEJIVU5iWXR4SnpDWDdyTDF2TjVHUm91WjdMRW96andrcGhwQnJ3cXZCdEdYODBnUWRLdDd4RUtuMHNLaFdiUXVzVUF3WVlFTDg?oc=5",
-      "asOf": "2026-11-30T02:08:29+00:00"
+      "title": "1至10月我国交通运输经济运行总体平稳 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzV4Q193NkoyOEIydEIwVHRhUUYzVEc0Q3pna0lhZ1Y2QW5TR04wVlNSbGtGQldWYV9WbWdlWEV5ZUhFVk5lU2FzdUF0TWNET0ZLWXpLenV1MDRoUi1kS0h3ekVaV0lOM0xLM1V3V2ZfNV9BaTh6ZkRqbnZpeXQ3Nnh3?oc=5",
+      "asOf": "2026-11-30T03:31:45+00:00"
+    },
+    {
+      "title": "世少赛32强对阵出炉 中国队将对阵塞尔维亚队 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONF9TTXNqblNxNlY1MTlzZVJTZXAxbzVKcjhIdGF3UGZXN1Z4dGRDTmNnRkZfTVYzSWN6VnQyamhMS3l2ZkxVTnFCcnVWeG0tOF90NkExTFlFLURnZGFxWHN5bWJBUlFVR3BtOTRMckx4b3owRnRKaFZvQ0tkVTk1Xw?oc=5",
+      "asOf": "2026-11-30T03:24:59+00:00"
     }
   ],
   "events": [
+    {
+      "event": "习近平向联合国教科文组织第21届非遗大会致贺信",
+      "originalTitle": "习近平向联合国教科文组织第21届非遗大会致贺信",
+      "published": "2026-11-30T10:51:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/835465",
+      "evidenceLevel": "headline-only"
+    },
     {
       "event": "国家统计局：11月份制造业采购经理指数有所回升",
       "originalTitle": "国家统计局：11月份制造业采购经理指数有所回升",
       "published": "2026-11-30T10:01:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/835450",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835450",
-        "retrievedAt": "2026-11-30T10:41:40.433472+08:00",
-        "sha256": "b2dec896f74f8d56a633b8c0585c95226f7b921d73785b0e38b3485eb5fb24f7",
-        "paragraphCount": 9,
-        "excerpt": "上证报中国证券网讯 据国家统计局11月30日消息，2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读表示，11月份制造业采购经理指数有所回升。"
-      }
-    },
-    {
-      "event": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "originalTitle": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "published": "2026-11-30T09:51:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/835448",
       "evidenceLevel": "headline-only"
     },
     {
@@ -496,14 +487,7 @@
       "published": "2026-11-30T09:06:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/835433",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835433",
-        "retrievedAt": "2026-11-30T10:41:40.433472+08:00",
-        "sha256": "8ae764675592b43cd9cf3ce7b1fb93abe4b225e655a9246499736f01a63819a9",
-        "paragraphCount": 8,
-        "excerpt": "资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "朝鲜劳动党总书记、国务委员长金正恩将访华",
@@ -511,14 +495,6 @@
       "published": "2026-11-30T09:02:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/835432",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "从稳市场转向稳情绪稳预期 拆解过去两个月8500亿元ETF资金流向",
-      "originalTitle": "从稳市场转向稳情绪稳预期 拆解过去两个月8500亿元ETF资金流向",
-      "published": "2026-11-30T08:27:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/835403",
       "evidenceLevel": "headline-only"
     },
     {
@@ -546,20 +522,28 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "前10个月青岛经济运行向新向优 - 新华网",
-      "published": "2026-11-30T02:29:06+00:00",
+      "event": "12月起 贴牌食品品牌和代工厂都要担责 - 新华网",
+      "published": "2026-11-30T03:32:43+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tMGRORWQwVG5XbnlSaUxDRkRPbWxOdHNpWm5yZ1lENXBYRGRubVlDdV90cEo3alEwa1VkZVpHWVVCRENZQW9aZnhxMExkV1dNbDJ1b1o0VXg2bldvbzhhMV96N2VEMFBzMUpzb01WNWlhQWlm?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fUnNNcHIwbTZKdU9nZ3hQTHlHb0E3N3JRSzMyMHVTNFJVOHhJSGZGdlU5OTF1bjFXSl9aOGpMOEhkZk1EVlpoWVllaUVBWERSYTJTNV9aWVpwRndQMHU1RFJqV0V3OFppNTh5Q3N4eGhGbXVrZ0x2YUNXbmVMZW8?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "前10个月青岛经济运行向新向优 - 新华网"
+      "originalTitle": "12月起 贴牌食品品牌和代工厂都要担责 - 新华网"
     },
     {
-      "event": "新华社权威快报丨联合国教科文组织第21届非遗大会开幕 - 新华网",
-      "published": "2026-11-30T02:08:29+00:00",
+      "event": "1至10月我国交通运输经济运行总体平稳 - 新华网",
+      "published": "2026-11-30T03:31:45+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZTVKeGhqRWJDOElhMWFWcmM1SmVSSlR4NTFJWDBRM2VhUS03R0xKTWVtcXluZEJIVU5iWXR4SnpDWDdyTDF2TjVHUm91WjdMRW96andrcGhwQnJ3cXZCdEdYODBnUWRLdDd4RUtuMHNLaFdiUXVzVUF3WVlFTDg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzV4Q193NkoyOEIydEIwVHRhUUYzVEc0Q3pna0lhZ1Y2QW5TR04wVlNSbGtGQldWYV9WbWdlWEV5ZUhFVk5lU2FzdUF0TWNET0ZLWXpLenV1MDRoUi1kS0h3ekVaV0lOM0xLM1V3V2ZfNV9BaTh6ZkRqbnZpeXQ3Nnh3?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "新华社权威快报丨联合国教科文组织第21届非遗大会开幕 - 新华网"
+      "originalTitle": "1至10月我国交通运输经济运行总体平稳 - 新华网"
+    },
+    {
+      "event": "世少赛32强对阵出炉 中国队将对阵塞尔维亚队 - 新华网",
+      "published": "2026-11-30T03:24:59+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONF9TTXNqblNxNlY1MTlzZVJTZXAxbzVKcjhIdGF3UGZXN1Z4dGRDTmNnRkZfTVYzSWN6VnQyamhMS3l2ZkxVTnFCcnVWeG0tOF90NkExTFlFLURnZGFxWHN5bWJBUlFVR3BtOTRMckx4b3owRnRKaFZvQ0tkVTk1Xw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "世少赛32强对阵出炉 中国队将对阵塞尔维亚队 - 新华网"
     }
   ],
   "quality": {
@@ -569,13 +553,13 @@
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [
-      "us10y",
-      "us2y"
+      "us10y"
     ],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
