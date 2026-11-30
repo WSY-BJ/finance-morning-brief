@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-11-30",
-  "date": "更新于北京时间 2026-11-30 12:58",
+  "date": "更新于北京时间 2026-11-30 15:56",
   "reportDate": "2026-11-30",
-  "updatedAt": "2026-11-30T12:58:07+08:00",
+  "updatedAt": "2026-11-30T15:56:24+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -80,14 +80,14 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.61 %；变化 -0.02 个百分点",
+          "summary": "4.69 %；变化 +0.08 个百分点",
           "paragraphs": [
-            "观测日 2026-11-25；前值 4.63（2026-11-24）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS2"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：us2y、us10y；缺失：gold"
+          "text": "滞后：us10y；缺失：gold"
         }
       ]
     },
@@ -175,6 +175,22 @@
       "title": "过去 24 小时财经线索",
       "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
       "blocks": [
+        {
+          "type": "explainer",
+          "title": "11月制造业PMI回升 经济呈现趋稳态势",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T12:26:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯（记者 梁敏）最新出炉的数据显示，11月份，制造业PMI较上月有所回升，非制造业PMI与上月持平，其中建筑业商务活动指数大幅回升，显示经济有趋稳倾向。从行业表现来看，高技术制造业PMI已连续22个月位于扩张区间，相关行业领"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/835482"
+            }
+          ]
+        },
         {
           "type": "explainer",
           "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
@@ -187,22 +203,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/835465"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "国家统计局：11月份制造业采购经理指数有所回升",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T10:01:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯 据国家统计局11月30日消息，2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读表示，11月份制造业采购经理指数有所回升。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/835450"
             }
           ]
         },
@@ -284,46 +284,46 @@
         },
         {
           "type": "explainer",
-          "title": "新华社消息丨教育部：将学生人工智能素养纳入教育质量评估体系 - 新华网",
+          "title": "鹏城聚首，共绘亚太未来 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T04:48:45+00:00；来源：新华网。",
+            "发布时间：2026-11-30T07:31:30+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcjdlbFFWSzJuZG9iRUhIWUNDOGxfVjJQSHdXMmhRUEFTYTVMUkxFRzhzR05HY1M1bm90d2h2Z3A5TGVqVDBBcWkwTkhZWkdtdmpqdVFnazhCRVB0X0JEMnpxRlA0VHpib3NEb3B4UmpwTWpDbGJud2NCNFI0WFRHY1h3?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0aXRGZnBoQVY5el8xY0ZXTldBSDRtMG92Rm9KaGNuem4tU2JWVVNlQ0JfN0UxSGNMNV85R1pFU3ZCSmtmNnVvYUdXX2d2REVGdk1FbkQ3M1RzWjVhQTBmcnUyZVdzS2JMSXEtQ053TGNuRlE4RHZvSW85YjQweHM?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "韩国一中学发生持刀伤人事件 1人心脏骤停 - 新华网",
+          "title": "俄总统新闻秘书：新一轮俄美乌三方谈判或将在年底前举行 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T04:12:13+00:00；来源：新华网。",
+            "发布时间：2026-11-30T07:29:46+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uVGtwUC1ySkhZY3ZPbEZfUGhnSmxSWFlZV3hTXzZZZnBQS2ZKclJFcXV3TElPU2RzZHJHMnRZSEctajJxUllnRHliNmZ1cUtDZkdoZFRMeUdnVGdNQUo0M0cwZGthVTUwVTJYbkJLYU9sYTZWUXk0M2VoY3IwLXM?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94LS0zNHVNMkhINE1YaU9hY29MUTNRWmNrYS1DNzBjckRqeVJCbHJlbHNkNE1qQmtDcDY5TE9rN2FfaHJwRGJ3bFVxazFmdk9iWG1aS1dCc0xETG1wUTZaRVlrdFJsRWJVakVzTVFUVk5GZnV6bmE5NFZnbXB2WFU?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中国海军第49批护航编队抵达埃及进行友好访问 - 新华网",
+          "title": "首都会展集团场馆酒店路演推介活动（丽水站）举办 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T03:56:48+00:00；来源：新华网。",
+            "发布时间：2026-11-30T07:08:04+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFZXQVZCVm53d1RadVhkSmdGQTZxOUlWbXB6R2NrUFJsY2haTHlBREIxTktsdUNTYVFrSU9CNmhBb1hsREk1WEpjeW8ycWhmazRuazI2cUxLdEx5NUlHZlNiZ1RrZ28xaHJOQ3JpbUluVHZNOU1lQ2owVEZodzRCU2h6cw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rSDVoX0Q5R0hMMGpDSTRVMFFfa1lmSTR1Si1faDRaVWlVb2NFcGlDOEx3RnBxUWY2OTcwVWY0bndmZ0RDakg0eDQ1ODFLVHcyWVJNZTV4RS10dG5rRXZYUjd5M1Z0MDNfeHNnV0RlWlYzMmR2WHVRZ0NuR25PUQ?oc=5"
             }
           ]
         }
@@ -381,18 +381,13 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-11-27"
-    },
-    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-11-27"
     },
     {
@@ -401,14 +396,19 @@
       "asOf": "2026-11-27"
     },
     {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-11-27"
+    },
+    {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-11-25"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-11-27"
     },
     {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
@@ -416,14 +416,14 @@
       "asOf": "2026-11-25"
     },
     {
+      "title": "11月制造业PMI回升 经济呈现趋稳态势",
+      "url": "https://www.cnstock.com/commonDetail/835482",
+      "asOf": "2026-11-30T12:26:00+08:00"
+    },
+    {
       "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
       "url": "https://www.cnstock.com/commonDetail/835465",
       "asOf": "2026-11-30T10:51:00+08:00"
-    },
-    {
-      "title": "国家统计局：11月份制造业采购经理指数有所回升",
-      "url": "https://www.cnstock.com/commonDetail/835450",
-      "asOf": "2026-11-30T10:01:00+08:00"
     },
     {
       "title": "新华时评｜稳市场才能更好稳预期强信心",
@@ -451,22 +451,37 @@
       "asOf": "2026-11-30T08:25:00+08:00"
     },
     {
-      "title": "新华社消息丨教育部：将学生人工智能素养纳入教育质量评估体系 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcjdlbFFWSzJuZG9iRUhIWUNDOGxfVjJQSHdXMmhRUEFTYTVMUkxFRzhzR05HY1M1bm90d2h2Z3A5TGVqVDBBcWkwTkhZWkdtdmpqdVFnazhCRVB0X0JEMnpxRlA0VHpib3NEb3B4UmpwTWpDbGJud2NCNFI0WFRHY1h3?oc=5",
-      "asOf": "2026-11-30T04:48:45+00:00"
+      "title": "鹏城聚首，共绘亚太未来 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0aXRGZnBoQVY5el8xY0ZXTldBSDRtMG92Rm9KaGNuem4tU2JWVVNlQ0JfN0UxSGNMNV85R1pFU3ZCSmtmNnVvYUdXX2d2REVGdk1FbkQ3M1RzWjVhQTBmcnUyZVdzS2JMSXEtQ053TGNuRlE4RHZvSW85YjQweHM?oc=5",
+      "asOf": "2026-11-30T07:31:30+00:00"
     },
     {
-      "title": "韩国一中学发生持刀伤人事件 1人心脏骤停 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uVGtwUC1ySkhZY3ZPbEZfUGhnSmxSWFlZV3hTXzZZZnBQS2ZKclJFcXV3TElPU2RzZHJHMnRZSEctajJxUllnRHliNmZ1cUtDZkdoZFRMeUdnVGdNQUo0M0cwZGthVTUwVTJYbkJLYU9sYTZWUXk0M2VoY3IwLXM?oc=5",
-      "asOf": "2026-11-30T04:12:13+00:00"
+      "title": "俄总统新闻秘书：新一轮俄美乌三方谈判或将在年底前举行 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94LS0zNHVNMkhINE1YaU9hY29MUTNRWmNrYS1DNzBjckRqeVJCbHJlbHNkNE1qQmtDcDY5TE9rN2FfaHJwRGJ3bFVxazFmdk9iWG1aS1dCc0xETG1wUTZaRVlrdFJsRWJVakVzTVFUVk5GZnV6bmE5NFZnbXB2WFU?oc=5",
+      "asOf": "2026-11-30T07:29:46+00:00"
     },
     {
-      "title": "中国海军第49批护航编队抵达埃及进行友好访问 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFZXQVZCVm53d1RadVhkSmdGQTZxOUlWbXB6R2NrUFJsY2haTHlBREIxTktsdUNTYVFrSU9CNmhBb1hsREk1WEpjeW8ycWhmazRuazI2cUxLdEx5NUlHZlNiZ1RrZ28xaHJOQ3JpbUluVHZNOU1lQ2owVEZodzRCU2h6cw?oc=5",
-      "asOf": "2026-11-30T03:56:48+00:00"
+      "title": "首都会展集团场馆酒店路演推介活动（丽水站）举办 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rSDVoX0Q5R0hMMGpDSTRVMFFfa1lmSTR1Si1faDRaVWlVb2NFcGlDOEx3RnBxUWY2OTcwVWY0bndmZ0RDakg0eDQ1ODFLVHcyWVJNZTV4RS10dG5rRXZYUjd5M1Z0MDNfeHNnV0RlWlYzMmR2WHVRZ0NuR25PUQ?oc=5",
+      "asOf": "2026-11-30T07:08:04+00:00"
     }
   ],
   "events": [
+    {
+      "event": "11月制造业PMI回升 经济呈现趋稳态势",
+      "originalTitle": "11月制造业PMI回升 经济呈现趋稳态势",
+      "published": "2026-11-30T12:26:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835482",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/835482",
+        "retrievedAt": "2026-11-30T15:56:24.553591+08:00",
+        "sha256": "765eca04b96a06c4c837f3346d8ce20ab3894a40b5c8f05be8ab72af52b41234",
+        "paragraphCount": 18,
+        "excerpt": "上证报中国证券网讯（记者 梁敏）最新出炉的数据显示，11月份，制造业PMI较上月有所回升，非制造业PMI与上月持平，其中建筑业商务活动指数大幅回升，显示经济有趋稳倾向。从行业表现来看，高技术制造业PMI已连续22个月位于扩张区间，相关行业领"
+      }
+    },
     {
       "event": "习近平向联合国教科文组织第21届非遗大会致贺信",
       "originalTitle": "习近平向联合国教科文组织第21届非遗大会致贺信",
@@ -474,21 +489,6 @@
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/835465",
       "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "国家统计局：11月份制造业采购经理指数有所回升",
-      "originalTitle": "国家统计局：11月份制造业采购经理指数有所回升",
-      "published": "2026-11-30T10:01:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835450",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835450",
-        "retrievedAt": "2026-11-30T12:58:07.181310+08:00",
-        "sha256": "b2dec896f74f8d56a633b8c0585c95226f7b921d73785b0e38b3485eb5fb24f7",
-        "paragraphCount": 9,
-        "excerpt": "上证报中国证券网讯 据国家统计局11月30日消息，2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读表示，11月份制造业采购经理指数有所回升。"
-      }
     },
     {
       "event": "新华时评｜稳市场才能更好稳预期强信心",
@@ -499,8 +499,8 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/835433",
-        "retrievedAt": "2026-11-30T12:58:07.181310+08:00",
-        "sha256": "84b11e7249d5df9f68fd35ada08eced365d40514a972114c9f4c0e9d3f845f3a",
+        "retrievedAt": "2026-11-30T15:56:24.553591+08:00",
+        "sha256": "ffc84c2e4759376426bac5b41aede2addb5d3b2db469637c072aa411342f61b6",
         "paragraphCount": 8,
         "excerpt": "资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
       }
@@ -538,28 +538,28 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "新华社消息丨教育部：将学生人工智能素养纳入教育质量评估体系 - 新华网",
-      "published": "2026-11-30T04:48:45+00:00",
+      "event": "鹏城聚首，共绘亚太未来 - 新华网",
+      "published": "2026-11-30T07:31:30+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcjdlbFFWSzJuZG9iRUhIWUNDOGxfVjJQSHdXMmhRUEFTYTVMUkxFRzhzR05HY1M1bm90d2h2Z3A5TGVqVDBBcWkwTkhZWkdtdmpqdVFnazhCRVB0X0JEMnpxRlA0VHpib3NEb3B4UmpwTWpDbGJud2NCNFI0WFRHY1h3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0aXRGZnBoQVY5el8xY0ZXTldBSDRtMG92Rm9KaGNuem4tU2JWVVNlQ0JfN0UxSGNMNV85R1pFU3ZCSmtmNnVvYUdXX2d2REVGdk1FbkQ3M1RzWjVhQTBmcnUyZVdzS2JMSXEtQ053TGNuRlE4RHZvSW85YjQweHM?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "新华社消息丨教育部：将学生人工智能素养纳入教育质量评估体系 - 新华网"
+      "originalTitle": "鹏城聚首，共绘亚太未来 - 新华网"
     },
     {
-      "event": "韩国一中学发生持刀伤人事件 1人心脏骤停 - 新华网",
-      "published": "2026-11-30T04:12:13+00:00",
+      "event": "俄总统新闻秘书：新一轮俄美乌三方谈判或将在年底前举行 - 新华网",
+      "published": "2026-11-30T07:29:46+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uVGtwUC1ySkhZY3ZPbEZfUGhnSmxSWFlZV3hTXzZZZnBQS2ZKclJFcXV3TElPU2RzZHJHMnRZSEctajJxUllnRHliNmZ1cUtDZkdoZFRMeUdnVGdNQUo0M0cwZGthVTUwVTJYbkJLYU9sYTZWUXk0M2VoY3IwLXM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94LS0zNHVNMkhINE1YaU9hY29MUTNRWmNrYS1DNzBjckRqeVJCbHJlbHNkNE1qQmtDcDY5TE9rN2FfaHJwRGJ3bFVxazFmdk9iWG1aS1dCc0xETG1wUTZaRVlrdFJsRWJVakVzTVFUVk5GZnV6bmE5NFZnbXB2WFU?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "韩国一中学发生持刀伤人事件 1人心脏骤停 - 新华网"
+      "originalTitle": "俄总统新闻秘书：新一轮俄美乌三方谈判或将在年底前举行 - 新华网"
     },
     {
-      "event": "中国海军第49批护航编队抵达埃及进行友好访问 - 新华网",
-      "published": "2026-11-30T03:56:48+00:00",
+      "event": "首都会展集团场馆酒店路演推介活动（丽水站）举办 - 新华网",
+      "published": "2026-11-30T07:08:04+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFZXQVZCVm53d1RadVhkSmdGQTZxOUlWbXB6R2NrUFJsY2haTHlBREIxTktsdUNTYVFrSU9CNmhBb1hsREk1WEpjeW8ycWhmazRuazI2cUxLdEx5NUlHZlNiZ1RrZ28xaHJOQ3JpbUluVHZNOU1lQ2owVEZodzRCU2h6cw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rSDVoX0Q5R0hMMGpDSTRVMFFfa1lmSTR1Si1faDRaVWlVb2NFcGlDOEx3RnBxUWY2OTcwVWY0bndmZ0RDakg0eDQ1ODFLVHcyWVJNZTV4RS10dG5rRXZYUjd5M1Z0MDNfeHNnV0RlWlYzMmR2WHVRZ0NuR25PUQ?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "中国海军第49批护航编队抵达埃及进行友好访问 - 新华网"
+      "originalTitle": "首都会展集团场馆酒店路演推介活动（丽水站）举办 - 新华网"
     }
   ],
   "quality": {
@@ -569,7 +569,6 @@
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [
-      "us2y",
       "us10y"
     ],
     "unavailableIndicators": [
