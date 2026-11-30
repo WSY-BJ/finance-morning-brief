@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-11-30",
-  "date": "更新于北京时间 2026-11-30 11:42",
+  "date": "更新于北京时间 2026-11-30 12:25",
   "reportDate": "2026-11-30",
-  "updatedAt": "2026-11-30T11:42:02+08:00",
+  "updatedAt": "2026-11-30T12:25:47+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -80,14 +80,14 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.69 %；变化 +0.08 个百分点",
+          "summary": "4.61 %；变化 -0.02 个百分点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
+            "观测日 2026-11-25；前值 4.63（2026-11-24）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DGS2"
             }
           ]
         },
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：us10y；缺失：gold"
+          "text": "滞后：us10y、us2y；缺失：gold"
         }
       ]
     },
@@ -177,106 +177,61 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+          "title": "四个账本，解码遵义5000亿跨越逻辑 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T10:51:00+08:00；来源：新华社。",
+            "发布时间：2026-11-30T03:57:08+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835465"
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XUF9wSDRMejFKWmJEcDNnWjhtSDZxLVBpWjdRNVdoU3B3SFVSZ21GM3F2bkVFcWl6eUZZOVFPSFZrMUJrY1JYRnV5dF8tY0YwcWhmdjZxbW1IV0VJSU9CSUgxNkdTdmRSc1hmQWRTY293dTI0?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国家统计局：11月份制造业采购经理指数有所回升",
+          "title": "中国海军第49批护航编队抵达埃及进行友好访问 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T10:01:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-11-30T03:56:48+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835450"
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFZXQVZCVm53d1RadVhkSmdGQTZxOUlWbXB6R2NrUFJsY2haTHlBREIxTktsdUNTYVFrSU9CNmhBb1hsREk1WEpjeW8ycWhmazRuazI2cUxLdEx5NUlHZlNiZ1RrZ28xaHJOQ3JpbUluVHZNOU1lQ2owVEZodzRCU2h6cw?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华时评｜稳市场才能更好稳预期强信心",
+          "title": "秀我中国丨香港巴裔人士畅谈中巴太空情 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T09:06:00+08:00；来源：新华社。",
+            "发布时间：2026-11-30T03:45:39+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835433"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hcWdJVlRhYkY5Q3o2TW9UY2pTZ0ZERGQ4WHF5MmV1SzlDM0VNTDh3VWx6ZXFqcXNwbmo5aXpiZW1MVUtkYjFNLUVWR1VGbHRXV2pTXzk2MGRjLTl0RWNKNEF6eDJQYktucXhBeXRKTWlaa1RTeU9Z?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+          "title": "中国空间站丨新的里程碑 中巴航天员携手问苍穹 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T09:02:00+08:00；来源：新华社。",
+            "发布时间：2026-11-30T03:36:39+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835432"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "融资保证金比例降至80%今起施行 新老合约同步适用",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T08:26:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835399"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "国常会系列稳市政策述评 | 多重支撑筑牢稳市根基 A股韧性有望持续增强",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T08:25:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835390"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "多项维护资本市场平稳运行政策举措将出台",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-11-30T08:25:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835398"
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85TEpZNjFKTW9nWmNLODhGbHhKR3RyYzZqX3Q4LW1CNC1PSGx1NVFUVm1BOGlud2oybFFuNUh4MWNvUHFNbHdISm5QMmJsOVNuMXE5Z2pvN2IzWVVmOXQxdUJVTmhfUUZ0UE1iaFJzYzdZc0NDN28yQnYydm8?oc=5"
             }
           ]
         },
@@ -312,16 +267,61 @@
         },
         {
           "type": "explainer",
-          "title": "世少赛32强对阵出炉 中国队将对阵塞尔维亚队 - 新华网",
+          "title": "教育部：将学生人工智能素养纳入教育质量评估体系 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T03:24:59+00:00；来源：新华网。",
+            "发布时间：2026-11-30T03:29:11+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONF9TTXNqblNxNlY1MTlzZVJTZXAxbzVKcjhIdGF3UGZXN1Z4dGRDTmNnRkZfTVYzSWN6VnQyamhMS3l2ZkxVTnFCcnVWeG0tOF90NkExTFlFLURnZGFxWHN5bWJBUlFVR3BtOTRMckx4b3owRnRKaFZvQ0tkVTk1Xw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON3JILVd4NWx1c3hzSEFfTF9WaGdvV0VMX3oxUjA4MXFYQmR0QXUtQ0FJQmhlV0JMaE9rRHFBTlI5bEhwM1Ztb0tQc1ZQQW1OUUJCaVF2cmdQeFl3N1dyb05mTy1lZVUwYWt0dEhZLVRpcENmdGNIRGNmLTRDYkNOTEh3?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华社消息丨习近平向联合国教科文组织第21届非遗大会致贺信 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T03:28:45+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tbGQ3dk9vOWpBVXJOUmVqV2Ita3J5TEludWVWcURORFFVZENqS3ZPYlRZNC1uUC0yRVdyUEZyWnlRM2pZQ052cEttYlhrZlpKUVdxb0hoMmdIQlQwckZhTTU4WEpSY1RwOUhtalk5OUQ1cWtaNG54RFZ2bnFkUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "永川四国赛：中国女足击败泰国队 新帅常卫魏迎首秀 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T03:25:45+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3lmS0lDNmxCaVdtQ3hfVXdqcG1CRk5Fa25LZ2NHS1RoeWdtZ29fTldka1pPdXUwTFQ3ZjU3VTdWQ3hadWYzNklzNjVGdmczVHBGV0hLVFQwVEZXM0VtY1ZzU1VVSmQ3UHFzb2E2eEhWSm5lX2hNUzRISXlvdlpIOA?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "国乒名将梁靖崑将赴俄超打球 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-11-30T03:25:06+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUl1bk5TcDBXWGlVYVdIekUwZzhQeVBxVDY4Mk1sQl9XMXVSci1wZUY4NFdtdGIyUGxpb1N5aG5td3cwbWFNUWVIbzRNc0hZckpCc0tReHVxaXUzcGlNTkp4WlJDLUtFa1E5VzI3NV9xdXpIRWY0ZjVzeTR6Qk05Ng?oc=5"
             }
           ]
         }
@@ -389,13 +389,13 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-11-27"
     },
     {
@@ -404,49 +404,34 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-11-27"
-    },
-    {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "asOf": "2026-11-25"
     },
     {
-      "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "url": "https://www.cnstock.com/commonDetail/835465",
-      "asOf": "2026-11-30T10:51:00+08:00"
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
+      "asOf": "2026-11-25"
     },
     {
-      "title": "国家统计局：11月份制造业采购经理指数有所回升",
-      "url": "https://www.cnstock.com/commonDetail/835450",
-      "asOf": "2026-11-30T10:01:00+08:00"
+      "title": "四个账本，解码遵义5000亿跨越逻辑 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XUF9wSDRMejFKWmJEcDNnWjhtSDZxLVBpWjdRNVdoU3B3SFVSZ21GM3F2bkVFcWl6eUZZOVFPSFZrMUJrY1JYRnV5dF8tY0YwcWhmdjZxbW1IV0VJSU9CSUgxNkdTdmRSc1hmQWRTY293dTI0?oc=5",
+      "asOf": "2026-11-30T03:57:08+00:00"
     },
     {
-      "title": "新华时评｜稳市场才能更好稳预期强信心",
-      "url": "https://www.cnstock.com/commonDetail/835433",
-      "asOf": "2026-11-30T09:06:00+08:00"
+      "title": "中国海军第49批护航编队抵达埃及进行友好访问 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFZXQVZCVm53d1RadVhkSmdGQTZxOUlWbXB6R2NrUFJsY2haTHlBREIxTktsdUNTYVFrSU9CNmhBb1hsREk1WEpjeW8ycWhmazRuazI2cUxLdEx5NUlHZlNiZ1RrZ28xaHJOQ3JpbUluVHZNOU1lQ2owVEZodzRCU2h6cw?oc=5",
+      "asOf": "2026-11-30T03:56:48+00:00"
     },
     {
-      "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
-      "url": "https://www.cnstock.com/commonDetail/835432",
-      "asOf": "2026-11-30T09:02:00+08:00"
+      "title": "秀我中国丨香港巴裔人士畅谈中巴太空情 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hcWdJVlRhYkY5Q3o2TW9UY2pTZ0ZERGQ4WHF5MmV1SzlDM0VNTDh3VWx6ZXFqcXNwbmo5aXpiZW1MVUtkYjFNLUVWR1VGbHRXV2pTXzk2MGRjLTl0RWNKNEF6eDJQYktucXhBeXRKTWlaa1RTeU9Z?oc=5",
+      "asOf": "2026-11-30T03:45:39+00:00"
     },
     {
-      "title": "融资保证金比例降至80%今起施行 新老合约同步适用",
-      "url": "https://www.cnstock.com/commonDetail/835399",
-      "asOf": "2026-11-30T08:26:00+08:00"
-    },
-    {
-      "title": "国常会系列稳市政策述评 | 多重支撑筑牢稳市根基 A股韧性有望持续增强",
-      "url": "https://www.cnstock.com/commonDetail/835390",
-      "asOf": "2026-11-30T08:25:00+08:00"
-    },
-    {
-      "title": "多项维护资本市场平稳运行政策举措将出台",
-      "url": "https://www.cnstock.com/commonDetail/835398",
-      "asOf": "2026-11-30T08:25:00+08:00"
+      "title": "中国空间站丨新的里程碑 中巴航天员携手问苍穹 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85TEpZNjFKTW9nWmNLODhGbHhKR3RyYzZqX3Q4LW1CNC1PSGx1NVFUVm1BOGlud2oybFFuNUh4MWNvUHFNbHdISm5QMmJsOVNuMXE5Z2pvN2IzWVVmOXQxdUJVTmhfUUZ0UE1iaFJzYzdZc0NDN28yQnYydm8?oc=5",
+      "asOf": "2026-11-30T03:36:39+00:00"
     },
     {
       "title": "12月起 贴牌食品品牌和代工厂都要担责 - 新华网",
@@ -459,67 +444,58 @@
       "asOf": "2026-11-30T03:31:45+00:00"
     },
     {
-      "title": "世少赛32强对阵出炉 中国队将对阵塞尔维亚队 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONF9TTXNqblNxNlY1MTlzZVJTZXAxbzVKcjhIdGF3UGZXN1Z4dGRDTmNnRkZfTVYzSWN6VnQyamhMS3l2ZkxVTnFCcnVWeG0tOF90NkExTFlFLURnZGFxWHN5bWJBUlFVR3BtOTRMckx4b3owRnRKaFZvQ0tkVTk1Xw?oc=5",
-      "asOf": "2026-11-30T03:24:59+00:00"
+      "title": "教育部：将学生人工智能素养纳入教育质量评估体系 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON3JILVd4NWx1c3hzSEFfTF9WaGdvV0VMX3oxUjA4MXFYQmR0QXUtQ0FJQmhlV0JMaE9rRHFBTlI5bEhwM1Ztb0tQc1ZQQW1OUUJCaVF2cmdQeFl3N1dyb05mTy1lZVUwYWt0dEhZLVRpcENmdGNIRGNmLTRDYkNOTEh3?oc=5",
+      "asOf": "2026-11-30T03:29:11+00:00"
+    },
+    {
+      "title": "新华社消息丨习近平向联合国教科文组织第21届非遗大会致贺信 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tbGQ3dk9vOWpBVXJOUmVqV2Ita3J5TEludWVWcURORFFVZENqS3ZPYlRZNC1uUC0yRVdyUEZyWnlRM2pZQ052cEttYlhrZlpKUVdxb0hoMmdIQlQwckZhTTU4WEpSY1RwOUhtalk5OUQ1cWtaNG54RFZ2bnFkUQ?oc=5",
+      "asOf": "2026-11-30T03:28:45+00:00"
+    },
+    {
+      "title": "永川四国赛：中国女足击败泰国队 新帅常卫魏迎首秀 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3lmS0lDNmxCaVdtQ3hfVXdqcG1CRk5Fa25LZ2NHS1RoeWdtZ29fTldka1pPdXUwTFQ3ZjU3VTdWQ3hadWYzNklzNjVGdmczVHBGV0hLVFQwVEZXM0VtY1ZzU1VVSmQ3UHFzb2E2eEhWSm5lX2hNUzRISXlvdlpIOA?oc=5",
+      "asOf": "2026-11-30T03:25:45+00:00"
+    },
+    {
+      "title": "国乒名将梁靖崑将赴俄超打球 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUl1bk5TcDBXWGlVYVdIekUwZzhQeVBxVDY4Mk1sQl9XMXVSci1wZUY4NFdtdGIyUGxpb1N5aG5td3cwbWFNUWVIbzRNc0hZckpCc0tReHVxaXUzcGlNTkp4WlJDLUtFa1E5VzI3NV9xdXpIRWY0ZjVzeTR6Qk05Ng?oc=5",
+      "asOf": "2026-11-30T03:25:06+00:00"
     }
   ],
   "events": [
     {
-      "event": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "originalTitle": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "published": "2026-11-30T10:51:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/835465",
-      "evidenceLevel": "headline-only"
+      "event": "四个账本，解码遵义5000亿跨越逻辑 - 新华网",
+      "published": "2026-11-30T03:57:08+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XUF9wSDRMejFKWmJEcDNnWjhtSDZxLVBpWjdRNVdoU3B3SFVSZ21GM3F2bkVFcWl6eUZZOVFPSFZrMUJrY1JYRnV5dF8tY0YwcWhmdjZxbW1IV0VJSU9CSUgxNkdTdmRSc1hmQWRTY293dTI0?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "四个账本，解码遵义5000亿跨越逻辑 - 新华网"
     },
     {
-      "event": "国家统计局：11月份制造业采购经理指数有所回升",
-      "originalTitle": "国家统计局：11月份制造业采购经理指数有所回升",
-      "published": "2026-11-30T10:01:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835450",
-      "evidenceLevel": "headline-only"
+      "event": "中国海军第49批护航编队抵达埃及进行友好访问 - 新华网",
+      "published": "2026-11-30T03:56:48+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUFZXQVZCVm53d1RadVhkSmdGQTZxOUlWbXB6R2NrUFJsY2haTHlBREIxTktsdUNTYVFrSU9CNmhBb1hsREk1WEpjeW8ycWhmazRuazI2cUxLdEx5NUlHZlNiZ1RrZ28xaHJOQ3JpbUluVHZNOU1lQ2owVEZodzRCU2h6cw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国海军第49批护航编队抵达埃及进行友好访问 - 新华网"
     },
     {
-      "event": "新华时评｜稳市场才能更好稳预期强信心",
-      "originalTitle": "新华时评｜稳市场才能更好稳预期强信心",
-      "published": "2026-11-30T09:06:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/835433",
-      "evidenceLevel": "headline-only"
+      "event": "秀我中国丨香港巴裔人士畅谈中巴太空情 - 新华网",
+      "published": "2026-11-30T03:45:39+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hcWdJVlRhYkY5Q3o2TW9UY2pTZ0ZERGQ4WHF5MmV1SzlDM0VNTDh3VWx6ZXFqcXNwbmo5aXpiZW1MVUtkYjFNLUVWR1VGbHRXV2pTXzk2MGRjLTl0RWNKNEF6eDJQYktucXhBeXRKTWlaa1RTeU9Z?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "秀我中国丨香港巴裔人士畅谈中巴太空情 - 新华网"
     },
     {
-      "event": "朝鲜劳动党总书记、国务委员长金正恩将访华",
-      "originalTitle": "朝鲜劳动党总书记、国务委员长金正恩将访华",
-      "published": "2026-11-30T09:02:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/835432",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "融资保证金比例降至80%今起施行 新老合约同步适用",
-      "originalTitle": "融资保证金比例降至80%今起施行 新老合约同步适用",
-      "published": "2026-11-30T08:26:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/835399",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "国常会系列稳市政策述评 | 多重支撑筑牢稳市根基 A股韧性有望持续增强",
-      "originalTitle": "国常会系列稳市政策述评 | 多重支撑筑牢稳市根基 A股韧性有望持续增强",
-      "published": "2026-11-30T08:25:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/835390",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "多项维护资本市场平稳运行政策举措将出台",
-      "originalTitle": "多项维护资本市场平稳运行政策举措将出台",
-      "published": "2026-11-30T08:25:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/835398",
-      "evidenceLevel": "headline-only"
+      "event": "中国空间站丨新的里程碑 中巴航天员携手问苍穹 - 新华网",
+      "published": "2026-11-30T03:36:39+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85TEpZNjFKTW9nWmNLODhGbHhKR3RyYzZqX3Q4LW1CNC1PSGx1NVFUVm1BOGlud2oybFFuNUh4MWNvUHFNbHdISm5QMmJsOVNuMXE5Z2pvN2IzWVVmOXQxdUJVTmhfUUZ0UE1iaFJzYzdZc0NDN28yQnYydm8?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国空间站丨新的里程碑 中巴航天员携手问苍穹 - 新华网"
     },
     {
       "event": "12月起 贴牌食品品牌和代工厂都要担责 - 新华网",
@@ -538,12 +514,36 @@
       "originalTitle": "1至10月我国交通运输经济运行总体平稳 - 新华网"
     },
     {
-      "event": "世少赛32强对阵出炉 中国队将对阵塞尔维亚队 - 新华网",
-      "published": "2026-11-30T03:24:59+00:00",
+      "event": "教育部：将学生人工智能素养纳入教育质量评估体系 - 新华网",
+      "published": "2026-11-30T03:29:11+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONF9TTXNqblNxNlY1MTlzZVJTZXAxbzVKcjhIdGF3UGZXN1Z4dGRDTmNnRkZfTVYzSWN6VnQyamhMS3l2ZkxVTnFCcnVWeG0tOF90NkExTFlFLURnZGFxWHN5bWJBUlFVR3BtOTRMckx4b3owRnRKaFZvQ0tkVTk1Xw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON3JILVd4NWx1c3hzSEFfTF9WaGdvV0VMX3oxUjA4MXFYQmR0QXUtQ0FJQmhlV0JMaE9rRHFBTlI5bEhwM1Ztb0tQc1ZQQW1OUUJCaVF2cmdQeFl3N1dyb05mTy1lZVUwYWt0dEhZLVRpcENmdGNIRGNmLTRDYkNOTEh3?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "世少赛32强对阵出炉 中国队将对阵塞尔维亚队 - 新华网"
+      "originalTitle": "教育部：将学生人工智能素养纳入教育质量评估体系 - 新华网"
+    },
+    {
+      "event": "新华社消息丨习近平向联合国教科文组织第21届非遗大会致贺信 - 新华网",
+      "published": "2026-11-30T03:28:45+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tbGQ3dk9vOWpBVXJOUmVqV2Ita3J5TEludWVWcURORFFVZENqS3ZPYlRZNC1uUC0yRVdyUEZyWnlRM2pZQ052cEttYlhrZlpKUVdxb0hoMmdIQlQwckZhTTU4WEpSY1RwOUhtalk5OUQ1cWtaNG54RFZ2bnFkUQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华社消息丨习近平向联合国教科文组织第21届非遗大会致贺信 - 新华网"
+    },
+    {
+      "event": "永川四国赛：中国女足击败泰国队 新帅常卫魏迎首秀 - 新华网",
+      "published": "2026-11-30T03:25:45+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3lmS0lDNmxCaVdtQ3hfVXdqcG1CRk5Fa25LZ2NHS1RoeWdtZ29fTldka1pPdXUwTFQ3ZjU3VTdWQ3hadWYzNklzNjVGdmczVHBGV0hLVFQwVEZXM0VtY1ZzU1VVSmQ3UHFzb2E2eEhWSm5lX2hNUzRISXlvdlpIOA?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "永川四国赛：中国女足击败泰国队 新帅常卫魏迎首秀 - 新华网"
+    },
+    {
+      "event": "国乒名将梁靖崑将赴俄超打球 - 新华网",
+      "published": "2026-11-30T03:25:06+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUl1bk5TcDBXWGlVYVdIekUwZzhQeVBxVDY4Mk1sQl9XMXVSci1wZUY4NFdtdGIyUGxpb1N5aG5td3cwbWFNUWVIbzRNc0hZckpCc0tReHVxaXUzcGlNTkp4WlJDLUtFa1E5VzI3NV9xdXpIRWY0ZjVzeTR6Qk05Ng?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "国乒名将梁靖崑将赴俄超打球 - 新华网"
     }
   ],
   "quality": {
@@ -553,19 +553,14 @@
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [
-      "us10y"
+      "us10y",
+      "us2y"
     ],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
+      "中国证券网原文: URLError"
     ]
   }
 }
