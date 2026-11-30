@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-11-29",
-  "date": "更新于北京时间 2026-11-29 21:24",
-  "reportDate": "2026-11-29",
-  "updatedAt": "2026-11-29T21:24:22+08:00",
+  "edition": "财经晨报 · 2026-11-30",
+  "date": "更新于北京时间 2026-11-30 10:41",
+  "reportDate": "2026-11-30",
+  "updatedAt": "2026-11-30T10:41:40+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-11-29 财经资料（待核验）",
+    "title": "2026-11-30 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -34,7 +34,7 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "2026-11-27：90.84 美元/桶；较 2026-11-25 变化 -3.77 美元/桶。",
+          "summary": "2026-11-27：95.44 美元/桶；较 2026-11-25 变化 +0.83 美元/桶。",
           "paragraphs": [],
           "links": [
             {
@@ -46,12 +46,12 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-11-27：4.94 %；较 2026-11-25 变化 +0.09 个百分点。",
+          "summary": "2026-11-25：4.85 %；较 2026-11-24 变化 -0.06 个百分点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DGS10"
             }
           ]
         }
@@ -66,7 +66,7 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "90.84 美元/桶；变化 -3.77 美元/桶",
+          "summary": "95.44 美元/桶；变化 +0.83 美元/桶",
           "paragraphs": [
             "观测日 2026-11-27；前值 94.61（2026-11-25）；来源：Yahoo Finance。"
           ],
@@ -94,14 +94,14 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.94 %；变化 +0.09 个百分点",
+          "summary": "4.85 %；变化 -0.06 个百分点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 4.85（2026-11-25）；来源：美国财政部。"
+            "观测日 2026-11-25；前值 4.91（2026-11-24）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DGS10"
             }
           ]
         },
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：；缺失：gold"
+          "text": "滞后：us10y、us2y；缺失：gold"
         }
       ]
     },
@@ -177,151 +177,153 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "万向德农：控股子公司拟向控股股东出售玉米种子 交易额8770.71万元",
+          "title": "国家统计局：11月份制造业采购经理指数有所回升",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T18:32:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-11-30T10:01:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯 据国家统计局11月30日消息，2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读表示，11月份制造业采购经理指数有所回升。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835281"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/835450"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "湘财股份：上交所终止审核公司换股吸收合并大智慧事宜",
+          "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T18:32:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-11-30T09:51:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835280"
+              "url": "https://www.cnstock.com/commonDetail/835448"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "“忽悠式”增持再现！监管出手",
+          "title": "新华时评｜稳市场才能更好稳预期强信心",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T14:07:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-11-30T09:06:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835253"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/835433"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "覃东海任清远市代市长，叶红光任揭阳市代市长 - 新华网",
+          "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T13:15:50+00:00；来源：新华网。",
+            "发布时间：2026-11-30T09:02:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWkNVeW90T0Y3VUM1Y29PTHRLLTJRbTBSUXdkZTVpLUwwX1JLYktxMEFEck13ZzZmVmlxbi1ETjFrTnFZOFlaNVdOQWVCN2x6OVVOcV9qOXF4QlBITGlIcWZXX0UyR0lVbVRfS05TdG5uOFVXUnc3SmpyNGkwUVpNQURB?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835432"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国际乒联混团世界杯中国队获两连胜 - 新华网",
+          "title": "从稳市场转向稳情绪稳预期 拆解过去两个月8500亿元ETF资金流向",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T13:01:55+00:00；来源：新华网。",
+            "发布时间：2026-11-30T08:27:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3R3NkNHMWNfelRmeGxXNTV5Q2V5UE5CTmgtaWZOcEw1RnRTcHMta01wWU5NVE9kRDA4aHpmeGNpRl9lNmpWaXp5Z3czUmdraGZQa3dZV3I3Vnh1OUkyQktZcHVuNlRoRUNOLWtKeVBJbWdOWWo2aW5ta2U3VEpwYw?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835403"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "金沙江现流冰景观 冬游西藏正当时 - 新华网",
+          "title": "融资保证金比例降至80%今起施行 新老合约同步适用",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T12:34:12+00:00；来源：新华网。",
+            "发布时间：2026-11-30T08:26:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16WHlES1VFODRzXy15aS1vNkhqdVZYVFYxV2l3Qlh6Y01XSGNib0pvM25jY1JUNVpXVkNhc3dTeng0QWNhYVY3eTczQmJZcWdDcWFSVUlwR3lCWm5qaVhTQlIyZmxHc1VGYXlOemg5QlExTGlqeDMw?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835399"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社消息丨东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪 - 新华网",
+          "title": "国常会系列稳市政策述评 | 多重支撑筑牢稳市根基 A股韧性有望持续增强",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T12:31:44+00:00；来源：新华网。",
+            "发布时间：2026-11-30T08:25:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDREOGtNdS16RUFPZ2w2aTdjN2lPMVp2UV9YbzItUGtYTFVsZm5ZUk5EMm9QR3o5aWZ4UGJqSEZCanRoOVo5OThqV243S25pR2tCLVB6dEZTZDc4Tl9TLW5Hd2JodVc2eEgxa0RaUDVrbFlldVhZ?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835390"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "闽东大黄鱼：游上APEC餐桌的“金色名片” - 新华网",
+          "title": "多项维护资本市场平稳运行政策举措将出台",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T12:31:14+00:00；来源：新华网。",
+            "发布时间：2026-11-30T08:25:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DQktPX3ZUeGNhcndTdTQ1blR2ZXhEdUN6eHdNNkhXT2kwcEVZXzlubHlSQTV3VWdpaWFYYmVsNVVrTkM1OHJCRWgwblByMTl6T1B6bGtOOFNNU1BTMzl1QjJ2N2VPdVZsXzd2aFdpNHZmaXgzQkM4?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835398"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "日本拟重新定义“老年人” 或将门槛提升至70岁 - 新华网",
+          "title": "前10个月青岛经济运行向新向优 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T12:30:00+00:00；来源：新华网。",
+            "发布时间：2026-11-30T02:29:06+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UTUNaMjhvbnlMY2wtbGNHSXQ3SU0zNURMOVVfbE1OWmZfYkdiSnVmZTBkNjRfRGNvOW5QVzhYT2xscFkyWU8wdjUxTTJKejkxMndrVzlIRVNrYUprc2h2VS1Bamxkdk5YN05SM3dTRkhXTzhkUXZJ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tMGRORWQwVG5XbnlSaUxDRkRPbWxOdHNpWm5yZ1lENXBYRGRubVlDdV90cEo3alEwa1VkZVpHWVVCRENZQW9aZnhxMExkV1dNbDJ1b1o0VXg2bldvbzhhMV96N2VEMFBzMUpzb01WNWlhQWlm?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "巴勒斯坦重申将于明年9月举行总统和立法委员会选举 - 新华网",
+          "title": "新华社权威快报丨联合国教科文组织第21届非遗大会开幕 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-29T12:21:44+00:00；来源：新华网。",
+            "发布时间：2026-11-30T02:08:29+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wMGNQVllYTUhtTzBmR2ZPQ0NsVy1qbWFrTG9aVVlHZVo3djNlb0IzUnl5VVFhMG1tUlhZMG5nY1V6bjBrTllwdXoyVmJSYTVsdnNwb2hBZ1RwM1d6NnFwWDJra25lQTFTUmVuajlkeGtzVkNkeXQ5M19KU1R2N0k?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZTVKeGhqRWJDOElhMWFWcmM1SmVSSlR4NTFJWDBRM2VhUS03R0xKTWVtcXluZEJIVU5iWXR4SnpDWDdyTDF2TjVHUm91WjdMRW96andrcGhwQnJ3cXZCdEdYODBnUWRLdDd4RUtuMHNLaFdiUXVzVUF3WVlFTDg?oc=5"
             }
           ]
         }
@@ -345,7 +347,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 52 课：情景分析",
+      "title": "第 53 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -379,8 +381,8 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-11-27"
     },
     {
@@ -389,13 +391,13 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-11-27"
     },
     {
@@ -404,9 +406,9 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-11-27"
+      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "asOf": "2026-11-25"
     },
     {
       "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
@@ -414,136 +416,150 @@
       "asOf": "2026-11-25"
     },
     {
-      "title": "万向德农：控股子公司拟向控股股东出售玉米种子 交易额8770.71万元",
-      "url": "https://www.cnstock.com/commonDetail/835281",
-      "asOf": "2026-11-29T18:32:00+08:00"
+      "title": "国家统计局：11月份制造业采购经理指数有所回升",
+      "url": "https://www.cnstock.com/commonDetail/835450",
+      "asOf": "2026-11-30T10:01:00+08:00"
     },
     {
-      "title": "湘财股份：上交所终止审核公司换股吸收合并大智慧事宜",
-      "url": "https://www.cnstock.com/commonDetail/835280",
-      "asOf": "2026-11-29T18:32:00+08:00"
+      "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+      "url": "https://www.cnstock.com/commonDetail/835448",
+      "asOf": "2026-11-30T09:51:00+08:00"
     },
     {
-      "title": "“忽悠式”增持再现！监管出手",
-      "url": "https://www.cnstock.com/commonDetail/835253",
-      "asOf": "2026-11-29T14:07:00+08:00"
+      "title": "新华时评｜稳市场才能更好稳预期强信心",
+      "url": "https://www.cnstock.com/commonDetail/835433",
+      "asOf": "2026-11-30T09:06:00+08:00"
     },
     {
-      "title": "覃东海任清远市代市长，叶红光任揭阳市代市长 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWkNVeW90T0Y3VUM1Y29PTHRLLTJRbTBSUXdkZTVpLUwwX1JLYktxMEFEck13ZzZmVmlxbi1ETjFrTnFZOFlaNVdOQWVCN2x6OVVOcV9qOXF4QlBITGlIcWZXX0UyR0lVbVRfS05TdG5uOFVXUnc3SmpyNGkwUVpNQURB?oc=5",
-      "asOf": "2026-11-29T13:15:50+00:00"
+      "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+      "url": "https://www.cnstock.com/commonDetail/835432",
+      "asOf": "2026-11-30T09:02:00+08:00"
     },
     {
-      "title": "国际乒联混团世界杯中国队获两连胜 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3R3NkNHMWNfelRmeGxXNTV5Q2V5UE5CTmgtaWZOcEw1RnRTcHMta01wWU5NVE9kRDA4aHpmeGNpRl9lNmpWaXp5Z3czUmdraGZQa3dZV3I3Vnh1OUkyQktZcHVuNlRoRUNOLWtKeVBJbWdOWWo2aW5ta2U3VEpwYw?oc=5",
-      "asOf": "2026-11-29T13:01:55+00:00"
+      "title": "从稳市场转向稳情绪稳预期 拆解过去两个月8500亿元ETF资金流向",
+      "url": "https://www.cnstock.com/commonDetail/835403",
+      "asOf": "2026-11-30T08:27:00+08:00"
     },
     {
-      "title": "金沙江现流冰景观 冬游西藏正当时 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16WHlES1VFODRzXy15aS1vNkhqdVZYVFYxV2l3Qlh6Y01XSGNib0pvM25jY1JUNVpXVkNhc3dTeng0QWNhYVY3eTczQmJZcWdDcWFSVUlwR3lCWm5qaVhTQlIyZmxHc1VGYXlOemg5QlExTGlqeDMw?oc=5",
-      "asOf": "2026-11-29T12:34:12+00:00"
+      "title": "融资保证金比例降至80%今起施行 新老合约同步适用",
+      "url": "https://www.cnstock.com/commonDetail/835399",
+      "asOf": "2026-11-30T08:26:00+08:00"
     },
     {
-      "title": "新华社消息丨东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDREOGtNdS16RUFPZ2w2aTdjN2lPMVp2UV9YbzItUGtYTFVsZm5ZUk5EMm9QR3o5aWZ4UGJqSEZCanRoOVo5OThqV243S25pR2tCLVB6dEZTZDc4Tl9TLW5Hd2JodVc2eEgxa0RaUDVrbFlldVhZ?oc=5",
-      "asOf": "2026-11-29T12:31:44+00:00"
+      "title": "国常会系列稳市政策述评 | 多重支撑筑牢稳市根基 A股韧性有望持续增强",
+      "url": "https://www.cnstock.com/commonDetail/835390",
+      "asOf": "2026-11-30T08:25:00+08:00"
     },
     {
-      "title": "闽东大黄鱼：游上APEC餐桌的“金色名片” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DQktPX3ZUeGNhcndTdTQ1blR2ZXhEdUN6eHdNNkhXT2kwcEVZXzlubHlSQTV3VWdpaWFYYmVsNVVrTkM1OHJCRWgwblByMTl6T1B6bGtOOFNNU1BTMzl1QjJ2N2VPdVZsXzd2aFdpNHZmaXgzQkM4?oc=5",
-      "asOf": "2026-11-29T12:31:14+00:00"
+      "title": "多项维护资本市场平稳运行政策举措将出台",
+      "url": "https://www.cnstock.com/commonDetail/835398",
+      "asOf": "2026-11-30T08:25:00+08:00"
     },
     {
-      "title": "日本拟重新定义“老年人” 或将门槛提升至70岁 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UTUNaMjhvbnlMY2wtbGNHSXQ3SU0zNURMOVVfbE1OWmZfYkdiSnVmZTBkNjRfRGNvOW5QVzhYT2xscFkyWU8wdjUxTTJKejkxMndrVzlIRVNrYUprc2h2VS1Bamxkdk5YN05SM3dTRkhXTzhkUXZJ?oc=5",
-      "asOf": "2026-11-29T12:30:00+00:00"
+      "title": "前10个月青岛经济运行向新向优 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tMGRORWQwVG5XbnlSaUxDRkRPbWxOdHNpWm5yZ1lENXBYRGRubVlDdV90cEo3alEwa1VkZVpHWVVCRENZQW9aZnhxMExkV1dNbDJ1b1o0VXg2bldvbzhhMV96N2VEMFBzMUpzb01WNWlhQWlm?oc=5",
+      "asOf": "2026-11-30T02:29:06+00:00"
     },
     {
-      "title": "巴勒斯坦重申将于明年9月举行总统和立法委员会选举 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wMGNQVllYTUhtTzBmR2ZPQ0NsVy1qbWFrTG9aVVlHZVo3djNlb0IzUnl5VVFhMG1tUlhZMG5nY1V6bjBrTllwdXoyVmJSYTVsdnNwb2hBZ1RwM1d6NnFwWDJra25lQTFTUmVuajlkeGtzVkNkeXQ5M19KU1R2N0k?oc=5",
-      "asOf": "2026-11-29T12:21:44+00:00"
+      "title": "新华社权威快报丨联合国教科文组织第21届非遗大会开幕 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZTVKeGhqRWJDOElhMWFWcmM1SmVSSlR4NTFJWDBRM2VhUS03R0xKTWVtcXluZEJIVU5iWXR4SnpDWDdyTDF2TjVHUm91WjdMRW96andrcGhwQnJ3cXZCdEdYODBnUWRLdDd4RUtuMHNLaFdiUXVzVUF3WVlFTDg?oc=5",
+      "asOf": "2026-11-30T02:08:29+00:00"
     }
   ],
   "events": [
     {
-      "event": "万向德农：控股子公司拟向控股股东出售玉米种子 交易额8770.71万元",
-      "originalTitle": "万向德农：控股子公司拟向控股股东出售玉米种子 交易额8770.71万元",
-      "published": "2026-11-29T18:32:00+08:00",
+      "event": "国家统计局：11月份制造业采购经理指数有所回升",
+      "originalTitle": "国家统计局：11月份制造业采购经理指数有所回升",
+      "published": "2026-11-30T10:01:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835281",
+      "url": "https://www.cnstock.com/commonDetail/835450",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/835450",
+        "retrievedAt": "2026-11-30T10:41:40.433472+08:00",
+        "sha256": "b2dec896f74f8d56a633b8c0585c95226f7b921d73785b0e38b3485eb5fb24f7",
+        "paragraphCount": 9,
+        "excerpt": "上证报中国证券网讯 据国家统计局11月30日消息，2026年11月30日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读表示，11月份制造业采购经理指数有所回升。"
+      }
+    },
+    {
+      "event": "习近平向联合国教科文组织第21届非遗大会致贺信",
+      "originalTitle": "习近平向联合国教科文组织第21届非遗大会致贺信",
+      "published": "2026-11-30T09:51:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/835448",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "湘财股份：上交所终止审核公司换股吸收合并大智慧事宜",
-      "originalTitle": "湘财股份：上交所终止审核公司换股吸收合并大智慧事宜",
-      "published": "2026-11-29T18:32:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835280",
+      "event": "新华时评｜稳市场才能更好稳预期强信心",
+      "originalTitle": "新华时评｜稳市场才能更好稳预期强信心",
+      "published": "2026-11-30T09:06:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/835433",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/835433",
+        "retrievedAt": "2026-11-30T10:41:40.433472+08:00",
+        "sha256": "8ae764675592b43cd9cf3ce7b1fb93abe4b225e655a9246499736f01a63819a9",
+        "paragraphCount": 8,
+        "excerpt": "资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
+      }
+    },
+    {
+      "event": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+      "originalTitle": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+      "published": "2026-11-30T09:02:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/835432",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "“忽悠式”增持再现！监管出手",
-      "originalTitle": "“忽悠式”增持再现！监管出手",
-      "published": "2026-11-29T14:07:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835253",
+      "event": "从稳市场转向稳情绪稳预期 拆解过去两个月8500亿元ETF资金流向",
+      "originalTitle": "从稳市场转向稳情绪稳预期 拆解过去两个月8500亿元ETF资金流向",
+      "published": "2026-11-30T08:27:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/835403",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "覃东海任清远市代市长，叶红光任揭阳市代市长 - 新华网",
-      "published": "2026-11-29T13:15:50+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWkNVeW90T0Y3VUM1Y29PTHRLLTJRbTBSUXdkZTVpLUwwX1JLYktxMEFEck13ZzZmVmlxbi1ETjFrTnFZOFlaNVdOQWVCN2x6OVVOcV9qOXF4QlBITGlIcWZXX0UyR0lVbVRfS05TdG5uOFVXUnc3SmpyNGkwUVpNQURB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "覃东海任清远市代市长，叶红光任揭阳市代市长 - 新华网"
+      "event": "融资保证金比例降至80%今起施行 新老合约同步适用",
+      "originalTitle": "融资保证金比例降至80%今起施行 新老合约同步适用",
+      "published": "2026-11-30T08:26:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/835399",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "国际乒联混团世界杯中国队获两连胜 - 新华网",
-      "published": "2026-11-29T13:01:55+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3R3NkNHMWNfelRmeGxXNTV5Q2V5UE5CTmgtaWZOcEw1RnRTcHMta01wWU5NVE9kRDA4aHpmeGNpRl9lNmpWaXp5Z3czUmdraGZQa3dZV3I3Vnh1OUkyQktZcHVuNlRoRUNOLWtKeVBJbWdOWWo2aW5ta2U3VEpwYw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "国际乒联混团世界杯中国队获两连胜 - 新华网"
+      "event": "国常会系列稳市政策述评 | 多重支撑筑牢稳市根基 A股韧性有望持续增强",
+      "originalTitle": "国常会系列稳市政策述评 | 多重支撑筑牢稳市根基 A股韧性有望持续增强",
+      "published": "2026-11-30T08:25:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/835390",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "金沙江现流冰景观 冬游西藏正当时 - 新华网",
-      "published": "2026-11-29T12:34:12+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16WHlES1VFODRzXy15aS1vNkhqdVZYVFYxV2l3Qlh6Y01XSGNib0pvM25jY1JUNVpXVkNhc3dTeng0QWNhYVY3eTczQmJZcWdDcWFSVUlwR3lCWm5qaVhTQlIyZmxHc1VGYXlOemg5QlExTGlqeDMw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "金沙江现流冰景观 冬游西藏正当时 - 新华网"
+      "event": "多项维护资本市场平稳运行政策举措将出台",
+      "originalTitle": "多项维护资本市场平稳运行政策举措将出台",
+      "published": "2026-11-30T08:25:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/835398",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "新华社消息丨东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪 - 新华网",
-      "published": "2026-11-29T12:31:44+00:00",
+      "event": "前10个月青岛经济运行向新向优 - 新华网",
+      "published": "2026-11-30T02:29:06+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDREOGtNdS16RUFPZ2w2aTdjN2lPMVp2UV9YbzItUGtYTFVsZm5ZUk5EMm9QR3o5aWZ4UGJqSEZCanRoOVo5OThqV243S25pR2tCLVB6dEZTZDc4Tl9TLW5Hd2JodVc2eEgxa0RaUDVrbFlldVhZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tMGRORWQwVG5XbnlSaUxDRkRPbWxOdHNpWm5yZ1lENXBYRGRubVlDdV90cEo3alEwa1VkZVpHWVVCRENZQW9aZnhxMExkV1dNbDJ1b1o0VXg2bldvbzhhMV96N2VEMFBzMUpzb01WNWlhQWlm?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "新华社消息丨东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪 - 新华网"
+      "originalTitle": "前10个月青岛经济运行向新向优 - 新华网"
     },
     {
-      "event": "闽东大黄鱼：游上APEC餐桌的“金色名片” - 新华网",
-      "published": "2026-11-29T12:31:14+00:00",
+      "event": "新华社权威快报丨联合国教科文组织第21届非遗大会开幕 - 新华网",
+      "published": "2026-11-30T02:08:29+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DQktPX3ZUeGNhcndTdTQ1blR2ZXhEdUN6eHdNNkhXT2kwcEVZXzlubHlSQTV3VWdpaWFYYmVsNVVrTkM1OHJCRWgwblByMTl6T1B6bGtOOFNNU1BTMzl1QjJ2N2VPdVZsXzd2aFdpNHZmaXgzQkM4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZTVKeGhqRWJDOElhMWFWcmM1SmVSSlR4NTFJWDBRM2VhUS03R0xKTWVtcXluZEJIVU5iWXR4SnpDWDdyTDF2TjVHUm91WjdMRW96andrcGhwQnJ3cXZCdEdYODBnUWRLdDd4RUtuMHNLaFdiUXVzVUF3WVlFTDg?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "闽东大黄鱼：游上APEC餐桌的“金色名片” - 新华网"
-    },
-    {
-      "event": "日本拟重新定义“老年人” 或将门槛提升至70岁 - 新华网",
-      "published": "2026-11-29T12:30:00+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UTUNaMjhvbnlMY2wtbGNHSXQ3SU0zNURMOVVfbE1OWmZfYkdiSnVmZTBkNjRfRGNvOW5QVzhYT2xscFkyWU8wdjUxTTJKejkxMndrVzlIRVNrYUprc2h2VS1Bamxkdk5YN05SM3dTRkhXTzhkUXZJ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "日本拟重新定义“老年人” 或将门槛提升至70岁 - 新华网"
-    },
-    {
-      "event": "巴勒斯坦重申将于明年9月举行总统和立法委员会选举 - 新华网",
-      "published": "2026-11-29T12:21:44+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wMGNQVllYTUhtTzBmR2ZPQ0NsVy1qbWFrTG9aVVlHZVo3djNlb0IzUnl5VVFhMG1tUlhZMG5nY1V6bjBrTllwdXoyVmJSYTVsdnNwb2hBZ1RwM1d6NnFwWDJra25lQTFTUmVuajlkeGtzVkNkeXQ5M19KU1R2N0k?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "巴勒斯坦重申将于明年9月举行总统和立法委员会选举 - 新华网"
+      "originalTitle": "新华社权威快报丨联合国教科文组织第21届非遗大会开幕 - 新华网"
     }
   ],
   "quality": {
@@ -552,11 +568,17 @@
     "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
-    "staleIndicators": [],
+    "staleIndicators": [
+      "us10y",
+      "us2y"
+    ],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"
