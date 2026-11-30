@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-11-30",
-  "date": "更新于北京时间 2026-11-30 16:25",
+  "date": "更新于北京时间 2026-11-30 16:57",
   "reportDate": "2026-11-30",
-  "updatedAt": "2026-11-30T16:25:13+08:00",
+  "updatedAt": "2026-11-30T16:57:53+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -46,12 +46,12 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-11-25：4.85 %；较 2026-11-24 变化 -0.06 个百分点。",
+          "summary": "2026-11-27：4.94 %；较 2026-11-25 变化 +0.09 个百分点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DGS10"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -80,28 +80,28 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.61 %；变化 -0.02 个百分点",
+          "summary": "4.69 %；变化 +0.08 个百分点",
           "paragraphs": [
-            "观测日 2026-11-25；前值 4.63（2026-11-24）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS2"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.85 %；变化 -0.06 个百分点",
+          "summary": "4.94 %；变化 +0.09 个百分点",
           "paragraphs": [
-            "观测日 2026-11-25；前值 4.91（2026-11-24）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 4.85（2026-11-25）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS10"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：us2y、us10y；缺失：gold"
+          "text": "滞后：；缺失：gold"
         }
       ]
     },
@@ -211,11 +211,12 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-11-30T09:06:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
+              "title": "新闻原文",
               "url": "https://www.cnstock.com/commonDetail/835433"
             }
           ]
@@ -282,46 +283,46 @@
         },
         {
           "type": "explainer",
-          "title": "2026年全国应急通信比武交流活动在合肥举行 - 新华网",
+          "title": "万向德农：控股子公司拟向控股股东出售玉米种子 交易额8770.71万元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T08:13:43+00:00；来源：新华网。",
+            "发布时间：2026-11-29T18:32:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYcXJxc185dC1KZ01CQ2JLNFZ3eGF4dGg3Q2M4MFVuNXBDMGpVbEhLY1V0ak45Znh1NnJfNlNuYXNJSjR6TERMa2xqMFhGWDY3N1NjdW1YV2lYVUxGb0o2V2NUZHR4WXg1MTduS2hPbkRMQjhsQ2lXY09TcVA?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835281"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社权威快报丨生物制造产业发展“十五五”规划发布 - 新华网",
+          "title": "大智慧：上交所终止审核湘财股份换股吸收合并公司事宜",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T08:13:01+00:00；来源：新华网。",
+            "发布时间：2026-11-29T18:32:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVEM29ZWDVpN0U1TERya1ZDeS1UX2VZWC1UVWZ3ZVU0T05wOVdZZUROVFdvWkpnQnc2ZUxxbTQ3dTlzanRfT1RjeWRBZHdlZTBNSV9qYkY1NFhwMDB5YlZSMjl0ZGpDa1g5Rm1hWTVLQk9mYXB1aGg4cVduWV9kY3BsVQ?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835282"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "四川巴塘：校联体织密高原教育共享网 - 新华网",
+          "title": "湘财股份：上交所终止审核公司换股吸收合并大智慧事宜",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T08:07:37+00:00；来源：新华网。",
+            "发布时间：2026-11-29T18:32:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yV1ZhUnd0eS0xLU43anJRYzZvU2pkV1E1SmNGV2FjWjFLQlNGVGVBaDk4enJmYl9rUldSZnV1QTI3ZUtQdHMyX3BhOHpGVVo0LUJrRk1RcFdOakh5YXJudEhfNG9qbW9yb2tscUdDdmVYUjE5amRfV1pyWjBsRFk?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/835280"
             }
           ]
         }
@@ -384,13 +385,13 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-11-27"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-11-27"
     },
     {
@@ -404,14 +405,14 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-11-25"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-11-27"
     },
     {
-      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "asOf": "2026-11-25"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-11-27"
     },
     {
       "title": "11月制造业PMI回升 经济呈现趋稳态势",
@@ -449,19 +450,19 @@
       "asOf": "2026-11-30T08:25:00+08:00"
     },
     {
-      "title": "2026年全国应急通信比武交流活动在合肥举行 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYcXJxc185dC1KZ01CQ2JLNFZ3eGF4dGg3Q2M4MFVuNXBDMGpVbEhLY1V0ak45Znh1NnJfNlNuYXNJSjR6TERMa2xqMFhGWDY3N1NjdW1YV2lYVUxGb0o2V2NUZHR4WXg1MTduS2hPbkRMQjhsQ2lXY09TcVA?oc=5",
-      "asOf": "2026-11-30T08:13:43+00:00"
+      "title": "万向德农：控股子公司拟向控股股东出售玉米种子 交易额8770.71万元",
+      "url": "https://www.cnstock.com/commonDetail/835281",
+      "asOf": "2026-11-29T18:32:00+08:00"
     },
     {
-      "title": "新华社权威快报丨生物制造产业发展“十五五”规划发布 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVEM29ZWDVpN0U1TERya1ZDeS1UX2VZWC1UVWZ3ZVU0T05wOVdZZUROVFdvWkpnQnc2ZUxxbTQ3dTlzanRfT1RjeWRBZHdlZTBNSV9qYkY1NFhwMDB5YlZSMjl0ZGpDa1g5Rm1hWTVLQk9mYXB1aGg4cVduWV9kY3BsVQ?oc=5",
-      "asOf": "2026-11-30T08:13:01+00:00"
+      "title": "大智慧：上交所终止审核湘财股份换股吸收合并公司事宜",
+      "url": "https://www.cnstock.com/commonDetail/835282",
+      "asOf": "2026-11-29T18:32:00+08:00"
     },
     {
-      "title": "四川巴塘：校联体织密高原教育共享网 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yV1ZhUnd0eS0xLU43anJRYzZvU2pkV1E1SmNGV2FjWjFLQlNGVGVBaDk4enJmYl9rUldSZnV1QTI3ZUtQdHMyX3BhOHpGVVo0LUJrRk1RcFdOakh5YXJudEhfNG9qbW9yb2tscUdDdmVYUjE5amRfV1pyWjBsRFk?oc=5",
-      "asOf": "2026-11-30T08:07:37+00:00"
+      "title": "湘财股份：上交所终止审核公司换股吸收合并大智慧事宜",
+      "url": "https://www.cnstock.com/commonDetail/835280",
+      "asOf": "2026-11-29T18:32:00+08:00"
     }
   ],
   "events": [
@@ -487,7 +488,14 @@
       "published": "2026-11-30T09:06:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/835433",
-      "evidenceLevel": "headline-only"
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/835433",
+        "retrievedAt": "2026-11-30T16:57:53.348719+08:00",
+        "sha256": "ee803d51e02f5321b7c6cca19689bf6c9f6e2ca28440209c3dae677de0ab1db4",
+        "paragraphCount": 8,
+        "excerpt": "资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
+      }
     },
     {
       "event": "朝鲜劳动党总书记、国务委员长金正恩将访华",
@@ -522,28 +530,28 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "2026年全国应急通信比武交流活动在合肥举行 - 新华网",
-      "published": "2026-11-30T08:13:43+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYcXJxc185dC1KZ01CQ2JLNFZ3eGF4dGg3Q2M4MFVuNXBDMGpVbEhLY1V0ak45Znh1NnJfNlNuYXNJSjR6TERMa2xqMFhGWDY3N1NjdW1YV2lYVUxGb0o2V2NUZHR4WXg1MTduS2hPbkRMQjhsQ2lXY09TcVA?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "2026年全国应急通信比武交流活动在合肥举行 - 新华网"
+      "event": "万向德农：控股子公司拟向控股股东出售玉米种子 交易额8770.71万元",
+      "originalTitle": "万向德农：控股子公司拟向控股股东出售玉米种子 交易额8770.71万元",
+      "published": "2026-11-29T18:32:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835281",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "新华社权威快报丨生物制造产业发展“十五五”规划发布 - 新华网",
-      "published": "2026-11-30T08:13:01+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVEM29ZWDVpN0U1TERya1ZDeS1UX2VZWC1UVWZ3ZVU0T05wOVdZZUROVFdvWkpnQnc2ZUxxbTQ3dTlzanRfT1RjeWRBZHdlZTBNSV9qYkY1NFhwMDB5YlZSMjl0ZGpDa1g5Rm1hWTVLQk9mYXB1aGg4cVduWV9kY3BsVQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华社权威快报丨生物制造产业发展“十五五”规划发布 - 新华网"
+      "event": "大智慧：上交所终止审核湘财股份换股吸收合并公司事宜",
+      "originalTitle": "大智慧：上交所终止审核湘财股份换股吸收合并公司事宜",
+      "published": "2026-11-29T18:32:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835282",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "四川巴塘：校联体织密高原教育共享网 - 新华网",
-      "published": "2026-11-30T08:07:37+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yV1ZhUnd0eS0xLU43anJRYzZvU2pkV1E1SmNGV2FjWjFLQlNGVGVBaDk4enJmYl9rUldSZnV1QTI3ZUtQdHMyX3BhOHpGVVo0LUJrRk1RcFdOakh5YXJudEhfNG9qbW9yb2tscUdDdmVYUjE5amRfV1pyWjBsRFk?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "四川巴塘：校联体织密高原教育共享网 - 新华网"
+      "event": "湘财股份：上交所终止审核公司换股吸收合并大智慧事宜",
+      "originalTitle": "湘财股份：上交所终止审核公司换股吸收合并大智慧事宜",
+      "published": "2026-11-29T18:32:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/835280",
+      "evidenceLevel": "headline-only"
     }
   ],
   "quality": {
@@ -552,14 +560,17 @@
     "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
-    "staleIndicators": [
-      "us2y",
-      "us10y"
-    ],
+    "staleIndicators": [],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
