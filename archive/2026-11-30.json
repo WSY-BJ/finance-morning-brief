@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-11-30",
-  "date": "更新于北京时间 2026-11-30 15:56",
+  "date": "更新于北京时间 2026-11-30 16:25",
   "reportDate": "2026-11-30",
-  "updatedAt": "2026-11-30T15:56:24+08:00",
+  "updatedAt": "2026-11-30T16:25:13+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -80,14 +80,14 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.69 %；变化 +0.08 个百分点",
+          "summary": "4.61 %；变化 -0.02 个百分点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
+            "观测日 2026-11-25；前值 4.63（2026-11-24）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DGS2"
             }
           ]
         },
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：us10y；缺失：gold"
+          "text": "滞后：us2y、us10y；缺失：gold"
         }
       ]
     },
@@ -181,12 +181,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-11-30T12:26:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯（记者 梁敏）最新出炉的数据显示，11月份，制造业PMI较上月有所回升，非制造业PMI与上月持平，其中建筑业商务活动指数大幅回升，显示经济有趋稳倾向。从行业表现来看，高技术制造业PMI已连续22个月位于扩张区间，相关行业领"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/835482"
             }
           ]
@@ -212,12 +211,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-11-30T09:06:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/835433"
             }
           ]
@@ -284,46 +282,46 @@
         },
         {
           "type": "explainer",
-          "title": "鹏城聚首，共绘亚太未来 - 新华网",
+          "title": "2026年全国应急通信比武交流活动在合肥举行 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T07:31:30+00:00；来源：新华网。",
+            "发布时间：2026-11-30T08:13:43+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0aXRGZnBoQVY5el8xY0ZXTldBSDRtMG92Rm9KaGNuem4tU2JWVVNlQ0JfN0UxSGNMNV85R1pFU3ZCSmtmNnVvYUdXX2d2REVGdk1FbkQ3M1RzWjVhQTBmcnUyZVdzS2JMSXEtQ053TGNuRlE4RHZvSW85YjQweHM?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYcXJxc185dC1KZ01CQ2JLNFZ3eGF4dGg3Q2M4MFVuNXBDMGpVbEhLY1V0ak45Znh1NnJfNlNuYXNJSjR6TERMa2xqMFhGWDY3N1NjdW1YV2lYVUxGb0o2V2NUZHR4WXg1MTduS2hPbkRMQjhsQ2lXY09TcVA?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "俄总统新闻秘书：新一轮俄美乌三方谈判或将在年底前举行 - 新华网",
+          "title": "新华社权威快报丨生物制造产业发展“十五五”规划发布 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T07:29:46+00:00；来源：新华网。",
+            "发布时间：2026-11-30T08:13:01+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94LS0zNHVNMkhINE1YaU9hY29MUTNRWmNrYS1DNzBjckRqeVJCbHJlbHNkNE1qQmtDcDY5TE9rN2FfaHJwRGJ3bFVxazFmdk9iWG1aS1dCc0xETG1wUTZaRVlrdFJsRWJVakVzTVFUVk5GZnV6bmE5NFZnbXB2WFU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVEM29ZWDVpN0U1TERya1ZDeS1UX2VZWC1UVWZ3ZVU0T05wOVdZZUROVFdvWkpnQnc2ZUxxbTQ3dTlzanRfT1RjeWRBZHdlZTBNSV9qYkY1NFhwMDB5YlZSMjl0ZGpDa1g5Rm1hWTVLQk9mYXB1aGg4cVduWV9kY3BsVQ?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "首都会展集团场馆酒店路演推介活动（丽水站）举办 - 新华网",
+          "title": "四川巴塘：校联体织密高原教育共享网 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T07:08:04+00:00；来源：新华网。",
+            "发布时间：2026-11-30T08:07:37+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rSDVoX0Q5R0hMMGpDSTRVMFFfa1lmSTR1Si1faDRaVWlVb2NFcGlDOEx3RnBxUWY2OTcwVWY0bndmZ0RDakg0eDQ1ODFLVHcyWVJNZTV4RS10dG5rRXZYUjd5M1Z0MDNfeHNnV0RlWlYzMmR2WHVRZ0NuR25PUQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yV1ZhUnd0eS0xLU43anJRYzZvU2pkV1E1SmNGV2FjWjFLQlNGVGVBaDk4enJmYl9rUldSZnV1QTI3ZUtQdHMyX3BhOHpGVVo0LUJrRk1RcFdOakh5YXJudEhfNG9qbW9yb2tscUdDdmVYUjE5amRfV1pyWjBsRFk?oc=5"
             }
           ]
         }
@@ -386,8 +384,8 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-11-27"
     },
     {
@@ -396,8 +394,8 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-11-27"
     },
     {
@@ -406,9 +404,9 @@
       "asOf": "2026-11-27"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-11-27"
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
+      "asOf": "2026-11-25"
     },
     {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
@@ -451,19 +449,19 @@
       "asOf": "2026-11-30T08:25:00+08:00"
     },
     {
-      "title": "鹏城聚首，共绘亚太未来 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0aXRGZnBoQVY5el8xY0ZXTldBSDRtMG92Rm9KaGNuem4tU2JWVVNlQ0JfN0UxSGNMNV85R1pFU3ZCSmtmNnVvYUdXX2d2REVGdk1FbkQ3M1RzWjVhQTBmcnUyZVdzS2JMSXEtQ053TGNuRlE4RHZvSW85YjQweHM?oc=5",
-      "asOf": "2026-11-30T07:31:30+00:00"
+      "title": "2026年全国应急通信比武交流活动在合肥举行 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYcXJxc185dC1KZ01CQ2JLNFZ3eGF4dGg3Q2M4MFVuNXBDMGpVbEhLY1V0ak45Znh1NnJfNlNuYXNJSjR6TERMa2xqMFhGWDY3N1NjdW1YV2lYVUxGb0o2V2NUZHR4WXg1MTduS2hPbkRMQjhsQ2lXY09TcVA?oc=5",
+      "asOf": "2026-11-30T08:13:43+00:00"
     },
     {
-      "title": "俄总统新闻秘书：新一轮俄美乌三方谈判或将在年底前举行 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94LS0zNHVNMkhINE1YaU9hY29MUTNRWmNrYS1DNzBjckRqeVJCbHJlbHNkNE1qQmtDcDY5TE9rN2FfaHJwRGJ3bFVxazFmdk9iWG1aS1dCc0xETG1wUTZaRVlrdFJsRWJVakVzTVFUVk5GZnV6bmE5NFZnbXB2WFU?oc=5",
-      "asOf": "2026-11-30T07:29:46+00:00"
+      "title": "新华社权威快报丨生物制造产业发展“十五五”规划发布 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVEM29ZWDVpN0U1TERya1ZDeS1UX2VZWC1UVWZ3ZVU0T05wOVdZZUROVFdvWkpnQnc2ZUxxbTQ3dTlzanRfT1RjeWRBZHdlZTBNSV9qYkY1NFhwMDB5YlZSMjl0ZGpDa1g5Rm1hWTVLQk9mYXB1aGg4cVduWV9kY3BsVQ?oc=5",
+      "asOf": "2026-11-30T08:13:01+00:00"
     },
     {
-      "title": "首都会展集团场馆酒店路演推介活动（丽水站）举办 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rSDVoX0Q5R0hMMGpDSTRVMFFfa1lmSTR1Si1faDRaVWlVb2NFcGlDOEx3RnBxUWY2OTcwVWY0bndmZ0RDakg0eDQ1ODFLVHcyWVJNZTV4RS10dG5rRXZYUjd5M1Z0MDNfeHNnV0RlWlYzMmR2WHVRZ0NuR25PUQ?oc=5",
-      "asOf": "2026-11-30T07:08:04+00:00"
+      "title": "四川巴塘：校联体织密高原教育共享网 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yV1ZhUnd0eS0xLU43anJRYzZvU2pkV1E1SmNGV2FjWjFLQlNGVGVBaDk4enJmYl9rUldSZnV1QTI3ZUtQdHMyX3BhOHpGVVo0LUJrRk1RcFdOakh5YXJudEhfNG9qbW9yb2tscUdDdmVYUjE5amRfV1pyWjBsRFk?oc=5",
+      "asOf": "2026-11-30T08:07:37+00:00"
     }
   ],
   "events": [
@@ -473,14 +471,7 @@
       "published": "2026-11-30T12:26:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/835482",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835482",
-        "retrievedAt": "2026-11-30T15:56:24.553591+08:00",
-        "sha256": "765eca04b96a06c4c837f3346d8ce20ab3894a40b5c8f05be8ab72af52b41234",
-        "paragraphCount": 18,
-        "excerpt": "上证报中国证券网讯（记者 梁敏）最新出炉的数据显示，11月份，制造业PMI较上月有所回升，非制造业PMI与上月持平，其中建筑业商务活动指数大幅回升，显示经济有趋稳倾向。从行业表现来看，高技术制造业PMI已连续22个月位于扩张区间，相关行业领"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "习近平向联合国教科文组织第21届非遗大会致贺信",
@@ -496,14 +487,7 @@
       "published": "2026-11-30T09:06:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/835433",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/835433",
-        "retrievedAt": "2026-11-30T15:56:24.553591+08:00",
-        "sha256": "ffc84c2e4759376426bac5b41aede2addb5d3b2db469637c072aa411342f61b6",
-        "paragraphCount": 8,
-        "excerpt": "资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "朝鲜劳动党总书记、国务委员长金正恩将访华",
@@ -538,28 +522,28 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "鹏城聚首，共绘亚太未来 - 新华网",
-      "published": "2026-11-30T07:31:30+00:00",
+      "event": "2026年全国应急通信比武交流活动在合肥举行 - 新华网",
+      "published": "2026-11-30T08:13:43+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0aXRGZnBoQVY5el8xY0ZXTldBSDRtMG92Rm9KaGNuem4tU2JWVVNlQ0JfN0UxSGNMNV85R1pFU3ZCSmtmNnVvYUdXX2d2REVGdk1FbkQ3M1RzWjVhQTBmcnUyZVdzS2JMSXEtQ053TGNuRlE4RHZvSW85YjQweHM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYcXJxc185dC1KZ01CQ2JLNFZ3eGF4dGg3Q2M4MFVuNXBDMGpVbEhLY1V0ak45Znh1NnJfNlNuYXNJSjR6TERMa2xqMFhGWDY3N1NjdW1YV2lYVUxGb0o2V2NUZHR4WXg1MTduS2hPbkRMQjhsQ2lXY09TcVA?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "鹏城聚首，共绘亚太未来 - 新华网"
+      "originalTitle": "2026年全国应急通信比武交流活动在合肥举行 - 新华网"
     },
     {
-      "event": "俄总统新闻秘书：新一轮俄美乌三方谈判或将在年底前举行 - 新华网",
-      "published": "2026-11-30T07:29:46+00:00",
+      "event": "新华社权威快报丨生物制造产业发展“十五五”规划发布 - 新华网",
+      "published": "2026-11-30T08:13:01+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94LS0zNHVNMkhINE1YaU9hY29MUTNRWmNrYS1DNzBjckRqeVJCbHJlbHNkNE1qQmtDcDY5TE9rN2FfaHJwRGJ3bFVxazFmdk9iWG1aS1dCc0xETG1wUTZaRVlrdFJsRWJVakVzTVFUVk5GZnV6bmE5NFZnbXB2WFU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVEM29ZWDVpN0U1TERya1ZDeS1UX2VZWC1UVWZ3ZVU0T05wOVdZZUROVFdvWkpnQnc2ZUxxbTQ3dTlzanRfT1RjeWRBZHdlZTBNSV9qYkY1NFhwMDB5YlZSMjl0ZGpDa1g5Rm1hWTVLQk9mYXB1aGg4cVduWV9kY3BsVQ?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "俄总统新闻秘书：新一轮俄美乌三方谈判或将在年底前举行 - 新华网"
+      "originalTitle": "新华社权威快报丨生物制造产业发展“十五五”规划发布 - 新华网"
     },
     {
-      "event": "首都会展集团场馆酒店路演推介活动（丽水站）举办 - 新华网",
-      "published": "2026-11-30T07:08:04+00:00",
+      "event": "四川巴塘：校联体织密高原教育共享网 - 新华网",
+      "published": "2026-11-30T08:07:37+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rSDVoX0Q5R0hMMGpDSTRVMFFfa1lmSTR1Si1faDRaVWlVb2NFcGlDOEx3RnBxUWY2OTcwVWY0bndmZ0RDakg0eDQ1ODFLVHcyWVJNZTV4RS10dG5rRXZYUjd5M1Z0MDNfeHNnV0RlWlYzMmR2WHVRZ0NuR25PUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yV1ZhUnd0eS0xLU43anJRYzZvU2pkV1E1SmNGV2FjWjFLQlNGVGVBaDk4enJmYl9rUldSZnV1QTI3ZUtQdHMyX3BhOHpGVVo0LUJrRk1RcFdOakh5YXJudEhfNG9qbW9yb2tscUdDdmVYUjE5amRfV1pyWjBsRFk?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "首都会展集团场馆酒店路演推介活动（丽水站）举办 - 新华网"
+      "originalTitle": "四川巴塘：校联体织密高原教育共享网 - 新华网"
     }
   ],
   "quality": {
@@ -569,12 +553,15 @@
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [
+      "us2y",
       "us10y"
     ],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
