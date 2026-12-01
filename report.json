@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-11-30",
-  "date": "更新于北京时间 2026-11-30 23:28",
-  "reportDate": "2026-11-30",
-  "updatedAt": "2026-11-30T23:28:10+08:00",
+  "edition": "财经晨报 · 2026-12-01",
+  "date": "更新于北京时间 2026-12-01 17:55",
+  "reportDate": "2026-12-01",
+  "updatedAt": "2026-12-01T17:55:04+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-11-30 财经资料（待核验）",
+    "title": "2026-12-01 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -22,7 +22,7 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "2026-11-27：7,297.49 点；较 2026-11-25 变化 +114.71 点。",
+          "summary": "2026-11-30：7,344.73 点；较 2026-11-27 变化 +47.24 点。",
           "paragraphs": [],
           "links": [
             {
@@ -34,7 +34,7 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "2026-11-27：95.44 美元/桶；较 2026-11-25 变化 +0.83 美元/桶。",
+          "summary": "2026-11-30：95.66 美元/桶；较 2026-11-27 变化 +0.22 美元/桶。",
           "paragraphs": [],
           "links": [
             {
@@ -46,7 +46,7 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-11-25：4.85 %；较 2026-11-24 变化 -0.06 个百分点。",
+          "summary": "2026-11-27：4.94 %；较 2026-11-25 变化 +0.09 个百分点。",
           "paragraphs": [],
           "links": [
             {
@@ -66,9 +66,9 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "95.44 美元/桶；变化 +0.83 美元/桶",
+          "summary": "95.66 美元/桶；变化 +0.22 美元/桶",
           "paragraphs": [
-            "观测日 2026-11-27；前值 94.61（2026-11-25）；来源：Yahoo Finance。"
+            "观测日 2026-11-30；前值 95.44（2026-11-27）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -82,21 +82,21 @@
           "title": "美国 2 年期国债收益率",
           "summary": "4.69 %；变化 +0.08 个百分点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：美国财政部。"
+            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DGS2"
             }
           ]
         },
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.85 %；变化 -0.06 个百分点",
+          "summary": "4.94 %；变化 +0.09 个百分点",
           "paragraphs": [
-            "观测日 2026-11-25；前值 4.91（2026-11-24）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-27；前值 4.85（2026-11-25）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "104.01 点；变化 +0.34 点",
+          "summary": "104.39 点；变化 +0.38 点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 103.67（2026-11-25）；来源：Yahoo Finance。"
+            "观测日 2026-11-30；前值 104.01（2026-11-27）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,297.49 点；变化 +114.71 点",
+          "summary": "7,344.73 点；变化 +47.24 点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 7,182.78（2026-11-25）；来源：Yahoo Finance。"
+            "观测日 2026-11-30；前值 7,297.49（2026-11-27）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "24,129.50 点；变化 +543.70 点",
+          "summary": "24,479.21 点；变化 +349.71 点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 23,585.80（2026-11-25）；来源：Yahoo Finance。"
+            "观测日 2026-11-30；前值 24,129.50（2026-11-27）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -152,7 +152,7 @@
           "title": "美元兑人民币",
           "summary": "6.6640 人民币/美元；变化 +0.0000 人民币/美元",
           "paragraphs": [
-            "观测日 2026-11-27；前值 6.6640（2026-11-26）；来源：Yahoo Finance。"
+            "观测日 2026-11-30；前值 6.6640（2026-11-27）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：us10y；缺失：gold"
+          "text": "滞后：；缺失：gold"
         }
       ]
     },
@@ -177,151 +177,154 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "华勤技术：已斥资约9.62亿元回购约1520.78万股股份",
+          "title": "瑞华技术：拟4500万至9000万元回购股份用于员工持股或股权激励",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T22:42:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-01T17:02:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月1日晚间，瑞华技术发布关于竞价回购股份方案暨回购股份报告书的公告称，公司拟以竞价方式回购公司发行的人民币普通股（A股）股份，回购股份数量不少于300.00万股、不超过600.00万股，占公司目前总股本的比例为3.19%至6."
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835854"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/836245"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中微公司：已斥资约3.09亿元回购126.20万股股份",
+          "title": "爱科赛博：拟1亿至2亿元回购公司股份用于股权激励",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T22:42:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-01T16:56:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月1日晚间，爱科赛博发布关于2026年第二期以集中竞价方式回购公司股份的回购报告书称，公司拟使用自有资金及中信银行西安分行提供的股票回购专项贷款，通过上海证券交易所交易系统以集中竞价交易方式回购公司已发行的部分人民币普通股（A"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835892"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/836252"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "我国对部分腿式机器人相关物项实施出口管制",
+          "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T21:35:00+08:00；来源：新华社。",
+            "发布时间：2026-12-01T16:07:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835944"
+              "url": "https://www.cnstock.com/commonDetail/836203"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "两融新规首日！投资者怎么想，怎么做？",
+          "title": "新华社权威快报｜“中餐”申遗成功",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T21:34:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-01T16:07:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月1日，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上通过评审，列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有46个项目列入联合国"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835939"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/836193"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "锂价“膝斩”，预期现分歧",
+          "title": "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T21:34:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-01T14:17:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835937"
+              "url": "https://www.cnstock.com/commonDetail/836173"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "华尔街知名投资人，加仓港股",
+          "title": "共赴智能经济之约——2026企业家博鳌论坛前瞻",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T21:34:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-01T12:50:00+08:00；来源：经济参考报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835934"
+              "url": "https://www.cnstock.com/commonDetail/836142"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "美股盘前：AI交易升温",
+          "title": "12月5日起中国内地航线燃油附加费将调整 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T19:35:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-01T09:42:32+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835762"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeV80VXBXVVR6MVdlNGN0akdjYTZwcXZPeVEtU05LY1RkczJNWTYzU09RZ0c1dmt5QnFCY0Q4WU56dlZJSjQ2UDQ3aU9mYjVwY0RqS2gzVWs5S3ZMRjFaam1vTkxoMHN5N00xem1Kbnp3T2FWUXdwWTFIVHFwRU8ybGNR?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "11月十大牛股，是TA们",
+          "title": "王沪宁会见台企联第七届会员代表大会代表 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T17:49:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-01T09:36:39+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835599"
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGVGS1FpTU0zQTNzUzlrVmgwZGVUVlktUTdKY2VrTUhELVIydkdfQXR6cEF4QnlpWGxfX2M2dGdtYmVfV2lTTWpLV2cwM0tpSktmcnFtQmhYT3pYdXh4bzdtSUFrSjBrUXZfQ2tFeDJxU2ZtdzhOdktQRDdMMF96OWRxbHMzbTRDZk1oWHdn?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+          "title": "甘肃省建设投资（控股）集团有限公司原党委常委、副总经理李锁林被开除党籍 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T15:08:00+08:00；来源：新华社。",
+            "发布时间：2026-12-01T09:34:33+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/835531"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84YXRfd2o0ZTNlNmdUY0ljNVVjQU1adDZkOTlDbEJncnNqTG5iUGgwQ0JaTVVYRmxCV2NBU1VuTHE4NE9RWlgzaUtZa2xXOXVQSGFiM20xMVlBM1d0ZDdTd1h0dVVNUDZYWl9NV3AzSWppZDdlMml6RUpJdnFoN3M?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "2026中国企业500强出炉，有这些特点 - 新华网",
+          "title": "乌克兰首都多次响起强烈爆炸声 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-11-30T14:51:21+00:00；来源：新华网。",
+            "发布时间：2026-12-01T09:32:51+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2YydzlaQUUweUh0c1hHOWpFMHBRQjBlZ2VESnZ2SU1aeVJOWDFiZ05rSVhrVklheXUzYl9xRGM2cUh3dFNiX2s4VTdEdnc0VUExNF8yd1pWVUV2RFNsWUJQS1BiMlRLMlI1ZGphbWZLT0hEdWV1RDM0bVFhRFM2Xw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSm1JM0JjUjJtUy1vVndLUUVpekNhd01CdXJYLVhkN1FvVVVDbXAzM1AtSzIxTHc5LTl1Uy16WGR6N1ZWTHZhQ3RvVGxoTkhVRWlzMnRtaDV2VHc5LS1uQmk0cWM1cjlHSE0yTUtqRkEtRG53TkxtT0xnazRCUms?oc=5"
             }
           ]
         }
@@ -345,7 +348,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 53 课：情景分析",
+      "title": "第 54 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -353,7 +356,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-11-25 前值 7182.7798，2026-11-27 现值 7297.4902，变化 +114.7104。",
+            "本期实例：标普 500 指数，2026-11-27 前值 7297.4902，2026-11-30 现值 7344.7300，变化 +47.2397。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -381,169 +384,190 @@
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-11-27"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-11-30"
     },
     {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
       "asOf": "2026-11-27"
     },
     {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
       "url": "https://fred.stlouisfed.org/series/DGS10",
-      "asOf": "2026-11-25"
+      "asOf": "2026-11-27"
     },
     {
-      "title": "华勤技术：已斥资约9.62亿元回购约1520.78万股股份",
-      "url": "https://www.cnstock.com/commonDetail/835854",
-      "asOf": "2026-11-30T22:42:00+08:00"
+      "title": "瑞华技术：拟4500万至9000万元回购股份用于员工持股或股权激励",
+      "url": "https://www.cnstock.com/commonDetail/836245",
+      "asOf": "2026-12-01T17:02:00+08:00"
     },
     {
-      "title": "中微公司：已斥资约3.09亿元回购126.20万股股份",
-      "url": "https://www.cnstock.com/commonDetail/835892",
-      "asOf": "2026-11-30T22:42:00+08:00"
+      "title": "爱科赛博：拟1亿至2亿元回购公司股份用于股权激励",
+      "url": "https://www.cnstock.com/commonDetail/836252",
+      "asOf": "2026-12-01T16:56:00+08:00"
     },
     {
-      "title": "我国对部分腿式机器人相关物项实施出口管制",
-      "url": "https://www.cnstock.com/commonDetail/835944",
-      "asOf": "2026-11-30T21:35:00+08:00"
+      "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
+      "url": "https://www.cnstock.com/commonDetail/836203",
+      "asOf": "2026-12-01T16:07:00+08:00"
     },
     {
-      "title": "两融新规首日！投资者怎么想，怎么做？",
-      "url": "https://www.cnstock.com/commonDetail/835939",
-      "asOf": "2026-11-30T21:34:00+08:00"
+      "title": "新华社权威快报｜“中餐”申遗成功",
+      "url": "https://www.cnstock.com/commonDetail/836193",
+      "asOf": "2026-12-01T16:07:00+08:00"
     },
     {
-      "title": "锂价“膝斩”，预期现分歧",
-      "url": "https://www.cnstock.com/commonDetail/835937",
-      "asOf": "2026-11-30T21:34:00+08:00"
+      "title": "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
+      "url": "https://www.cnstock.com/commonDetail/836173",
+      "asOf": "2026-12-01T14:17:00+08:00"
     },
     {
-      "title": "华尔街知名投资人，加仓港股",
-      "url": "https://www.cnstock.com/commonDetail/835934",
-      "asOf": "2026-11-30T21:34:00+08:00"
+      "title": "共赴智能经济之约——2026企业家博鳌论坛前瞻",
+      "url": "https://www.cnstock.com/commonDetail/836142",
+      "asOf": "2026-12-01T12:50:00+08:00"
     },
     {
-      "title": "美股盘前：AI交易升温",
-      "url": "https://www.cnstock.com/commonDetail/835762",
-      "asOf": "2026-11-30T19:35:00+08:00"
+      "title": "12月5日起中国内地航线燃油附加费将调整 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeV80VXBXVVR6MVdlNGN0akdjYTZwcXZPeVEtU05LY1RkczJNWTYzU09RZ0c1dmt5QnFCY0Q4WU56dlZJSjQ2UDQ3aU9mYjVwY0RqS2gzVWs5S3ZMRjFaam1vTkxoMHN5N00xem1Kbnp3T2FWUXdwWTFIVHFwRU8ybGNR?oc=5",
+      "asOf": "2026-12-01T09:42:32+00:00"
     },
     {
-      "title": "11月十大牛股，是TA们",
-      "url": "https://www.cnstock.com/commonDetail/835599",
-      "asOf": "2026-11-30T17:49:00+08:00"
+      "title": "王沪宁会见台企联第七届会员代表大会代表 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGVGS1FpTU0zQTNzUzlrVmgwZGVUVlktUTdKY2VrTUhELVIydkdfQXR6cEF4QnlpWGxfX2M2dGdtYmVfV2lTTWpLV2cwM0tpSktmcnFtQmhYT3pYdXh4bzdtSUFrSjBrUXZfQ2tFeDJxU2ZtdzhOdktQRDdMMF96OWRxbHMzbTRDZk1oWHdn?oc=5",
+      "asOf": "2026-12-01T09:36:39+00:00"
     },
     {
-      "title": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
-      "url": "https://www.cnstock.com/commonDetail/835531",
-      "asOf": "2026-11-30T15:08:00+08:00"
+      "title": "甘肃省建设投资（控股）集团有限公司原党委常委、副总经理李锁林被开除党籍 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84YXRfd2o0ZTNlNmdUY0ljNVVjQU1adDZkOTlDbEJncnNqTG5iUGgwQ0JaTVVYRmxCV2NBU1VuTHE4NE9RWlgzaUtZa2xXOXVQSGFiM20xMVlBM1d0ZDdTd1h0dVVNUDZYWl9NV3AzSWppZDdlMml6RUpJdnFoN3M?oc=5",
+      "asOf": "2026-12-01T09:34:33+00:00"
     },
     {
-      "title": "2026中国企业500强出炉，有这些特点 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2YydzlaQUUweUh0c1hHOWpFMHBRQjBlZ2VESnZ2SU1aeVJOWDFiZ05rSVhrVklheXUzYl9xRGM2cUh3dFNiX2s4VTdEdnc0VUExNF8yd1pWVUV2RFNsWUJQS1BiMlRLMlI1ZGphbWZLT0hEdWV1RDM0bVFhRFM2Xw?oc=5",
-      "asOf": "2026-11-30T14:51:21+00:00"
+      "title": "乌克兰首都多次响起强烈爆炸声 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSm1JM0JjUjJtUy1vVndLUUVpekNhd01CdXJYLVhkN1FvVVVDbXAzM1AtSzIxTHc5LTl1Uy16WGR6N1ZWTHZhQ3RvVGxoTkhVRWlzMnRtaDV2VHc5LS1uQmk0cWM1cjlHSE0yTUtqRkEtRG53TkxtT0xnazRCUms?oc=5",
+      "asOf": "2026-12-01T09:32:51+00:00"
     }
   ],
   "events": [
     {
-      "event": "华勤技术：已斥资约9.62亿元回购约1520.78万股股份",
-      "originalTitle": "华勤技术：已斥资约9.62亿元回购约1520.78万股股份",
-      "published": "2026-11-30T22:42:00+08:00",
+      "event": "瑞华技术：拟4500万至9000万元回购股份用于员工持股或股权激励",
+      "originalTitle": "瑞华技术：拟4500万至9000万元回购股份用于员工持股或股权激励",
+      "published": "2026-12-01T17:02:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835854",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "中微公司：已斥资约3.09亿元回购126.20万股股份",
-      "originalTitle": "中微公司：已斥资约3.09亿元回购126.20万股股份",
-      "published": "2026-11-30T22:42:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835892",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "我国对部分腿式机器人相关物项实施出口管制",
-      "originalTitle": "我国对部分腿式机器人相关物项实施出口管制",
-      "published": "2026-11-30T21:35:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/835944",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "两融新规首日！投资者怎么想，怎么做？",
-      "originalTitle": "两融新规首日！投资者怎么想，怎么做？",
-      "published": "2026-11-30T21:34:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835939",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "锂价“膝斩”，预期现分歧",
-      "originalTitle": "锂价“膝斩”，预期现分歧",
-      "published": "2026-11-30T21:34:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835937",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "华尔街知名投资人，加仓港股",
-      "originalTitle": "华尔街知名投资人，加仓港股",
-      "published": "2026-11-30T21:34:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835934",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "美股盘前：AI交易升温",
-      "originalTitle": "美股盘前：AI交易升温",
-      "published": "2026-11-30T19:35:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835762",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "11月十大牛股，是TA们",
-      "originalTitle": "11月十大牛股，是TA们",
-      "published": "2026-11-30T17:49:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/835599",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
-      "originalTitle": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
-      "published": "2026-11-30T15:08:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/835531",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "2026中国企业500强出炉，有这些特点 - 新华网",
-      "published": "2026-11-30T14:51:21+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN2YydzlaQUUweUh0c1hHOWpFMHBRQjBlZ2VESnZ2SU1aeVJOWDFiZ05rSVhrVklheXUzYl9xRGM2cUh3dFNiX2s4VTdEdnc0VUExNF8yd1pWVUV2RFNsWUJQS1BiMlRLMlI1ZGphbWZLT0hEdWV1RDM0bVFhRFM2Xw?oc=5",
+      "url": "https://www.cnstock.com/commonDetail/836245",
       "evidenceLevel": "headline-only",
-      "originalTitle": "2026中国企业500强出炉，有这些特点 - 新华网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/836245",
+        "retrievedAt": "2026-12-01T17:55:04.644379+08:00",
+        "sha256": "c9ef6df84b362013e5b46ca6abb8c731d08a860b7cac78ee756dfbb525b26061",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月1日晚间，瑞华技术发布关于竞价回购股份方案暨回购股份报告书的公告称，公司拟以竞价方式回购公司发行的人民币普通股（A股）股份，回购股份数量不少于300.00万股、不超过600.00万股，占公司目前总股本的比例为3.19%至6."
+      }
+    },
+    {
+      "event": "爱科赛博：拟1亿至2亿元回购公司股份用于股权激励",
+      "originalTitle": "爱科赛博：拟1亿至2亿元回购公司股份用于股权激励",
+      "published": "2026-12-01T16:56:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/836252",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/836252",
+        "retrievedAt": "2026-12-01T17:55:04.644379+08:00",
+        "sha256": "a551babb045a50e96443e5c17ff2a72093aef82580fbc8839682b90b67db0bd6",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月1日晚间，爱科赛博发布关于2026年第二期以集中竞价方式回购公司股份的回购报告书称，公司拟使用自有资金及中信银行西安分行提供的股票回购专项贷款，通过上海证券交易所交易系统以集中竞价交易方式回购公司已发行的部分人民币普通股（A"
+      }
+    },
+    {
+      "event": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
+      "originalTitle": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
+      "published": "2026-12-01T16:07:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/836203",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "新华社权威快报｜“中餐”申遗成功",
+      "originalTitle": "新华社权威快报｜“中餐”申遗成功",
+      "published": "2026-12-01T16:07:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/836193",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/836193",
+        "retrievedAt": "2026-12-01T17:55:04.644379+08:00",
+        "sha256": "c5605ddda3559a3a456050fd4564f8386e62a653acad6fa5f2de8d4457b0a749",
+        "paragraphCount": 3,
+        "excerpt": "12月1日，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上通过评审，列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有46个项目列入联合国"
+      }
+    },
+    {
+      "event": "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
+      "originalTitle": "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
+      "published": "2026-12-01T14:17:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/836173",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "共赴智能经济之约——2026企业家博鳌论坛前瞻",
+      "originalTitle": "共赴智能经济之约——2026企业家博鳌论坛前瞻",
+      "published": "2026-12-01T12:50:00+08:00",
+      "publisher": "经济参考报",
+      "url": "https://www.cnstock.com/commonDetail/836142",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "12月5日起中国内地航线燃油附加费将调整 - 新华网",
+      "published": "2026-12-01T09:42:32+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeV80VXBXVVR6MVdlNGN0akdjYTZwcXZPeVEtU05LY1RkczJNWTYzU09RZ0c1dmt5QnFCY0Q4WU56dlZJSjQ2UDQ3aU9mYjVwY0RqS2gzVWs5S3ZMRjFaam1vTkxoMHN5N00xem1Kbnp3T2FWUXdwWTFIVHFwRU8ybGNR?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "12月5日起中国内地航线燃油附加费将调整 - 新华网"
+    },
+    {
+      "event": "王沪宁会见台企联第七届会员代表大会代表 - 新华网",
+      "published": "2026-12-01T09:36:39+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGVGS1FpTU0zQTNzUzlrVmgwZGVUVlktUTdKY2VrTUhELVIydkdfQXR6cEF4QnlpWGxfX2M2dGdtYmVfV2lTTWpLV2cwM0tpSktmcnFtQmhYT3pYdXh4bzdtSUFrSjBrUXZfQ2tFeDJxU2ZtdzhOdktQRDdMMF96OWRxbHMzbTRDZk1oWHdn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "王沪宁会见台企联第七届会员代表大会代表 - 新华网"
+    },
+    {
+      "event": "甘肃省建设投资（控股）集团有限公司原党委常委、副总经理李锁林被开除党籍 - 新华网",
+      "published": "2026-12-01T09:34:33+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84YXRfd2o0ZTNlNmdUY0ljNVVjQU1adDZkOTlDbEJncnNqTG5iUGgwQ0JaTVVYRmxCV2NBU1VuTHE4NE9RWlgzaUtZa2xXOXVQSGFiM20xMVlBM1d0ZDdTd1h0dVVNUDZYWl9NV3AzSWppZDdlMml6RUpJdnFoN3M?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "甘肃省建设投资（控股）集团有限公司原党委常委、副总经理李锁林被开除党籍 - 新华网"
+    },
+    {
+      "event": "乌克兰首都多次响起强烈爆炸声 - 新华网",
+      "published": "2026-12-01T09:32:51+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSm1JM0JjUjJtUy1vVndLUUVpekNhd01CdXJYLVhkN1FvVVVDbXAzM1AtSzIxTHc5LTl1Uy16WGR6N1ZWTHZhQ3RvVGxoTkhVRWlzMnRtaDV2VHc5LS1uQmk0cWM1cjlHSE0yTUtqRkEtRG53TkxtT0xnazRCUms?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "乌克兰首都多次响起强烈爆炸声 - 新华网"
     }
   ],
   "quality": {
@@ -552,19 +576,11 @@
     "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
-    "staleIndicators": [
-      "us10y"
-    ],
+    "staleIndicators": [],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"
