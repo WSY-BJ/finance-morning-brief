@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-02",
-  "date": "更新于北京时间 2026-12-02 01:21",
+  "date": "更新于北京时间 2026-12-02 06:39",
   "reportDate": "2026-12-02",
-  "updatedAt": "2026-12-02T01:21:50+08:00",
+  "updatedAt": "2026-12-02T06:39:30+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,6 +33,18 @@
         },
         {
           "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-11-30：4.93 %；较 2026-11-27 变化 -0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DGS10"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-11-30：95.66 美元/桶；较 2026-11-27 变化 +0.22 美元/桶。",
           "paragraphs": [],
@@ -40,18 +52,6 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-11-27：4.94 %；较 2026-11-25 变化 +0.09 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DGS10"
             }
           ]
         }
@@ -80,9 +80,9 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.69 %；变化 +0.08 个百分点",
+          "summary": "4.74 %；变化 +0.05 个百分点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 4.61（2026-11-25）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-30；前值 4.69（2026-11-27）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
@@ -94,9 +94,9 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.94 %；变化 +0.09 个百分点",
+          "summary": "4.93 %；变化 -0.01 个百分点",
           "paragraphs": [
-            "观测日 2026-11-27；前值 4.85（2026-11-25）；来源：FRED / 原始发布机构。"
+            "观测日 2026-11-30；前值 4.94（2026-11-27）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：us2y、us10y；缺失：gold"
+          "text": "滞后：；缺失：gold"
         }
       ]
     },
@@ -239,6 +239,21 @@
         },
         {
           "type": "explainer",
+          "title": "伦敦股市1日上涨 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-01T18:28:12+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WZTRpejA4dkNDTzdkNVdKMzk2dllidFFBeEZVSldXVHpheWdHMXlKeW82MGZ3ejIwem1Gc0VKZG8wcTNmLU1ldEFGdnBWbGE3STFra3pReDRfYk9IV1FWYkFsQ2J1RGc2a1dkNzRSdlNqWkhORGZz?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "中简科技：已斥资约665万元回购43.00万股股份",
           "summary": "",
           "paragraphs": [
@@ -278,7 +293,7 @@
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9obV9EV3JPUGp6WWk2Qk9Vc1FYU3lfYXd4ZUwyV0haOHlEaTREb3VkQUx6d2k1SHV2bWhpODB4VExKWkprQUxMSWR2SEJELWRISzZicU9QaGNrbHhaUHptZ20zSjBneDRIam9Ybjc1WTJwZ1Rpd3pZcXhOY0VDaUk?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZGdrVEl2UVA1Q0duU1lpeHQwM21xa19RaVhmREpUWFJPOWU4eUF1RkljMlJaVERwekZYS2FSUWcyVnpUZVVyaDhTSEpYUjBVX1hZOUdzWmFidmdrSTcxVDc0TkdKU195UnhCVUItLWFzdWFsTjA5MVBDN0JhUQ?oc=5"
             }
           ]
         },
@@ -309,21 +324,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/836203"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华社权威快报｜“中餐”申遗成功",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-01T16:07:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/836193"
             }
           ]
         }
@@ -381,8 +381,8 @@
   ],
   "sources": [
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-11-30"
     },
     {
@@ -391,29 +391,29 @@
       "asOf": "2026-11-30"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-11-30"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-11-30"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "asOf": "2026-11-30"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
       "asOf": "2026-11-30"
     },
     {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-11-30"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-11-27"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "asOf": "2026-11-27"
     },
     {
       "title": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
@@ -436,6 +436,11 @@
       "asOf": "2026-12-01T18:38:00+08:00"
     },
     {
+      "title": "伦敦股市1日上涨 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WZTRpejA4dkNDTzdkNVdKMzk2dllidFFBeEZVSldXVHpheWdHMXlKeW82MGZ3ejIwem1Gc0VKZG8wcTNmLU1ldEFGdnBWbGE3STFra3pReDRfYk9IV1FWYkFsQ2J1RGc2a1dkNzRSdlNqWkhORGZz?oc=5",
+      "asOf": "2026-12-01T18:28:12+00:00"
+    },
+    {
       "title": "中简科技：已斥资约665万元回购43.00万股股份",
       "url": "https://www.cnstock.com/commonDetail/836316",
       "asOf": "2026-12-01T18:23:00+08:00"
@@ -447,7 +452,7 @@
     },
     {
       "title": "记者手记｜走进阿富汗首个“无雷”省份 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9obV9EV3JPUGp6WWk2Qk9Vc1FYU3lfYXd4ZUwyV0haOHlEaTREb3VkQUx6d2k1SHV2bWhpODB4VExKWkprQUxMSWR2SEJELWRISzZicU9QaGNrbHhaUHptZ20zSjBneDRIam9Ybjc1WTJwZ1Rpd3pZcXhOY0VDaUk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZGdrVEl2UVA1Q0duU1lpeHQwM21xa19RaVhmREpUWFJPOWU4eUF1RkljMlJaVERwekZYS2FSUWcyVnpUZVVyaDhTSEpYUjBVX1hZOUdzWmFidmdrSTcxVDc0TkdKU195UnhCVUItLWFzdWFsTjA5MVBDN0JhUQ?oc=5",
       "asOf": "2026-12-01T16:16:40+00:00"
     },
     {
@@ -458,11 +463,6 @@
     {
       "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
       "url": "https://www.cnstock.com/commonDetail/836203",
-      "asOf": "2026-12-01T16:07:00+08:00"
-    },
-    {
-      "title": "新华社权威快报｜“中餐”申遗成功",
-      "url": "https://www.cnstock.com/commonDetail/836193",
       "asOf": "2026-12-01T16:07:00+08:00"
     }
   ],
@@ -476,8 +476,8 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/836800",
-        "retrievedAt": "2026-12-02T01:21:50.279847+08:00",
-        "sha256": "4a35c4a67c90b6cbd1a8dff5a7bb3f9f0bb0d3ac0680d32211a11b896f95af65",
+        "retrievedAt": "2026-12-02T06:39:30.943692+08:00",
+        "sha256": "e18958891afd183c245a4c364be7c27c7c0e2599c922162c42aeb96c27300c3e",
         "paragraphCount": 6,
         "excerpt": "问：美东时间11月30日，美国国务院、国土安全部和贸易代表办公室联合发布一份针对中国的商业风险提示，重点关注今年以来中国出台的部分法律法规，请问中方对此有何评论？"
       }
@@ -491,8 +491,8 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/836477",
-        "retrievedAt": "2026-12-02T01:21:50.279847+08:00",
-        "sha256": "c1b601e7ff69a1f60dab4728bd4b02646fc068712bfcdf654c885f8c36b121e6",
+        "retrievedAt": "2026-12-02T06:39:30.943692+08:00",
+        "sha256": "4d5d079683cf5e262bab704d06f47da28b91365fc4ede827a078054fa164d2b7",
         "paragraphCount": 8,
         "excerpt": "当地时间12月1日美股盘前，英伟达股价拉升，涨超2%。消息面上，市场再度传出美国政府可能入股英伟达的消息。此前，美国总统特朗普在接受媒体采访时表示，对美国政府入股英伟达持开放态度。"
       }
@@ -514,6 +514,14 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "伦敦股市1日上涨 - 新华网",
+      "published": "2026-12-01T18:28:12+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WZTRpejA4dkNDTzdkNVdKMzk2dllidFFBeEZVSldXVHpheWdHMXlKeW82MGZ3ejIwem1Gc0VKZG8wcTNmLU1ldEFGdnBWbGE3STFra3pReDRfYk9IV1FWYkFsQ2J1RGc2a1dkNzRSdlNqWkhORGZz?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "伦敦股市1日上涨 - 新华网"
+    },
+    {
       "event": "中简科技：已斥资约665万元回购43.00万股股份",
       "originalTitle": "中简科技：已斥资约665万元回购43.00万股股份",
       "published": "2026-12-01T18:23:00+08:00",
@@ -533,7 +541,7 @@
       "event": "记者手记｜走进阿富汗首个“无雷”省份 - 新华网",
       "published": "2026-12-01T16:16:40+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9obV9EV3JPUGp6WWk2Qk9Vc1FYU3lfYXd4ZUwyV0haOHlEaTREb3VkQUx6d2k1SHV2bWhpODB4VExKWkprQUxMSWR2SEJELWRISzZicU9QaGNrbHhaUHptZ20zSjBneDRIam9Ybjc1WTJwZ1Rpd3pZcXhOY0VDaUk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZGdrVEl2UVA1Q0duU1lpeHQwM21xa19RaVhmREpUWFJPOWU4eUF1RkljMlJaVERwekZYS2FSUWcyVnpUZVVyaDhTSEpYUjBVX1hZOUdzWmFidmdrSTcxVDc0TkdKU195UnhCVUItLWFzdWFsTjA5MVBDN0JhUQ?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "记者手记｜走进阿富汗首个“无雷”省份 - 新华网"
     },
@@ -552,14 +560,6 @@
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/836203",
       "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "新华社权威快报｜“中餐”申遗成功",
-      "originalTitle": "新华社权威快报｜“中餐”申遗成功",
-      "published": "2026-12-01T16:07:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/836193",
-      "evidenceLevel": "headline-only"
     }
   ],
   "quality": {
@@ -568,15 +568,11 @@
     "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
-    "staleIndicators": [
-      "us2y",
-      "us10y"
-    ],
+    "staleIndicators": [],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
