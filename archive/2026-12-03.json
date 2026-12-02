@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-03",
-  "date": "更新于北京时间 2026-12-03 01:50",
+  "date": "更新于北京时间 2026-12-03 02:23",
   "reportDate": "2026-12-03",
-  "updatedAt": "2026-12-03T01:50:15+08:00",
+  "updatedAt": "2026-12-03T02:23:27+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,6 +33,18 @@
         },
         {
           "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-11-30：4.93 %；较 2026-11-27 变化 -0.01 个百分点。",
           "paragraphs": [],
@@ -40,18 +52,6 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DGS10"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-01：94.79 美元/桶；较 2026-11-30 变化 -0.87 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -65,15 +65,15 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "94.79 美元/桶；变化 -0.87 美元/桶",
+          "title": "Brent 原油现货",
+          "summary": "98.28 美元/桶；变化 -0.85 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-01；前值 95.66（2026-11-30）；来源：Yahoo Finance。"
+            "观测日 2026-12-01；前值 99.13（2026-11-30）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -196,12 +196,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-02T18:52:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：新华社厦门12月2日电（记者 伍岳、邰晓安）12月2日，国务院总理李强在厦门分别会见来华出席“1+10”对话会的世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃和世界贸易组织总干事伊维拉。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/837321"
             }
           ]
@@ -227,12 +226,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-02T18:30:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：市场监管总局反垄断一司副司长翟云鹏12月2日在专题新闻发布会上介绍，面向“十五五”，市场监管总局将聚焦高质量发展要求和人民群众关注的重点领域和重点行业，深入推进“反垄断执法护企专项行动”，依法规制平台企业利用数据和算法、技术、资本优势以及平"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/837279"
             }
           ]
@@ -381,13 +379,13 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-01"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-01"
     },
     {
@@ -396,14 +394,9 @@
       "asOf": "2026-12-01"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "asOf": "2026-12-01"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "asOf": "2026-11-30"
     },
     {
       "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
@@ -411,8 +404,13 @@
       "asOf": "2026-11-30"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "asOf": "2026-11-30"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-01"
     },
     {
@@ -481,14 +479,7 @@
       "published": "2026-12-02T18:52:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/837321",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/837321",
-        "retrievedAt": "2026-12-03T01:50:15.524197+08:00",
-        "sha256": "823bbe649d242a4850e5caea3358cddc13995d1c829d7615f4b193cfefa8369f",
-        "paragraphCount": 4,
-        "excerpt": "新华社厦门12月2日电（记者 伍岳、邰晓安）12月2日，国务院总理李强在厦门分别会见来华出席“1+10”对话会的世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃和世界贸易组织总干事伊维拉。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "英伟达布局新调整，透露AI发展新动向",
@@ -504,14 +495,7 @@
       "published": "2026-12-02T18:30:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/837279",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/837279",
-        "retrievedAt": "2026-12-03T01:50:15.524197+08:00",
-        "sha256": "bd45eae658ba3a18a8e4d62ff10016696dedaaf318ee32c5678ba5f590936f1b",
-        "paragraphCount": 6,
-        "excerpt": "市场监管总局反垄断一司副司长翟云鹏12月2日在专题新闻发布会上介绍，面向“十五五”，市场监管总局将聚焦高质量发展要求和人民群众关注的重点领域和重点行业，深入推进“反垄断执法护企专项行动”，依法规制平台企业利用数据和算法、技术、资本优势以及平"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "事关A股，重要指数调整！",
@@ -573,6 +557,8 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
