@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-03",
-  "date": "更新于北京时间 2026-12-03 05:23",
+  "date": "更新于北京时间 2026-12-03 05:34",
   "reportDate": "2026-12-03",
-  "updatedAt": "2026-12-03T05:23:47+08:00",
+  "updatedAt": "2026-12-03T05:34:41+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-01：7,404.20 点；较 2026-11-30 变化 +59.47 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
           "paragraphs": [],
@@ -45,8 +33,20 @@
         },
         {
           "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-01：7,404.20 点；较 2026-11-30 变化 +59.47 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-11-30：4.93 %；较 2026-11-27 变化 -0.01 个百分点。",
+          "summary": "2026-12-01：5.06 %；较 2026-11-30 变化 +0.13 个百分点。",
           "paragraphs": [],
           "links": [
             {
@@ -94,9 +94,9 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.93 %；变化 -0.01 个百分点",
+          "summary": "5.06 %；变化 +0.13 个百分点",
           "paragraphs": [
-            "观测日 2026-11-30；前值 4.94（2026-11-27）；来源：FRED / 原始发布机构。"
+            "观测日 2026-12-01；前值 4.93（2026-11-30）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
@@ -177,21 +177,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "我国拟制定标准规范人形机器人伦理设计要求",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-02T21:45:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/837609"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "普京会见亚美尼亚总理 重申俄对亚加入欧盟问题立场 - 新华网",
           "summary": "",
           "paragraphs": [
@@ -207,111 +192,6 @@
         },
         {
           "type": "explainer",
-          "title": "A股算力产业链再回应“英伟达事件影响”：采购走合规渠道，不依赖特定人员 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-02T19:32:37+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SMVpZTUVacUo4MFA0dDhja09UcnlBUzZGMzQxbF9zWThIcFZ4ejVyTTQtblYzb19RYkJySnJZcVNBQ2dTMWNvSGtXTlVuMEdfYWFRcnN6bWpGTTVB?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-02T18:52:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/837321"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "英伟达布局新调整，透露AI发展新动向",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-02T18:31:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/837277"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "市场监管总局：严肃查处链主企业“以大欺小”",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-02T18:30:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/837279"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "事关A股，重要指数调整！",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-02T18:30:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/837278"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "中国证券投资基金业协会与上海证券报社签署合作备忘录",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-02T18:10:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/837244"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "受权发布｜中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-02T17:27:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/837204"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "午后“30cm”涨停！这一板块，多股封板 - 证券时报网",
           "summary": "",
           "paragraphs": [
@@ -322,6 +202,126 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53N2FkaE82S0JVTjVHY2Y0NTJPU3U2QjB4WW1yTGJYRGFtaUp6a2syZmlSMlk3aEZrRklvV0JvWjdTQTZvUTZsRklqQU9Kc2hiMG9MUXFxaUpEcTBU?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "“人工智能+消费”培育消费新增长点（专题深思） - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T16:02:26+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CT00zUFFKVk15NG0ySkZlX3ZwalIyNG5lYlJkWUxudHlUMnVnTi1HSzY3aFdFaFVybmlRdlNrVUZtRVkyVzhnQWxuVHdpQlAxSGxON2tlam90YzhM?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新里程拟2.5亿元收购重庆祉瑞康养100%股权 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T15:57:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbXZwLUNfOElRa1Y5ay1KVTFMMjFzMFk1elh6UnlGWGVNMjU1MnEzVlVIbGtjZEQyWnlxNnRyZlEycTFrTDRCQlMwdm5IdkJraFgxN3N2elBmNGs?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "苏剑：以科技创新创造优质需求 为经济注入新动能 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T15:46:00+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lWkJzdDhudnFFaDRJdGlSRHY4c3Z2MzJVNXJEemxpS1llVlZFbGs0N1hDVnJNbHBwOWtXMXFubFlEcXRQVUZGVG5tNEdMWkxSTS16NjNjcUcwV2JIbEUzUlcwYnFrSHYxSGQxYkJRam5RS3UzWlVjMHdhTlNwUEk?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "两项结构性货币政策工具持续显效 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T15:34:20+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ga0FuN1doMUI1MXpXZVRPaVZsLUU1TXlUMzBtdGZ4NlZWeVNLVXB2ZjZPakxCMW9ObmNubmFSS2hZaXdrQ2l2c2NuQnJGejRSWllPNnJfa1FNQkhJ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "苹果压价碰壁：一颗电容背后的议价权迁移 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T15:05:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UaEVoLVZrdGhWdm9aWXBMRUdwQVZUcVpLX1JJX0ZEV011cWFsS0ZkakJ1SG1EaWVBRDVRbmg4c2ZMLVo3VVkwSWZEU0lCQ0p2UXlUaHhkZEJFaHB4?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "包头市委书记陈之常调研低空经济发展有关工作 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T14:57:57+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9STUs4TE5zMXFrbFI1MFRRTks0dGs1YVR6WXI2WnBDaVBUeGJRb0ZIZktpeVZ0Vng5X1ZyaFFyOUE0MTNWUmczV0xRaTZKOXNsVTRmYzRCZlZhQlJh?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "当前中国经济问答③｜新动能该如何壮大成势？ - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T14:56:03+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xR3NrdmdrWjQtR0xxcEVLdEh4VnRZVjV5WUJwRXlWMDlKMFNDVVFEVVd4WlB0YmRpXzF2Ymk1MjNlVXdtSmV6MVduTnNHbGdGdV96c1hXeW1NTnVWVjhMMUhoaFliakdydkc2Mkl1SkJabzF3ckpr?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "交割完成！东方证券+上海证券，合二为一 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T14:52:51+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBanJpUEd2SzBlSXVObGhkUll0cjJ6QlNVN0tjTW5wUWk3N0Y4cE5yMFNjRVgyOEF3NWtHVzlHMjQ1UkFKcWZuLXhWX2xSSF9keEl5VUdYay1yWjB1?oc=5"
             }
           ]
         }
@@ -379,6 +379,21 @@
   ],
   "sources": [
     {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-01"
+    },
+    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-01"
@@ -389,24 +404,9 @@
       "asOf": "2026-12-01"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-01"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-01"
-    },
-    {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-01"
-    },
-    {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
       "url": "https://fred.stlouisfed.org/series/DGS10",
-      "asOf": "2026-11-30"
+      "asOf": "2026-12-01"
     },
     {
       "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
@@ -414,65 +414,57 @@
       "asOf": "2026-12-01"
     },
     {
-      "title": "我国拟制定标准规范人形机器人伦理设计要求",
-      "url": "https://www.cnstock.com/commonDetail/837609",
-      "asOf": "2026-12-02T21:45:00+08:00"
-    },
-    {
       "title": "普京会见亚美尼亚总理 重申俄对亚加入欧盟问题立场 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Fam5xdVVSY1VGelhMMENhTTZLenlzZXoxQVJpSDA3Z3NEUmNadW5xSjZENjJHUHp6V1Y4Q3F4VHRNWFlhZUhTZURUSk9INW9ZaG5wZ2RaMnEzdld4UFNRekxHSHJaSXVnSHRaZWxvdmdzUmRGYzdLUnA4R0tIUQ?oc=5",
       "asOf": "2026-12-02T21:10:51+00:00"
     },
     {
-      "title": "A股算力产业链再回应“英伟达事件影响”：采购走合规渠道，不依赖特定人员 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SMVpZTUVacUo4MFA0dDhja09UcnlBUzZGMzQxbF9zWThIcFZ4ejVyTTQtblYzb19RYkJySnJZcVNBQ2dTMWNvSGtXTlVuMEdfYWFRcnN6bWpGTTVB?oc=5",
-      "asOf": "2026-12-02T19:32:37+00:00"
-    },
-    {
-      "title": "李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人",
-      "url": "https://www.cnstock.com/commonDetail/837321",
-      "asOf": "2026-12-02T18:52:00+08:00"
-    },
-    {
-      "title": "英伟达布局新调整，透露AI发展新动向",
-      "url": "https://www.cnstock.com/commonDetail/837277",
-      "asOf": "2026-12-02T18:31:00+08:00"
-    },
-    {
-      "title": "市场监管总局：严肃查处链主企业“以大欺小”",
-      "url": "https://www.cnstock.com/commonDetail/837279",
-      "asOf": "2026-12-02T18:30:00+08:00"
-    },
-    {
-      "title": "事关A股，重要指数调整！",
-      "url": "https://www.cnstock.com/commonDetail/837278",
-      "asOf": "2026-12-02T18:30:00+08:00"
-    },
-    {
-      "title": "中国证券投资基金业协会与上海证券报社签署合作备忘录",
-      "url": "https://www.cnstock.com/commonDetail/837244",
-      "asOf": "2026-12-02T18:10:00+08:00"
-    },
-    {
-      "title": "受权发布｜中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-      "url": "https://www.cnstock.com/commonDetail/837204",
-      "asOf": "2026-12-02T17:27:00+08:00"
-    },
-    {
       "title": "午后“30cm”涨停！这一板块，多股封板 - 证券时报网",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53N2FkaE82S0JVTjVHY2Y0NTJPU3U2QjB4WW1yTGJYRGFtaUp6a2syZmlSMlk3aEZrRklvV0JvWjdTQTZvUTZsRklqQU9Kc2hiMG9MUXFxaUpEcTBU?oc=5",
       "asOf": "2026-12-02T16:56:02+00:00"
+    },
+    {
+      "title": "“人工智能+消费”培育消费新增长点（专题深思） - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CT00zUFFKVk15NG0ySkZlX3ZwalIyNG5lYlJkWUxudHlUMnVnTi1HSzY3aFdFaFVybmlRdlNrVUZtRVkyVzhnQWxuVHdpQlAxSGxON2tlam90YzhM?oc=5",
+      "asOf": "2026-12-02T16:02:26+00:00"
+    },
+    {
+      "title": "新里程拟2.5亿元收购重庆祉瑞康养100%股权 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbXZwLUNfOElRa1Y5ay1KVTFMMjFzMFk1elh6UnlGWGVNMjU1MnEzVlVIbGtjZEQyWnlxNnRyZlEycTFrTDRCQlMwdm5IdkJraFgxN3N2elBmNGs?oc=5",
+      "asOf": "2026-12-02T15:57:00+00:00"
+    },
+    {
+      "title": "苏剑：以科技创新创造优质需求 为经济注入新动能 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lWkJzdDhudnFFaDRJdGlSRHY4c3Z2MzJVNXJEemxpS1llVlZFbGs0N1hDVnJNbHBwOWtXMXFubFlEcXRQVUZGVG5tNEdMWkxSTS16NjNjcUcwV2JIbEUzUlcwYnFrSHYxSGQxYkJRam5RS3UzWlVjMHdhTlNwUEk?oc=5",
+      "asOf": "2026-12-02T15:46:00+00:00"
+    },
+    {
+      "title": "两项结构性货币政策工具持续显效 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ga0FuN1doMUI1MXpXZVRPaVZsLUU1TXlUMzBtdGZ4NlZWeVNLVXB2ZjZPakxCMW9ObmNubmFSS2hZaXdrQ2l2c2NuQnJGejRSWllPNnJfa1FNQkhJ?oc=5",
+      "asOf": "2026-12-02T15:34:20+00:00"
+    },
+    {
+      "title": "苹果压价碰壁：一颗电容背后的议价权迁移 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UaEVoLVZrdGhWdm9aWXBMRUdwQVZUcVpLX1JJX0ZEV011cWFsS0ZkakJ1SG1EaWVBRDVRbmg4c2ZMLVo3VVkwSWZEU0lCQ0p2UXlUaHhkZEJFaHB4?oc=5",
+      "asOf": "2026-12-02T15:05:00+00:00"
+    },
+    {
+      "title": "包头市委书记陈之常调研低空经济发展有关工作 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9STUs4TE5zMXFrbFI1MFRRTks0dGs1YVR6WXI2WnBDaVBUeGJRb0ZIZktpeVZ0Vng5X1ZyaFFyOUE0MTNWUmczV0xRaTZKOXNsVTRmYzRCZlZhQlJh?oc=5",
+      "asOf": "2026-12-02T14:57:57+00:00"
+    },
+    {
+      "title": "当前中国经济问答③｜新动能该如何壮大成势？ - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xR3NrdmdrWjQtR0xxcEVLdEh4VnRZVjV5WUJwRXlWMDlKMFNDVVFEVVd4WlB0YmRpXzF2Ymk1MjNlVXdtSmV6MVduTnNHbGdGdV96c1hXeW1NTnVWVjhMMUhoaFliakdydkc2Mkl1SkJabzF3ckpr?oc=5",
+      "asOf": "2026-12-02T14:56:03+00:00"
+    },
+    {
+      "title": "交割完成！东方证券+上海证券，合二为一 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBanJpUEd2SzBlSXVObGhkUll0cjJ6QlNVN0tjTW5wUWk3N0Y4cE5yMFNjRVgyOEF3NWtHVzlHMjQ1UkFKcWZuLXhWX2xSSF9keEl5VUdYay1yWjB1?oc=5",
+      "asOf": "2026-12-02T14:52:51+00:00"
     }
   ],
   "events": [
-    {
-      "event": "我国拟制定标准规范人形机器人伦理设计要求",
-      "originalTitle": "我国拟制定标准规范人形机器人伦理设计要求",
-      "published": "2026-12-02T21:45:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/837609",
-      "evidenceLevel": "headline-only"
-    },
     {
       "event": "普京会见亚美尼亚总理 重申俄对亚加入欧盟问题立场 - 新华网",
       "published": "2026-12-02T21:10:51+00:00",
@@ -482,68 +474,76 @@
       "originalTitle": "普京会见亚美尼亚总理 重申俄对亚加入欧盟问题立场 - 新华网"
     },
     {
-      "event": "A股算力产业链再回应“英伟达事件影响”：采购走合规渠道，不依赖特定人员 - 证券时报网",
-      "published": "2026-12-02T19:32:37+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SMVpZTUVacUo4MFA0dDhja09UcnlBUzZGMzQxbF9zWThIcFZ4ejVyTTQtblYzb19RYkJySnJZcVNBQ2dTMWNvSGtXTlVuMEdfYWFRcnN6bWpGTTVB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "A股算力产业链再回应“英伟达事件影响”：采购走合规渠道，不依赖特定人员 - 证券时报网"
-    },
-    {
-      "event": "李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人",
-      "originalTitle": "李强分别会见世界银行、国际货币基金组织、世界贸易组织负责人",
-      "published": "2026-12-02T18:52:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/837321",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "英伟达布局新调整，透露AI发展新动向",
-      "originalTitle": "英伟达布局新调整，透露AI发展新动向",
-      "published": "2026-12-02T18:31:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/837277",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "市场监管总局：严肃查处链主企业“以大欺小”",
-      "originalTitle": "市场监管总局：严肃查处链主企业“以大欺小”",
-      "published": "2026-12-02T18:30:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/837279",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "事关A股，重要指数调整！",
-      "originalTitle": "事关A股，重要指数调整！",
-      "published": "2026-12-02T18:30:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/837278",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "中国证券投资基金业协会与上海证券报社签署合作备忘录",
-      "originalTitle": "中国证券投资基金业协会与上海证券报社签署合作备忘录",
-      "published": "2026-12-02T18:10:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/837244",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "受权发布｜中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-      "originalTitle": "受权发布｜中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-      "published": "2026-12-02T17:27:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/837204",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "午后“30cm”涨停！这一板块，多股封板 - 证券时报网",
       "published": "2026-12-02T16:56:02+00:00",
       "publisher": "证券时报网",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53N2FkaE82S0JVTjVHY2Y0NTJPU3U2QjB4WW1yTGJYRGFtaUp6a2syZmlSMlk3aEZrRklvV0JvWjdTQTZvUTZsRklqQU9Kc2hiMG9MUXFxaUpEcTBU?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "午后“30cm”涨停！这一板块，多股封板 - 证券时报网"
+    },
+    {
+      "event": "“人工智能+消费”培育消费新增长点（专题深思） - 证券时报网",
+      "published": "2026-12-02T16:02:26+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CT00zUFFKVk15NG0ySkZlX3ZwalIyNG5lYlJkWUxudHlUMnVnTi1HSzY3aFdFaFVybmlRdlNrVUZtRVkyVzhnQWxuVHdpQlAxSGxON2tlam90YzhM?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "“人工智能+消费”培育消费新增长点（专题深思） - 证券时报网"
+    },
+    {
+      "event": "新里程拟2.5亿元收购重庆祉瑞康养100%股权 - 证券时报网",
+      "published": "2026-12-02T15:57:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbXZwLUNfOElRa1Y5ay1KVTFMMjFzMFk1elh6UnlGWGVNMjU1MnEzVlVIbGtjZEQyWnlxNnRyZlEycTFrTDRCQlMwdm5IdkJraFgxN3N2elBmNGs?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新里程拟2.5亿元收购重庆祉瑞康养100%股权 - 证券时报网"
+    },
+    {
+      "event": "苏剑：以科技创新创造优质需求 为经济注入新动能 - 新华网",
+      "published": "2026-12-02T15:46:00+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lWkJzdDhudnFFaDRJdGlSRHY4c3Z2MzJVNXJEemxpS1llVlZFbGs0N1hDVnJNbHBwOWtXMXFubFlEcXRQVUZGVG5tNEdMWkxSTS16NjNjcUcwV2JIbEUzUlcwYnFrSHYxSGQxYkJRam5RS3UzWlVjMHdhTlNwUEk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "苏剑：以科技创新创造优质需求 为经济注入新动能 - 新华网"
+    },
+    {
+      "event": "两项结构性货币政策工具持续显效 - 证券时报网",
+      "published": "2026-12-02T15:34:20+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ga0FuN1doMUI1MXpXZVRPaVZsLUU1TXlUMzBtdGZ4NlZWeVNLVXB2ZjZPakxCMW9ObmNubmFSS2hZaXdrQ2l2c2NuQnJGejRSWllPNnJfa1FNQkhJ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "两项结构性货币政策工具持续显效 - 证券时报网"
+    },
+    {
+      "event": "苹果压价碰壁：一颗电容背后的议价权迁移 - 证券时报网",
+      "published": "2026-12-02T15:05:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UaEVoLVZrdGhWdm9aWXBMRUdwQVZUcVpLX1JJX0ZEV011cWFsS0ZkakJ1SG1EaWVBRDVRbmg4c2ZMLVo3VVkwSWZEU0lCQ0p2UXlUaHhkZEJFaHB4?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "苹果压价碰壁：一颗电容背后的议价权迁移 - 证券时报网"
+    },
+    {
+      "event": "包头市委书记陈之常调研低空经济发展有关工作 - 证券时报网",
+      "published": "2026-12-02T14:57:57+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9STUs4TE5zMXFrbFI1MFRRTks0dGs1YVR6WXI2WnBDaVBUeGJRb0ZIZktpeVZ0Vng5X1ZyaFFyOUE0MTNWUmczV0xRaTZKOXNsVTRmYzRCZlZhQlJh?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "包头市委书记陈之常调研低空经济发展有关工作 - 证券时报网"
+    },
+    {
+      "event": "当前中国经济问答③｜新动能该如何壮大成势？ - 新华网",
+      "published": "2026-12-02T14:56:03+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xR3NrdmdrWjQtR0xxcEVLdEh4VnRZVjV5WUJwRXlWMDlKMFNDVVFEVVd4WlB0YmRpXzF2Ymk1MjNlVXdtSmV6MVduTnNHbGdGdV96c1hXeW1NTnVWVjhMMUhoaFliakdydkc2Mkl1SkJabzF3ckpr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "当前中国经济问答③｜新动能该如何壮大成势？ - 新华网"
+    },
+    {
+      "event": "交割完成！东方证券+上海证券，合二为一 - 证券时报网",
+      "published": "2026-12-02T14:52:51+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBanJpUEd2SzBlSXVObGhkUll0cjJ6QlNVN0tjTW5wUWk3N0Y4cE5yMFNjRVgyOEF3NWtHVzlHMjQ1UkFKcWZuLXhWX2xSSF9keEl5VUdYay1yWjB1?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "交割完成！东方证券+上海证券，合二为一 - 证券时报网"
     }
   ],
   "quality": {
@@ -557,13 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
+      "中国证券网原文: URLError"
     ]
   }
 }
