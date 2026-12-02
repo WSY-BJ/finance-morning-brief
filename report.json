@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-02",
-  "date": "更新于北京时间 2026-12-02 06:39",
-  "reportDate": "2026-12-02",
-  "updatedAt": "2026-12-02T06:39:30+08:00",
+  "edition": "财经晨报 · 2026-12-03",
+  "date": "更新于北京时间 2026-12-03 00:46",
+  "reportDate": "2026-12-03",
+  "updatedAt": "2026-12-03T00:46:49+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-02 财经资料（待核验）",
+    "title": "2026-12-03 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -22,12 +22,24 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "2026-11-30：7,344.73 点；较 2026-11-27 变化 +47.24 点。",
+          "summary": "2026-12-01：7,404.20 点；较 2026-11-30 变化 +59.47 点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-01：94.79 美元/桶；较 2026-11-30 变化 -0.87 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         },
@@ -42,18 +54,6 @@
               "url": "https://fred.stlouisfed.org/series/DGS10"
             }
           ]
-        },
-        {
-          "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-11-30：95.66 美元/桶；较 2026-11-27 变化 +0.22 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
         }
       ]
     },
@@ -66,9 +66,9 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "95.66 美元/桶；变化 +0.22 美元/桶",
+          "summary": "94.79 美元/桶；变化 -0.87 美元/桶",
           "paragraphs": [
-            "观测日 2026-11-30；前值 95.44（2026-11-27）；来源：Yahoo Finance。"
+            "观测日 2026-12-01；前值 95.66（2026-11-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "104.39 点；变化 +0.38 点",
+          "summary": "104.72 点；变化 +0.33 点",
           "paragraphs": [
-            "观测日 2026-11-30；前值 104.01（2026-11-27）；来源：Yahoo Finance。"
+            "观测日 2026-12-01；前值 104.39（2026-11-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,344.73 点；变化 +47.24 点",
+          "summary": "7,404.20 点；变化 +59.47 点",
           "paragraphs": [
-            "观测日 2026-11-30；前值 7,297.49（2026-11-27）；来源：Yahoo Finance。"
+            "观测日 2026-12-01；前值 7,344.73（2026-11-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "24,479.21 点；变化 +349.71 点",
+          "summary": "24,800.05 点；变化 +320.84 点",
           "paragraphs": [
-            "观测日 2026-11-30；前值 24,129.50（2026-11-27）；来源：Yahoo Finance。"
+            "观测日 2026-12-01；前值 24,479.21（2026-11-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -152,7 +152,7 @@
           "title": "美元兑人民币",
           "summary": "6.6640 人民币/美元；变化 +0.0000 人民币/美元",
           "paragraphs": [
-            "观测日 2026-11-30；前值 6.6640（2026-11-27）；来源：Yahoo Finance。"
+            "观测日 2026-12-01；前值 6.6640（2026-11-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,153 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
+          "title": "新里程拟2.5亿元收购重庆祉瑞康养100%股权 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-01T20:55:00+08:00；来源：新华社客户端。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：问：美东时间11月30日，美国国务院、国土安全部和贸易代表办公室联合发布一份针对中国的商业风险提示，重点关注今年以来中国出台的部分法律法规，请问中方对此有何评论？"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/836800"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "5000亿美元大计划，英伟达最新公布！股价盘前拉升",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-01T18:59:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：当地时间12月1日美股盘前，英伟达股价拉升，涨超2%。消息面上，市场再度传出美国政府可能入股英伟达的消息。此前，美国总统特朗普在接受媒体采访时表示，对美国政府入股英伟达持开放态度。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/836477"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "诺斯贝尔：已斥资约3600.18万元回购608.52万股股份",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-01T18:38:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-02T15:57:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/836345"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbXZwLUNfOElRa1Y5ay1KVTFMMjFzMFk1elh6UnlGWGVNMjU1MnEzVlVIbGtjZEQyWnlxNnRyZlEycTFrTDRCQlMwdm5IdkJraFgxN3N2elBmNGs?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "盈康生命：已斥资约2095.16万元回购约301.09万股股份",
+          "title": "直面民生需求 深圳电单车治理显温情 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-01T18:38:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-02T15:51:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/836344"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dHpOQUE5SjgwQWgwYk9rTXVxbFpseERMb1pSV281SHNTdmdTVVZudWRKaWFVaS02MnRfV19zUDlGZmp5b2RVRjd4cWVoVENhcHluWFA2cjRtWHMz?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "伦敦股市1日上涨 - 新华网",
+          "title": "两项结构性货币政策工具持续显效 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-01T18:28:12+00:00；来源：新华网。",
+            "发布时间：2026-12-02T15:34:20+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WZTRpejA4dkNDTzdkNVdKMzk2dllidFFBeEZVSldXVHpheWdHMXlKeW82MGZ3ejIwem1Gc0VKZG8wcTNmLU1ldEFGdnBWbGE3STFra3pReDRfYk9IV1FWYkFsQ2J1RGc2a1dkNzRSdlNqWkhORGZz?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ga0FuN1doMUI1MXpXZVRPaVZsLUU1TXlUMzBtdGZ4NlZWeVNLVXB2ZjZPakxCMW9ObmNubmFSS2hZaXdrQ2l2c2NuQnJGejRSWllPNnJfa1FNQkhJ?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中简科技：已斥资约665万元回购43.00万股股份",
+          "title": "苹果压价碰壁：一颗电容背后的议价权迁移 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-01T18:23:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-02T15:05:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/836316"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UaEVoLVZrdGhWdm9aWXBMRUdwQVZUcVpLX1JJX0ZEV011cWFsS0ZkakJ1SG1EaWVBRDVRbmg4c2ZMLVo3VVkwSWZEU0lCQ0p2UXlUaHhkZEJFaHB4?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "以金融温度 守民生福祉 中国光大银行北京分行以实干赋能首都高质量发展 - 新华网",
+          "title": "包头市委书记陈之常调研低空经济发展有关工作 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-01T16:24:41+00:00；来源：新华网。",
+            "发布时间：2026-12-02T14:57:57+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Sa1QxdU1EMG1FamEybG1aamhHWWhxSzg4UzhMTFFjQXQwNlNEdFAxZ2g5WlR2Q291MTlfa2xyS1lfOGFKcTQ3QjJ2NDdhQmpERjVqdFR6bFVyT3htQk5iNmxlQ29jdGI5VV83bEhHZzNrZVN2MXdPUmhxOHk?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9STUs4TE5zMXFrbFI1MFRRTks0dGs1YVR6WXI2WnBDaVBUeGJRb0ZIZktpeVZ0Vng5X1ZyaFFyOUE0MTNWUmczV0xRaTZKOXNsVTRmYzRCZlZhQlJh?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "记者手记｜走进阿富汗首个“无雷”省份 - 新华网",
+          "title": "中国化学工程东华公司签订工业副产石膏硫钙资源绿色循环利用系列项目合同协议 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-01T16:16:40+00:00；来源：新华网。",
+            "发布时间：2026-12-02T14:24:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZGdrVEl2UVA1Q0duU1lpeHQwM21xa19RaVhmREpUWFJPOWU4eUF1RkljMlJaVERwekZYS2FSUWcyVnpUZVVyaDhTSEpYUjBVX1hZOUdzWmFidmdrSTcxVDc0TkdKU195UnhCVUItLWFzdWFsTjA5MVBDN0JhUQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qZVU2dXJLT01rVVFTbExacm9VQ0xDUng4ZktOTVpJU1pYRjM2cHZyT3JlUVY0ZTgyclh6dVdSQUs5UWNvbzFGbzhKOHFBcXZOWnpueEY0UVFDR1Z6?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中埃工程师交流活动聚焦智慧绿色建造与可持续发展 - 新华网",
+          "title": "联合国粮农组织：全球农业生产率增速降至60年来最低水平 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-01T16:07:35+00:00；来源：新华网。",
+            "发布时间：2026-12-02T14:12:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyakhRMDlTOGxRLTh0NHNKcEEtblg0NHYxTGFxajQ1RU9zbEVuMVpsNVI1Z2FxQjF1Tk92Vjlrc0dVcEREOTZpdV9oWVZlajZtcWMwV1F2MDJGLUZxV1RYcDVHXzU2b1FuejVQdXZoZmlDa1hwc182eGVfdnZQaXM?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzMW4zOXVxeGlCdXBtRFVOVl9ENHRsVDhFY192T0NRcm0zUFd0cjNMWkF3ejZxVmlXNkRyVkY4UnZsaVdUY1NGVXF4ME8yY056M0lzVmY5ZkhNSFJM?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
+          "title": "深圳无人物流迈向规模化运营 省市两级管理平台发布 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-01T16:07:00+08:00；来源：新华社。",
+            "发布时间：2026-12-02T14:11:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/836203"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DWFd5Q2diSENlUW40el95TEpKQzFFekhuLXhNeTRGWHJIaXNxdUktZllGbGpOVXo3eGNoNEEyQlBDT1ozcE1ldEFtck1PNFR2Uk91cW05d0htUzlU?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "曾带队两获金像奖最佳影片 叶采得出任意力国际CEO - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T14:04:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUQ2R2MlR2S0xDbktrcVZxc1Y5a1pVelEwOTd3bW1RMzMwbm9hUEY5ZW05NDBUWG1KcmgxZFBLM2pCTTN0dGRUcjBaenpsV1FkWUlMQ2tKZWgxOEFH?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "​美股三大指数开盘涨跌不一 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-02T13:51:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1ZjZzQWN6TjBmV2FlZjZ0RndIaGpkMHRRNnBrYXhucXdQOTIzTTNSeXBMRHVPaEJVMUNNYV9aaW92d3pjbXV2Tld1MGlXeS05QUUwQmlOWE1pa2Fv?oc=5"
             }
           ]
         }
@@ -347,7 +345,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 55 课：情景分析",
+      "title": "第 56 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -355,7 +353,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-11-27 前值 7297.4902，2026-11-30 现值 7344.7300，变化 +47.2397。",
+            "本期实例：标普 500 指数，2026-11-30 前值 7344.7300，2026-12-01 现值 7404.2002，变化 +59.4702。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -381,23 +379,33 @@
   ],
   "sources": [
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-11-30"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-11-30"
+      "asOf": "2026-12-01"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-11-30"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-01"
     },
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
       "asOf": "2026-11-30"
     },
     {
@@ -406,160 +414,136 @@
       "asOf": "2026-11-30"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-11-30"
+      "title": "新里程拟2.5亿元收购重庆祉瑞康养100%股权 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbXZwLUNfOElRa1Y5ay1KVTFMMjFzMFk1elh6UnlGWGVNMjU1MnEzVlVIbGtjZEQyWnlxNnRyZlEycTFrTDRCQlMwdm5IdkJraFgxN3N2elBmNGs?oc=5",
+      "asOf": "2026-12-02T15:57:00+00:00"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-11-30"
+      "title": "直面民生需求 深圳电单车治理显温情 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dHpOQUE5SjgwQWgwYk9rTXVxbFpseERMb1pSV281SHNTdmdTVVZudWRKaWFVaS02MnRfV19zUDlGZmp5b2RVRjd4cWVoVENhcHluWFA2cjRtWHMz?oc=5",
+      "asOf": "2026-12-02T15:51:00+00:00"
     },
     {
-      "title": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
-      "url": "https://www.cnstock.com/commonDetail/836800",
-      "asOf": "2026-12-01T20:55:00+08:00"
+      "title": "两项结构性货币政策工具持续显效 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ga0FuN1doMUI1MXpXZVRPaVZsLUU1TXlUMzBtdGZ4NlZWeVNLVXB2ZjZPakxCMW9ObmNubmFSS2hZaXdrQ2l2c2NuQnJGejRSWllPNnJfa1FNQkhJ?oc=5",
+      "asOf": "2026-12-02T15:34:20+00:00"
     },
     {
-      "title": "5000亿美元大计划，英伟达最新公布！股价盘前拉升",
-      "url": "https://www.cnstock.com/commonDetail/836477",
-      "asOf": "2026-12-01T18:59:00+08:00"
+      "title": "苹果压价碰壁：一颗电容背后的议价权迁移 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UaEVoLVZrdGhWdm9aWXBMRUdwQVZUcVpLX1JJX0ZEV011cWFsS0ZkakJ1SG1EaWVBRDVRbmg4c2ZMLVo3VVkwSWZEU0lCQ0p2UXlUaHhkZEJFaHB4?oc=5",
+      "asOf": "2026-12-02T15:05:00+00:00"
     },
     {
-      "title": "诺斯贝尔：已斥资约3600.18万元回购608.52万股股份",
-      "url": "https://www.cnstock.com/commonDetail/836345",
-      "asOf": "2026-12-01T18:38:00+08:00"
+      "title": "包头市委书记陈之常调研低空经济发展有关工作 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9STUs4TE5zMXFrbFI1MFRRTks0dGs1YVR6WXI2WnBDaVBUeGJRb0ZIZktpeVZ0Vng5X1ZyaFFyOUE0MTNWUmczV0xRaTZKOXNsVTRmYzRCZlZhQlJh?oc=5",
+      "asOf": "2026-12-02T14:57:57+00:00"
     },
     {
-      "title": "盈康生命：已斥资约2095.16万元回购约301.09万股股份",
-      "url": "https://www.cnstock.com/commonDetail/836344",
-      "asOf": "2026-12-01T18:38:00+08:00"
+      "title": "中国化学工程东华公司签订工业副产石膏硫钙资源绿色循环利用系列项目合同协议 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qZVU2dXJLT01rVVFTbExacm9VQ0xDUng4ZktOTVpJU1pYRjM2cHZyT3JlUVY0ZTgyclh6dVdSQUs5UWNvbzFGbzhKOHFBcXZOWnpueEY0UVFDR1Z6?oc=5",
+      "asOf": "2026-12-02T14:24:00+00:00"
     },
     {
-      "title": "伦敦股市1日上涨 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WZTRpejA4dkNDTzdkNVdKMzk2dllidFFBeEZVSldXVHpheWdHMXlKeW82MGZ3ejIwem1Gc0VKZG8wcTNmLU1ldEFGdnBWbGE3STFra3pReDRfYk9IV1FWYkFsQ2J1RGc2a1dkNzRSdlNqWkhORGZz?oc=5",
-      "asOf": "2026-12-01T18:28:12+00:00"
+      "title": "联合国粮农组织：全球农业生产率增速降至60年来最低水平 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzMW4zOXVxeGlCdXBtRFVOVl9ENHRsVDhFY192T0NRcm0zUFd0cjNMWkF3ejZxVmlXNkRyVkY4UnZsaVdUY1NGVXF4ME8yY056M0lzVmY5ZkhNSFJM?oc=5",
+      "asOf": "2026-12-02T14:12:00+00:00"
     },
     {
-      "title": "中简科技：已斥资约665万元回购43.00万股股份",
-      "url": "https://www.cnstock.com/commonDetail/836316",
-      "asOf": "2026-12-01T18:23:00+08:00"
+      "title": "深圳无人物流迈向规模化运营 省市两级管理平台发布 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DWFd5Q2diSENlUW40el95TEpKQzFFekhuLXhNeTRGWHJIaXNxdUktZllGbGpOVXo3eGNoNEEyQlBDT1ozcE1ldEFtck1PNFR2Uk91cW05d0htUzlU?oc=5",
+      "asOf": "2026-12-02T14:11:00+00:00"
     },
     {
-      "title": "以金融温度 守民生福祉 中国光大银行北京分行以实干赋能首都高质量发展 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Sa1QxdU1EMG1FamEybG1aamhHWWhxSzg4UzhMTFFjQXQwNlNEdFAxZ2g5WlR2Q291MTlfa2xyS1lfOGFKcTQ3QjJ2NDdhQmpERjVqdFR6bFVyT3htQk5iNmxlQ29jdGI5VV83bEhHZzNrZVN2MXdPUmhxOHk?oc=5",
-      "asOf": "2026-12-01T16:24:41+00:00"
+      "title": "曾带队两获金像奖最佳影片 叶采得出任意力国际CEO - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUQ2R2MlR2S0xDbktrcVZxc1Y5a1pVelEwOTd3bW1RMzMwbm9hUEY5ZW05NDBUWG1KcmgxZFBLM2pCTTN0dGRUcjBaenpsV1FkWUlMQ2tKZWgxOEFH?oc=5",
+      "asOf": "2026-12-02T14:04:00+00:00"
     },
     {
-      "title": "记者手记｜走进阿富汗首个“无雷”省份 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZGdrVEl2UVA1Q0duU1lpeHQwM21xa19RaVhmREpUWFJPOWU4eUF1RkljMlJaVERwekZYS2FSUWcyVnpUZVVyaDhTSEpYUjBVX1hZOUdzWmFidmdrSTcxVDc0TkdKU195UnhCVUItLWFzdWFsTjA5MVBDN0JhUQ?oc=5",
-      "asOf": "2026-12-01T16:16:40+00:00"
-    },
-    {
-      "title": "中埃工程师交流活动聚焦智慧绿色建造与可持续发展 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyakhRMDlTOGxRLTh0NHNKcEEtblg0NHYxTGFxajQ1RU9zbEVuMVpsNVI1Z2FxQjF1Tk92Vjlrc0dVcEREOTZpdV9oWVZlajZtcWMwV1F2MDJGLUZxV1RYcDVHXzU2b1FuejVQdXZoZmlDa1hwc182eGVfdnZQaXM?oc=5",
-      "asOf": "2026-12-01T16:07:35+00:00"
-    },
-    {
-      "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
-      "url": "https://www.cnstock.com/commonDetail/836203",
-      "asOf": "2026-12-01T16:07:00+08:00"
+      "title": "​美股三大指数开盘涨跌不一 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1ZjZzQWN6TjBmV2FlZjZ0RndIaGpkMHRRNnBrYXhucXdQOTIzTTNSeXBMRHVPaEJVMUNNYV9aaW92d3pjbXV2Tld1MGlXeS05QUUwQmlOWE1pa2Fv?oc=5",
+      "asOf": "2026-12-02T13:51:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
-      "originalTitle": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
-      "published": "2026-12-01T20:55:00+08:00",
-      "publisher": "新华社客户端",
-      "url": "https://www.cnstock.com/commonDetail/836800",
+      "event": "新里程拟2.5亿元收购重庆祉瑞康养100%股权 - 证券时报网",
+      "published": "2026-12-02T15:57:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbXZwLUNfOElRa1Y5ay1KVTFMMjFzMFk1elh6UnlGWGVNMjU1MnEzVlVIbGtjZEQyWnlxNnRyZlEycTFrTDRCQlMwdm5IdkJraFgxN3N2elBmNGs?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/836800",
-        "retrievedAt": "2026-12-02T06:39:30.943692+08:00",
-        "sha256": "e18958891afd183c245a4c364be7c27c7c0e2599c922162c42aeb96c27300c3e",
-        "paragraphCount": 6,
-        "excerpt": "问：美东时间11月30日，美国国务院、国土安全部和贸易代表办公室联合发布一份针对中国的商业风险提示，重点关注今年以来中国出台的部分法律法规，请问中方对此有何评论？"
-      }
+      "originalTitle": "新里程拟2.5亿元收购重庆祉瑞康养100%股权 - 证券时报网"
     },
     {
-      "event": "5000亿美元大计划，英伟达最新公布！股价盘前拉升",
-      "originalTitle": "5000亿美元大计划，英伟达最新公布！股价盘前拉升",
-      "published": "2026-12-01T18:59:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/836477",
+      "event": "直面民生需求 深圳电单车治理显温情 - 证券时报网",
+      "published": "2026-12-02T15:51:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dHpOQUE5SjgwQWgwYk9rTXVxbFpseERMb1pSV281SHNTdmdTVVZudWRKaWFVaS02MnRfV19zUDlGZmp5b2RVRjd4cWVoVENhcHluWFA2cjRtWHMz?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/836477",
-        "retrievedAt": "2026-12-02T06:39:30.943692+08:00",
-        "sha256": "4d5d079683cf5e262bab704d06f47da28b91365fc4ede827a078054fa164d2b7",
-        "paragraphCount": 8,
-        "excerpt": "当地时间12月1日美股盘前，英伟达股价拉升，涨超2%。消息面上，市场再度传出美国政府可能入股英伟达的消息。此前，美国总统特朗普在接受媒体采访时表示，对美国政府入股英伟达持开放态度。"
-      }
+      "originalTitle": "直面民生需求 深圳电单车治理显温情 - 证券时报网"
     },
     {
-      "event": "诺斯贝尔：已斥资约3600.18万元回购608.52万股股份",
-      "originalTitle": "诺斯贝尔：已斥资约3600.18万元回购608.52万股股份",
-      "published": "2026-12-01T18:38:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/836345",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "盈康生命：已斥资约2095.16万元回购约301.09万股股份",
-      "originalTitle": "盈康生命：已斥资约2095.16万元回购约301.09万股股份",
-      "published": "2026-12-01T18:38:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/836344",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "伦敦股市1日上涨 - 新华网",
-      "published": "2026-12-01T18:28:12+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WZTRpejA4dkNDTzdkNVdKMzk2dllidFFBeEZVSldXVHpheWdHMXlKeW82MGZ3ejIwem1Gc0VKZG8wcTNmLU1ldEFGdnBWbGE3STFra3pReDRfYk9IV1FWYkFsQ2J1RGc2a1dkNzRSdlNqWkhORGZz?oc=5",
+      "event": "两项结构性货币政策工具持续显效 - 证券时报网",
+      "published": "2026-12-02T15:34:20+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ga0FuN1doMUI1MXpXZVRPaVZsLUU1TXlUMzBtdGZ4NlZWeVNLVXB2ZjZPakxCMW9ObmNubmFSS2hZaXdrQ2l2c2NuQnJGejRSWllPNnJfa1FNQkhJ?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "伦敦股市1日上涨 - 新华网"
+      "originalTitle": "两项结构性货币政策工具持续显效 - 证券时报网"
     },
     {
-      "event": "中简科技：已斥资约665万元回购43.00万股股份",
-      "originalTitle": "中简科技：已斥资约665万元回购43.00万股股份",
-      "published": "2026-12-01T18:23:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/836316",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "以金融温度 守民生福祉 中国光大银行北京分行以实干赋能首都高质量发展 - 新华网",
-      "published": "2026-12-01T16:24:41+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Sa1QxdU1EMG1FamEybG1aamhHWWhxSzg4UzhMTFFjQXQwNlNEdFAxZ2g5WlR2Q291MTlfa2xyS1lfOGFKcTQ3QjJ2NDdhQmpERjVqdFR6bFVyT3htQk5iNmxlQ29jdGI5VV83bEhHZzNrZVN2MXdPUmhxOHk?oc=5",
+      "event": "苹果压价碰壁：一颗电容背后的议价权迁移 - 证券时报网",
+      "published": "2026-12-02T15:05:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UaEVoLVZrdGhWdm9aWXBMRUdwQVZUcVpLX1JJX0ZEV011cWFsS0ZkakJ1SG1EaWVBRDVRbmg4c2ZMLVo3VVkwSWZEU0lCQ0p2UXlUaHhkZEJFaHB4?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "以金融温度 守民生福祉 中国光大银行北京分行以实干赋能首都高质量发展 - 新华网"
+      "originalTitle": "苹果压价碰壁：一颗电容背后的议价权迁移 - 证券时报网"
     },
     {
-      "event": "记者手记｜走进阿富汗首个“无雷”省份 - 新华网",
-      "published": "2026-12-01T16:16:40+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJZGdrVEl2UVA1Q0duU1lpeHQwM21xa19RaVhmREpUWFJPOWU4eUF1RkljMlJaVERwekZYS2FSUWcyVnpUZVVyaDhTSEpYUjBVX1hZOUdzWmFidmdrSTcxVDc0TkdKU195UnhCVUItLWFzdWFsTjA5MVBDN0JhUQ?oc=5",
+      "event": "包头市委书记陈之常调研低空经济发展有关工作 - 证券时报网",
+      "published": "2026-12-02T14:57:57+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9STUs4TE5zMXFrbFI1MFRRTks0dGs1YVR6WXI2WnBDaVBUeGJRb0ZIZktpeVZ0Vng5X1ZyaFFyOUE0MTNWUmczV0xRaTZKOXNsVTRmYzRCZlZhQlJh?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "记者手记｜走进阿富汗首个“无雷”省份 - 新华网"
+      "originalTitle": "包头市委书记陈之常调研低空经济发展有关工作 - 证券时报网"
     },
     {
-      "event": "中埃工程师交流活动聚焦智慧绿色建造与可持续发展 - 新华网",
-      "published": "2026-12-01T16:07:35+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyakhRMDlTOGxRLTh0NHNKcEEtblg0NHYxTGFxajQ1RU9zbEVuMVpsNVI1Z2FxQjF1Tk92Vjlrc0dVcEREOTZpdV9oWVZlajZtcWMwV1F2MDJGLUZxV1RYcDVHXzU2b1FuejVQdXZoZmlDa1hwc182eGVfdnZQaXM?oc=5",
+      "event": "中国化学工程东华公司签订工业副产石膏硫钙资源绿色循环利用系列项目合同协议 - 证券时报网",
+      "published": "2026-12-02T14:24:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qZVU2dXJLT01rVVFTbExacm9VQ0xDUng4ZktOTVpJU1pYRjM2cHZyT3JlUVY0ZTgyclh6dVdSQUs5UWNvbzFGbzhKOHFBcXZOWnpueEY0UVFDR1Z6?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "中埃工程师交流活动聚焦智慧绿色建造与可持续发展 - 新华网"
+      "originalTitle": "中国化学工程东华公司签订工业副产石膏硫钙资源绿色循环利用系列项目合同协议 - 证券时报网"
     },
     {
-      "event": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
-      "originalTitle": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话 李强王沪宁蔡奇丁薛祥李希出席 赵乐际主持",
-      "published": "2026-12-01T16:07:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/836203",
-      "evidenceLevel": "headline-only"
+      "event": "联合国粮农组织：全球农业生产率增速降至60年来最低水平 - 证券时报网",
+      "published": "2026-12-02T14:12:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzMW4zOXVxeGlCdXBtRFVOVl9ENHRsVDhFY192T0NRcm0zUFd0cjNMWkF3ejZxVmlXNkRyVkY4UnZsaVdUY1NGVXF4ME8yY056M0lzVmY5ZkhNSFJM?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "联合国粮农组织：全球农业生产率增速降至60年来最低水平 - 证券时报网"
+    },
+    {
+      "event": "深圳无人物流迈向规模化运营 省市两级管理平台发布 - 证券时报网",
+      "published": "2026-12-02T14:11:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DWFd5Q2diSENlUW40el95TEpKQzFFekhuLXhNeTRGWHJIaXNxdUktZllGbGpOVXo3eGNoNEEyQlBDT1ozcE1ldEFtck1PNFR2Uk91cW05d0htUzlU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "深圳无人物流迈向规模化运营 省市两级管理平台发布 - 证券时报网"
+    },
+    {
+      "event": "曾带队两获金像奖最佳影片 叶采得出任意力国际CEO - 证券时报网",
+      "published": "2026-12-02T14:04:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUQ2R2MlR2S0xDbktrcVZxc1Y5a1pVelEwOTd3bW1RMzMwbm9hUEY5ZW05NDBUWG1KcmgxZFBLM2pCTTN0dGRUcjBaenpsV1FkWUlMQ2tKZWgxOEFH?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "曾带队两获金像奖最佳影片 叶采得出任意力国际CEO - 证券时报网"
+    },
+    {
+      "event": "​美股三大指数开盘涨跌不一 - 证券时报网",
+      "published": "2026-12-02T13:51:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1ZjZzQWN6TjBmV2FlZjZ0RndIaGpkMHRRNnBrYXhucXdQOTIzTTNSeXBMRHVPaEJVMUNNYV9aaW92d3pjbXV2Tld1MGlXeS05QUUwQmlOWE1pa2Fv?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "​美股三大指数开盘涨跌不一 - 证券时报网"
     }
   ],
   "quality": {
@@ -573,10 +557,9 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
+      "中文新闻索引: HTTPError",
+      "中国证券网原文: URLError",
+      "article: HTTPError"
     ]
   }
 }
