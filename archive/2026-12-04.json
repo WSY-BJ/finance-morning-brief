@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-04",
-  "date": "更新于北京时间 2026-12-04 05:48",
+  "date": "更新于北京时间 2026-12-04 06:13",
   "reportDate": "2026-12-04",
-  "updatedAt": "2026-12-04T05:48:21+08:00",
+  "updatedAt": "2026-12-04T06:13:31+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-02：7,401.26 点；较 2026-12-01 变化 -2.94 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-02：7,401.26 点；较 2026-12-01 变化 -2.94 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -208,21 +208,6 @@
         },
         {
           "type": "explainer",
-          "title": "2026企业家博鳌论坛：王树国的三连问 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-03T20:27:52+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EZE5NZ2h2dnNVS1VZQ1Zmd2VRMnlfZ0xLVTVUOUNsWGtVdzd0bEdiTmVjUnplQU9Ib1VpVGFiM0xzek1FeGM4dEpnUmRHWmZTZWNhWUdrVWNCOG5SN0VTelBteURFampNZFFYVEZaSQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "习近平总书记关切事丨锻造先进制造业“骨干”力量",
           "summary": "",
           "paragraphs": [
@@ -326,6 +311,21 @@
               "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mOTNHUzJ5VjdJc19xOGxnSFIwTTBZZGxqa0RlRUZnT0lMTkk3Z2RRVUtSU2tGLXF3RWxwcWE4emNTbERyZkMzNXNKVUZGaC1MWVRBWGhfMExheHRKcHlLak1UYV9vU0JNUHNVcWJzdnVodjdzV2xxWFRDclI?oc=5"
             }
           ]
+        },
+        {
+          "type": "explainer",
+          "title": "数启新篇 智创未来——2026数智科技创新发展大会举办 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-03T15:27:15+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wNXo3Ny1BajRuTy15bjJnLU8zSlFHTU9reGZrMUhoYy13NVdmY2NjZTVXcVpZLUFsUU00dXBJb3VnVENvM3dfMHhFaDZCTFB1TmJIVVR6bkRFMDJnbjhYejJjZHlwaERsdDhFOTJJdE9zbFdoZzFYTFA2THg?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -381,13 +381,13 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-02"
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-01"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-02"
     },
     {
@@ -396,13 +396,13 @@
       "asOf": "2026-12-02"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-01"
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-02"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-02"
     },
     {
@@ -411,8 +411,8 @@
       "asOf": "2026-12-02"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
       "asOf": "2026-12-02"
     },
     {
@@ -424,11 +424,6 @@
       "title": "加密货币闪崩！八巨头罕见联合发声",
       "url": "https://www.cnstock.com/commonDetail/838053",
       "asOf": "2026-12-03T20:28:00+08:00"
-    },
-    {
-      "title": "2026企业家博鳌论坛：王树国的三连问 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EZE5NZ2h2dnNVS1VZQ1Zmd2VRMnlfZ0xLVTVUOUNsWGtVdzd0bEdiTmVjUnplQU9Ib1VpVGFiM0xzek1FeGM4dEpnUmRHWmZTZWNhWUdrVWNCOG5SN0VTelBteURFampNZFFYVEZaSQ?oc=5",
-      "asOf": "2026-12-03T20:27:52+00:00"
     },
     {
       "title": "习近平总书记关切事丨锻造先进制造业“骨干”力量",
@@ -464,6 +459,11 @@
       "title": "富光林娜：以材质创新与数智转型助力杯壶消费扩容 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mOTNHUzJ5VjdJc19xOGxnSFIwTTBZZGxqa0RlRUZnT0lMTkk3Z2RRVUtSU2tGLXF3RWxwcWE4emNTbERyZkMzNXNKVUZGaC1MWVRBWGhfMExheHRKcHlLak1UYV9vU0JNUHNVcWJzdnVodjdzV2xxWFRDclI?oc=5",
       "asOf": "2026-12-03T15:32:10+00:00"
+    },
+    {
+      "title": "数启新篇 智创未来——2026数智科技创新发展大会举办 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wNXo3Ny1BajRuTy15bjJnLU8zSlFHTU9reGZrMUhoYy13NVdmY2NjZTVXcVpZLUFsUU00dXBJb3VnVENvM3dfMHhFaDZCTFB1TmJIVVR6bkRFMDJnbjhYejJjZHlwaERsdDhFOTJJdE9zbFdoZzFYTFA2THg?oc=5",
+      "asOf": "2026-12-03T15:27:15+00:00"
     }
   ],
   "events": [
@@ -476,7 +476,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/838114",
-        "retrievedAt": "2026-12-04T05:48:21.695476+08:00",
+        "retrievedAt": "2026-12-04T06:13:31.264354+08:00",
         "sha256": "b3af59118cb986c28f69122032c08931b3af65b611b559ead5a8b346d5bb496c",
         "paragraphCount": 3,
         "excerpt": "上证智讯 12月3日，剑桥科技发布公告称，公司拟与江苏永鼎股份有限公司（以下简称“永鼎股份”）及苏州鼎芯光电科技有限公司（以下简称“苏州鼎芯”）签署《股权转让协议》，使用自筹资金及2026年10月完成的H股配售中所募集的资金15.20亿元，"
@@ -491,14 +491,6 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "2026企业家博鳌论坛：王树国的三连问 - 新华网",
-      "published": "2026-12-03T20:27:52+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EZE5NZ2h2dnNVS1VZQ1Zmd2VRMnlfZ0xLVTVUOUNsWGtVdzd0bEdiTmVjUnplQU9Ib1VpVGFiM0xzek1FeGM4dEpnUmRHWmZTZWNhWUdrVWNCOG5SN0VTelBteURFampNZFFYVEZaSQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "2026企业家博鳌论坛：王树国的三连问 - 新华网"
-    },
-    {
       "event": "习近平总书记关切事丨锻造先进制造业“骨干”力量",
       "originalTitle": "习近平总书记关切事丨锻造先进制造业“骨干”力量",
       "published": "2026-12-03T19:44:00+08:00",
@@ -507,7 +499,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/838042",
-        "retrievedAt": "2026-12-04T05:48:21.695476+08:00",
+        "retrievedAt": "2026-12-04T06:13:31.264354+08:00",
         "sha256": "d4c05f20eb42ee89b167adc8a622b8cd591d0ce820050ee96cbd2c7534130be1",
         "paragraphCount": 30,
         "excerpt": "2026年9月，习近平总书记就发展先进制造业作出重要指示强调，“坚持智能化、绿色化、融合化方向，持续做大做强先进制造业，提升产业链自主可控水平，加快构建以先进制造业为骨干的现代化产业体系”。"
@@ -560,6 +552,14 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mOTNHUzJ5VjdJc19xOGxnSFIwTTBZZGxqa0RlRUZnT0lMTkk3Z2RRVUtSU2tGLXF3RWxwcWE4emNTbERyZkMzNXNKVUZGaC1MWVRBWGhfMExheHRKcHlLak1UYV9vU0JNUHNVcWJzdnVodjdzV2xxWFRDclI?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "富光林娜：以材质创新与数智转型助力杯壶消费扩容 - 新华网"
+    },
+    {
+      "event": "数启新篇 智创未来——2026数智科技创新发展大会举办 - 新华网",
+      "published": "2026-12-03T15:27:15+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wNXo3Ny1BajRuTy15bjJnLU8zSlFHTU9reGZrMUhoYy13NVdmY2NjZTVXcVpZLUFsUU00dXBJb3VnVENvM3dfMHhFaDZCTFB1TmJIVVR6bkRFMDJnbjhYejJjZHlwaERsdDhFOTJJdE9zbFdoZzFYTFA2THg?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "数启新篇 智创未来——2026数智科技创新发展大会举办 - 新华网"
     }
   ],
   "quality": {
