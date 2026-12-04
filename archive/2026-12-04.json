@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-04",
-  "date": "更新于北京时间 2026-12-04 19:37",
+  "date": "更新于北京时间 2026-12-04 19:57",
   "reportDate": "2026-12-04",
-  "updatedAt": "2026-12-04T19:37:43+08:00",
+  "updatedAt": "2026-12-04T19:57:24+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,13 +21,13 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
+          "title": "标普 500 指数",
+          "summary": "2026-12-03：7,405.98 点；较 2026-12-02 变化 +4.72 点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-03：7,405.98 点；较 2026-12-02 变化 +4.72 点。",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         }
@@ -192,21 +192,6 @@
         },
         {
           "type": "explainer",
-          "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-04T19:03:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838448"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
           "summary": "",
           "paragraphs": [
@@ -217,6 +202,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/838462"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-04T19:03:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838448"
             }
           ]
         },
@@ -267,6 +267,21 @@
         },
         {
           "type": "explainer",
+          "title": "申万宏源证券执委会成员张翼飞：A股产业并购已从买壳、买估值转向了买能力、买协同、买时间 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-04T11:40:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSjFYLXBLeHVvNzRYVFNuVFAzWGYyaWZudzRQVURCbDJxWUNRN3Z0LWx4eG9ZcV9uZnpaem01YUk4bG5jV1I0d28yV2RUeG55c1lMOWpJVW9RbUEzVWc?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "量子科技爆火！688489，周涨超120% - 证券时报网",
           "summary": "",
           "paragraphs": [
@@ -307,21 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "一周最牛股：涨超120%！688489，火了 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-04T10:56:16+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5"
             }
           ]
         }
@@ -379,13 +379,18 @@
   ],
   "sources": [
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-01"
-    },
-    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-03"
     },
     {
@@ -399,19 +404,14 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-03"
-    },
-    {
       "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-03"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-03"
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-01"
     },
     {
       "title": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
@@ -419,13 +419,13 @@
       "asOf": "2026-12-04T19:03:00+08:00"
     },
     {
-      "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
-      "url": "https://www.cnstock.com/commonDetail/838448",
+      "title": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
+      "url": "https://www.cnstock.com/commonDetail/838462",
       "asOf": "2026-12-04T19:03:00+08:00"
     },
     {
-      "title": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
-      "url": "https://www.cnstock.com/commonDetail/838462",
+      "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
+      "url": "https://www.cnstock.com/commonDetail/838448",
       "asOf": "2026-12-04T19:03:00+08:00"
     },
     {
@@ -444,6 +444,11 @@
       "asOf": "2026-12-04T17:06:00+08:00"
     },
     {
+      "title": "申万宏源证券执委会成员张翼飞：A股产业并购已从买壳、买估值转向了买能力、买协同、买时间 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSjFYLXBLeHVvNzRYVFNuVFAzWGYyaWZudzRQVURCbDJxWUNRN3Z0LWx4eG9ZcV9uZnpaem01YUk4bG5jV1I0d28yV2RUeG55c1lMOWpJVW9RbUEzVWc?oc=5",
+      "asOf": "2026-12-04T11:40:00+00:00"
+    },
+    {
       "title": "量子科技爆火！688489，周涨超120% - 证券时报网",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRXhMNHhIdUZtMFdWRmdTemp3LVpENDV0YmtMWmFRVUk1VXpKUDN6WlQwZlNURGFPTFd2eWRBS1hOaDRad1hka3F5Nlh3UU9WV3dVRU5tM1ZkTFk?oc=5",
       "asOf": "2026-12-04T11:14:00+00:00"
@@ -457,11 +462,6 @@
       "title": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5",
       "asOf": "2026-12-04T11:03:00+00:00"
-    },
-    {
-      "title": "一周最牛股：涨超120%！688489，火了 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5",
-      "asOf": "2026-12-04T10:56:16+00:00"
     }
   ],
   "events": [
@@ -474,19 +474,19 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
-      "originalTitle": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
-      "published": "2026-12-04T19:03:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838448",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
       "originalTitle": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
       "published": "2026-12-04T19:03:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/838462",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
+      "originalTitle": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
+      "published": "2026-12-04T19:03:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/838448",
       "evidenceLevel": "headline-only"
     },
     {
@@ -514,6 +514,14 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "申万宏源证券执委会成员张翼飞：A股产业并购已从买壳、买估值转向了买能力、买协同、买时间 - 证券时报网",
+      "published": "2026-12-04T11:40:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSjFYLXBLeHVvNzRYVFNuVFAzWGYyaWZudzRQVURCbDJxWUNRN3Z0LWx4eG9ZcV9uZnpaem01YUk4bG5jV1I0d28yV2RUeG55c1lMOWpJVW9RbUEzVWc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "申万宏源证券执委会成员张翼飞：A股产业并购已从买壳、买估值转向了买能力、买协同、买时间 - 证券时报网"
+    },
+    {
       "event": "量子科技爆火！688489，周涨超120% - 证券时报网",
       "published": "2026-12-04T11:14:00+00:00",
       "publisher": "证券时报网",
@@ -536,14 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网"
-    },
-    {
-      "event": "一周最牛股：涨超120%！688489，火了 - 证券时报网",
-      "published": "2026-12-04T10:56:16+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "一周最牛股：涨超120%！688489，火了 - 证券时报网"
     }
   ],
   "quality": {
