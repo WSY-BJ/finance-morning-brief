@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-04",
-  "date": "更新于北京时间 2026-12-04 08:55",
+  "date": "更新于北京时间 2026-12-04 09:06",
   "reportDate": "2026-12-04",
-  "updatedAt": "2026-12-04T08:55:16+08:00",
+  "updatedAt": "2026-12-04T09:06:11+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -192,21 +192,6 @@
         },
         {
           "type": "explainer",
-          "title": "港股应该“加时”吗？港交所问投资者",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-04T08:22:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838249"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "上证早知道｜688603、601958，披露重要收购；603186，半导体封装CBF膜持续开展验证",
           "summary": "",
           "paragraphs": [
@@ -217,6 +202,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/838240"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "港股应该“加时”吗？港交所问投资者",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-04T08:22:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838249"
             }
           ]
         },
@@ -291,7 +291,7 @@
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4OTNNdDczcjhKd1UtRzZ2VlVMV19oS2FRcHBFa1B5YXFNYWdydEhvNzJVVTQzRDMyT1JEbFp0WUY3V3I3LVZ0Si03WHp6d2JfNmU3Q0QwNEpYMHc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5eWEwZ2ZISlREVDJHbUc1Nnh1UFIwZE02ekk3MmFDU1lVZlVaVy1vc1hNbGgxeGdIMWsxYmZYMUhjM2NwWXpyejl3cWNWUGliclg4cTRraHA5WXNy?oc=5"
             }
           ]
         },
@@ -379,16 +379,6 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-03"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-02"
-    },
-    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-02"
@@ -399,18 +389,28 @@
       "asOf": "2026-12-02"
     },
     {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-02"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-03"
+    },
+    {
       "title": "Brent 原油现货 · FRED / 原始发布机构",
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "asOf": "2026-12-01"
     },
     {
-      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
       "asOf": "2026-12-02"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
+      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
       "asOf": "2026-12-02"
     },
     {
@@ -419,13 +419,13 @@
       "asOf": "2026-12-04T08:55:00+08:00"
     },
     {
-      "title": "港股应该“加时”吗？港交所问投资者",
-      "url": "https://www.cnstock.com/commonDetail/838249",
+      "title": "上证早知道｜688603、601958，披露重要收购；603186，半导体封装CBF膜持续开展验证",
+      "url": "https://www.cnstock.com/commonDetail/838240",
       "asOf": "2026-12-04T08:22:00+08:00"
     },
     {
-      "title": "上证早知道｜688603、601958，披露重要收购；603186，半导体封装CBF膜持续开展验证",
-      "url": "https://www.cnstock.com/commonDetail/838240",
+      "title": "港股应该“加时”吗？港交所问投资者",
+      "url": "https://www.cnstock.com/commonDetail/838249",
       "asOf": "2026-12-04T08:22:00+08:00"
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "title": "中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4OTNNdDczcjhKd1UtRzZ2VlVMV19oS2FRcHBFa1B5YXFNYWdydEhvNzJVVTQzRDMyT1JEbFp0WUY3V3I3LVZ0Si03WHp6d2JfNmU3Q0QwNEpYMHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5eWEwZ2ZISlREVDJHbUc1Nnh1UFIwZE02ekk3MmFDU1lVZlVaVy1vc1hNbGgxeGdIMWsxYmZYMUhjM2NwWXpyejl3cWNWUGliclg4cTRraHA5WXNy?oc=5",
       "asOf": "2026-12-04T00:50:19+00:00"
     },
     {
@@ -474,19 +474,19 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "港股应该“加时”吗？港交所问投资者",
-      "originalTitle": "港股应该“加时”吗？港交所问投资者",
-      "published": "2026-12-04T08:22:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/838249",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "上证早知道｜688603、601958，披露重要收购；603186，半导体封装CBF膜持续开展验证",
       "originalTitle": "上证早知道｜688603、601958，披露重要收购；603186，半导体封装CBF膜持续开展验证",
       "published": "2026-12-04T08:22:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/838240",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "港股应该“加时”吗？港交所问投资者",
+      "originalTitle": "港股应该“加时”吗？港交所问投资者",
+      "published": "2026-12-04T08:22:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838249",
       "evidenceLevel": "headline-only"
     },
     {
@@ -525,7 +525,7 @@
       "event": "中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线 - 证券时报网",
       "published": "2026-12-04T00:50:19+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4OTNNdDczcjhKd1UtRzZ2VlVMV19oS2FRcHBFa1B5YXFNYWdydEhvNzJVVTQzRDMyT1JEbFp0WUY3V3I3LVZ0Si03WHp6d2JfNmU3Q0QwNEpYMHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5eWEwZ2ZISlREVDJHbUc1Nnh1UFIwZE02ekk3MmFDU1lVZlVaVy1vc1hNbGgxeGdIMWsxYmZYMUhjM2NwWXpyejl3cWNWUGliclg4cTRraHA5WXNy?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线 - 证券时报网"
     },
