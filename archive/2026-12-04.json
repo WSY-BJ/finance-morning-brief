@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-04",
-  "date": "更新于北京时间 2026-12-04 19:15",
+  "date": "更新于北京时间 2026-12-04 19:37",
   "reportDate": "2026-12-04",
-  "updatedAt": "2026-12-04T19:15:47+08:00",
+  "updatedAt": "2026-12-04T19:37:43+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -19,18 +19,6 @@
       "title": "今天最重要的市场主线",
       "lead": "",
       "blocks": [
-        {
-          "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-03：7,405.98 点；较 2026-12-02 变化 +4.72 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
         {
           "type": "explainer",
           "title": "Brent 原油现货",
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-03：7,405.98 点；较 2026-12-02 变化 +4.72 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         }
@@ -207,6 +207,21 @@
         },
         {
           "type": "explainer",
+          "title": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-04T19:03:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838462"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "从严打击内幕交易 证监会就内幕交易行政处罚实施规则征求意见",
           "summary": "",
           "paragraphs": [
@@ -252,6 +267,21 @@
         },
         {
           "type": "explainer",
+          "title": "量子科技爆火！688489，周涨超120% - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-04T11:14:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRXhMNHhIdUZtMFdWRmdTemp3LVpENDV0YmtMWmFRVUk1VXpKUDN6WlQwZlNURGFPTFd2eWRBS1hOaDRad1hka3F5Nlh3UU9WV3dVRU5tM1ZkTFk?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
           "summary": "",
           "paragraphs": [
@@ -292,36 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "首届AI影视产业创新论坛在乌镇举办 业界探索“真人+AI”影视工业化新解法 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-04T10:48:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzczdUX0gySjFuaktKMjJhVVlBX3dlQV9kYXJFd3NEeXc3WTZTSmJnd19CRTNHTzloNVNhS1NlTDI2ZExBczVDQkVqaVlNSndDeFhzQ3RaOE1YZkxu?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "秀我中国丨跟着移轴视角沉浸式感受秸秆机械化打捆 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-04T10:37:08+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCcXA2QlZldmkxWWR0MkhwekJETE9yZEZjdWF2eldYUTlRQjQyTnQxTElCQTJUZlFoMU5id0doWFYxUWprWEZUa2lKdTctYkJGZ0hmSHZvMWU3NW54dDZ4c1N4Q3QwRUt0Tkh2NnNZTjBkeXJNRjhr?oc=5"
             }
           ]
         }
@@ -379,19 +379,9 @@
   ],
   "sources": [
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-03"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-03"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-03"
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-01"
     },
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
@@ -404,13 +394,23 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-01"
-    },
-    {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-03"
     },
     {
@@ -421,6 +421,11 @@
     {
       "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
       "url": "https://www.cnstock.com/commonDetail/838448",
+      "asOf": "2026-12-04T19:03:00+08:00"
+    },
+    {
+      "title": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
+      "url": "https://www.cnstock.com/commonDetail/838462",
       "asOf": "2026-12-04T19:03:00+08:00"
     },
     {
@@ -439,6 +444,11 @@
       "asOf": "2026-12-04T17:06:00+08:00"
     },
     {
+      "title": "量子科技爆火！688489，周涨超120% - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRXhMNHhIdUZtMFdWRmdTemp3LVpENDV0YmtMWmFRVUk1VXpKUDN6WlQwZlNURGFPTFd2eWRBS1hOaDRad1hka3F5Nlh3UU9WV3dVRU5tM1ZkTFk?oc=5",
+      "asOf": "2026-12-04T11:14:00+00:00"
+    },
+    {
       "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPenktUE9lSVdfcUtSTFJzd1FLeEJod3NndmlQd2JvSHJJU3pEb0dReVpkWmhVWjFjVk1XeUV0TGFybkxlUVE2cTk3RkhTLWp2akR3cHBFWTI2anZC?oc=5",
       "asOf": "2026-12-04T11:06:20+00:00"
@@ -452,16 +462,6 @@
       "title": "一周最牛股：涨超120%！688489，火了 - 证券时报网",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5",
       "asOf": "2026-12-04T10:56:16+00:00"
-    },
-    {
-      "title": "首届AI影视产业创新论坛在乌镇举办 业界探索“真人+AI”影视工业化新解法 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzczdUX0gySjFuaktKMjJhVVlBX3dlQV9kYXJFd3NEeXc3WTZTSmJnd19CRTNHTzloNVNhS1NlTDI2ZExBczVDQkVqaVlNSndDeFhzQ3RaOE1YZkxu?oc=5",
-      "asOf": "2026-12-04T10:48:00+00:00"
-    },
-    {
-      "title": "秀我中国丨跟着移轴视角沉浸式感受秸秆机械化打捆 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCcXA2QlZldmkxWWR0MkhwekJETE9yZEZjdWF2eldYUTlRQjQyTnQxTElCQTJUZlFoMU5id0doWFYxUWprWEZUa2lKdTctYkJGZ0hmSHZvMWU3NW54dDZ4c1N4Q3QwRUt0Tkh2NnNZTjBkeXJNRjhr?oc=5",
-      "asOf": "2026-12-04T10:37:08+00:00"
     }
   ],
   "events": [
@@ -479,6 +479,14 @@
       "published": "2026-12-04T19:03:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/838448",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
+      "originalTitle": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
+      "published": "2026-12-04T19:03:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/838462",
       "evidenceLevel": "headline-only"
     },
     {
@@ -506,6 +514,14 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "量子科技爆火！688489，周涨超120% - 证券时报网",
+      "published": "2026-12-04T11:14:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRXhMNHhIdUZtMFdWRmdTemp3LVpENDV0YmtMWmFRVUk1VXpKUDN6WlQwZlNURGFPTFd2eWRBS1hOaDRad1hka3F5Nlh3UU9WV3dVRU5tM1ZkTFk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "量子科技爆火！688489，周涨超120% - 证券时报网"
+    },
+    {
       "event": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
       "published": "2026-12-04T11:06:20+00:00",
       "publisher": "证券时报网",
@@ -528,22 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "一周最牛股：涨超120%！688489，火了 - 证券时报网"
-    },
-    {
-      "event": "首届AI影视产业创新论坛在乌镇举办 业界探索“真人+AI”影视工业化新解法 - 证券时报网",
-      "published": "2026-12-04T10:48:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzczdUX0gySjFuaktKMjJhVVlBX3dlQV9kYXJFd3NEeXc3WTZTSmJnd19CRTNHTzloNVNhS1NlTDI2ZExBczVDQkVqaVlNSndDeFhzQ3RaOE1YZkxu?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "首届AI影视产业创新论坛在乌镇举办 业界探索“真人+AI”影视工业化新解法 - 证券时报网"
-    },
-    {
-      "event": "秀我中国丨跟着移轴视角沉浸式感受秸秆机械化打捆 - 新华网",
-      "published": "2026-12-04T10:37:08+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCcXA2QlZldmkxWWR0MkhwekJETE9yZEZjdWF2eldYUTlRQjQyTnQxTElCQTJUZlFoMU5id0doWFYxUWprWEZUa2lKdTctYkJGZ0hmSHZvMWU3NW54dDZ4c1N4Q3QwRUt0Tkh2NnNZTjBkeXJNRjhr?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "秀我中国丨跟着移轴视角沉浸式感受秸秆机械化打捆 - 新华网"
     }
   ],
   "quality": {
@@ -557,6 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
