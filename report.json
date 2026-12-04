@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-04",
-  "date": "更新于北京时间 2026-12-04 18:38",
+  "date": "更新于北京时间 2026-12-04 19:15",
   "reportDate": "2026-12-04",
-  "updatedAt": "2026-12-04T18:38:20+08:00",
+  "updatedAt": "2026-12-04T19:15:47+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,31 +177,31 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "中远通：约2.11亿股首发前股份将于12月8日上市流通",
+          "title": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T18:27:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-04T19:03:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838484"
+              "url": "https://www.cnstock.com/commonDetail/838476"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "鸿仕达：斥资约1080.14万元首次回购12.00万股股份",
+          "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T18:27:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-04T19:03:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838481"
+              "url": "https://www.cnstock.com/commonDetail/838448"
             }
           ]
         },
@@ -252,76 +252,76 @@
         },
         {
           "type": "explainer",
-          "title": "综述丨中德政商界人士共话两国合作共赢之路 - 新华网",
+          "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T10:32:35+00:00；来源：新华网。",
+            "发布时间：2026-12-04T11:06:20+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yLWIxdHY1ZWg0b2pOM0w3cXFIejdMbDM0YVZ2azQxWE95ZEJwNnYzTHJtNVhGNjY5b0REaHFrM21QWElFS3BmU1dpUjVmYV9ncW40cW4wVXB1cmFMS0Fqa29yTlZxd0tGd0dzY01zYUJOOVQ1UFE0?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPenktUE9lSVdfcUtSTFJzd1FLeEJod3NndmlQd2JvSHJJU3pEb0dReVpkWmhVWjFjVk1XeUV0TGFybkxlUVE2cTk3RkhTLWp2akR3cHBFWTI2anZC?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "经合组织上调2026年全球经济增速预期至3.2% - 新华网",
+          "title": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T10:24:08+00:00；来源：新华网。",
+            "发布时间：2026-12-04T11:03:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZY1JlUHNicjdSNmZQVC15TlFrUW9VX0ZmcGk2V0FPYWV1VUZkUU50eUxqTGgxZ1lLMVY3TElPN3VZNjJleFVQTlFkMkwxN1hrV1RpQVdtZTVIZ2VqT3ZDVjFGZEZ6cVk1QUUtWVo1RUZZTThqV1Rn?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华鲜报丨17项重点任务 推进基础教育高质量发展有新部署 - 新华网",
+          "title": "一周最牛股：涨超120%！688489，火了 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T10:22:45+00:00；来源：新华网。",
+            "发布时间：2026-12-04T10:56:16+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qQTc5TVBVdlg1ZG1OTklnNEdrUHRVS3kxYXhySndkbFY2YnQ0OHN6RG41V0VEMTJXcE1OQ080bEtWNVNPYXBNQUN2QTh0TWdyYlhSb3VWakt5dVo0Z1NOclBtTURyVGR1QmhPVDVvR2xSdE83dmIw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "事关“老鼠仓”，证监会公开征求意见 - 新华网",
+          "title": "首届AI影视产业创新论坛在乌镇举办 业界探索“真人+AI”影视工业化新解法 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T10:21:13+00:00；来源：新华网。",
+            "发布时间：2026-12-04T10:48:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xQ0Y1eFJ5MEJKbHc3aEJHTDNMUFppaXdHYjViZmtkdmZ1SXF1bGEtclJGRU5Za01ZTnk0Uk5rWldHbXg5ODZvZl9xNkNjbGxFZDVVcENQT08xTUJRZ3k1d0lHUUphZXcwT05iWmhlcnZZdXBKOFpB?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzczdUX0gySjFuaktKMjJhVVlBX3dlQV9kYXJFd3NEeXc3WTZTSmJnd19CRTNHTzloNVNhS1NlTDI2ZExBczVDQkVqaVlNSndDeFhzQ3RaOE1YZkxu?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "累计交易178.3万亿元！深港通开通十周年，资本市场双向开放稳步前行 - 证券时报网",
+          "title": "秀我中国丨跟着移轴视角沉浸式感受秸秆机械化打捆 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T10:19:52+00:00；来源：证券时报网。",
+            "发布时间：2026-12-04T10:37:08+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11Z1BLNFlGbmNNSlI0V0F2LUpBRUJLRzB2QWhYbS1mQlk5TXY5elBSVDllNkxTNHAwREdiVnJXSXM5Mkw2bnRHdHQzRXJKdTltNGxzQzhVU3FHWFlU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCcXA2QlZldmkxWWR0MkhwekJETE9yZEZjdWF2eldYUTlRQjQyTnQxTElCQTJUZlFoMU5id0doWFYxUWprWEZUa2lKdTctYkJGZ0hmSHZvMWU3NW54dDZ4c1N4Q3QwRUt0Tkh2NnNZTjBkeXJNRjhr?oc=5"
             }
           ]
         }
@@ -379,8 +379,13 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-03"
     },
     {
@@ -394,18 +399,8 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-03"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-03"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-03"
     },
     {
@@ -414,14 +409,19 @@
       "asOf": "2026-12-01"
     },
     {
-      "title": "中远通：约2.11亿股首发前股份将于12月8日上市流通",
-      "url": "https://www.cnstock.com/commonDetail/838484",
-      "asOf": "2026-12-04T18:27:00+08:00"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
     },
     {
-      "title": "鸿仕达：斥资约1080.14万元首次回购12.00万股股份",
-      "url": "https://www.cnstock.com/commonDetail/838481",
-      "asOf": "2026-12-04T18:27:00+08:00"
+      "title": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
+      "url": "https://www.cnstock.com/commonDetail/838476",
+      "asOf": "2026-12-04T19:03:00+08:00"
+    },
+    {
+      "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
+      "url": "https://www.cnstock.com/commonDetail/838448",
+      "asOf": "2026-12-04T19:03:00+08:00"
     },
     {
       "title": "从严打击内幕交易 证监会就内幕交易行政处罚实施规则征求意见",
@@ -439,46 +439,46 @@
       "asOf": "2026-12-04T17:06:00+08:00"
     },
     {
-      "title": "综述丨中德政商界人士共话两国合作共赢之路 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yLWIxdHY1ZWg0b2pOM0w3cXFIejdMbDM0YVZ2azQxWE95ZEJwNnYzTHJtNVhGNjY5b0REaHFrM21QWElFS3BmU1dpUjVmYV9ncW40cW4wVXB1cmFMS0Fqa29yTlZxd0tGd0dzY01zYUJOOVQ1UFE0?oc=5",
-      "asOf": "2026-12-04T10:32:35+00:00"
+      "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPenktUE9lSVdfcUtSTFJzd1FLeEJod3NndmlQd2JvSHJJU3pEb0dReVpkWmhVWjFjVk1XeUV0TGFybkxlUVE2cTk3RkhTLWp2akR3cHBFWTI2anZC?oc=5",
+      "asOf": "2026-12-04T11:06:20+00:00"
     },
     {
-      "title": "经合组织上调2026年全球经济增速预期至3.2% - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZY1JlUHNicjdSNmZQVC15TlFrUW9VX0ZmcGk2V0FPYWV1VUZkUU50eUxqTGgxZ1lLMVY3TElPN3VZNjJleFVQTlFkMkwxN1hrV1RpQVdtZTVIZ2VqT3ZDVjFGZEZ6cVk1QUUtWVo1RUZZTThqV1Rn?oc=5",
-      "asOf": "2026-12-04T10:24:08+00:00"
+      "title": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5",
+      "asOf": "2026-12-04T11:03:00+00:00"
     },
     {
-      "title": "新华鲜报丨17项重点任务 推进基础教育高质量发展有新部署 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qQTc5TVBVdlg1ZG1OTklnNEdrUHRVS3kxYXhySndkbFY2YnQ0OHN6RG41V0VEMTJXcE1OQ080bEtWNVNPYXBNQUN2QTh0TWdyYlhSb3VWakt5dVo0Z1NOclBtTURyVGR1QmhPVDVvR2xSdE83dmIw?oc=5",
-      "asOf": "2026-12-04T10:22:45+00:00"
+      "title": "一周最牛股：涨超120%！688489，火了 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5",
+      "asOf": "2026-12-04T10:56:16+00:00"
     },
     {
-      "title": "事关“老鼠仓”，证监会公开征求意见 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xQ0Y1eFJ5MEJKbHc3aEJHTDNMUFppaXdHYjViZmtkdmZ1SXF1bGEtclJGRU5Za01ZTnk0Uk5rWldHbXg5ODZvZl9xNkNjbGxFZDVVcENQT08xTUJRZ3k1d0lHUUphZXcwT05iWmhlcnZZdXBKOFpB?oc=5",
-      "asOf": "2026-12-04T10:21:13+00:00"
+      "title": "首届AI影视产业创新论坛在乌镇举办 业界探索“真人+AI”影视工业化新解法 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzczdUX0gySjFuaktKMjJhVVlBX3dlQV9kYXJFd3NEeXc3WTZTSmJnd19CRTNHTzloNVNhS1NlTDI2ZExBczVDQkVqaVlNSndDeFhzQ3RaOE1YZkxu?oc=5",
+      "asOf": "2026-12-04T10:48:00+00:00"
     },
     {
-      "title": "累计交易178.3万亿元！深港通开通十周年，资本市场双向开放稳步前行 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11Z1BLNFlGbmNNSlI0V0F2LUpBRUJLRzB2QWhYbS1mQlk5TXY5elBSVDllNkxTNHAwREdiVnJXSXM5Mkw2bnRHdHQzRXJKdTltNGxzQzhVU3FHWFlU?oc=5",
-      "asOf": "2026-12-04T10:19:52+00:00"
+      "title": "秀我中国丨跟着移轴视角沉浸式感受秸秆机械化打捆 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCcXA2QlZldmkxWWR0MkhwekJETE9yZEZjdWF2eldYUTlRQjQyTnQxTElCQTJUZlFoMU5id0doWFYxUWprWEZUa2lKdTctYkJGZ0hmSHZvMWU3NW54dDZ4c1N4Q3QwRUt0Tkh2NnNZTjBkeXJNRjhr?oc=5",
+      "asOf": "2026-12-04T10:37:08+00:00"
     }
   ],
   "events": [
     {
-      "event": "中远通：约2.11亿股首发前股份将于12月8日上市流通",
-      "originalTitle": "中远通：约2.11亿股首发前股份将于12月8日上市流通",
-      "published": "2026-12-04T18:27:00+08:00",
+      "event": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
+      "originalTitle": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
+      "published": "2026-12-04T19:03:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838484",
+      "url": "https://www.cnstock.com/commonDetail/838476",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "鸿仕达：斥资约1080.14万元首次回购12.00万股股份",
-      "originalTitle": "鸿仕达：斥资约1080.14万元首次回购12.00万股股份",
-      "published": "2026-12-04T18:27:00+08:00",
+      "event": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
+      "originalTitle": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
+      "published": "2026-12-04T19:03:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838481",
+      "url": "https://www.cnstock.com/commonDetail/838448",
       "evidenceLevel": "headline-only"
     },
     {
@@ -506,44 +506,44 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "综述丨中德政商界人士共话两国合作共赢之路 - 新华网",
-      "published": "2026-12-04T10:32:35+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yLWIxdHY1ZWg0b2pOM0w3cXFIejdMbDM0YVZ2azQxWE95ZEJwNnYzTHJtNVhGNjY5b0REaHFrM21QWElFS3BmU1dpUjVmYV9ncW40cW4wVXB1cmFMS0Fqa29yTlZxd0tGd0dzY01zYUJOOVQ1UFE0?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "综述丨中德政商界人士共话两国合作共赢之路 - 新华网"
-    },
-    {
-      "event": "经合组织上调2026年全球经济增速预期至3.2% - 新华网",
-      "published": "2026-12-04T10:24:08+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZY1JlUHNicjdSNmZQVC15TlFrUW9VX0ZmcGk2V0FPYWV1VUZkUU50eUxqTGgxZ1lLMVY3TElPN3VZNjJleFVQTlFkMkwxN1hrV1RpQVdtZTVIZ2VqT3ZDVjFGZEZ6cVk1QUUtWVo1RUZZTThqV1Rn?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "经合组织上调2026年全球经济增速预期至3.2% - 新华网"
-    },
-    {
-      "event": "新华鲜报丨17项重点任务 推进基础教育高质量发展有新部署 - 新华网",
-      "published": "2026-12-04T10:22:45+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qQTc5TVBVdlg1ZG1OTklnNEdrUHRVS3kxYXhySndkbFY2YnQ0OHN6RG41V0VEMTJXcE1OQ080bEtWNVNPYXBNQUN2QTh0TWdyYlhSb3VWakt5dVo0Z1NOclBtTURyVGR1QmhPVDVvR2xSdE83dmIw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华鲜报丨17项重点任务 推进基础教育高质量发展有新部署 - 新华网"
-    },
-    {
-      "event": "事关“老鼠仓”，证监会公开征求意见 - 新华网",
-      "published": "2026-12-04T10:21:13+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xQ0Y1eFJ5MEJKbHc3aEJHTDNMUFppaXdHYjViZmtkdmZ1SXF1bGEtclJGRU5Za01ZTnk0Uk5rWldHbXg5ODZvZl9xNkNjbGxFZDVVcENQT08xTUJRZ3k1d0lHUUphZXcwT05iWmhlcnZZdXBKOFpB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "事关“老鼠仓”，证监会公开征求意见 - 新华网"
-    },
-    {
-      "event": "累计交易178.3万亿元！深港通开通十周年，资本市场双向开放稳步前行 - 证券时报网",
-      "published": "2026-12-04T10:19:52+00:00",
+      "event": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
+      "published": "2026-12-04T11:06:20+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11Z1BLNFlGbmNNSlI0V0F2LUpBRUJLRzB2QWhYbS1mQlk5TXY5elBSVDllNkxTNHAwREdiVnJXSXM5Mkw2bnRHdHQzRXJKdTltNGxzQzhVU3FHWFlU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPenktUE9lSVdfcUtSTFJzd1FLeEJod3NndmlQd2JvSHJJU3pEb0dReVpkWmhVWjFjVk1XeUV0TGFybkxlUVE2cTk3RkhTLWp2akR3cHBFWTI2anZC?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "累计交易178.3万亿元！深港通开通十周年，资本市场双向开放稳步前行 - 证券时报网"
+      "originalTitle": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网"
+    },
+    {
+      "event": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网",
+      "published": "2026-12-04T11:03:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网"
+    },
+    {
+      "event": "一周最牛股：涨超120%！688489，火了 - 证券时报网",
+      "published": "2026-12-04T10:56:16+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YW1wQjFUbnJtQWYwcVVUWm9XNnlfME1XejZsU2hvOHp1NjdGLTRWZ1RIdW53TXh5WjF6Y3FjTm13d0R0SGxXSDFIRDFqODFKSGRwb1ppMnpsblU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "一周最牛股：涨超120%！688489，火了 - 证券时报网"
+    },
+    {
+      "event": "首届AI影视产业创新论坛在乌镇举办 业界探索“真人+AI”影视工业化新解法 - 证券时报网",
+      "published": "2026-12-04T10:48:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzczdUX0gySjFuaktKMjJhVVlBX3dlQV9kYXJFd3NEeXc3WTZTSmJnd19CRTNHTzloNVNhS1NlTDI2ZExBczVDQkVqaVlNSndDeFhzQ3RaOE1YZkxu?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "首届AI影视产业创新论坛在乌镇举办 业界探索“真人+AI”影视工业化新解法 - 证券时报网"
+    },
+    {
+      "event": "秀我中国丨跟着移轴视角沉浸式感受秸秆机械化打捆 - 新华网",
+      "published": "2026-12-04T10:37:08+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCcXA2QlZldmkxWWR0MkhwekJETE9yZEZjdWF2eldYUTlRQjQyTnQxTElCQTJUZlFoMU5id0doWFYxUWprWEZUa2lKdTctYkJGZ0hmSHZvMWU3NW54dDZ4c1N4Q3QwRUt0Tkh2NnNZTjBkeXJNRjhr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "秀我中国丨跟着移轴视角沉浸式感受秸秆机械化打捆 - 新华网"
     }
   ],
   "quality": {
