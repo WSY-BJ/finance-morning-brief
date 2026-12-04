@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-04",
-  "date": "更新于北京时间 2026-12-04 09:26",
+  "date": "更新于北京时间 2026-12-04 09:58",
   "reportDate": "2026-12-04",
-  "updatedAt": "2026-12-04T09:26:58+08:00",
+  "updatedAt": "2026-12-04T09:58:16+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -46,12 +46,12 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-02：5.07 %；较 2026-12-01 变化 +0.01 个百分点。",
+          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DGS10"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -80,28 +80,28 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.86 %；变化 +0.02 个百分点",
+          "summary": "4.86 %；变化 +0.00 个百分点",
           "paragraphs": [
-            "观测日 2026-12-02；前值 4.84（2026-12-01）；来源：FRED / 原始发布机构。"
+            "观测日 2026-12-03；前值 4.86（2026-12-02）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS2"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "5.07 %；变化 +0.01 个百分点",
+          "summary": "5.08 %；变化 +0.01 个百分点",
           "paragraphs": [
-            "观测日 2026-12-02；前值 5.06（2026-12-01）；来源：FRED / 原始发布机构。"
+            "观测日 2026-12-03；前值 5.07（2026-12-02）；来源：美国财政部。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DGS10"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -177,151 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "万亿级规模的AI产业链，迎来利好！特朗普签了 - 证券时报网",
+          "title": "四通股份：拟向全资子公司划转卫生陶瓷及日用艺术陶瓷业务资产",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T01:20:36+00:00；来源：证券时报网。",
+            "发布时间：2026-12-04T08:55:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMW9ZZy1Na0QxNTRZTmZiVjA1RFpXeVZaT1BVMjFsV2pFTlpZLTZ0SXRQYTlRelFfY3FGLW5ZMUJ1QkF6ampwMHVsTnJmSkd2NUx5U2k0U0J4aU1T?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838178"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "早新闻 | 央行宣布，今日8000亿元操作 - 证券时报网",
+          "title": "港股应该“加时”吗？港交所问投资者",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T01:16:10+00:00；来源：证券时报网。",
+            "发布时间：2026-12-04T08:22:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjUWNXZ1BCREx6WllVbl9Keldnd192OVNQdXRYdVl3eldHTlR2N0lCd1lYblE0eDNfVDh0SlhwX0p5OE84UTdOWHlRLWd6bkFBWFMyak1BX1JBMEk?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838249"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新基建工程需求旺盛 超大规模智算集群等成投资重点 - 新华网",
+          "title": "华为昇腾产业链概念火热 多家公司业绩兑现待验证",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T01:15:32+00:00；来源：新华网。",
+            "发布时间：2026-12-04T07:41:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjQWF6TVlsTnJreXV1WDdvS0Z1a0VVblZMX2FTMFZOUnc4c2tpd1VlNG5BU3FzM3U1ZEhKYXJwTWVwbUxsQTNjRjdPTFA5MGJ4LThKeVhSWTNnVUNTQ1lldXE3V0Rlb2dhSmN0bVJoMkRCczhPb1hMUW9rYlNqZw?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838237"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新一代通信网不是简单规模扩张 - 新华网",
+          "title": "科创板首家市值退市公司今日摘牌 起底*ST卓然四大财务造假手法",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T01:09:55+00:00；来源：新华网。",
+            "发布时间：2026-12-04T07:41:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jTzI3NmZSLUhKRlRBR3doMDlpdVFPTkZVV0t6OU5YbnlzbDcybHZuX3p3VzhiN2UyZWRGbEREVFFFbUh5ME1vNFlSR0RFZnRObEE5b2luVHpDYVVoZEFDbWxnZUtqSDNCWnlXc0RHdVZXdWc0MVZrYU9wVmNjdw?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838235"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中国五矿与青海省召开工作推进座谈会 - 证券时报网",
+          "title": "机构预判跨年行情如何演绎",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T01:05:27+00:00；来源：证券时报网。",
+            "发布时间：2026-12-04T07:18:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80dUg3MWpxc0M5TVZJYlA4eHNSb24tVl9nU2dJbjNjeHpTbFZya1VxRG85ZWtwNThiTTByelY0V3d6aDc1Y2tMR0U5SXNCUllVeVdCRU9IWWd6Yk0?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838233"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "1月中国物流业景气指数为50.9% 连续7个月保持扩张 - 证券时报网",
+          "title": "筑牢市场风险“防波堤” 缓释外部冲击影响",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T01:05:27+00:00；来源：证券时报网。",
+            "发布时间：2026-12-04T07:17:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wN1AxbVozN0tFUVBxR2FMMnkzN3N6Z3ZpZ095UzMzQ3U5NkJ0Z1NPbnRYdmM4T3IyazRjNDJRS2hDRnRsdXdkLV9JTW9JNG9lWnRDbVMyNmZxRS1J?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838228"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "2026低空经济敕勒川思客会将启幕 - 新华网",
+          "title": "存储器概念震荡走强，上海贝岭、中电鑫龙涨停 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T01:00:58+00:00；来源：新华网。",
+            "发布时间：2026-12-04T01:51:21+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQnFtN0RDRy1xbjFOdlBVb0ZFQ2M4UlRmTGxNQ2xreFNmeGVkeFdfSkM3bUFFdl9VNHBmdnlyZUZHQ0lybVlSTTJBVUJCMWt4S3Jsa2V5WWozc0FCdDhUaTZ1cHJzamM5RHBoM0RMbEZ1eEhjV1E?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55NTNIWUVlMWJtdUE1WjZaLXJweUpNcG9adUw2YVhLcTBnMVpyUlJzb0JQb2gyMDEzaS1VNGRjeHNrZ3B6aFY4b3BkT1EyeWFHSlJjTmlQNFRDVVFU?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线 - 证券时报网",
+          "title": "西藏察隅县在2026企业家博鳌论坛进行文旅推介 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T00:50:19+00:00；来源：证券时报网。",
+            "发布时间：2026-12-04T01:44:51+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5eWEwZ2ZISlREVDJHbUc1Nnh1UFIwZE02ekk3MmFDU1lVZlVaVy1vc1hNbGgxeGdIMWsxYmZYMUhjM2NwWXpyejl3cWNWUGliclg4cTRraHA5WXNy?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPczlWR2hsRnJCY3lzczNjYkpqald4NnRYZzNJb1UtcVp4TURZaFlMU3JSYnhGaXlSb19yV2VLcVZzYm9FX3lTanBHTS15WTBRdjV2dXRIZEFTZXhKczFLQTZmcXNVakV6NG5Wa2ZrTnA1U3JKdDY0c0ZyUWYyVVBDNmRn?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "AI投资出现阶段性调整 创投资本寻找下一张“船票” - 证券时报网",
+          "title": "广州：积极拓展马术等新兴项目 推动马产业与文旅产业融合发展 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T00:30:11+00:00；来源：证券时报网。",
+            "发布时间：2026-12-04T01:36:05+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uNEo3YnVSOTB5cm5MSEp6RzZLbnB5bk91QmdkR1NnLWhXZUhXYi1DX0RmYUJHR0VuMHlHRFAwVDBHc1hxcXRVcnlFUHo3TnVpdnpHTkZZUGQtNUJH?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YWEVCOVFTd1dnbTdmaXZOd1lEU3V3aEZlOWJCX2g3QXptbktZVWxtZWdUNmRnNnFFRllCRkQyOEhRTjFKZGQ1QjA3QTJJZ1BvT1B4aXNOM3lJQkYx?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国金证券：2027年光伏头部企业高效产品有望获得盈利溢价 - 证券时报网",
+          "title": "汇丰最新全球投资展望！布局战略性基础设施 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T00:15:04+00:00；来源：证券时报网。",
+            "发布时间：2026-12-04T01:30:40+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HUUJEbUM0dDd1X1N1Um5VbE0zV2FCN2NmSHVST2xLTEZZLUpVVTNLRkJ5eWlJeEZiSGxqWEVsTHkzM3JKY3p4RDlaNzVZMEJSWjF6MkdHOVdHZGpk?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56ZjBhaThSUG9Mek9XWk1HWk1TWG9CeXhMRGNoa2FfU3I2enByZGdnbEtoNXRDTVJ4RnFFWnQ4UkRHcWlJejQ2UzBKSEVHRlA3VkUweUU1b1JwVlpG?oc=5"
             }
           ]
         }
@@ -389,8 +389,8 @@
       "asOf": "2026-12-02"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-02"
     },
     {
@@ -399,151 +399,151 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-02"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-12-02"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
     },
     {
-      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "asOf": "2026-12-02"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
     },
     {
-      "title": "万亿级规模的AI产业链，迎来利好！特朗普签了 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMW9ZZy1Na0QxNTRZTmZiVjA1RFpXeVZaT1BVMjFsV2pFTlpZLTZ0SXRQYTlRelFfY3FGLW5ZMUJ1QkF6ampwMHVsTnJmSkd2NUx5U2k0U0J4aU1T?oc=5",
-      "asOf": "2026-12-04T01:20:36+00:00"
+      "title": "四通股份：拟向全资子公司划转卫生陶瓷及日用艺术陶瓷业务资产",
+      "url": "https://www.cnstock.com/commonDetail/838178",
+      "asOf": "2026-12-04T08:55:00+08:00"
     },
     {
-      "title": "早新闻 | 央行宣布，今日8000亿元操作 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjUWNXZ1BCREx6WllVbl9Keldnd192OVNQdXRYdVl3eldHTlR2N0lCd1lYblE0eDNfVDh0SlhwX0p5OE84UTdOWHlRLWd6bkFBWFMyak1BX1JBMEk?oc=5",
-      "asOf": "2026-12-04T01:16:10+00:00"
+      "title": "港股应该“加时”吗？港交所问投资者",
+      "url": "https://www.cnstock.com/commonDetail/838249",
+      "asOf": "2026-12-04T08:22:00+08:00"
     },
     {
-      "title": "新基建工程需求旺盛 超大规模智算集群等成投资重点 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjQWF6TVlsTnJreXV1WDdvS0Z1a0VVblZMX2FTMFZOUnc4c2tpd1VlNG5BU3FzM3U1ZEhKYXJwTWVwbUxsQTNjRjdPTFA5MGJ4LThKeVhSWTNnVUNTQ1lldXE3V0Rlb2dhSmN0bVJoMkRCczhPb1hMUW9rYlNqZw?oc=5",
-      "asOf": "2026-12-04T01:15:32+00:00"
+      "title": "华为昇腾产业链概念火热 多家公司业绩兑现待验证",
+      "url": "https://www.cnstock.com/commonDetail/838237",
+      "asOf": "2026-12-04T07:41:00+08:00"
     },
     {
-      "title": "新一代通信网不是简单规模扩张 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jTzI3NmZSLUhKRlRBR3doMDlpdVFPTkZVV0t6OU5YbnlzbDcybHZuX3p3VzhiN2UyZWRGbEREVFFFbUh5ME1vNFlSR0RFZnRObEE5b2luVHpDYVVoZEFDbWxnZUtqSDNCWnlXc0RHdVZXdWc0MVZrYU9wVmNjdw?oc=5",
-      "asOf": "2026-12-04T01:09:55+00:00"
+      "title": "科创板首家市值退市公司今日摘牌 起底*ST卓然四大财务造假手法",
+      "url": "https://www.cnstock.com/commonDetail/838235",
+      "asOf": "2026-12-04T07:41:00+08:00"
     },
     {
-      "title": "中国五矿与青海省召开工作推进座谈会 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80dUg3MWpxc0M5TVZJYlA4eHNSb24tVl9nU2dJbjNjeHpTbFZya1VxRG85ZWtwNThiTTByelY0V3d6aDc1Y2tMR0U5SXNCUllVeVdCRU9IWWd6Yk0?oc=5",
-      "asOf": "2026-12-04T01:05:27+00:00"
+      "title": "机构预判跨年行情如何演绎",
+      "url": "https://www.cnstock.com/commonDetail/838233",
+      "asOf": "2026-12-04T07:18:00+08:00"
     },
     {
-      "title": "1月中国物流业景气指数为50.9% 连续7个月保持扩张 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wN1AxbVozN0tFUVBxR2FMMnkzN3N6Z3ZpZ095UzMzQ3U5NkJ0Z1NPbnRYdmM4T3IyazRjNDJRS2hDRnRsdXdkLV9JTW9JNG9lWnRDbVMyNmZxRS1J?oc=5",
-      "asOf": "2026-12-04T01:05:27+00:00"
+      "title": "筑牢市场风险“防波堤” 缓释外部冲击影响",
+      "url": "https://www.cnstock.com/commonDetail/838228",
+      "asOf": "2026-12-04T07:17:00+08:00"
     },
     {
-      "title": "2026低空经济敕勒川思客会将启幕 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQnFtN0RDRy1xbjFOdlBVb0ZFQ2M4UlRmTGxNQ2xreFNmeGVkeFdfSkM3bUFFdl9VNHBmdnlyZUZHQ0lybVlSTTJBVUJCMWt4S3Jsa2V5WWozc0FCdDhUaTZ1cHJzamM5RHBoM0RMbEZ1eEhjV1E?oc=5",
-      "asOf": "2026-12-04T01:00:58+00:00"
+      "title": "存储器概念震荡走强，上海贝岭、中电鑫龙涨停 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55NTNIWUVlMWJtdUE1WjZaLXJweUpNcG9adUw2YVhLcTBnMVpyUlJzb0JQb2gyMDEzaS1VNGRjeHNrZ3B6aFY4b3BkT1EyeWFHSlJjTmlQNFRDVVFU?oc=5",
+      "asOf": "2026-12-04T01:51:21+00:00"
     },
     {
-      "title": "中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5eWEwZ2ZISlREVDJHbUc1Nnh1UFIwZE02ekk3MmFDU1lVZlVaVy1vc1hNbGgxeGdIMWsxYmZYMUhjM2NwWXpyejl3cWNWUGliclg4cTRraHA5WXNy?oc=5",
-      "asOf": "2026-12-04T00:50:19+00:00"
+      "title": "西藏察隅县在2026企业家博鳌论坛进行文旅推介 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPczlWR2hsRnJCY3lzczNjYkpqald4NnRYZzNJb1UtcVp4TURZaFlMU3JSYnhGaXlSb19yV2VLcVZzYm9FX3lTanBHTS15WTBRdjV2dXRIZEFTZXhKczFLQTZmcXNVakV6NG5Wa2ZrTnA1U3JKdDY0c0ZyUWYyVVBDNmRn?oc=5",
+      "asOf": "2026-12-04T01:44:51+00:00"
     },
     {
-      "title": "AI投资出现阶段性调整 创投资本寻找下一张“船票” - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uNEo3YnVSOTB5cm5MSEp6RzZLbnB5bk91QmdkR1NnLWhXZUhXYi1DX0RmYUJHR0VuMHlHRFAwVDBHc1hxcXRVcnlFUHo3TnVpdnpHTkZZUGQtNUJH?oc=5",
-      "asOf": "2026-12-04T00:30:11+00:00"
+      "title": "广州：积极拓展马术等新兴项目 推动马产业与文旅产业融合发展 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YWEVCOVFTd1dnbTdmaXZOd1lEU3V3aEZlOWJCX2g3QXptbktZVWxtZWdUNmRnNnFFRllCRkQyOEhRTjFKZGQ1QjA3QTJJZ1BvT1B4aXNOM3lJQkYx?oc=5",
+      "asOf": "2026-12-04T01:36:05+00:00"
     },
     {
-      "title": "国金证券：2027年光伏头部企业高效产品有望获得盈利溢价 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HUUJEbUM0dDd1X1N1Um5VbE0zV2FCN2NmSHVST2xLTEZZLUpVVTNLRkJ5eWlJeEZiSGxqWEVsTHkzM3JKY3p4RDlaNzVZMEJSWjF6MkdHOVdHZGpk?oc=5",
-      "asOf": "2026-12-04T00:15:04+00:00"
+      "title": "汇丰最新全球投资展望！布局战略性基础设施 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56ZjBhaThSUG9Mek9XWk1HWk1TWG9CeXhMRGNoa2FfU3I2enByZGdnbEtoNXRDTVJ4RnFFWnQ4UkRHcWlJejQ2UzBKSEVHRlA3VkUweUU1b1JwVlpG?oc=5",
+      "asOf": "2026-12-04T01:30:40+00:00"
     }
   ],
   "events": [
     {
-      "event": "万亿级规模的AI产业链，迎来利好！特朗普签了 - 证券时报网",
-      "published": "2026-12-04T01:20:36+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMW9ZZy1Na0QxNTRZTmZiVjA1RFpXeVZaT1BVMjFsV2pFTlpZLTZ0SXRQYTlRelFfY3FGLW5ZMUJ1QkF6ampwMHVsTnJmSkd2NUx5U2k0U0J4aU1T?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "万亿级规模的AI产业链，迎来利好！特朗普签了 - 证券时报网"
+      "event": "四通股份：拟向全资子公司划转卫生陶瓷及日用艺术陶瓷业务资产",
+      "originalTitle": "四通股份：拟向全资子公司划转卫生陶瓷及日用艺术陶瓷业务资产",
+      "published": "2026-12-04T08:55:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/838178",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "早新闻 | 央行宣布，今日8000亿元操作 - 证券时报网",
-      "published": "2026-12-04T01:16:10+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjUWNXZ1BCREx6WllVbl9Keldnd192OVNQdXRYdVl3eldHTlR2N0lCd1lYblE0eDNfVDh0SlhwX0p5OE84UTdOWHlRLWd6bkFBWFMyak1BX1JBMEk?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "早新闻 | 央行宣布，今日8000亿元操作 - 证券时报网"
+      "event": "港股应该“加时”吗？港交所问投资者",
+      "originalTitle": "港股应该“加时”吗？港交所问投资者",
+      "published": "2026-12-04T08:22:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838249",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "新基建工程需求旺盛 超大规模智算集群等成投资重点 - 新华网",
-      "published": "2026-12-04T01:15:32+00:00",
+      "event": "华为昇腾产业链概念火热 多家公司业绩兑现待验证",
+      "originalTitle": "华为昇腾产业链概念火热 多家公司业绩兑现待验证",
+      "published": "2026-12-04T07:41:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838237",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "科创板首家市值退市公司今日摘牌 起底*ST卓然四大财务造假手法",
+      "originalTitle": "科创板首家市值退市公司今日摘牌 起底*ST卓然四大财务造假手法",
+      "published": "2026-12-04T07:41:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838235",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "机构预判跨年行情如何演绎",
+      "originalTitle": "机构预判跨年行情如何演绎",
+      "published": "2026-12-04T07:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838233",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "筑牢市场风险“防波堤” 缓释外部冲击影响",
+      "originalTitle": "筑牢市场风险“防波堤” 缓释外部冲击影响",
+      "published": "2026-12-04T07:17:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838228",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "存储器概念震荡走强，上海贝岭、中电鑫龙涨停 - 证券时报网",
+      "published": "2026-12-04T01:51:21+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55NTNIWUVlMWJtdUE1WjZaLXJweUpNcG9adUw2YVhLcTBnMVpyUlJzb0JQb2gyMDEzaS1VNGRjeHNrZ3B6aFY4b3BkT1EyeWFHSlJjTmlQNFRDVVFU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "存储器概念震荡走强，上海贝岭、中电鑫龙涨停 - 证券时报网"
+    },
+    {
+      "event": "西藏察隅县在2026企业家博鳌论坛进行文旅推介 - 新华网",
+      "published": "2026-12-04T01:44:51+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjQWF6TVlsTnJreXV1WDdvS0Z1a0VVblZMX2FTMFZOUnc4c2tpd1VlNG5BU3FzM3U1ZEhKYXJwTWVwbUxsQTNjRjdPTFA5MGJ4LThKeVhSWTNnVUNTQ1lldXE3V0Rlb2dhSmN0bVJoMkRCczhPb1hMUW9rYlNqZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPczlWR2hsRnJCY3lzczNjYkpqald4NnRYZzNJb1UtcVp4TURZaFlMU3JSYnhGaXlSb19yV2VLcVZzYm9FX3lTanBHTS15WTBRdjV2dXRIZEFTZXhKczFLQTZmcXNVakV6NG5Wa2ZrTnA1U3JKdDY0c0ZyUWYyVVBDNmRn?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "新基建工程需求旺盛 超大规模智算集群等成投资重点 - 新华网"
+      "originalTitle": "西藏察隅县在2026企业家博鳌论坛进行文旅推介 - 新华网"
     },
     {
-      "event": "新一代通信网不是简单规模扩张 - 新华网",
-      "published": "2026-12-04T01:09:55+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jTzI3NmZSLUhKRlRBR3doMDlpdVFPTkZVV0t6OU5YbnlzbDcybHZuX3p3VzhiN2UyZWRGbEREVFFFbUh5ME1vNFlSR0RFZnRObEE5b2luVHpDYVVoZEFDbWxnZUtqSDNCWnlXc0RHdVZXdWc0MVZrYU9wVmNjdw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新一代通信网不是简单规模扩张 - 新华网"
-    },
-    {
-      "event": "中国五矿与青海省召开工作推进座谈会 - 证券时报网",
-      "published": "2026-12-04T01:05:27+00:00",
+      "event": "广州：积极拓展马术等新兴项目 推动马产业与文旅产业融合发展 - 证券时报网",
+      "published": "2026-12-04T01:36:05+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80dUg3MWpxc0M5TVZJYlA4eHNSb24tVl9nU2dJbjNjeHpTbFZya1VxRG85ZWtwNThiTTByelY0V3d6aDc1Y2tMR0U5SXNCUllVeVdCRU9IWWd6Yk0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YWEVCOVFTd1dnbTdmaXZOd1lEU3V3aEZlOWJCX2g3QXptbktZVWxtZWdUNmRnNnFFRllCRkQyOEhRTjFKZGQ1QjA3QTJJZ1BvT1B4aXNOM3lJQkYx?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "中国五矿与青海省召开工作推进座谈会 - 证券时报网"
+      "originalTitle": "广州：积极拓展马术等新兴项目 推动马产业与文旅产业融合发展 - 证券时报网"
     },
     {
-      "event": "1月中国物流业景气指数为50.9% 连续7个月保持扩张 - 证券时报网",
-      "published": "2026-12-04T01:05:27+00:00",
+      "event": "汇丰最新全球投资展望！布局战略性基础设施 - 证券时报网",
+      "published": "2026-12-04T01:30:40+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wN1AxbVozN0tFUVBxR2FMMnkzN3N6Z3ZpZ095UzMzQ3U5NkJ0Z1NPbnRYdmM4T3IyazRjNDJRS2hDRnRsdXdkLV9JTW9JNG9lWnRDbVMyNmZxRS1J?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56ZjBhaThSUG9Mek9XWk1HWk1TWG9CeXhMRGNoa2FfU3I2enByZGdnbEtoNXRDTVJ4RnFFWnQ4UkRHcWlJejQ2UzBKSEVHRlA3VkUweUU1b1JwVlpG?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "1月中国物流业景气指数为50.9% 连续7个月保持扩张 - 证券时报网"
-    },
-    {
-      "event": "2026低空经济敕勒川思客会将启幕 - 新华网",
-      "published": "2026-12-04T01:00:58+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQnFtN0RDRy1xbjFOdlBVb0ZFQ2M4UlRmTGxNQ2xreFNmeGVkeFdfSkM3bUFFdl9VNHBmdnlyZUZHQ0lybVlSTTJBVUJCMWt4S3Jsa2V5WWozc0FCdDhUaTZ1cHJzamM5RHBoM0RMbEZ1eEhjV1E?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "2026低空经济敕勒川思客会将启幕 - 新华网"
-    },
-    {
-      "event": "中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线 - 证券时报网",
-      "published": "2026-12-04T00:50:19+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5eWEwZ2ZISlREVDJHbUc1Nnh1UFIwZE02ekk3MmFDU1lVZlVaVy1vc1hNbGgxeGdIMWsxYmZYMUhjM2NwWXpyejl3cWNWUGliclg4cTRraHA5WXNy?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线 - 证券时报网"
-    },
-    {
-      "event": "AI投资出现阶段性调整 创投资本寻找下一张“船票” - 证券时报网",
-      "published": "2026-12-04T00:30:11+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uNEo3YnVSOTB5cm5MSEp6RzZLbnB5bk91QmdkR1NnLWhXZUhXYi1DX0RmYUJHR0VuMHlHRFAwVDBHc1hxcXRVcnlFUHo3TnVpdnpHTkZZUGQtNUJH?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "AI投资出现阶段性调整 创投资本寻找下一张“船票” - 证券时报网"
-    },
-    {
-      "event": "国金证券：2027年光伏头部企业高效产品有望获得盈利溢价 - 证券时报网",
-      "published": "2026-12-04T00:15:04+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HUUJEbUM0dDd1X1N1Um5VbE0zV2FCN2NmSHVST2xLTEZZLUpVVTNLRkJ5eWlJeEZiSGxqWEVsTHkzM3JKY3p4RDlaNzVZMEJSWjF6MkdHOVdHZGpk?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "国金证券：2027年光伏头部企业高效产品有望获得盈利溢价 - 证券时报网"
+      "originalTitle": "汇丰最新全球投资展望！布局战略性基础设施 - 证券时报网"
     }
   ],
   "quality": {
@@ -557,7 +557,12 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中国证券网原文: URLError"
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
     ]
   }
 }
