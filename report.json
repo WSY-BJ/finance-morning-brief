@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-04",
-  "date": "更新于北京时间 2026-12-04 19:57",
-  "reportDate": "2026-12-04",
-  "updatedAt": "2026-12-04T19:57:24+08:00",
+  "edition": "财经晨报 · 2026-12-05",
+  "date": "更新于北京时间 2026-12-05 10:53",
+  "reportDate": "2026-12-05",
+  "updatedAt": "2026-12-05T10:53:09+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-04 财经资料（待核验）",
+    "title": "2026-12-05 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -19,18 +19,6 @@
       "title": "今天最重要的市场主线",
       "lead": "",
       "blocks": [
-        {
-          "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-03：7,405.98 点；较 2026-12-02 变化 +4.72 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-03：7,405.98 点；较 2026-12-02 变化 +4.72 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         }
@@ -150,9 +150,9 @@
         {
           "type": "explainer",
           "title": "美元兑人民币",
-          "summary": "6.6606 人民币/美元；变化 -0.0027 人民币/美元",
+          "summary": "6.6600 人民币/美元；变化 -0.0006 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-03；前值 6.6633（2026-12-02）；来源：Yahoo Finance。"
+            "观测日 2026-12-04；前值 6.6606（2026-12-03）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
+          "title": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T19:03:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-05T08:28:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838476"
+              "url": "https://www.cnstock.com/commonDetail/838822"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
+          "title": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T19:03:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-05T08:28:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838462"
+              "url": "https://www.cnstock.com/commonDetail/838833"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
+          "title": "年底并购冲刺 上市公司纷纷现金“买单”",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T19:03:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-05T08:18:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838448"
+              "url": "https://www.cnstock.com/commonDetail/838819"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "从严打击内幕交易 证监会就内幕交易行政处罚实施规则征求意见",
+          "title": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T17:46:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-05T08:18:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838401"
+              "url": "https://www.cnstock.com/commonDetail/838817"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "证监会：严厉打击利用未公开信息交易违法行为",
+          "title": "事关“老鼠仓”处罚规则 证监会公开征求意见",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T17:46:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-05T08:11:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838433"
+              "url": "https://www.cnstock.com/commonDetail/838810"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "四点半观市 | A股市场冲高回落 华胜天成获资金净流入超30亿元",
+          "title": "结汇力量压过美元强势 人民币中间价创四年多新高",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T17:06:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-05T08:11:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838397"
+              "url": "https://www.cnstock.com/commonDetail/838815"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "申万宏源证券执委会成员张翼飞：A股产业并购已从买壳、买估值转向了买能力、买协同、买时间 - 证券时报网",
+          "title": "从严打击内幕交易 证监会升级处罚规则",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T11:40:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-05T08:08:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSjFYLXBLeHVvNzRYVFNuVFAzWGYyaWZudzRQVURCbDJxWUNRN3Z0LWx4eG9ZcV9uZnpaem01YUk4bG5jV1I0d28yV2RUeG55c1lMOWpJVW9RbUEzVWc?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838808"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "量子科技爆火！688489，周涨超120% - 证券时报网",
+          "title": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T11:14:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-05T08:08:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRXhMNHhIdUZtMFdWRmdTemp3LVpENDV0YmtMWmFRVUk1VXpKUDN6WlQwZlNURGFPTFd2eWRBS1hOaDRad1hka3F5Nlh3UU9WV3dVRU5tM1ZkTFk?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838809"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
+          "title": "专访丨期待更多中国企业来到伦敦、走向世界——访英国伦敦金融城市长马索亚达 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T11:06:20+00:00；来源：证券时报网。",
+            "发布时间：2026-12-05T02:38:58+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPenktUE9lSVdfcUtSTFJzd1FLeEJod3NndmlQd2JvSHJJU3pEb0dReVpkWmhVWjFjVk1XeUV0TGFybkxlUVE2cTk3RkhTLWp2akR3cHBFWTI2anZC?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcTZINGIyaFFUNGNMR0o5bmVxYTFZOHExWW8xNW1IOWhlZUtjaVNSRWwzbXZMNDZodThpSW1scTUwZUhqejBrZkRvRzVMVzU5dHlwTzB0MEZZb3FON3RFT2g5RmlMV1dscVpZSWttMnBMV1dvdGRr?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网",
+          "title": "宁德福鼎隧道车辆着火事故已致26人死亡 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-04T11:03:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-05T02:32:22+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DZE4zM2xyekowXzV5eWR1NUJyUDgzMWJqT1lMQkNDcVhnZkYyNzYxaXRCVFBkdTdZai1RN1RHc01EUC1pVXJ6ek1mTWhlb1RxV0IzSUJtUk5NWndGU2xOZnYwdHdWR2ZWSDEzQUZkcFc0eDhKQ0dxVl96RzVVb0U?oc=5"
             }
           ]
         }
@@ -345,7 +345,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 57 课：情景分析",
+      "title": "第 58 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -379,26 +379,6 @@
   ],
   "sources": [
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-03"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-03"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-03"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-03"
-    },
-    {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-03"
@@ -414,136 +394,156 @@
       "asOf": "2026-12-01"
     },
     {
-      "title": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
-      "url": "https://www.cnstock.com/commonDetail/838476",
-      "asOf": "2026-12-04T19:03:00+08:00"
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-03"
     },
     {
-      "title": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
-      "url": "https://www.cnstock.com/commonDetail/838462",
-      "asOf": "2026-12-04T19:03:00+08:00"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-03"
     },
     {
-      "title": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
-      "url": "https://www.cnstock.com/commonDetail/838448",
-      "asOf": "2026-12-04T19:03:00+08:00"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-04"
     },
     {
-      "title": "从严打击内幕交易 证监会就内幕交易行政处罚实施规则征求意见",
-      "url": "https://www.cnstock.com/commonDetail/838401",
-      "asOf": "2026-12-04T17:46:00+08:00"
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-03"
     },
     {
-      "title": "证监会：严厉打击利用未公开信息交易违法行为",
-      "url": "https://www.cnstock.com/commonDetail/838433",
-      "asOf": "2026-12-04T17:46:00+08:00"
+      "title": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
+      "url": "https://www.cnstock.com/commonDetail/838822",
+      "asOf": "2026-12-05T08:28:00+08:00"
     },
     {
-      "title": "四点半观市 | A股市场冲高回落 华胜天成获资金净流入超30亿元",
-      "url": "https://www.cnstock.com/commonDetail/838397",
-      "asOf": "2026-12-04T17:06:00+08:00"
+      "title": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
+      "url": "https://www.cnstock.com/commonDetail/838833",
+      "asOf": "2026-12-05T08:28:00+08:00"
     },
     {
-      "title": "申万宏源证券执委会成员张翼飞：A股产业并购已从买壳、买估值转向了买能力、买协同、买时间 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSjFYLXBLeHVvNzRYVFNuVFAzWGYyaWZudzRQVURCbDJxWUNRN3Z0LWx4eG9ZcV9uZnpaem01YUk4bG5jV1I0d28yV2RUeG55c1lMOWpJVW9RbUEzVWc?oc=5",
-      "asOf": "2026-12-04T11:40:00+00:00"
+      "title": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "url": "https://www.cnstock.com/commonDetail/838819",
+      "asOf": "2026-12-05T08:18:00+08:00"
     },
     {
-      "title": "量子科技爆火！688489，周涨超120% - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRXhMNHhIdUZtMFdWRmdTemp3LVpENDV0YmtMWmFRVUk1VXpKUDN6WlQwZlNURGFPTFd2eWRBS1hOaDRad1hka3F5Nlh3UU9WV3dVRU5tM1ZkTFk?oc=5",
-      "asOf": "2026-12-04T11:14:00+00:00"
+      "title": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+      "url": "https://www.cnstock.com/commonDetail/838817",
+      "asOf": "2026-12-05T08:18:00+08:00"
     },
     {
-      "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPenktUE9lSVdfcUtSTFJzd1FLeEJod3NndmlQd2JvSHJJU3pEb0dReVpkWmhVWjFjVk1XeUV0TGFybkxlUVE2cTk3RkhTLWp2akR3cHBFWTI2anZC?oc=5",
-      "asOf": "2026-12-04T11:06:20+00:00"
+      "title": "事关“老鼠仓”处罚规则 证监会公开征求意见",
+      "url": "https://www.cnstock.com/commonDetail/838810",
+      "asOf": "2026-12-05T08:11:00+08:00"
     },
     {
-      "title": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5",
-      "asOf": "2026-12-04T11:03:00+00:00"
+      "title": "结汇力量压过美元强势 人民币中间价创四年多新高",
+      "url": "https://www.cnstock.com/commonDetail/838815",
+      "asOf": "2026-12-05T08:11:00+08:00"
+    },
+    {
+      "title": "从严打击内幕交易 证监会升级处罚规则",
+      "url": "https://www.cnstock.com/commonDetail/838808",
+      "asOf": "2026-12-05T08:08:00+08:00"
+    },
+    {
+      "title": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
+      "url": "https://www.cnstock.com/commonDetail/838809",
+      "asOf": "2026-12-05T08:08:00+08:00"
+    },
+    {
+      "title": "专访丨期待更多中国企业来到伦敦、走向世界——访英国伦敦金融城市长马索亚达 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcTZINGIyaFFUNGNMR0o5bmVxYTFZOHExWW8xNW1IOWhlZUtjaVNSRWwzbXZMNDZodThpSW1scTUwZUhqejBrZkRvRzVMVzU5dHlwTzB0MEZZb3FON3RFT2g5RmlMV1dscVpZSWttMnBMV1dvdGRr?oc=5",
+      "asOf": "2026-12-05T02:38:58+00:00"
+    },
+    {
+      "title": "宁德福鼎隧道车辆着火事故已致26人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DZE4zM2xyekowXzV5eWR1NUJyUDgzMWJqT1lMQkNDcVhnZkYyNzYxaXRCVFBkdTdZai1RN1RHc01EUC1pVXJ6ek1mTWhlb1RxV0IzSUJtUk5NWndGU2xOZnYwdHdWR2ZWSDEzQUZkcFc0eDhKQ0dxVl96RzVVb0U?oc=5",
+      "asOf": "2026-12-05T02:32:22+00:00"
     }
   ],
   "events": [
     {
-      "event": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
-      "originalTitle": "泰鹏智能：实控人之一石峰增持6.00万股，耗资39.64万元",
-      "published": "2026-12-04T19:03:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838476",
+      "event": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
+      "originalTitle": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
+      "published": "2026-12-05T08:28:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838822",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
-      "originalTitle": "宁波方正：控股股东、实际控制人王亚萍解押750.00万股，占总股本5.47%",
-      "published": "2026-12-04T19:03:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838462",
+      "event": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
+      "originalTitle": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
+      "published": "2026-12-05T08:28:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/838833",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
-      "originalTitle": "肯特股份：控股股东杨文光质押850.00万股，占其所持32.70%",
-      "published": "2026-12-04T19:03:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838448",
+      "event": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "originalTitle": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "published": "2026-12-05T08:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838819",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "从严打击内幕交易 证监会就内幕交易行政处罚实施规则征求意见",
-      "originalTitle": "从严打击内幕交易 证监会就内幕交易行政处罚实施规则征求意见",
-      "published": "2026-12-04T17:46:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838401",
+      "event": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+      "originalTitle": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+      "published": "2026-12-05T08:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838817",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "证监会：严厉打击利用未公开信息交易违法行为",
-      "originalTitle": "证监会：严厉打击利用未公开信息交易违法行为",
-      "published": "2026-12-04T17:46:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838433",
+      "event": "事关“老鼠仓”处罚规则 证监会公开征求意见",
+      "originalTitle": "事关“老鼠仓”处罚规则 证监会公开征求意见",
+      "published": "2026-12-05T08:11:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838810",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "四点半观市 | A股市场冲高回落 华胜天成获资金净流入超30亿元",
-      "originalTitle": "四点半观市 | A股市场冲高回落 华胜天成获资金净流入超30亿元",
-      "published": "2026-12-04T17:06:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838397",
+      "event": "结汇力量压过美元强势 人民币中间价创四年多新高",
+      "originalTitle": "结汇力量压过美元强势 人民币中间价创四年多新高",
+      "published": "2026-12-05T08:11:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838815",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "申万宏源证券执委会成员张翼飞：A股产业并购已从买壳、买估值转向了买能力、买协同、买时间 - 证券时报网",
-      "published": "2026-12-04T11:40:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSjFYLXBLeHVvNzRYVFNuVFAzWGYyaWZudzRQVURCbDJxWUNRN3Z0LWx4eG9ZcV9uZnpaem01YUk4bG5jV1I0d28yV2RUeG55c1lMOWpJVW9RbUEzVWc?oc=5",
+      "event": "从严打击内幕交易 证监会升级处罚规则",
+      "originalTitle": "从严打击内幕交易 证监会升级处罚规则",
+      "published": "2026-12-05T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838808",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
+      "originalTitle": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
+      "published": "2026-12-05T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838809",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "专访丨期待更多中国企业来到伦敦、走向世界——访英国伦敦金融城市长马索亚达 - 新华网",
+      "published": "2026-12-05T02:38:58+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcTZINGIyaFFUNGNMR0o5bmVxYTFZOHExWW8xNW1IOWhlZUtjaVNSRWwzbXZMNDZodThpSW1scTUwZUhqejBrZkRvRzVMVzU5dHlwTzB0MEZZb3FON3RFT2g5RmlMV1dscVpZSWttMnBMV1dvdGRr?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "申万宏源证券执委会成员张翼飞：A股产业并购已从买壳、买估值转向了买能力、买协同、买时间 - 证券时报网"
+      "originalTitle": "专访丨期待更多中国企业来到伦敦、走向世界——访英国伦敦金融城市长马索亚达 - 新华网"
     },
     {
-      "event": "量子科技爆火！688489，周涨超120% - 证券时报网",
-      "published": "2026-12-04T11:14:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRXhMNHhIdUZtMFdWRmdTemp3LVpENDV0YmtMWmFRVUk1VXpKUDN6WlQwZlNURGFPTFd2eWRBS1hOaDRad1hka3F5Nlh3UU9WV3dVRU5tM1ZkTFk?oc=5",
+      "event": "宁德福鼎隧道车辆着火事故已致26人死亡 - 新华网",
+      "published": "2026-12-05T02:32:22+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DZE4zM2xyekowXzV5eWR1NUJyUDgzMWJqT1lMQkNDcVhnZkYyNzYxaXRCVFBkdTdZai1RN1RHc01EUC1pVXJ6ek1mTWhlb1RxV0IzSUJtUk5NWndGU2xOZnYwdHdWR2ZWSDEzQUZkcFc0eDhKQ0dxVl96RzVVb0U?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "量子科技爆火！688489，周涨超120% - 证券时报网"
-    },
-    {
-      "event": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网",
-      "published": "2026-12-04T11:06:20+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPenktUE9lSVdfcUtSTFJzd1FLeEJod3NndmlQd2JvSHJJU3pEb0dReVpkWmhVWjFjVk1XeUV0TGFybkxlUVE2cTk3RkhTLWp2akR3cHBFWTI2anZC?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议 - 证券时报网"
-    },
-    {
-      "event": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网",
-      "published": "2026-12-04T11:03:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KOWl0Wk80NE5YcGphMmRHXzJTQS1QSnc5aDQzbWlsbE8zZFV4elI1TE5sZHVVaXhDd0NwSVhYdFdONW9tV29uNUZEU0h4eHZ2cGJrWjlRYU9zV2c2?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "我国发布“人工智能+自然资源”实施意见 构建“5+8+1”创新应用体系 - 证券时报网"
+      "originalTitle": "宁德福鼎隧道车辆着火事故已致26人死亡 - 新华网"
     }
   ],
   "quality": {
@@ -557,6 +557,8 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",

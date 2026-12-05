@@ -1,0 +1,570 @@
+{
+  "edition": "财经晨报 · 2026-12-05",
+  "date": "更新于北京时间 2026-12-05 10:53",
+  "reportDate": "2026-12-05",
+  "updatedAt": "2026-12-05T10:53:09+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-05 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-03：7,405.98 点；较 2026-12-02 变化 +4.72 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "98.28 美元/桶；变化 -0.85 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-01；前值 99.13（2026-11-30）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.86 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 4.86（2026-12-02）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.08 %；变化 +0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 5.07（2026-12-02）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "105.04 点；变化 +0.20 点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 104.84（2026-12-02）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,405.98 点；变化 +4.72 点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 7,401.26（2026-12-02）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,773.02 点；变化 +84.01 点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 24,689.01（2026-12-02）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.6600 人民币/美元；变化 -0.0006 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 6.6606（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:28:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838822"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:28:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838833"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "年底并购冲刺 上市公司纷纷现金“买单”",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:18:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838819"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:18:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838817"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "事关“老鼠仓”处罚规则 证监会公开征求意见",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:11:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838810"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "结汇力量压过美元强势 人民币中间价创四年多新高",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:11:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838815"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "从严打击内幕交易 证监会升级处罚规则",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:08:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838808"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:08:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838809"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "专访丨期待更多中国企业来到伦敦、走向世界——访英国伦敦金融城市长马索亚达 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T02:38:58+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcTZINGIyaFFUNGNMR0o5bmVxYTFZOHExWW8xNW1IOWhlZUtjaVNSRWwzbXZMNDZodThpSW1scTUwZUhqejBrZkRvRzVMVzU5dHlwTzB0MEZZb3FON3RFT2g5RmlMV1dscVpZSWttMnBMV1dvdGRr?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "宁德福鼎隧道车辆着火事故已致26人死亡 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T02:32:22+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DZE4zM2xyekowXzV5eWR1NUJyUDgzMWJqT1lMQkNDcVhnZkYyNzYxaXRCVFBkdTdZai1RN1RHc01EUC1pVXJ6ek1mTWhlb1RxV0IzSUJtUk5NWndGU2xOZnYwdHdWR2ZWSDEzQUZkcFc0eDhKQ0dxVl96RzVVb0U?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 58 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-02 前值 7401.2598，2026-12-03 现值 7405.9800，变化 +4.7202。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
+      "url": "https://www.cnstock.com/commonDetail/838822",
+      "asOf": "2026-12-05T08:28:00+08:00"
+    },
+    {
+      "title": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
+      "url": "https://www.cnstock.com/commonDetail/838833",
+      "asOf": "2026-12-05T08:28:00+08:00"
+    },
+    {
+      "title": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "url": "https://www.cnstock.com/commonDetail/838819",
+      "asOf": "2026-12-05T08:18:00+08:00"
+    },
+    {
+      "title": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+      "url": "https://www.cnstock.com/commonDetail/838817",
+      "asOf": "2026-12-05T08:18:00+08:00"
+    },
+    {
+      "title": "事关“老鼠仓”处罚规则 证监会公开征求意见",
+      "url": "https://www.cnstock.com/commonDetail/838810",
+      "asOf": "2026-12-05T08:11:00+08:00"
+    },
+    {
+      "title": "结汇力量压过美元强势 人民币中间价创四年多新高",
+      "url": "https://www.cnstock.com/commonDetail/838815",
+      "asOf": "2026-12-05T08:11:00+08:00"
+    },
+    {
+      "title": "从严打击内幕交易 证监会升级处罚规则",
+      "url": "https://www.cnstock.com/commonDetail/838808",
+      "asOf": "2026-12-05T08:08:00+08:00"
+    },
+    {
+      "title": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
+      "url": "https://www.cnstock.com/commonDetail/838809",
+      "asOf": "2026-12-05T08:08:00+08:00"
+    },
+    {
+      "title": "专访丨期待更多中国企业来到伦敦、走向世界——访英国伦敦金融城市长马索亚达 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcTZINGIyaFFUNGNMR0o5bmVxYTFZOHExWW8xNW1IOWhlZUtjaVNSRWwzbXZMNDZodThpSW1scTUwZUhqejBrZkRvRzVMVzU5dHlwTzB0MEZZb3FON3RFT2g5RmlMV1dscVpZSWttMnBMV1dvdGRr?oc=5",
+      "asOf": "2026-12-05T02:38:58+00:00"
+    },
+    {
+      "title": "宁德福鼎隧道车辆着火事故已致26人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DZE4zM2xyekowXzV5eWR1NUJyUDgzMWJqT1lMQkNDcVhnZkYyNzYxaXRCVFBkdTdZai1RN1RHc01EUC1pVXJ6ek1mTWhlb1RxV0IzSUJtUk5NWndGU2xOZnYwdHdWR2ZWSDEzQUZkcFc0eDhKQ0dxVl96RzVVb0U?oc=5",
+      "asOf": "2026-12-05T02:32:22+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
+      "originalTitle": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
+      "published": "2026-12-05T08:28:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838822",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
+      "originalTitle": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
+      "published": "2026-12-05T08:28:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/838833",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "originalTitle": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "published": "2026-12-05T08:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838819",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+      "originalTitle": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+      "published": "2026-12-05T08:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838817",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "事关“老鼠仓”处罚规则 证监会公开征求意见",
+      "originalTitle": "事关“老鼠仓”处罚规则 证监会公开征求意见",
+      "published": "2026-12-05T08:11:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838810",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "结汇力量压过美元强势 人民币中间价创四年多新高",
+      "originalTitle": "结汇力量压过美元强势 人民币中间价创四年多新高",
+      "published": "2026-12-05T08:11:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838815",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "从严打击内幕交易 证监会升级处罚规则",
+      "originalTitle": "从严打击内幕交易 证监会升级处罚规则",
+      "published": "2026-12-05T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838808",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
+      "originalTitle": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
+      "published": "2026-12-05T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838809",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "专访丨期待更多中国企业来到伦敦、走向世界——访英国伦敦金融城市长马索亚达 - 新华网",
+      "published": "2026-12-05T02:38:58+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcTZINGIyaFFUNGNMR0o5bmVxYTFZOHExWW8xNW1IOWhlZUtjaVNSRWwzbXZMNDZodThpSW1scTUwZUhqejBrZkRvRzVMVzU5dHlwTzB0MEZZb3FON3RFT2g5RmlMV1dscVpZSWttMnBMV1dvdGRr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "专访丨期待更多中国企业来到伦敦、走向世界——访英国伦敦金融城市长马索亚达 - 新华网"
+    },
+    {
+      "event": "宁德福鼎隧道车辆着火事故已致26人死亡 - 新华网",
+      "published": "2026-12-05T02:32:22+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DZE4zM2xyekowXzV5eWR1NUJyUDgzMWJqT1lMQkNDcVhnZkYyNzYxaXRCVFBkdTdZai1RN1RHc01EUC1pVXJ6ek1mTWhlb1RxV0IzSUJtUk5NWndGU2xOZnYwdHdWR2ZWSDEzQUZkcFc0eDhKQ0dxVl96RzVVb0U?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "宁德福鼎隧道车辆着火事故已致26人死亡 - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
+  }
+}
