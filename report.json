@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-05",
-  "date": "更新于北京时间 2026-12-05 13:03",
+  "date": "更新于北京时间 2026-12-05 15:27",
   "reportDate": "2026-12-05",
-  "updatedAt": "2026-12-05T13:03:50+08:00",
+  "updatedAt": "2026-12-05T15:27:58+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-04：7,297.07 点；较 2026-12-03 变化 -108.91 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-04：7,297.07 点；较 2026-12-03 变化 -108.91 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -177,21 +177,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-05T08:28:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838822"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
           "summary": "",
           "paragraphs": [
@@ -207,21 +192,6 @@
         },
         {
           "type": "explainer",
-          "title": "年底并购冲刺 上市公司纷纷现金“买单”",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-05T08:18:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838819"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
           "summary": "",
           "paragraphs": [
@@ -232,6 +202,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/838817"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "年底并购冲刺 上市公司纷纷现金“买单”",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T08:18:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/838819"
             }
           ]
         },
@@ -267,21 +252,6 @@
         },
         {
           "type": "explainer",
-          "title": "从严打击内幕交易 证监会升级处罚规则",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-05T08:08:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838808"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
           "summary": "",
           "paragraphs": [
@@ -297,31 +267,61 @@
         },
         {
           "type": "explainer",
-          "title": "涉改最后一家！甘肃农信系统改革，即将收官 - 证券时报网",
+          "title": "从严打击内幕交易 证监会升级处罚规则",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T04:50:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-05T08:08:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NaU5LUVRQSHFNakVvYWM2WHdleUlJeVU0Wmhwd1VZckdDa1daTzRmTDdVbHJsZ2dlc0FKN1Z5TWRNbkNEV0o5R09URmVoZTN3U2lDMWR4X2VVc2Vs?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838808"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "塞内加尔中非研究中心揭牌成立 - 新华网",
+          "title": "更新法治教育“工具箱” 守护孩子未来 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T04:47:37+00:00；来源：新华网。",
+            "发布时间：2026-12-05T07:02:47+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3T05DNzU4NDBGNWYxQW9iaFdXdk1BdWY2azFrd3dwNmwtdnlOY1NoS3JHUGJGdmMycmRYbEwwSzBya2FxTXg0YzBRY2l3Vk1PYnR6NVZXZlItbXpOT05udTFpV2xJb2dQNjhMUEtGbzB0eFlTalZPSGxiSkt2Zw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S3pzd05QMXQtUGVLVnFpZ2VGZUVubXBfOU9wMVN5aGpxYW5XVUhUQW0zd3prNDAwTDgzVUxLMm1WSXFPU3NnaU5nY3JMaDJQVVI5YUptOUlEbldNQk9mZElCeVpZMGpXSXcxZVNmMU5CRklybC1V?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美丽中国行｜从广州“城央绿心”看人与自然和谐共生 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T07:01:35+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhcklZc3JhZW12c2xXd0l6TklsQ29TUzJvRDBOV1JBa3c5Q1k1RlQ0Y1UzYTYyd19fSzZ0MU1aRUFDVVNyb2hEVWN2R3Zob3VUWHVqNU9QWkNPdk14UXZFUFd5elh3M0tCUVRkYXpfTlR2UFZzVWdLRGVISk9JdTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "津巴布韦官员：感谢中方长期支持津方人才培养 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T06:56:04+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xLW12X1ktTGJNWW02VE5qSnFiTnk5bkVlQkljN2RNczZjRV9TUjdDSzJ1aWtGY1lNQ2VBTGNSQjVxdWJSeEFNMWVlc3VZNnVfbFBIZFJMaUlZaDJ2UVdXLUNWZzU1RFBtRnF5c1pwa0l4eV9OZGZj?oc=5"
             }
           ]
         }
@@ -379,13 +379,13 @@
   ],
   "sources": [
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-04"
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-01"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-04"
     },
     {
@@ -399,14 +399,9 @@
       "asOf": "2026-12-04"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-01"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-03"
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-04"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
@@ -414,9 +409,9 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
-      "url": "https://www.cnstock.com/commonDetail/838822",
-      "asOf": "2026-12-05T08:28:00+08:00"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
     },
     {
       "title": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
@@ -424,13 +419,13 @@
       "asOf": "2026-12-05T08:28:00+08:00"
     },
     {
-      "title": "年底并购冲刺 上市公司纷纷现金“买单”",
-      "url": "https://www.cnstock.com/commonDetail/838819",
+      "title": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+      "url": "https://www.cnstock.com/commonDetail/838817",
       "asOf": "2026-12-05T08:18:00+08:00"
     },
     {
-      "title": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
-      "url": "https://www.cnstock.com/commonDetail/838817",
+      "title": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "url": "https://www.cnstock.com/commonDetail/838819",
       "asOf": "2026-12-05T08:18:00+08:00"
     },
     {
@@ -444,35 +439,32 @@
       "asOf": "2026-12-05T08:11:00+08:00"
     },
     {
-      "title": "从严打击内幕交易 证监会升级处罚规则",
-      "url": "https://www.cnstock.com/commonDetail/838808",
-      "asOf": "2026-12-05T08:08:00+08:00"
-    },
-    {
       "title": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
       "url": "https://www.cnstock.com/commonDetail/838809",
       "asOf": "2026-12-05T08:08:00+08:00"
     },
     {
-      "title": "涉改最后一家！甘肃农信系统改革，即将收官 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NaU5LUVRQSHFNakVvYWM2WHdleUlJeVU0Wmhwd1VZckdDa1daTzRmTDdVbHJsZ2dlc0FKN1Z5TWRNbkNEV0o5R09URmVoZTN3U2lDMWR4X2VVc2Vs?oc=5",
-      "asOf": "2026-12-05T04:50:00+00:00"
+      "title": "从严打击内幕交易 证监会升级处罚规则",
+      "url": "https://www.cnstock.com/commonDetail/838808",
+      "asOf": "2026-12-05T08:08:00+08:00"
     },
     {
-      "title": "塞内加尔中非研究中心揭牌成立 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3T05DNzU4NDBGNWYxQW9iaFdXdk1BdWY2azFrd3dwNmwtdnlOY1NoS3JHUGJGdmMycmRYbEwwSzBya2FxTXg0YzBRY2l3Vk1PYnR6NVZXZlItbXpOT05udTFpV2xJb2dQNjhMUEtGbzB0eFlTalZPSGxiSkt2Zw?oc=5",
-      "asOf": "2026-12-05T04:47:37+00:00"
+      "title": "更新法治教育“工具箱” 守护孩子未来 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S3pzd05QMXQtUGVLVnFpZ2VGZUVubXBfOU9wMVN5aGpxYW5XVUhUQW0zd3prNDAwTDgzVUxLMm1WSXFPU3NnaU5nY3JMaDJQVVI5YUptOUlEbldNQk9mZElCeVpZMGpXSXcxZVNmMU5CRklybC1V?oc=5",
+      "asOf": "2026-12-05T07:02:47+00:00"
+    },
+    {
+      "title": "美丽中国行｜从广州“城央绿心”看人与自然和谐共生 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhcklZc3JhZW12c2xXd0l6TklsQ29TUzJvRDBOV1JBa3c5Q1k1RlQ0Y1UzYTYyd19fSzZ0MU1aRUFDVVNyb2hEVWN2R3Zob3VUWHVqNU9QWkNPdk14UXZFUFd5elh3M0tCUVRkYXpfTlR2UFZzVWdLRGVISk9JdTQ?oc=5",
+      "asOf": "2026-12-05T07:01:35+00:00"
+    },
+    {
+      "title": "津巴布韦官员：感谢中方长期支持津方人才培养 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xLW12X1ktTGJNWW02VE5qSnFiTnk5bkVlQkljN2RNczZjRV9TUjdDSzJ1aWtGY1lNQ2VBTGNSQjVxdWJSeEFNMWVlc3VZNnVfbFBIZFJMaUlZaDJ2UVdXLUNWZzU1RFBtRnF5c1pwa0l4eV9OZGZj?oc=5",
+      "asOf": "2026-12-05T06:56:04+00:00"
     }
   ],
   "events": [
-    {
-      "event": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
-      "originalTitle": "2026私募基金高质量发展大会举行 上证-申万宏源私募系列指数正式发布",
-      "published": "2026-12-05T08:28:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/838822",
-      "evidenceLevel": "headline-only"
-    },
     {
       "event": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
       "originalTitle": "当前中国经济问答⑤｜国际“油荒”下，中国为何不慌？",
@@ -482,19 +474,19 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "年底并购冲刺 上市公司纷纷现金“买单”",
-      "originalTitle": "年底并购冲刺 上市公司纷纷现金“买单”",
-      "published": "2026-12-05T08:18:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/838819",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
       "originalTitle": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
       "published": "2026-12-05T08:18:00+08:00",
       "publisher": "上海证券报",
       "url": "https://www.cnstock.com/commonDetail/838817",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "originalTitle": "年底并购冲刺 上市公司纷纷现金“买单”",
+      "published": "2026-12-05T08:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838819",
       "evidenceLevel": "headline-only"
     },
     {
@@ -514,14 +506,6 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "从严打击内幕交易 证监会升级处罚规则",
-      "originalTitle": "从严打击内幕交易 证监会升级处罚规则",
-      "published": "2026-12-05T08:08:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/838808",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
       "originalTitle": "证监会举行宪法宣誓仪式 树牢法治观念 坚决维护市场“三公”",
       "published": "2026-12-05T08:08:00+08:00",
@@ -530,20 +514,36 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "涉改最后一家！甘肃农信系统改革，即将收官 - 证券时报网",
-      "published": "2026-12-05T04:50:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NaU5LUVRQSHFNakVvYWM2WHdleUlJeVU0Wmhwd1VZckdDa1daTzRmTDdVbHJsZ2dlc0FKN1Z5TWRNbkNEV0o5R09URmVoZTN3U2lDMWR4X2VVc2Vs?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "涉改最后一家！甘肃农信系统改革，即将收官 - 证券时报网"
+      "event": "从严打击内幕交易 证监会升级处罚规则",
+      "originalTitle": "从严打击内幕交易 证监会升级处罚规则",
+      "published": "2026-12-05T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/838808",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "塞内加尔中非研究中心揭牌成立 - 新华网",
-      "published": "2026-12-05T04:47:37+00:00",
+      "event": "更新法治教育“工具箱” 守护孩子未来 - 新华网",
+      "published": "2026-12-05T07:02:47+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3T05DNzU4NDBGNWYxQW9iaFdXdk1BdWY2azFrd3dwNmwtdnlOY1NoS3JHUGJGdmMycmRYbEwwSzBya2FxTXg0YzBRY2l3Vk1PYnR6NVZXZlItbXpOT05udTFpV2xJb2dQNjhMUEtGbzB0eFlTalZPSGxiSkt2Zw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S3pzd05QMXQtUGVLVnFpZ2VGZUVubXBfOU9wMVN5aGpxYW5XVUhUQW0zd3prNDAwTDgzVUxLMm1WSXFPU3NnaU5nY3JMaDJQVVI5YUptOUlEbldNQk9mZElCeVpZMGpXSXcxZVNmMU5CRklybC1V?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "塞内加尔中非研究中心揭牌成立 - 新华网"
+      "originalTitle": "更新法治教育“工具箱” 守护孩子未来 - 新华网"
+    },
+    {
+      "event": "美丽中国行｜从广州“城央绿心”看人与自然和谐共生 - 新华网",
+      "published": "2026-12-05T07:01:35+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhcklZc3JhZW12c2xXd0l6TklsQ29TUzJvRDBOV1JBa3c5Q1k1RlQ0Y1UzYTYyd19fSzZ0MU1aRUFDVVNyb2hEVWN2R3Zob3VUWHVqNU9QWkNPdk14UXZFUFd5elh3M0tCUVRkYXpfTlR2UFZzVWdLRGVISk9JdTQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "美丽中国行｜从广州“城央绿心”看人与自然和谐共生 - 新华网"
+    },
+    {
+      "event": "津巴布韦官员：感谢中方长期支持津方人才培养 - 新华网",
+      "published": "2026-12-05T06:56:04+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xLW12X1ktTGJNWW02VE5qSnFiTnk5bkVlQkljN2RNczZjRV9TUjdDSzJ1aWtGY1lNQ2VBTGNSQjVxdWJSeEFNMWVlc3VZNnVfbFBIZFJMaUlZaDJ2UVdXLUNWZzU1RFBtRnF5c1pwa0l4eV9OZGZj?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "津巴布韦官员：感谢中方长期支持津方人才培养 - 新华网"
     }
   ],
   "quality": {
@@ -557,7 +557,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
