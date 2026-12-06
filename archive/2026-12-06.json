@@ -1,16 +1,16 @@
 {
   "edition": "财经晨报 · 2026-12-06",
-  "date": "更新于北京时间 2026-12-06 15:15",
+  "date": "更新于北京时间 2026-12-06 15:36",
   "reportDate": "2026-12-06",
-  "updatedAt": "2026-12-06T15:15:07+08:00",
+  "updatedAt": "2026-12-06T15:36:13+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
-  "intro": "7 项市场数据 · 0 条正文审核事件 · 3 条待核验线索",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
     "title": "2026-12-06 财经资料（待核验）",
-    "summary": "7 项市场数据 · 0 条正文审核事件 · 3 条待核验线索"
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
     {
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -207,16 +207,121 @@
         },
         {
           "type": "explainer",
-          "title": "比特币暴跌！24小时内全网超53万人爆仓",
+          "title": "扎波罗热核电站确认恢复外部供电 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T15:48:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-06T07:11:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838859"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiblUyM0U0NFFYenhBQTZ1UjQ3LU01bVlfQllWcm5wcy1SMTR3VzQtd0VYdmNZN1JEeVoyRTcxazlnYmN2clJpSVJBWEJGT1dISGNLYTUzTHE3N0k?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华社消息丨国务院安委办对福建泉州、山西太原开展安全生产约谈 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T07:01:24+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2txb2RDUEFpQ3FVZUVfUHAyUHZ3bHdBanRvbXUtNVRWc01LWlVrZHpzNlRvOUtRd2hOYU81MUdObFhMU2NLMHJQQzVjSjMxenB4dzNhaXR6ZmRKV09OSXVpMVB4Y0tJWGNEblJMYng2RUVJbjVaM0hmQ3JDdFJXakxn?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "辽宁发布暴雪、大风蓝色预警 局地将现大雪到暴雪 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T06:58:26+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZFNIc2V4djBnbEFBeWVHbHRFbmREcmFodGxWc0JpUVhsWWFFRHdhazNDVENSeFJqd1hZT3FYaXZwQTdmT1kxQVJlbVVQSUJnZk1zUndJcXNrSDk2c2liN09QN3F6Tm1uTG5tdHM0cHhmTFVLNVBxMDZFbFNhZ0U?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "浙江省特种机器人安全与创新联合体成立 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T06:53:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MdXhCMVBhOXVyWVFEUWNsMk02LTF0dmxqUUFUOXBWQmVIbnhwcHBPdlB1aXJYZ0pGcVBvMHNaNTI4UWFxbm96eUdhM3ZhaUFMSmJjdGxCdDBTOExT?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "日本央行：计划在下一次货币政策会议上将政策利率从目前的1.25%上调至1.5% - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T06:37:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbEZCSmR6WXRBVDFLSV9FakZabFhWNTQwZ2puNzk2NDNqM0RZOEM2QmRlRnlCakRUUFNJRWVhYU1vMHlDakZMN0tKTEFlVUpVbGlEWjRlaTlCcWZj?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中科机器人大脑研究院落户武汉经开区 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T06:37:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IY3ZXSlpPZWZCN3VvSXUzaDQwT1BIYkhoLU9ubFZUTEFXQTcxQVJrZ2VIVHBkSEdGYjBFSHRqdEpldFZtaHdjNkNmVTFNRjZsVHZEU2dycklpb1lB?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "以军袭击哈马斯加沙地带军事负责人 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T06:28:29+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IV2tMQkxNWmlad3lZclhHdVV3a2RmbGZ5ZThfWTNZWG5OQ25oMXJTbEZIWkhLRkNwZHI4UFdoZ09id2toeGcybEppVEhnZ2kwT1JUNUoxeFJXMkI1VzY4U0M2RHpEOEtfZWFGTnVWZ1lqdERYemRCLV8tRGtFbm8?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T06:16:51+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqd1hfSkJLSmdtTUw4QjJ4S2VjSGhaZ0FPS1FubmU0ZXJUZE1TXzc4SEF2aDV2S3lySWNWbThpMUEzeXhleXFMV0hVQ3NvS2FMMXFLM2xmeXBGeVpD?oc=5"
             }
           ]
         }
@@ -274,6 +379,16 @@
   ],
   "sources": [
     {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-04"
+    },
+    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-04"
@@ -284,13 +399,8 @@
       "asOf": "2026-12-04"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-04"
     },
     {
@@ -304,11 +414,6 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-04"
-    },
-    {
       "title": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
       "url": "https://www.cnstock.com/commonDetail/838918",
       "asOf": "2026-12-06T13:04:00+08:00"
@@ -319,9 +424,44 @@
       "asOf": "2026-12-06T11:38:00+08:00"
     },
     {
-      "title": "比特币暴跌！24小时内全网超53万人爆仓",
-      "url": "https://www.cnstock.com/commonDetail/838859",
-      "asOf": "2026-12-05T15:48:00+08:00"
+      "title": "扎波罗热核电站确认恢复外部供电 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiblUyM0U0NFFYenhBQTZ1UjQ3LU01bVlfQllWcm5wcy1SMTR3VzQtd0VYdmNZN1JEeVoyRTcxazlnYmN2clJpSVJBWEJGT1dISGNLYTUzTHE3N0k?oc=5",
+      "asOf": "2026-12-06T07:11:00+00:00"
+    },
+    {
+      "title": "新华社消息丨国务院安委办对福建泉州、山西太原开展安全生产约谈 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2txb2RDUEFpQ3FVZUVfUHAyUHZ3bHdBanRvbXUtNVRWc01LWlVrZHpzNlRvOUtRd2hOYU81MUdObFhMU2NLMHJQQzVjSjMxenB4dzNhaXR6ZmRKV09OSXVpMVB4Y0tJWGNEblJMYng2RUVJbjVaM0hmQ3JDdFJXakxn?oc=5",
+      "asOf": "2026-12-06T07:01:24+00:00"
+    },
+    {
+      "title": "辽宁发布暴雪、大风蓝色预警 局地将现大雪到暴雪 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZFNIc2V4djBnbEFBeWVHbHRFbmREcmFodGxWc0JpUVhsWWFFRHdhazNDVENSeFJqd1hZT3FYaXZwQTdmT1kxQVJlbVVQSUJnZk1zUndJcXNrSDk2c2liN09QN3F6Tm1uTG5tdHM0cHhmTFVLNVBxMDZFbFNhZ0U?oc=5",
+      "asOf": "2026-12-06T06:58:26+00:00"
+    },
+    {
+      "title": "浙江省特种机器人安全与创新联合体成立 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MdXhCMVBhOXVyWVFEUWNsMk02LTF0dmxqUUFUOXBWQmVIbnhwcHBPdlB1aXJYZ0pGcVBvMHNaNTI4UWFxbm96eUdhM3ZhaUFMSmJjdGxCdDBTOExT?oc=5",
+      "asOf": "2026-12-06T06:53:00+00:00"
+    },
+    {
+      "title": "日本央行：计划在下一次货币政策会议上将政策利率从目前的1.25%上调至1.5% - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbEZCSmR6WXRBVDFLSV9FakZabFhWNTQwZ2puNzk2NDNqM0RZOEM2QmRlRnlCakRUUFNJRWVhYU1vMHlDakZMN0tKTEFlVUpVbGlEWjRlaTlCcWZj?oc=5",
+      "asOf": "2026-12-06T06:37:00+00:00"
+    },
+    {
+      "title": "中科机器人大脑研究院落户武汉经开区 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IY3ZXSlpPZWZCN3VvSXUzaDQwT1BIYkhoLU9ubFZUTEFXQTcxQVJrZ2VIVHBkSEdGYjBFSHRqdEpldFZtaHdjNkNmVTFNRjZsVHZEU2dycklpb1lB?oc=5",
+      "asOf": "2026-12-06T06:37:00+00:00"
+    },
+    {
+      "title": "以军袭击哈马斯加沙地带军事负责人 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IV2tMQkxNWmlad3lZclhHdVV3a2RmbGZ5ZThfWTNZWG5OQ25oMXJTbEZIWkhLRkNwZHI4UFdoZ09id2toeGcybEppVEhnZ2kwT1JUNUoxeFJXMkI1VzY4U0M2RHpEOEtfZWFGTnVWZ1lqdERYemRCLV8tRGtFbm8?oc=5",
+      "asOf": "2026-12-06T06:28:29+00:00"
+    },
+    {
+      "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqd1hfSkJLSmdtTUw4QjJ4S2VjSGhaZ0FPS1FubmU0ZXJUZE1TXzc4SEF2aDV2S3lySWNWbThpMUEzeXhleXFMV0hVQ3NvS2FMMXFLM2xmeXBGeVpD?oc=5",
+      "asOf": "2026-12-06T06:16:51+00:00"
     }
   ],
   "events": [
@@ -342,18 +482,74 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "比特币暴跌！24小时内全网超53万人爆仓",
-      "originalTitle": "比特币暴跌！24小时内全网超53万人爆仓",
-      "published": "2026-12-05T15:48:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838859",
-      "evidenceLevel": "headline-only"
+      "event": "扎波罗热核电站确认恢复外部供电 - 证券时报网",
+      "published": "2026-12-06T07:11:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiblUyM0U0NFFYenhBQTZ1UjQ3LU01bVlfQllWcm5wcy1SMTR3VzQtd0VYdmNZN1JEeVoyRTcxazlnYmN2clJpSVJBWEJGT1dISGNLYTUzTHE3N0k?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "扎波罗热核电站确认恢复外部供电 - 证券时报网"
+    },
+    {
+      "event": "新华社消息丨国务院安委办对福建泉州、山西太原开展安全生产约谈 - 新华网",
+      "published": "2026-12-06T07:01:24+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2txb2RDUEFpQ3FVZUVfUHAyUHZ3bHdBanRvbXUtNVRWc01LWlVrZHpzNlRvOUtRd2hOYU81MUdObFhMU2NLMHJQQzVjSjMxenB4dzNhaXR6ZmRKV09OSXVpMVB4Y0tJWGNEblJMYng2RUVJbjVaM0hmQ3JDdFJXakxn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华社消息丨国务院安委办对福建泉州、山西太原开展安全生产约谈 - 新华网"
+    },
+    {
+      "event": "辽宁发布暴雪、大风蓝色预警 局地将现大雪到暴雪 - 新华网",
+      "published": "2026-12-06T06:58:26+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZFNIc2V4djBnbEFBeWVHbHRFbmREcmFodGxWc0JpUVhsWWFFRHdhazNDVENSeFJqd1hZT3FYaXZwQTdmT1kxQVJlbVVQSUJnZk1zUndJcXNrSDk2c2liN09QN3F6Tm1uTG5tdHM0cHhmTFVLNVBxMDZFbFNhZ0U?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "辽宁发布暴雪、大风蓝色预警 局地将现大雪到暴雪 - 新华网"
+    },
+    {
+      "event": "浙江省特种机器人安全与创新联合体成立 - 证券时报网",
+      "published": "2026-12-06T06:53:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MdXhCMVBhOXVyWVFEUWNsMk02LTF0dmxqUUFUOXBWQmVIbnhwcHBPdlB1aXJYZ0pGcVBvMHNaNTI4UWFxbm96eUdhM3ZhaUFMSmJjdGxCdDBTOExT?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "浙江省特种机器人安全与创新联合体成立 - 证券时报网"
+    },
+    {
+      "event": "日本央行：计划在下一次货币政策会议上将政策利率从目前的1.25%上调至1.5% - 证券时报网",
+      "published": "2026-12-06T06:37:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbEZCSmR6WXRBVDFLSV9FakZabFhWNTQwZ2puNzk2NDNqM0RZOEM2QmRlRnlCakRUUFNJRWVhYU1vMHlDakZMN0tKTEFlVUpVbGlEWjRlaTlCcWZj?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "日本央行：计划在下一次货币政策会议上将政策利率从目前的1.25%上调至1.5% - 证券时报网"
+    },
+    {
+      "event": "中科机器人大脑研究院落户武汉经开区 - 证券时报网",
+      "published": "2026-12-06T06:37:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IY3ZXSlpPZWZCN3VvSXUzaDQwT1BIYkhoLU9ubFZUTEFXQTcxQVJrZ2VIVHBkSEdGYjBFSHRqdEpldFZtaHdjNkNmVTFNRjZsVHZEU2dycklpb1lB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中科机器人大脑研究院落户武汉经开区 - 证券时报网"
+    },
+    {
+      "event": "以军袭击哈马斯加沙地带军事负责人 - 新华网",
+      "published": "2026-12-06T06:28:29+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IV2tMQkxNWmlad3lZclhHdVV3a2RmbGZ5ZThfWTNZWG5OQ25oMXJTbEZIWkhLRkNwZHI4UFdoZ09id2toeGcybEppVEhnZ2kwT1JUNUoxeFJXMkI1VzY4U0M2RHpEOEtfZWFGTnVWZ1lqdERYemRCLV8tRGtFbm8?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "以军袭击哈马斯加沙地带军事负责人 - 新华网"
+    },
+    {
+      "event": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引 - 证券时报网",
+      "published": "2026-12-06T06:16:51+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqd1hfSkJLSmdtTUw4QjJ4S2VjSGhaZ0FPS1FubmU0ZXJUZE1TXzc4SEF2aDV2S3lySWNWbThpMUEzeXhleXFMV0hVQ3NvS2FMMXFLM2xmeXBGeVpD?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引 - 证券时报网"
     }
   ],
   "quality": {
     "mode": "limited",
     "indicatorCount": 7,
-    "news24hCount": 3,
+    "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [],
@@ -361,11 +557,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError"
     ]
