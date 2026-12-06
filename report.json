@@ -1,16 +1,16 @@
 {
   "edition": "财经晨报 · 2026-12-06",
-  "date": "更新于北京时间 2026-12-06 12:44",
+  "date": "更新于北京时间 2026-12-06 15:15",
   "reportDate": "2026-12-06",
-  "updatedAt": "2026-12-06T12:44:16+08:00",
+  "updatedAt": "2026-12-06T15:15:07+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
-  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 3 条待核验线索",
   "notification": {
     "title": "2026-12-06 财经资料（待核验）",
-    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 3 条待核验线索"
   },
   "pages": [
     {
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -177,151 +177,46 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "新华视点丨伏牛山采药季：一座天然药库的守与变 - 新华网",
+          "title": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-06T04:25:41+00:00；来源：新华网。",
+            "发布时间：2026-12-06T13:04:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVlFRdjNwdkdYdC1ZaWlmT1dWZU9CVVd2MlZtdWhXZkZ0dFZ5dEVvekFsZ2ppNUMxbWoxbzhPcTEtUEpTcHZfYWZUVV93eHVuRjBicjBnVGNCQ2xiWFdFYXlwdE5yci1SWUlCZGRlR1JVZG1oTFd0OHFYZ2NualZ6RVl5QQ?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838918"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "福建省塑料行业开展供需对接活动 7个优质项目现场签约 - 证券时报网",
+          "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-06T04:15:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-06T11:38:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dmlhWGxtY3NNMUR6aWZfTEtselFjOEs3SE8zQ2Q2akoxbm9LOWE5enFqLWdjbE9rVXd0LURNa2ZhQkdGanBFQ2tveTlDYTgyRHZDOHo2TXN6Q1k?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838912"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "暴雪黄色预警，交通运输部启动低温雨雪冰冻三级防御响应 - 证券时报网",
+          "title": "比特币暴跌！24小时内全网超53万人爆仓",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-06T04:14:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-05T15:48:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56NTl3aDBvMEhUd0RaNFd5RWhLUl9EZVNFSFhSaWtQTV9FaGJjVU1ldDAwWk1aVWtlNWZBV1F4cHFFd3c5ZkxfTmhwZUM0d1o0Tnp1WWRjaG9zYkk?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "剖析变局之下的世界经济形势 十一届复旦首席经济学家论坛在沪举办 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T04:07:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcUtfenRrRjBOclN6cXdrT2JZSzhRY3JjZTZvQV9LZFkxTl9yUVdRTF9Rbk1CdmVMcEJLOXppUHBQWk45MjY4ZFkyamoxWm9rY2E2TFJxQUJaNXdr?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "中国常驻联合国代表团发言人就美国等国发表涉华人权错误言论发表谈话 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T03:47:57+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdFVITmVWckNWMm5KOVlPTWpRT1pScjYxc1hPNWRiYjBPZmRJXzluWUdqLTBhdl9jZTBoMmNFUXlIdDJJd2FUamtsc3FDS0NaSU1xV3ZoaTNXcXBMMDJLVzZlUGJ3Y1MxZ0doSUlka3EzTzZQZXEyODByd3VEcUk?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "空中“瞭望哨”守护内蒙古绿水青山 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T03:42:59+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odVpBWHBOVlpGeENnYUQ4c25BQWQ1MTF4ZXhsMXBackNxUTBIcmpDbEFVT1lIX21DU29QLThLZUg3UTEtMjhOZVJnci1zWDYxTHpHYzl5MHZETkxtc1RqR0VsTUlkWUJmcWw0Smx3czZrSFB1MGc?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "燃烧的征程丨第五集 薪火之燃 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T03:26:54+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuOFcxcFpzNTlxczN1VUVNcTB3MkEyLW42NzhfQzdNUloyTzhwNGU0STRJSllhUGRsN3FJT2JSY1h1Y2l2ZkUyanJHS2JfcWRCX3lYNFVsM0tzckJNc1BfTFJkdXhTbDVCazktWHBKdS1JLWNXbzFJ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "广西印发平陆运河经济带建设“十五五”实施方案 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T03:17:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFXzdIVk43WHpZOThBZ0tldUlXRnl0WXFFZ2U5QnNfNmJIdlBJUUh3ZW55eXVZbm1FR2RfbUdvT0lVdWhxZnBOUmF5Q3JqNHVjSTZUX0ZtZGtjVnkt?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "广西将完善以平陆运河为牵引的江海连通网络 打造中国与东盟互联互通新纽带 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T03:17:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12OVB5c1NoZmhkVU9GVmZKWEdqS0VXbjZ3ZlR4VHdWQTRRLVBPUWQwanRka09lNXRFTlBXeldZVXFINkUxLXBvMXpkV2dVRmZSb1VTNmhQNXcyZWZB?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "亿航EH216-S在西班牙利里亚完成应急响应飞行验证 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T03:12:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVUG5Oa1FOVWhjM1RNSG9BSWJuOVNYN1d4VnRKaWdzbjRDaUpJWmZUbjhkR0tDMFhoSzdTbTRMM3cyTXFOb245bEUxX2xGLVdaOXdyWG1KVUNSSGFS?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/838859"
             }
           ]
         }
@@ -384,6 +279,11 @@
       "asOf": "2026-12-04"
     },
     {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-04"
+    },
+    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-04"
@@ -391,16 +291,6 @@
     {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-04"
     },
     {
@@ -414,148 +304,70 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "新华视点丨伏牛山采药季：一座天然药库的守与变 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVlFRdjNwdkdYdC1ZaWlmT1dWZU9CVVd2MlZtdWhXZkZ0dFZ5dEVvekFsZ2ppNUMxbWoxbzhPcTEtUEpTcHZfYWZUVV93eHVuRjBicjBnVGNCQ2xiWFdFYXlwdE5yci1SWUlCZGRlR1JVZG1oTFd0OHFYZ2NualZ6RVl5QQ?oc=5",
-      "asOf": "2026-12-06T04:25:41+00:00"
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-04"
     },
     {
-      "title": "福建省塑料行业开展供需对接活动 7个优质项目现场签约 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dmlhWGxtY3NNMUR6aWZfTEtselFjOEs3SE8zQ2Q2akoxbm9LOWE5enFqLWdjbE9rVXd0LURNa2ZhQkdGanBFQ2tveTlDYTgyRHZDOHo2TXN6Q1k?oc=5",
-      "asOf": "2026-12-06T04:15:00+00:00"
+      "title": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+      "url": "https://www.cnstock.com/commonDetail/838918",
+      "asOf": "2026-12-06T13:04:00+08:00"
     },
     {
-      "title": "暴雪黄色预警，交通运输部启动低温雨雪冰冻三级防御响应 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56NTl3aDBvMEhUd0RaNFd5RWhLUl9EZVNFSFhSaWtQTV9FaGJjVU1ldDAwWk1aVWtlNWZBV1F4cHFFd3c5ZkxfTmhwZUM0d1o0Tnp1WWRjaG9zYkk?oc=5",
-      "asOf": "2026-12-06T04:14:00+00:00"
+      "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+      "url": "https://www.cnstock.com/commonDetail/838912",
+      "asOf": "2026-12-06T11:38:00+08:00"
     },
     {
-      "title": "剖析变局之下的世界经济形势 十一届复旦首席经济学家论坛在沪举办 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcUtfenRrRjBOclN6cXdrT2JZSzhRY3JjZTZvQV9LZFkxTl9yUVdRTF9Rbk1CdmVMcEJLOXppUHBQWk45MjY4ZFkyamoxWm9rY2E2TFJxQUJaNXdr?oc=5",
-      "asOf": "2026-12-06T04:07:00+00:00"
-    },
-    {
-      "title": "中国常驻联合国代表团发言人就美国等国发表涉华人权错误言论发表谈话 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdFVITmVWckNWMm5KOVlPTWpRT1pScjYxc1hPNWRiYjBPZmRJXzluWUdqLTBhdl9jZTBoMmNFUXlIdDJJd2FUamtsc3FDS0NaSU1xV3ZoaTNXcXBMMDJLVzZlUGJ3Y1MxZ0doSUlka3EzTzZQZXEyODByd3VEcUk?oc=5",
-      "asOf": "2026-12-06T03:47:57+00:00"
-    },
-    {
-      "title": "空中“瞭望哨”守护内蒙古绿水青山 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odVpBWHBOVlpGeENnYUQ4c25BQWQ1MTF4ZXhsMXBackNxUTBIcmpDbEFVT1lIX21DU29QLThLZUg3UTEtMjhOZVJnci1zWDYxTHpHYzl5MHZETkxtc1RqR0VsTUlkWUJmcWw0Smx3czZrSFB1MGc?oc=5",
-      "asOf": "2026-12-06T03:42:59+00:00"
-    },
-    {
-      "title": "燃烧的征程丨第五集 薪火之燃 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuOFcxcFpzNTlxczN1VUVNcTB3MkEyLW42NzhfQzdNUloyTzhwNGU0STRJSllhUGRsN3FJT2JSY1h1Y2l2ZkUyanJHS2JfcWRCX3lYNFVsM0tzckJNc1BfTFJkdXhTbDVCazktWHBKdS1JLWNXbzFJ?oc=5",
-      "asOf": "2026-12-06T03:26:54+00:00"
-    },
-    {
-      "title": "广西印发平陆运河经济带建设“十五五”实施方案 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFXzdIVk43WHpZOThBZ0tldUlXRnl0WXFFZ2U5QnNfNmJIdlBJUUh3ZW55eXVZbm1FR2RfbUdvT0lVdWhxZnBOUmF5Q3JqNHVjSTZUX0ZtZGtjVnkt?oc=5",
-      "asOf": "2026-12-06T03:17:00+00:00"
-    },
-    {
-      "title": "广西将完善以平陆运河为牵引的江海连通网络 打造中国与东盟互联互通新纽带 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12OVB5c1NoZmhkVU9GVmZKWEdqS0VXbjZ3ZlR4VHdWQTRRLVBPUWQwanRka09lNXRFTlBXeldZVXFINkUxLXBvMXpkV2dVRmZSb1VTNmhQNXcyZWZB?oc=5",
-      "asOf": "2026-12-06T03:17:00+00:00"
-    },
-    {
-      "title": "亿航EH216-S在西班牙利里亚完成应急响应飞行验证 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVUG5Oa1FOVWhjM1RNSG9BSWJuOVNYN1d4VnRKaWdzbjRDaUpJWmZUbjhkR0tDMFhoSzdTbTRMM3cyTXFOb245bEUxX2xGLVdaOXdyWG1KVUNSSGFS?oc=5",
-      "asOf": "2026-12-06T03:12:00+00:00"
+      "title": "比特币暴跌！24小时内全网超53万人爆仓",
+      "url": "https://www.cnstock.com/commonDetail/838859",
+      "asOf": "2026-12-05T15:48:00+08:00"
     }
   ],
   "events": [
     {
-      "event": "新华视点丨伏牛山采药季：一座天然药库的守与变 - 新华网",
-      "published": "2026-12-06T04:25:41+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVlFRdjNwdkdYdC1ZaWlmT1dWZU9CVVd2MlZtdWhXZkZ0dFZ5dEVvekFsZ2ppNUMxbWoxbzhPcTEtUEpTcHZfYWZUVV93eHVuRjBicjBnVGNCQ2xiWFdFYXlwdE5yci1SWUlCZGRlR1JVZG1oTFd0OHFYZ2NualZ6RVl5QQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华视点丨伏牛山采药季：一座天然药库的守与变 - 新华网"
+      "event": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+      "originalTitle": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+      "published": "2026-12-06T13:04:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/838918",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "福建省塑料行业开展供需对接活动 7个优质项目现场签约 - 证券时报网",
-      "published": "2026-12-06T04:15:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dmlhWGxtY3NNMUR6aWZfTEtselFjOEs3SE8zQ2Q2akoxbm9LOWE5enFqLWdjbE9rVXd0LURNa2ZhQkdGanBFQ2tveTlDYTgyRHZDOHo2TXN6Q1k?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "福建省塑料行业开展供需对接活动 7个优质项目现场签约 - 证券时报网"
+      "event": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+      "originalTitle": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+      "published": "2026-12-06T11:38:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/838912",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "暴雪黄色预警，交通运输部启动低温雨雪冰冻三级防御响应 - 证券时报网",
-      "published": "2026-12-06T04:14:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56NTl3aDBvMEhUd0RaNFd5RWhLUl9EZVNFSFhSaWtQTV9FaGJjVU1ldDAwWk1aVWtlNWZBV1F4cHFFd3c5ZkxfTmhwZUM0d1o0Tnp1WWRjaG9zYkk?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "暴雪黄色预警，交通运输部启动低温雨雪冰冻三级防御响应 - 证券时报网"
-    },
-    {
-      "event": "剖析变局之下的世界经济形势 十一届复旦首席经济学家论坛在沪举办 - 证券时报网",
-      "published": "2026-12-06T04:07:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcUtfenRrRjBOclN6cXdrT2JZSzhRY3JjZTZvQV9LZFkxTl9yUVdRTF9Rbk1CdmVMcEJLOXppUHBQWk45MjY4ZFkyamoxWm9rY2E2TFJxQUJaNXdr?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "剖析变局之下的世界经济形势 十一届复旦首席经济学家论坛在沪举办 - 证券时报网"
-    },
-    {
-      "event": "中国常驻联合国代表团发言人就美国等国发表涉华人权错误言论发表谈话 - 新华网",
-      "published": "2026-12-06T03:47:57+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdFVITmVWckNWMm5KOVlPTWpRT1pScjYxc1hPNWRiYjBPZmRJXzluWUdqLTBhdl9jZTBoMmNFUXlIdDJJd2FUamtsc3FDS0NaSU1xV3ZoaTNXcXBMMDJLVzZlUGJ3Y1MxZ0doSUlka3EzTzZQZXEyODByd3VEcUk?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中国常驻联合国代表团发言人就美国等国发表涉华人权错误言论发表谈话 - 新华网"
-    },
-    {
-      "event": "空中“瞭望哨”守护内蒙古绿水青山 - 新华网",
-      "published": "2026-12-06T03:42:59+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odVpBWHBOVlpGeENnYUQ4c25BQWQ1MTF4ZXhsMXBackNxUTBIcmpDbEFVT1lIX21DU29QLThLZUg3UTEtMjhOZVJnci1zWDYxTHpHYzl5MHZETkxtc1RqR0VsTUlkWUJmcWw0Smx3czZrSFB1MGc?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "空中“瞭望哨”守护内蒙古绿水青山 - 新华网"
-    },
-    {
-      "event": "燃烧的征程丨第五集 薪火之燃 - 新华网",
-      "published": "2026-12-06T03:26:54+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuOFcxcFpzNTlxczN1VUVNcTB3MkEyLW42NzhfQzdNUloyTzhwNGU0STRJSllhUGRsN3FJT2JSY1h1Y2l2ZkUyanJHS2JfcWRCX3lYNFVsM0tzckJNc1BfTFJkdXhTbDVCazktWHBKdS1JLWNXbzFJ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "燃烧的征程丨第五集 薪火之燃 - 新华网"
-    },
-    {
-      "event": "广西印发平陆运河经济带建设“十五五”实施方案 - 证券时报网",
-      "published": "2026-12-06T03:17:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFXzdIVk43WHpZOThBZ0tldUlXRnl0WXFFZ2U5QnNfNmJIdlBJUUh3ZW55eXVZbm1FR2RfbUdvT0lVdWhxZnBOUmF5Q3JqNHVjSTZUX0ZtZGtjVnkt?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "广西印发平陆运河经济带建设“十五五”实施方案 - 证券时报网"
-    },
-    {
-      "event": "广西将完善以平陆运河为牵引的江海连通网络 打造中国与东盟互联互通新纽带 - 证券时报网",
-      "published": "2026-12-06T03:17:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12OVB5c1NoZmhkVU9GVmZKWEdqS0VXbjZ3ZlR4VHdWQTRRLVBPUWQwanRka09lNXRFTlBXeldZVXFINkUxLXBvMXpkV2dVRmZSb1VTNmhQNXcyZWZB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "广西将完善以平陆运河为牵引的江海连通网络 打造中国与东盟互联互通新纽带 - 证券时报网"
-    },
-    {
-      "event": "亿航EH216-S在西班牙利里亚完成应急响应飞行验证 - 证券时报网",
-      "published": "2026-12-06T03:12:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVUG5Oa1FOVWhjM1RNSG9BSWJuOVNYN1d4VnRKaWdzbjRDaUpJWmZUbjhkR0tDMFhoSzdTbTRMM3cyTXFOb245bEUxX2xGLVdaOXdyWG1KVUNSSGFS?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "亿航EH216-S在西班牙利里亚完成应急响应飞行验证 - 证券时报网"
+      "event": "比特币暴跌！24小时内全网超53万人爆仓",
+      "originalTitle": "比特币暴跌！24小时内全网超53万人爆仓",
+      "published": "2026-12-05T15:48:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/838859",
+      "evidenceLevel": "headline-only"
     }
   ],
   "quality": {
     "mode": "limited",
     "indicatorCount": 7,
-    "news24hCount": 10,
+    "news24hCount": 3,
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [],
     "unavailableIndicators": [
       "gold"
     ],
-    "unavailableNewsSources": []
+    "unavailableNewsSources": [
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
   }
 }
