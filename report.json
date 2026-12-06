@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-05",
-  "date": "更新于北京时间 2026-12-05 21:21",
-  "reportDate": "2026-12-05",
-  "updatedAt": "2026-12-05T21:21:03+08:00",
+  "edition": "财经晨报 · 2026-12-06",
+  "date": "更新于北京时间 2026-12-06 10:18",
+  "reportDate": "2026-12-06",
+  "updatedAt": "2026-12-06T10:18:52+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-05 财经资料（待核验）",
+    "title": "2026-12-06 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -33,6 +33,18 @@
         },
         {
           "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
           "paragraphs": [],
@@ -40,18 +52,6 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-01：98.28 美元/桶；较 2026-11-30 变化 -0.85 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         }
@@ -65,15 +65,15 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "98.28 美元/桶；变化 -0.85 美元/桶",
+          "title": "Brent 原油期货",
+          "summary": "91.63 美元/桶；变化 -1.31 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-01；前值 99.13（2026-11-30）；来源：FRED / 原始发布机构。"
+            "观测日 2026-12-04；前值 92.94（2026-12-03）；来源：Yahoo Finance。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         },
@@ -150,9 +150,9 @@
         {
           "type": "explainer",
           "title": "美元兑人民币",
-          "summary": "6.6600 人民币/美元；变化 -0.0006 人民币/美元",
+          "summary": "6.6548 人民币/美元；变化 -0.0052 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-04；前值 6.6606（2026-12-03）；来源：Yahoo Finance。"
+            "观测日 2026-12-05；前值 6.6600（2026-12-04）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "习近平总书记同文艺工作者的故事",
+          "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T17:05:00+08:00；来源：新华网。",
+            "发布时间：2026-12-06T02:04:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838866"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zc3oxVkRLY0RXemk2R2VxZkNVM1VoX2ZJY1V2ak41S3d3bnloQldLZGpfQ2VCanZzdld3VExGd3JiN1ZpTGJyVTV2OVB1NFp6UlhxLU13SVFqSmJF?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "比特币暴跌！24小时内全网超53万人爆仓",
+          "title": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T15:48:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-06T01:35:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838859"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zYjVlbXBDMVRBaXBjVjktLU8yTVJlNGZMcHlkbUlfUVRNaFYzNmZnOUl6a0t6U1REbmstT203QWZjUnBXdVpHLWZySldvcTI3VmZNZTFYaGkxTHlf?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "文化中国行丨沂蒙花馍馍：把吉祥蒸进面团里 - 新华网",
+          "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T13:10:45+00:00；来源：新华网。",
+            "发布时间：2026-12-06T01:23:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85dGVDaFRjbEY1MmV4ajJkVmVvajFfUzd5YWd0UmZfeTZ1MzdSbml0TUZwWktLWFNEaXNiMGFxRk8xUmdzbXdOcUtyY0pmVzFDc2FFNDRETHQtMWo5cFFBcm13b1NkZ2lxSUR6UmRxbC1Eekl6TlE4?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40Mnh3MFRDUG5vZnpTV1RfTndpRXpfd0pPVDU3QTBlaUxZY1c5a0ZMSVZtXy1kRC1LNlA2RVlqNnFiMkc1Mlk5TWZxT3o1TEFTOWotbUF0dmZwc1U?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "“国社之镜·世纪光影”城市主题展暨“中国之夜”对话会在德国举行 - 新华网",
+          "title": "山东实施支持海洋经济发展促进高质量充分就业行动 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T13:01:56+00:00；来源：新华网。",
+            "发布时间：2026-12-06T01:22:27+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzQ2xjbXBjblBPOWFTZ0hEUkFiSnVvQWxlUTJtUWVuWWctOE1wWUdrbXE3bU5OcFY3VktmX3BsTHh6SjF6WGZXbWZoYTY4Tlh0NzNDSVlpYkUxZkpkMzdIXzNjZnZJOXd6N3UxTlRqaFdwV3QyZGxZRmlaV0xSN1E?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwcnJUZ2hTYkhpb1lCOFhVNGdHSnZ4cUhjZVdyMnRnMXBmeExaVFRKcWkxMDlXTnRiTmdqdFYxTUhsSU1MTDRnczFBcXNoSVFRQjlKYzlBOTRqb3RETGxMLXp6b2s3ZHJVNl9URWRmX18yVjd2WGxjSDhn?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "布隆迪一楼房倒塌致4人死亡 - 新华网",
+          "title": "广西印发平陆运河经济带建设“十五五”实施方案 - 新华社广西分社",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T12:52:52+00:00；来源：新华网。",
+            "发布时间：2026-12-06T01:00:34+00:00；来源：新华社广西分社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lNHd6cXQxVi05bkZrOUdqc21qNjFZOS11TjBVdUFCLVJfa1VteFd0dHc3V0VyZ2RhTWNCYl9sMEozVEpQc19zb3MzajhibDR0S0hGZ0JTaklDRml1RnZpWmdXWU9RME0xWVFXZ1lldjdMbW03eTVv?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80bllGcnhTdm1UcXU1cWpldXMxeEdKWUFzbU9odDJLc3A0cWtVT3c3YTFzZ1pLTVhFOFpVVV8zVmhRUmRRM2x2RTJGb2lELVVMdFRjSnBka3JTWUN0bUpobFIxUkFCS2g0N28wc0dQTWxGdjJuSjFQcnExaw?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "千位一线投资人齐聚北京，链接创投生态新机遇 - 证券时报网",
+          "title": "百家机构调研，603883，两次分红+一次回购！8只高股息股被盯上 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T12:49:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-06T00:05:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuTEx0eVZ2bVVKcDNtcWFEZVRlWFlXZkdBVXpnemNRa3c1MnNZdFBUQmtBTFVkVE82X1Z3aTg5QWVtN0phU192LXV6RHZ6aVZsMDBVbEJGakNtV256?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XOWpvMkhGbUs2aGYwSEZ3R3d0N1l4OGpOMDgxUzJaZEVZR1dYWDFWQXdVRWNwVVJjZFJvREJjUjh1TEVxTFpfNmlxM09PV0lGNWNBTlJBa3k3R0FD?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "内蒙古出现今冬首次“水煮黄河”奇观 - 新华网",
+          "title": "呼和浩特深耕绿色算力新赛道 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T12:32:30+00:00；来源：新华网。",
+            "发布时间：2026-12-06T00:00:38+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wcnRZUVhaVUpWTlpqWlk2d3poY2VKUlc1Sm9hMEt6RkpBbUJ1TWluQktYTmtPUTN0VmI0SEtaWkhBNWdUZ0dsWWVTSUdTdW9qOGYxZGpJMVVyVkNUaHdZMDZzRW5TMTR2TVFWSVg0OFFObHEzVU53?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2a2dpYXA5M2JGenlDVEd0cDZ2cldVc053RnA3a2ZBZENNOWhfRzlwc2xoeGNGSW5PLTRncVgyM0lKUGdfTzVfb2xJTVFKRFI2c3hNSmxhUkZ1R3A0SFZseW42cGxwYWlXaEt0ZWJOeGVfUzZNQ1FJd1hfWlBfcGc?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "全球陆上单体最大风电第二批首台风机并网 - 证券时报网",
+          "title": "大巴乘客讲述沈海高速福鼎段吉坑隧道遇险经历 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T12:30:12+00:00；来源：证券时报网。",
+            "发布时间：2026-12-05T23:55:51+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15UlZSdE5JSmJ6LTloRnYzLWJQdG1UTmVvdDNrSmd0SV9ZdFRhUmpKODM1X3ZmOXZKYVRBcV85U2pSWngxSE91RW8tS1hrU0hCOHZhLXVDWG80MUZl?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Id3g0dDZ1U3FWOENGQ3VVRFRiR25qd0JkLUdYcjFnVW9uc3U4emNFb0VBTVFfU25JU2xFQWFmZlE4MUpnWEhHUWhlV0RrV3ppMVZyRHdvRzlzSU1fVVFMWjBkU19JMnl5YlA5M0VhUUNtSlBZVVRpei1KMWxPMW8?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "综合消息丨美方误打自家战机？特朗普称正在调查 - 新华网",
+          "title": "全球首座百吨级“稻米造血”工厂投产 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T12:26:09+00:00；来源：新华网。",
+            "发布时间：2026-12-05T23:38:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ba2pzTEF6VkFDVlNrRDVUUVVXZVNOMUQ5TjFLSDhpQ1E5LWxYS29aaUVKYzZzWWNGNUREVzRBcEtJazl0OUR3M3dsT1NvTG5DNkY1MEc2WG1JWGNHRTVWbHNPTDI2Mk5ucUZhRUhYRHo1Rkx5Nm56cElYNjNYYjg?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DSGNYeHg2Umt3aU1lVmlIU0U4R1dMQjJNVWpJVmRtelZ1S24zU1FXUHN3WVJzMlFwazRaZUhhLVpLR0h1MFRpd1NYZE1zWWJyVV91b2tuWU4zeTJx?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "获批！这家银行，入股33家农商行 - 证券时报网",
+          "title": "中国驻沙特使馆发布安全提醒 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-05T12:11:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-05T23:25:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFVGxPYl9JMjFYS2dTMHlYX2JDX2lZTFpmUFI0SjNPcHJvX21Kd0pHdkJBRmw3Nk5xbjZVN3ZPZWdkeDhpREYxV1VKR2xvRlRyWkphSklQRHJiS0xl?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BY1pUVmt2TkJZUUJoZExSNW1SOFBwbWxzUkRoNngxVnlLNU5qdXZlZWVkR19jcjFwZkNlVTZ2RzF3SlIzOW45ZmpoSVgzQ2ZSbGJaOTJEQ2dTcDVV?oc=5"
             }
           ]
         }
@@ -345,7 +345,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 58 课：情景分析",
+      "title": "第 59 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -379,13 +379,18 @@
   ],
   "sources": [
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-04"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-05"
     },
     {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-04"
     },
     {
@@ -394,14 +399,9 @@
       "asOf": "2026-12-04"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-04"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-03"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
@@ -409,141 +409,141 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-01"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
     },
     {
-      "title": "习近平总书记同文艺工作者的故事",
-      "url": "https://www.cnstock.com/commonDetail/838866",
-      "asOf": "2026-12-05T17:05:00+08:00"
+      "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zc3oxVkRLY0RXemk2R2VxZkNVM1VoX2ZJY1V2ak41S3d3bnloQldLZGpfQ2VCanZzdld3VExGd3JiN1ZpTGJyVTV2OVB1NFp6UlhxLU13SVFqSmJF?oc=5",
+      "asOf": "2026-12-06T02:04:00+00:00"
     },
     {
-      "title": "比特币暴跌！24小时内全网超53万人爆仓",
-      "url": "https://www.cnstock.com/commonDetail/838859",
-      "asOf": "2026-12-05T15:48:00+08:00"
+      "title": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zYjVlbXBDMVRBaXBjVjktLU8yTVJlNGZMcHlkbUlfUVRNaFYzNmZnOUl6a0t6U1REbmstT203QWZjUnBXdVpHLWZySldvcTI3VmZNZTFYaGkxTHlf?oc=5",
+      "asOf": "2026-12-06T01:35:00+00:00"
     },
     {
-      "title": "文化中国行丨沂蒙花馍馍：把吉祥蒸进面团里 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85dGVDaFRjbEY1MmV4ajJkVmVvajFfUzd5YWd0UmZfeTZ1MzdSbml0TUZwWktLWFNEaXNiMGFxRk8xUmdzbXdOcUtyY0pmVzFDc2FFNDRETHQtMWo5cFFBcm13b1NkZ2lxSUR6UmRxbC1Eekl6TlE4?oc=5",
-      "asOf": "2026-12-05T13:10:45+00:00"
+      "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40Mnh3MFRDUG5vZnpTV1RfTndpRXpfd0pPVDU3QTBlaUxZY1c5a0ZMSVZtXy1kRC1LNlA2RVlqNnFiMkc1Mlk5TWZxT3o1TEFTOWotbUF0dmZwc1U?oc=5",
+      "asOf": "2026-12-06T01:23:00+00:00"
     },
     {
-      "title": "“国社之镜·世纪光影”城市主题展暨“中国之夜”对话会在德国举行 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzQ2xjbXBjblBPOWFTZ0hEUkFiSnVvQWxlUTJtUWVuWWctOE1wWUdrbXE3bU5OcFY3VktmX3BsTHh6SjF6WGZXbWZoYTY4Tlh0NzNDSVlpYkUxZkpkMzdIXzNjZnZJOXd6N3UxTlRqaFdwV3QyZGxZRmlaV0xSN1E?oc=5",
-      "asOf": "2026-12-05T13:01:56+00:00"
+      "title": "山东实施支持海洋经济发展促进高质量充分就业行动 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwcnJUZ2hTYkhpb1lCOFhVNGdHSnZ4cUhjZVdyMnRnMXBmeExaVFRKcWkxMDlXTnRiTmdqdFYxTUhsSU1MTDRnczFBcXNoSVFRQjlKYzlBOTRqb3RETGxMLXp6b2s3ZHJVNl9URWRmX18yVjd2WGxjSDhn?oc=5",
+      "asOf": "2026-12-06T01:22:27+00:00"
     },
     {
-      "title": "布隆迪一楼房倒塌致4人死亡 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lNHd6cXQxVi05bkZrOUdqc21qNjFZOS11TjBVdUFCLVJfa1VteFd0dHc3V0VyZ2RhTWNCYl9sMEozVEpQc19zb3MzajhibDR0S0hGZ0JTaklDRml1RnZpWmdXWU9RME0xWVFXZ1lldjdMbW03eTVv?oc=5",
-      "asOf": "2026-12-05T12:52:52+00:00"
+      "title": "广西印发平陆运河经济带建设“十五五”实施方案 - 新华社广西分社",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80bllGcnhTdm1UcXU1cWpldXMxeEdKWUFzbU9odDJLc3A0cWtVT3c3YTFzZ1pLTVhFOFpVVV8zVmhRUmRRM2x2RTJGb2lELVVMdFRjSnBka3JTWUN0bUpobFIxUkFCS2g0N28wc0dQTWxGdjJuSjFQcnExaw?oc=5",
+      "asOf": "2026-12-06T01:00:34+00:00"
     },
     {
-      "title": "千位一线投资人齐聚北京，链接创投生态新机遇 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuTEx0eVZ2bVVKcDNtcWFEZVRlWFlXZkdBVXpnemNRa3c1MnNZdFBUQmtBTFVkVE82X1Z3aTg5QWVtN0phU192LXV6RHZ6aVZsMDBVbEJGakNtV256?oc=5",
-      "asOf": "2026-12-05T12:49:00+00:00"
+      "title": "百家机构调研，603883，两次分红+一次回购！8只高股息股被盯上 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XOWpvMkhGbUs2aGYwSEZ3R3d0N1l4OGpOMDgxUzJaZEVZR1dYWDFWQXdVRWNwVVJjZFJvREJjUjh1TEVxTFpfNmlxM09PV0lGNWNBTlJBa3k3R0FD?oc=5",
+      "asOf": "2026-12-06T00:05:00+00:00"
     },
     {
-      "title": "内蒙古出现今冬首次“水煮黄河”奇观 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wcnRZUVhaVUpWTlpqWlk2d3poY2VKUlc1Sm9hMEt6RkpBbUJ1TWluQktYTmtPUTN0VmI0SEtaWkhBNWdUZ0dsWWVTSUdTdW9qOGYxZGpJMVVyVkNUaHdZMDZzRW5TMTR2TVFWSVg0OFFObHEzVU53?oc=5",
-      "asOf": "2026-12-05T12:32:30+00:00"
+      "title": "呼和浩特深耕绿色算力新赛道 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2a2dpYXA5M2JGenlDVEd0cDZ2cldVc053RnA3a2ZBZENNOWhfRzlwc2xoeGNGSW5PLTRncVgyM0lKUGdfTzVfb2xJTVFKRFI2c3hNSmxhUkZ1R3A0SFZseW42cGxwYWlXaEt0ZWJOeGVfUzZNQ1FJd1hfWlBfcGc?oc=5",
+      "asOf": "2026-12-06T00:00:38+00:00"
     },
     {
-      "title": "全球陆上单体最大风电第二批首台风机并网 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15UlZSdE5JSmJ6LTloRnYzLWJQdG1UTmVvdDNrSmd0SV9ZdFRhUmpKODM1X3ZmOXZKYVRBcV85U2pSWngxSE91RW8tS1hrU0hCOHZhLXVDWG80MUZl?oc=5",
-      "asOf": "2026-12-05T12:30:12+00:00"
+      "title": "大巴乘客讲述沈海高速福鼎段吉坑隧道遇险经历 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Id3g0dDZ1U3FWOENGQ3VVRFRiR25qd0JkLUdYcjFnVW9uc3U4emNFb0VBTVFfU25JU2xFQWFmZlE4MUpnWEhHUWhlV0RrV3ppMVZyRHdvRzlzSU1fVVFMWjBkU19JMnl5YlA5M0VhUUNtSlBZVVRpei1KMWxPMW8?oc=5",
+      "asOf": "2026-12-05T23:55:51+00:00"
     },
     {
-      "title": "综合消息丨美方误打自家战机？特朗普称正在调查 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ba2pzTEF6VkFDVlNrRDVUUVVXZVNOMUQ5TjFLSDhpQ1E5LWxYS29aaUVKYzZzWWNGNUREVzRBcEtJazl0OUR3M3dsT1NvTG5DNkY1MEc2WG1JWGNHRTVWbHNPTDI2Mk5ucUZhRUhYRHo1Rkx5Nm56cElYNjNYYjg?oc=5",
-      "asOf": "2026-12-05T12:26:09+00:00"
+      "title": "全球首座百吨级“稻米造血”工厂投产 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DSGNYeHg2Umt3aU1lVmlIU0U4R1dMQjJNVWpJVmRtelZ1S24zU1FXUHN3WVJzMlFwazRaZUhhLVpLR0h1MFRpd1NYZE1zWWJyVV91b2tuWU4zeTJx?oc=5",
+      "asOf": "2026-12-05T23:38:00+00:00"
     },
     {
-      "title": "获批！这家银行，入股33家农商行 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFVGxPYl9JMjFYS2dTMHlYX2JDX2lZTFpmUFI0SjNPcHJvX21Kd0pHdkJBRmw3Nk5xbjZVN3ZPZWdkeDhpREYxV1VKR2xvRlRyWkphSklQRHJiS0xl?oc=5",
-      "asOf": "2026-12-05T12:11:00+00:00"
+      "title": "中国驻沙特使馆发布安全提醒 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BY1pUVmt2TkJZUUJoZExSNW1SOFBwbWxzUkRoNngxVnlLNU5qdXZlZWVkR19jcjFwZkNlVTZ2RzF3SlIzOW45ZmpoSVgzQ2ZSbGJaOTJEQ2dTcDVV?oc=5",
+      "asOf": "2026-12-05T23:25:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "习近平总书记同文艺工作者的故事",
-      "originalTitle": "习近平总书记同文艺工作者的故事",
-      "published": "2026-12-05T17:05:00+08:00",
-      "publisher": "新华网",
-      "url": "https://www.cnstock.com/commonDetail/838866",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "比特币暴跌！24小时内全网超53万人爆仓",
-      "originalTitle": "比特币暴跌！24小时内全网超53万人爆仓",
-      "published": "2026-12-05T15:48:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838859",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "文化中国行丨沂蒙花馍馍：把吉祥蒸进面团里 - 新华网",
-      "published": "2026-12-05T13:10:45+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85dGVDaFRjbEY1MmV4ajJkVmVvajFfUzd5YWd0UmZfeTZ1MzdSbml0TUZwWktLWFNEaXNiMGFxRk8xUmdzbXdOcUtyY0pmVzFDc2FFNDRETHQtMWo5cFFBcm13b1NkZ2lxSUR6UmRxbC1Eekl6TlE4?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "文化中国行丨沂蒙花馍馍：把吉祥蒸进面团里 - 新华网"
-    },
-    {
-      "event": "“国社之镜·世纪光影”城市主题展暨“中国之夜”对话会在德国举行 - 新华网",
-      "published": "2026-12-05T13:01:56+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzQ2xjbXBjblBPOWFTZ0hEUkFiSnVvQWxlUTJtUWVuWWctOE1wWUdrbXE3bU5OcFY3VktmX3BsTHh6SjF6WGZXbWZoYTY4Tlh0NzNDSVlpYkUxZkpkMzdIXzNjZnZJOXd6N3UxTlRqaFdwV3QyZGxZRmlaV0xSN1E?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "“国社之镜·世纪光影”城市主题展暨“中国之夜”对话会在德国举行 - 新华网"
-    },
-    {
-      "event": "布隆迪一楼房倒塌致4人死亡 - 新华网",
-      "published": "2026-12-05T12:52:52+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lNHd6cXQxVi05bkZrOUdqc21qNjFZOS11TjBVdUFCLVJfa1VteFd0dHc3V0VyZ2RhTWNCYl9sMEozVEpQc19zb3MzajhibDR0S0hGZ0JTaklDRml1RnZpWmdXWU9RME0xWVFXZ1lldjdMbW03eTVv?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "布隆迪一楼房倒塌致4人死亡 - 新华网"
-    },
-    {
-      "event": "千位一线投资人齐聚北京，链接创投生态新机遇 - 证券时报网",
-      "published": "2026-12-05T12:49:00+00:00",
+      "event": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶 - 证券时报网",
+      "published": "2026-12-06T02:04:00+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuTEx0eVZ2bVVKcDNtcWFEZVRlWFlXZkdBVXpnemNRa3c1MnNZdFBUQmtBTFVkVE82X1Z3aTg5QWVtN0phU192LXV6RHZ6aVZsMDBVbEJGakNtV256?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zc3oxVkRLY0RXemk2R2VxZkNVM1VoX2ZJY1V2ak41S3d3bnloQldLZGpfQ2VCanZzdld3VExGd3JiN1ZpTGJyVTV2OVB1NFp6UlhxLU13SVFqSmJF?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "千位一线投资人齐聚北京，链接创投生态新机遇 - 证券时报网"
+      "originalTitle": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶 - 证券时报网"
     },
     {
-      "event": "内蒙古出现今冬首次“水煮黄河”奇观 - 新华网",
-      "published": "2026-12-05T12:32:30+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wcnRZUVhaVUpWTlpqWlk2d3poY2VKUlc1Sm9hMEt6RkpBbUJ1TWluQktYTmtPUTN0VmI0SEtaWkhBNWdUZ0dsWWVTSUdTdW9qOGYxZGpJMVVyVkNUaHdZMDZzRW5TMTR2TVFWSVg0OFFObHEzVU53?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "内蒙古出现今冬首次“水煮黄河”奇观 - 新华网"
-    },
-    {
-      "event": "全球陆上单体最大风电第二批首台风机并网 - 证券时报网",
-      "published": "2026-12-05T12:30:12+00:00",
+      "event": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制 - 证券时报网",
+      "published": "2026-12-06T01:35:00+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15UlZSdE5JSmJ6LTloRnYzLWJQdG1UTmVvdDNrSmd0SV9ZdFRhUmpKODM1X3ZmOXZKYVRBcV85U2pSWngxSE91RW8tS1hrU0hCOHZhLXVDWG80MUZl?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zYjVlbXBDMVRBaXBjVjktLU8yTVJlNGZMcHlkbUlfUVRNaFYzNmZnOUl6a0t6U1REbmstT203QWZjUnBXdVpHLWZySldvcTI3VmZNZTFYaGkxTHlf?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "全球陆上单体最大风电第二批首台风机并网 - 证券时报网"
+      "originalTitle": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制 - 证券时报网"
     },
     {
-      "event": "综合消息丨美方误打自家战机？特朗普称正在调查 - 新华网",
-      "published": "2026-12-05T12:26:09+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ba2pzTEF6VkFDVlNrRDVUUVVXZVNOMUQ5TjFLSDhpQ1E5LWxYS29aaUVKYzZzWWNGNUREVzRBcEtJazl0OUR3M3dsT1NvTG5DNkY1MEc2WG1JWGNHRTVWbHNPTDI2Mk5ucUZhRUhYRHo1Rkx5Nm56cElYNjNYYjg?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "综合消息丨美方误打自家战机？特朗普称正在调查 - 新华网"
-    },
-    {
-      "event": "获批！这家银行，入股33家农商行 - 证券时报网",
-      "published": "2026-12-05T12:11:00+00:00",
+      "event": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 证券时报网",
+      "published": "2026-12-06T01:23:00+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFVGxPYl9JMjFYS2dTMHlYX2JDX2lZTFpmUFI0SjNPcHJvX21Kd0pHdkJBRmw3Nk5xbjZVN3ZPZWdkeDhpREYxV1VKR2xvRlRyWkphSklQRHJiS0xl?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40Mnh3MFRDUG5vZnpTV1RfTndpRXpfd0pPVDU3QTBlaUxZY1c5a0ZMSVZtXy1kRC1LNlA2RVlqNnFiMkc1Mlk5TWZxT3o1TEFTOWotbUF0dmZwc1U?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "获批！这家银行，入股33家农商行 - 证券时报网"
+      "originalTitle": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 证券时报网"
+    },
+    {
+      "event": "山东实施支持海洋经济发展促进高质量充分就业行动 - 新华网",
+      "published": "2026-12-06T01:22:27+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwcnJUZ2hTYkhpb1lCOFhVNGdHSnZ4cUhjZVdyMnRnMXBmeExaVFRKcWkxMDlXTnRiTmdqdFYxTUhsSU1MTDRnczFBcXNoSVFRQjlKYzlBOTRqb3RETGxMLXp6b2s3ZHJVNl9URWRmX18yVjd2WGxjSDhn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "山东实施支持海洋经济发展促进高质量充分就业行动 - 新华网"
+    },
+    {
+      "event": "广西印发平陆运河经济带建设“十五五”实施方案 - 新华社广西分社",
+      "published": "2026-12-06T01:00:34+00:00",
+      "publisher": "新华社广西分社",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80bllGcnhTdm1UcXU1cWpldXMxeEdKWUFzbU9odDJLc3A0cWtVT3c3YTFzZ1pLTVhFOFpVVV8zVmhRUmRRM2x2RTJGb2lELVVMdFRjSnBka3JTWUN0bUpobFIxUkFCS2g0N28wc0dQTWxGdjJuSjFQcnExaw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "广西印发平陆运河经济带建设“十五五”实施方案 - 新华社广西分社"
+    },
+    {
+      "event": "百家机构调研，603883，两次分红+一次回购！8只高股息股被盯上 - 证券时报网",
+      "published": "2026-12-06T00:05:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XOWpvMkhGbUs2aGYwSEZ3R3d0N1l4OGpOMDgxUzJaZEVZR1dYWDFWQXdVRWNwVVJjZFJvREJjUjh1TEVxTFpfNmlxM09PV0lGNWNBTlJBa3k3R0FD?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "百家机构调研，603883，两次分红+一次回购！8只高股息股被盯上 - 证券时报网"
+    },
+    {
+      "event": "呼和浩特深耕绿色算力新赛道 - 新华网",
+      "published": "2026-12-06T00:00:38+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2a2dpYXA5M2JGenlDVEd0cDZ2cldVc053RnA3a2ZBZENNOWhfRzlwc2xoeGNGSW5PLTRncVgyM0lKUGdfTzVfb2xJTVFKRFI2c3hNSmxhUkZ1R3A0SFZseW42cGxwYWlXaEt0ZWJOeGVfUzZNQ1FJd1hfWlBfcGc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "呼和浩特深耕绿色算力新赛道 - 新华网"
+    },
+    {
+      "event": "大巴乘客讲述沈海高速福鼎段吉坑隧道遇险经历 - 新华网",
+      "published": "2026-12-05T23:55:51+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Id3g0dDZ1U3FWOENGQ3VVRFRiR25qd0JkLUdYcjFnVW9uc3U4emNFb0VBTVFfU25JU2xFQWFmZlE4MUpnWEhHUWhlV0RrV3ppMVZyRHdvRzlzSU1fVVFMWjBkU19JMnl5YlA5M0VhUUNtSlBZVVRpei1KMWxPMW8?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "大巴乘客讲述沈海高速福鼎段吉坑隧道遇险经历 - 新华网"
+    },
+    {
+      "event": "全球首座百吨级“稻米造血”工厂投产 - 证券时报网",
+      "published": "2026-12-05T23:38:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DSGNYeHg2Umt3aU1lVmlIU0U4R1dMQjJNVWpJVmRtelZ1S24zU1FXUHN3WVJzMlFwazRaZUhhLVpLR0h1MFRpd1NYZE1zWWJyVV91b2tuWU4zeTJx?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "全球首座百吨级“稻米造血”工厂投产 - 证券时报网"
+    },
+    {
+      "event": "中国驻沙特使馆发布安全提醒 - 证券时报网",
+      "published": "2026-12-05T23:25:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BY1pUVmt2TkJZUUJoZExSNW1SOFBwbWxzUkRoNngxVnlLNU5qdXZlZWVkR19jcjFwZkNlVTZ2RzF3SlIzOW45ZmpoSVgzQ2ZSbGJaOTJEQ2dTcDVV?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国驻沙特使馆发布安全提醒 - 证券时报网"
     }
   ],
   "quality": {
@@ -557,9 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: HTTPError",
-      "article: ValueError",
-      "article: ValueError"
+      "中国证券网原文: URLError"
     ]
   }
 }

@@ -1,0 +1,563 @@
+{
+  "edition": "财经晨报 · 2026-12-06",
+  "date": "更新于北京时间 2026-12-06 10:18",
+  "reportDate": "2026-12-06",
+  "updatedAt": "2026-12-06T10:18:52+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-06 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-04：7,297.07 点；较 2026-12-03 变化 -108.91 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "91.63 美元/桶；变化 -1.31 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 92.94（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.86 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 4.86（2026-12-02）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.08 %；变化 +0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 5.07（2026-12-02）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "104.90 点；变化 -0.14 点",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 105.04（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,297.07 点；变化 -108.91 点",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 7,405.98（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,186.78 点；变化 -586.24 点",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 24,773.02（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.6548 人民币/美元；变化 -0.0052 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-05；前值 6.6600（2026-12-04）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T02:04:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zc3oxVkRLY0RXemk2R2VxZkNVM1VoX2ZJY1V2ak41S3d3bnloQldLZGpfQ2VCanZzdld3VExGd3JiN1ZpTGJyVTV2OVB1NFp6UlhxLU13SVFqSmJF?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T01:35:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zYjVlbXBDMVRBaXBjVjktLU8yTVJlNGZMcHlkbUlfUVRNaFYzNmZnOUl6a0t6U1REbmstT203QWZjUnBXdVpHLWZySldvcTI3VmZNZTFYaGkxTHlf?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T01:23:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40Mnh3MFRDUG5vZnpTV1RfTndpRXpfd0pPVDU3QTBlaUxZY1c5a0ZMSVZtXy1kRC1LNlA2RVlqNnFiMkc1Mlk5TWZxT3o1TEFTOWotbUF0dmZwc1U?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "山东实施支持海洋经济发展促进高质量充分就业行动 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T01:22:27+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwcnJUZ2hTYkhpb1lCOFhVNGdHSnZ4cUhjZVdyMnRnMXBmeExaVFRKcWkxMDlXTnRiTmdqdFYxTUhsSU1MTDRnczFBcXNoSVFRQjlKYzlBOTRqb3RETGxMLXp6b2s3ZHJVNl9URWRmX18yVjd2WGxjSDhn?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "广西印发平陆运河经济带建设“十五五”实施方案 - 新华社广西分社",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T01:00:34+00:00；来源：新华社广西分社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80bllGcnhTdm1UcXU1cWpldXMxeEdKWUFzbU9odDJLc3A0cWtVT3c3YTFzZ1pLTVhFOFpVVV8zVmhRUmRRM2x2RTJGb2lELVVMdFRjSnBka3JTWUN0bUpobFIxUkFCS2g0N28wc0dQTWxGdjJuSjFQcnExaw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "百家机构调研，603883，两次分红+一次回购！8只高股息股被盯上 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T00:05:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XOWpvMkhGbUs2aGYwSEZ3R3d0N1l4OGpOMDgxUzJaZEVZR1dYWDFWQXdVRWNwVVJjZFJvREJjUjh1TEVxTFpfNmlxM09PV0lGNWNBTlJBa3k3R0FD?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "呼和浩特深耕绿色算力新赛道 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T00:00:38+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2a2dpYXA5M2JGenlDVEd0cDZ2cldVc053RnA3a2ZBZENNOWhfRzlwc2xoeGNGSW5PLTRncVgyM0lKUGdfTzVfb2xJTVFKRFI2c3hNSmxhUkZ1R3A0SFZseW42cGxwYWlXaEt0ZWJOeGVfUzZNQ1FJd1hfWlBfcGc?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "大巴乘客讲述沈海高速福鼎段吉坑隧道遇险经历 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T23:55:51+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Id3g0dDZ1U3FWOENGQ3VVRFRiR25qd0JkLUdYcjFnVW9uc3U4emNFb0VBTVFfU25JU2xFQWFmZlE4MUpnWEhHUWhlV0RrV3ppMVZyRHdvRzlzSU1fVVFMWjBkU19JMnl5YlA5M0VhUUNtSlBZVVRpei1KMWxPMW8?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "全球首座百吨级“稻米造血”工厂投产 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T23:38:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DSGNYeHg2Umt3aU1lVmlIU0U4R1dMQjJNVWpJVmRtelZ1S24zU1FXUHN3WVJzMlFwazRaZUhhLVpLR0h1MFRpd1NYZE1zWWJyVV91b2tuWU4zeTJx?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中国驻沙特使馆发布安全提醒 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-05T23:25:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BY1pUVmt2TkJZUUJoZExSNW1SOFBwbWxzUkRoNngxVnlLNU5qdXZlZWVkR19jcjFwZkNlVTZ2RzF3SlIzOW45ZmpoSVgzQ2ZSbGJaOTJEQ2dTcDVV?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 59 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-03 前值 7405.9800，2026-12-04 现值 7297.0698，变化 -108.9102。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zc3oxVkRLY0RXemk2R2VxZkNVM1VoX2ZJY1V2ak41S3d3bnloQldLZGpfQ2VCanZzdld3VExGd3JiN1ZpTGJyVTV2OVB1NFp6UlhxLU13SVFqSmJF?oc=5",
+      "asOf": "2026-12-06T02:04:00+00:00"
+    },
+    {
+      "title": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zYjVlbXBDMVRBaXBjVjktLU8yTVJlNGZMcHlkbUlfUVRNaFYzNmZnOUl6a0t6U1REbmstT203QWZjUnBXdVpHLWZySldvcTI3VmZNZTFYaGkxTHlf?oc=5",
+      "asOf": "2026-12-06T01:35:00+00:00"
+    },
+    {
+      "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40Mnh3MFRDUG5vZnpTV1RfTndpRXpfd0pPVDU3QTBlaUxZY1c5a0ZMSVZtXy1kRC1LNlA2RVlqNnFiMkc1Mlk5TWZxT3o1TEFTOWotbUF0dmZwc1U?oc=5",
+      "asOf": "2026-12-06T01:23:00+00:00"
+    },
+    {
+      "title": "山东实施支持海洋经济发展促进高质量充分就业行动 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwcnJUZ2hTYkhpb1lCOFhVNGdHSnZ4cUhjZVdyMnRnMXBmeExaVFRKcWkxMDlXTnRiTmdqdFYxTUhsSU1MTDRnczFBcXNoSVFRQjlKYzlBOTRqb3RETGxMLXp6b2s3ZHJVNl9URWRmX18yVjd2WGxjSDhn?oc=5",
+      "asOf": "2026-12-06T01:22:27+00:00"
+    },
+    {
+      "title": "广西印发平陆运河经济带建设“十五五”实施方案 - 新华社广西分社",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80bllGcnhTdm1UcXU1cWpldXMxeEdKWUFzbU9odDJLc3A0cWtVT3c3YTFzZ1pLTVhFOFpVVV8zVmhRUmRRM2x2RTJGb2lELVVMdFRjSnBka3JTWUN0bUpobFIxUkFCS2g0N28wc0dQTWxGdjJuSjFQcnExaw?oc=5",
+      "asOf": "2026-12-06T01:00:34+00:00"
+    },
+    {
+      "title": "百家机构调研，603883，两次分红+一次回购！8只高股息股被盯上 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XOWpvMkhGbUs2aGYwSEZ3R3d0N1l4OGpOMDgxUzJaZEVZR1dYWDFWQXdVRWNwVVJjZFJvREJjUjh1TEVxTFpfNmlxM09PV0lGNWNBTlJBa3k3R0FD?oc=5",
+      "asOf": "2026-12-06T00:05:00+00:00"
+    },
+    {
+      "title": "呼和浩特深耕绿色算力新赛道 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2a2dpYXA5M2JGenlDVEd0cDZ2cldVc053RnA3a2ZBZENNOWhfRzlwc2xoeGNGSW5PLTRncVgyM0lKUGdfTzVfb2xJTVFKRFI2c3hNSmxhUkZ1R3A0SFZseW42cGxwYWlXaEt0ZWJOeGVfUzZNQ1FJd1hfWlBfcGc?oc=5",
+      "asOf": "2026-12-06T00:00:38+00:00"
+    },
+    {
+      "title": "大巴乘客讲述沈海高速福鼎段吉坑隧道遇险经历 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Id3g0dDZ1U3FWOENGQ3VVRFRiR25qd0JkLUdYcjFnVW9uc3U4emNFb0VBTVFfU25JU2xFQWFmZlE4MUpnWEhHUWhlV0RrV3ppMVZyRHdvRzlzSU1fVVFMWjBkU19JMnl5YlA5M0VhUUNtSlBZVVRpei1KMWxPMW8?oc=5",
+      "asOf": "2026-12-05T23:55:51+00:00"
+    },
+    {
+      "title": "全球首座百吨级“稻米造血”工厂投产 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DSGNYeHg2Umt3aU1lVmlIU0U4R1dMQjJNVWpJVmRtelZ1S24zU1FXUHN3WVJzMlFwazRaZUhhLVpLR0h1MFRpd1NYZE1zWWJyVV91b2tuWU4zeTJx?oc=5",
+      "asOf": "2026-12-05T23:38:00+00:00"
+    },
+    {
+      "title": "中国驻沙特使馆发布安全提醒 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BY1pUVmt2TkJZUUJoZExSNW1SOFBwbWxzUkRoNngxVnlLNU5qdXZlZWVkR19jcjFwZkNlVTZ2RzF3SlIzOW45ZmpoSVgzQ2ZSbGJaOTJEQ2dTcDVV?oc=5",
+      "asOf": "2026-12-05T23:25:00+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶 - 证券时报网",
+      "published": "2026-12-06T02:04:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zc3oxVkRLY0RXemk2R2VxZkNVM1VoX2ZJY1V2ak41S3d3bnloQldLZGpfQ2VCanZzdld3VExGd3JiN1ZpTGJyVTV2OVB1NFp6UlhxLU13SVFqSmJF?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶 - 证券时报网"
+    },
+    {
+      "event": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制 - 证券时报网",
+      "published": "2026-12-06T01:35:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zYjVlbXBDMVRBaXBjVjktLU8yTVJlNGZMcHlkbUlfUVRNaFYzNmZnOUl6a0t6U1REbmstT203QWZjUnBXdVpHLWZySldvcTI3VmZNZTFYaGkxTHlf?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制 - 证券时报网"
+    },
+    {
+      "event": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 证券时报网",
+      "published": "2026-12-06T01:23:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40Mnh3MFRDUG5vZnpTV1RfTndpRXpfd0pPVDU3QTBlaUxZY1c5a0ZMSVZtXy1kRC1LNlA2RVlqNnFiMkc1Mlk5TWZxT3o1TEFTOWotbUF0dmZwc1U?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 证券时报网"
+    },
+    {
+      "event": "山东实施支持海洋经济发展促进高质量充分就业行动 - 新华网",
+      "published": "2026-12-06T01:22:27+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwcnJUZ2hTYkhpb1lCOFhVNGdHSnZ4cUhjZVdyMnRnMXBmeExaVFRKcWkxMDlXTnRiTmdqdFYxTUhsSU1MTDRnczFBcXNoSVFRQjlKYzlBOTRqb3RETGxMLXp6b2s3ZHJVNl9URWRmX18yVjd2WGxjSDhn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "山东实施支持海洋经济发展促进高质量充分就业行动 - 新华网"
+    },
+    {
+      "event": "广西印发平陆运河经济带建设“十五五”实施方案 - 新华社广西分社",
+      "published": "2026-12-06T01:00:34+00:00",
+      "publisher": "新华社广西分社",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80bllGcnhTdm1UcXU1cWpldXMxeEdKWUFzbU9odDJLc3A0cWtVT3c3YTFzZ1pLTVhFOFpVVV8zVmhRUmRRM2x2RTJGb2lELVVMdFRjSnBka3JTWUN0bUpobFIxUkFCS2g0N28wc0dQTWxGdjJuSjFQcnExaw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "广西印发平陆运河经济带建设“十五五”实施方案 - 新华社广西分社"
+    },
+    {
+      "event": "百家机构调研，603883，两次分红+一次回购！8只高股息股被盯上 - 证券时报网",
+      "published": "2026-12-06T00:05:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XOWpvMkhGbUs2aGYwSEZ3R3d0N1l4OGpOMDgxUzJaZEVZR1dYWDFWQXdVRWNwVVJjZFJvREJjUjh1TEVxTFpfNmlxM09PV0lGNWNBTlJBa3k3R0FD?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "百家机构调研，603883，两次分红+一次回购！8只高股息股被盯上 - 证券时报网"
+    },
+    {
+      "event": "呼和浩特深耕绿色算力新赛道 - 新华网",
+      "published": "2026-12-06T00:00:38+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2a2dpYXA5M2JGenlDVEd0cDZ2cldVc053RnA3a2ZBZENNOWhfRzlwc2xoeGNGSW5PLTRncVgyM0lKUGdfTzVfb2xJTVFKRFI2c3hNSmxhUkZ1R3A0SFZseW42cGxwYWlXaEt0ZWJOeGVfUzZNQ1FJd1hfWlBfcGc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "呼和浩特深耕绿色算力新赛道 - 新华网"
+    },
+    {
+      "event": "大巴乘客讲述沈海高速福鼎段吉坑隧道遇险经历 - 新华网",
+      "published": "2026-12-05T23:55:51+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Id3g0dDZ1U3FWOENGQ3VVRFRiR25qd0JkLUdYcjFnVW9uc3U4emNFb0VBTVFfU25JU2xFQWFmZlE4MUpnWEhHUWhlV0RrV3ppMVZyRHdvRzlzSU1fVVFMWjBkU19JMnl5YlA5M0VhUUNtSlBZVVRpei1KMWxPMW8?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "大巴乘客讲述沈海高速福鼎段吉坑隧道遇险经历 - 新华网"
+    },
+    {
+      "event": "全球首座百吨级“稻米造血”工厂投产 - 证券时报网",
+      "published": "2026-12-05T23:38:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DSGNYeHg2Umt3aU1lVmlIU0U4R1dMQjJNVWpJVmRtelZ1S24zU1FXUHN3WVJzMlFwazRaZUhhLVpLR0h1MFRpd1NYZE1zWWJyVV91b2tuWU4zeTJx?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "全球首座百吨级“稻米造血”工厂投产 - 证券时报网"
+    },
+    {
+      "event": "中国驻沙特使馆发布安全提醒 - 证券时报网",
+      "published": "2026-12-05T23:25:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BY1pUVmt2TkJZUUJoZExSNW1SOFBwbWxzUkRoNngxVnlLNU5qdXZlZWVkR19jcjFwZkNlVTZ2RzF3SlIzOW45ZmpoSVgzQ2ZSbGJaOTJEQ2dTcDVV?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国驻沙特使馆发布安全提醒 - 证券时报网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "中国证券网原文: URLError"
+    ]
+  }
+}
