@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-06",
-  "date": "更新于北京时间 2026-12-06 15:36",
+  "date": "更新于北京时间 2026-12-06 16:07",
   "reportDate": "2026-12-06",
-  "updatedAt": "2026-12-06T15:36:13+08:00",
+  "updatedAt": "2026-12-06T16:07:18+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -177,31 +177,121 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+          "title": "我国自研500兆瓦冲击式水轮机转轮在西藏安装就位 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-06T13:04:00+08:00；来源：新华社。",
+            "发布时间：2026-12-06T08:01:07+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838918"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UTUduZldvZ1ZYczFJZ3FHTUVxbEtGLXFUVUwxWmdoaEpiTzdQclppTDJlMnhUckY5ZjBsdTJWNXU3ZjE4OVFIbG9NbGdhV1hfMXE2S2dOSmN2aUFaWi0wdnZqaFVJNnNyOHJndm1lUS1kZ0ZJVTV3?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+          "title": "聚焦“人工智能+”脑机接口，国家知识产权局最新发布！ - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-06T11:38:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-06T07:57:35+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/838912"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zVFh6TnZzWUF5NF9KX0VTU2Y2dnFGemdxUmduQ2FPWEJ4SHhJMjgya1RKTUcyWW9BU191bXQ5SHAxRFJEWTlCS3Vjek84X0hOa3dUZUpNRWhRY1lv?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "230个银行账户被冻结！300477，多重问题缠身 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T07:54:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzRlZheG8xdzJqekJ2eWE2dk9FS0hxMHY1aExVQmJfNFFSNXFoQVRCQzRTeE9KYnFQa251UXBqVllnOURTVkt1bmk0Tm1oYVNMRWFsc1V4X05iOUZh?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "低空经济“飞”出发展新赛道 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T07:51:04+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xbVB4dkhvc3Z1WlBXaGRuMzJCeVowNjF1OEh4djZfYTBELTZBb2JoenBVZnZBSHU0TXMweVl0eVp2WlFEODNNRlVVeXJLejZSeGI3azVyQkI3UTdfNW40UE1Lekh3bnc5bk01LWE4aGpZR3ZuMEl3?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "隧道起火怎么办？这些逃生知识要记住 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T07:50:55+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rWnVMODNBSU9qQXh1cElaR1EtSmk2WlBRSVFMdTRKUWRnVUdPcVlRLVMyQzZOdkxwaVhBUFhDNFdQc2RlMmhDUnFPVzhqaC0xZTBnWDQ5WmhOblZsRk4zUjBtWUhBZzRlWGdTLTduUUF4WkQ3WVVDWVphM2ptc0E?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "朝鲜《劳动新闻》：以社会主义为核心的朝中友谊万古长青 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T07:49:46+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Pd2NsdnVfU21NZE9yZ3YyMFlxUmZqV1g3a2oyeUtobno5QWV4bTA5UElzZXhtYmdMWVhNQi1VaEFldDdrQUZwODJlUnlkbnpMamVkbnpnY3JlRXRzcEF4b0ZlTnVsY2JsSHBoNzlNOXk0UGJqN2xz?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "沈海高速福鼎段隧道事故伤者病情趋稳 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T07:45:16+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZW1BUVNyLVA4STRHdHJaa196MS1BZlJxbUlLYWNoRzROd2poYXJUb2x6ZHRkVzI2TF8ydGs2UlVDMmJsOWcwSzh1OTlUN196ZHN4bXB3THRxTm5WSzdmcFYzRVpnSXcwVXlJVHQzSmprbWZxSFFDdUNOazV1d1VYTjY5SQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "全球单机容量最大冲击式水电机组转轮在西藏完成安装 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-06T07:36:05+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ETjItcFI4d3VsdkcydHp5SVd1YzdLbmp0Sjl0bjhwZlByQl9Ub1FiLXRaMlZncXVzbWdaWUNmN3NtYk5sQ2xickp6ZkY3NlBBTF9yblltc1pQaEdPam5MRGJMYjlUSkxxNVc5U1N1WG9hbXdnYWtsOGh3NTdGb2M?oc=5"
             }
           ]
         },
@@ -232,96 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2txb2RDUEFpQ3FVZUVfUHAyUHZ3bHdBanRvbXUtNVRWc01LWlVrZHpzNlRvOUtRd2hOYU81MUdObFhMU2NLMHJQQzVjSjMxenB4dzNhaXR6ZmRKV09OSXVpMVB4Y0tJWGNEblJMYng2RUVJbjVaM0hmQ3JDdFJXakxn?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "辽宁发布暴雪、大风蓝色预警 局地将现大雪到暴雪 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T06:58:26+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZFNIc2V4djBnbEFBeWVHbHRFbmREcmFodGxWc0JpUVhsWWFFRHdhazNDVENSeFJqd1hZT3FYaXZwQTdmT1kxQVJlbVVQSUJnZk1zUndJcXNrSDk2c2liN09QN3F6Tm1uTG5tdHM0cHhmTFVLNVBxMDZFbFNhZ0U?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "浙江省特种机器人安全与创新联合体成立 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T06:53:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MdXhCMVBhOXVyWVFEUWNsMk02LTF0dmxqUUFUOXBWQmVIbnhwcHBPdlB1aXJYZ0pGcVBvMHNaNTI4UWFxbm96eUdhM3ZhaUFMSmJjdGxCdDBTOExT?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "日本央行：计划在下一次货币政策会议上将政策利率从目前的1.25%上调至1.5% - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T06:37:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbEZCSmR6WXRBVDFLSV9FakZabFhWNTQwZ2puNzk2NDNqM0RZOEM2QmRlRnlCakRUUFNJRWVhYU1vMHlDakZMN0tKTEFlVUpVbGlEWjRlaTlCcWZj?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "中科机器人大脑研究院落户武汉经开区 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T06:37:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IY3ZXSlpPZWZCN3VvSXUzaDQwT1BIYkhoLU9ubFZUTEFXQTcxQVJrZ2VIVHBkSEdGYjBFSHRqdEpldFZtaHdjNkNmVTFNRjZsVHZEU2dycklpb1lB?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "以军袭击哈马斯加沙地带军事负责人 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T06:28:29+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IV2tMQkxNWmlad3lZclhHdVV3a2RmbGZ5ZThfWTNZWG5OQ25oMXJTbEZIWkhLRkNwZHI4UFdoZ09id2toeGcybEppVEhnZ2kwT1JUNUoxeFJXMkI1VzY4U0M2RHpEOEtfZWFGTnVWZ1lqdERYemRCLV8tRGtFbm8?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-06T06:16:51+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqd1hfSkJLSmdtTUw4QjJ4S2VjSGhaZ0FPS1FubmU0ZXJUZE1TXzc4SEF2aDV2S3lySWNWbThpMUEzeXhleXFMV0hVQ3NvS2FMMXFLM2xmeXBGeVpD?oc=5"
             }
           ]
         }
@@ -379,8 +379,8 @@
   ],
   "sources": [
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-04"
     },
     {
@@ -389,18 +389,13 @@
       "asOf": "2026-12-04"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-04"
     },
     {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-04"
     },
     {
@@ -414,14 +409,49 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
-      "url": "https://www.cnstock.com/commonDetail/838918",
-      "asOf": "2026-12-06T13:04:00+08:00"
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-04"
     },
     {
-      "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
-      "url": "https://www.cnstock.com/commonDetail/838912",
-      "asOf": "2026-12-06T11:38:00+08:00"
+      "title": "我国自研500兆瓦冲击式水轮机转轮在西藏安装就位 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UTUduZldvZ1ZYczFJZ3FHTUVxbEtGLXFUVUwxWmdoaEpiTzdQclppTDJlMnhUckY5ZjBsdTJWNXU3ZjE4OVFIbG9NbGdhV1hfMXE2S2dOSmN2aUFaWi0wdnZqaFVJNnNyOHJndm1lUS1kZ0ZJVTV3?oc=5",
+      "asOf": "2026-12-06T08:01:07+00:00"
+    },
+    {
+      "title": "聚焦“人工智能+”脑机接口，国家知识产权局最新发布！ - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zVFh6TnZzWUF5NF9KX0VTU2Y2dnFGemdxUmduQ2FPWEJ4SHhJMjgya1RKTUcyWW9BU191bXQ5SHAxRFJEWTlCS3Vjek84X0hOa3dUZUpNRWhRY1lv?oc=5",
+      "asOf": "2026-12-06T07:57:35+00:00"
+    },
+    {
+      "title": "230个银行账户被冻结！300477，多重问题缠身 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzRlZheG8xdzJqekJ2eWE2dk9FS0hxMHY1aExVQmJfNFFSNXFoQVRCQzRTeE9KYnFQa251UXBqVllnOURTVkt1bmk0Tm1oYVNMRWFsc1V4X05iOUZh?oc=5",
+      "asOf": "2026-12-06T07:54:00+00:00"
+    },
+    {
+      "title": "低空经济“飞”出发展新赛道 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xbVB4dkhvc3Z1WlBXaGRuMzJCeVowNjF1OEh4djZfYTBELTZBb2JoenBVZnZBSHU0TXMweVl0eVp2WlFEODNNRlVVeXJLejZSeGI3azVyQkI3UTdfNW40UE1Lekh3bnc5bk01LWE4aGpZR3ZuMEl3?oc=5",
+      "asOf": "2026-12-06T07:51:04+00:00"
+    },
+    {
+      "title": "隧道起火怎么办？这些逃生知识要记住 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rWnVMODNBSU9qQXh1cElaR1EtSmk2WlBRSVFMdTRKUWRnVUdPcVlRLVMyQzZOdkxwaVhBUFhDNFdQc2RlMmhDUnFPVzhqaC0xZTBnWDQ5WmhOblZsRk4zUjBtWUhBZzRlWGdTLTduUUF4WkQ3WVVDWVphM2ptc0E?oc=5",
+      "asOf": "2026-12-06T07:50:55+00:00"
+    },
+    {
+      "title": "朝鲜《劳动新闻》：以社会主义为核心的朝中友谊万古长青 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Pd2NsdnVfU21NZE9yZ3YyMFlxUmZqV1g3a2oyeUtobno5QWV4bTA5UElzZXhtYmdMWVhNQi1VaEFldDdrQUZwODJlUnlkbnpMamVkbnpnY3JlRXRzcEF4b0ZlTnVsY2JsSHBoNzlNOXk0UGJqN2xz?oc=5",
+      "asOf": "2026-12-06T07:49:46+00:00"
+    },
+    {
+      "title": "沈海高速福鼎段隧道事故伤者病情趋稳 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZW1BUVNyLVA4STRHdHJaa196MS1BZlJxbUlLYWNoRzROd2poYXJUb2x6ZHRkVzI2TF8ydGs2UlVDMmJsOWcwSzh1OTlUN196ZHN4bXB3THRxTm5WSzdmcFYzRVpnSXcwVXlJVHQzSmprbWZxSFFDdUNOazV1d1VYTjY5SQ?oc=5",
+      "asOf": "2026-12-06T07:45:16+00:00"
+    },
+    {
+      "title": "全球单机容量最大冲击式水电机组转轮在西藏完成安装 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ETjItcFI4d3VsdkcydHp5SVd1YzdLbmp0Sjl0bjhwZlByQl9Ub1FiLXRaMlZncXVzbWdaWUNmN3NtYk5sQ2xickp6ZkY3NlBBTF9yblltc1pQaEdPam5MRGJMYjlUSkxxNVc5U1N1WG9hbXdnYWtsOGh3NTdGb2M?oc=5",
+      "asOf": "2026-12-06T07:36:05+00:00"
     },
     {
       "title": "扎波罗热核电站确认恢复外部供电 - 证券时报网",
@@ -432,54 +462,72 @@
       "title": "新华社消息丨国务院安委办对福建泉州、山西太原开展安全生产约谈 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2txb2RDUEFpQ3FVZUVfUHAyUHZ3bHdBanRvbXUtNVRWc01LWlVrZHpzNlRvOUtRd2hOYU81MUdObFhMU2NLMHJQQzVjSjMxenB4dzNhaXR6ZmRKV09OSXVpMVB4Y0tJWGNEblJMYng2RUVJbjVaM0hmQ3JDdFJXakxn?oc=5",
       "asOf": "2026-12-06T07:01:24+00:00"
-    },
-    {
-      "title": "辽宁发布暴雪、大风蓝色预警 局地将现大雪到暴雪 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZFNIc2V4djBnbEFBeWVHbHRFbmREcmFodGxWc0JpUVhsWWFFRHdhazNDVENSeFJqd1hZT3FYaXZwQTdmT1kxQVJlbVVQSUJnZk1zUndJcXNrSDk2c2liN09QN3F6Tm1uTG5tdHM0cHhmTFVLNVBxMDZFbFNhZ0U?oc=5",
-      "asOf": "2026-12-06T06:58:26+00:00"
-    },
-    {
-      "title": "浙江省特种机器人安全与创新联合体成立 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MdXhCMVBhOXVyWVFEUWNsMk02LTF0dmxqUUFUOXBWQmVIbnhwcHBPdlB1aXJYZ0pGcVBvMHNaNTI4UWFxbm96eUdhM3ZhaUFMSmJjdGxCdDBTOExT?oc=5",
-      "asOf": "2026-12-06T06:53:00+00:00"
-    },
-    {
-      "title": "日本央行：计划在下一次货币政策会议上将政策利率从目前的1.25%上调至1.5% - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbEZCSmR6WXRBVDFLSV9FakZabFhWNTQwZ2puNzk2NDNqM0RZOEM2QmRlRnlCakRUUFNJRWVhYU1vMHlDakZMN0tKTEFlVUpVbGlEWjRlaTlCcWZj?oc=5",
-      "asOf": "2026-12-06T06:37:00+00:00"
-    },
-    {
-      "title": "中科机器人大脑研究院落户武汉经开区 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IY3ZXSlpPZWZCN3VvSXUzaDQwT1BIYkhoLU9ubFZUTEFXQTcxQVJrZ2VIVHBkSEdGYjBFSHRqdEpldFZtaHdjNkNmVTFNRjZsVHZEU2dycklpb1lB?oc=5",
-      "asOf": "2026-12-06T06:37:00+00:00"
-    },
-    {
-      "title": "以军袭击哈马斯加沙地带军事负责人 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IV2tMQkxNWmlad3lZclhHdVV3a2RmbGZ5ZThfWTNZWG5OQ25oMXJTbEZIWkhLRkNwZHI4UFdoZ09id2toeGcybEppVEhnZ2kwT1JUNUoxeFJXMkI1VzY4U0M2RHpEOEtfZWFGTnVWZ1lqdERYemRCLV8tRGtFbm8?oc=5",
-      "asOf": "2026-12-06T06:28:29+00:00"
-    },
-    {
-      "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqd1hfSkJLSmdtTUw4QjJ4S2VjSGhaZ0FPS1FubmU0ZXJUZE1TXzc4SEF2aDV2S3lySWNWbThpMUEzeXhleXFMV0hVQ3NvS2FMMXFLM2xmeXBGeVpD?oc=5",
-      "asOf": "2026-12-06T06:16:51+00:00"
     }
   ],
   "events": [
     {
-      "event": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
-      "originalTitle": "新华全媒头条｜为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
-      "published": "2026-12-06T13:04:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/838918",
-      "evidenceLevel": "headline-only"
+      "event": "我国自研500兆瓦冲击式水轮机转轮在西藏安装就位 - 新华网",
+      "published": "2026-12-06T08:01:07+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UTUduZldvZ1ZYczFJZ3FHTUVxbEtGLXFUVUwxWmdoaEpiTzdQclppTDJlMnhUckY5ZjBsdTJWNXU3ZjE4OVFIbG9NbGdhV1hfMXE2S2dOSmN2aUFaWi0wdnZqaFVJNnNyOHJndm1lUS1kZ0ZJVTV3?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "我国自研500兆瓦冲击式水轮机转轮在西藏安装就位 - 新华网"
     },
     {
-      "event": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
-      "originalTitle": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
-      "published": "2026-12-06T11:38:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/838912",
-      "evidenceLevel": "headline-only"
+      "event": "聚焦“人工智能+”脑机接口，国家知识产权局最新发布！ - 证券时报网",
+      "published": "2026-12-06T07:57:35+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zVFh6TnZzWUF5NF9KX0VTU2Y2dnFGemdxUmduQ2FPWEJ4SHhJMjgya1RKTUcyWW9BU191bXQ5SHAxRFJEWTlCS3Vjek84X0hOa3dUZUpNRWhRY1lv?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "聚焦“人工智能+”脑机接口，国家知识产权局最新发布！ - 证券时报网"
+    },
+    {
+      "event": "230个银行账户被冻结！300477，多重问题缠身 - 证券时报网",
+      "published": "2026-12-06T07:54:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzRlZheG8xdzJqekJ2eWE2dk9FS0hxMHY1aExVQmJfNFFSNXFoQVRCQzRTeE9KYnFQa251UXBqVllnOURTVkt1bmk0Tm1oYVNMRWFsc1V4X05iOUZh?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "230个银行账户被冻结！300477，多重问题缠身 - 证券时报网"
+    },
+    {
+      "event": "低空经济“飞”出发展新赛道 - 新华网",
+      "published": "2026-12-06T07:51:04+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xbVB4dkhvc3Z1WlBXaGRuMzJCeVowNjF1OEh4djZfYTBELTZBb2JoenBVZnZBSHU0TXMweVl0eVp2WlFEODNNRlVVeXJLejZSeGI3azVyQkI3UTdfNW40UE1Lekh3bnc5bk01LWE4aGpZR3ZuMEl3?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "低空经济“飞”出发展新赛道 - 新华网"
+    },
+    {
+      "event": "隧道起火怎么办？这些逃生知识要记住 - 新华网",
+      "published": "2026-12-06T07:50:55+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rWnVMODNBSU9qQXh1cElaR1EtSmk2WlBRSVFMdTRKUWRnVUdPcVlRLVMyQzZOdkxwaVhBUFhDNFdQc2RlMmhDUnFPVzhqaC0xZTBnWDQ5WmhOblZsRk4zUjBtWUhBZzRlWGdTLTduUUF4WkQ3WVVDWVphM2ptc0E?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "隧道起火怎么办？这些逃生知识要记住 - 新华网"
+    },
+    {
+      "event": "朝鲜《劳动新闻》：以社会主义为核心的朝中友谊万古长青 - 新华网",
+      "published": "2026-12-06T07:49:46+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Pd2NsdnVfU21NZE9yZ3YyMFlxUmZqV1g3a2oyeUtobno5QWV4bTA5UElzZXhtYmdMWVhNQi1VaEFldDdrQUZwODJlUnlkbnpMamVkbnpnY3JlRXRzcEF4b0ZlTnVsY2JsSHBoNzlNOXk0UGJqN2xz?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "朝鲜《劳动新闻》：以社会主义为核心的朝中友谊万古长青 - 新华网"
+    },
+    {
+      "event": "沈海高速福鼎段隧道事故伤者病情趋稳 - 新华网",
+      "published": "2026-12-06T07:45:16+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZW1BUVNyLVA4STRHdHJaa196MS1BZlJxbUlLYWNoRzROd2poYXJUb2x6ZHRkVzI2TF8ydGs2UlVDMmJsOWcwSzh1OTlUN196ZHN4bXB3THRxTm5WSzdmcFYzRVpnSXcwVXlJVHQzSmprbWZxSFFDdUNOazV1d1VYTjY5SQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "沈海高速福鼎段隧道事故伤者病情趋稳 - 新华网"
+    },
+    {
+      "event": "全球单机容量最大冲击式水电机组转轮在西藏完成安装 - 新华网",
+      "published": "2026-12-06T07:36:05+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ETjItcFI4d3VsdkcydHp5SVd1YzdLbmp0Sjl0bjhwZlByQl9Ub1FiLXRaMlZncXVzbWdaWUNmN3NtYk5sQ2xickp6ZkY3NlBBTF9yblltc1pQaEdPam5MRGJMYjlUSkxxNVc5U1N1WG9hbXdnYWtsOGh3NTdGb2M?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "全球单机容量最大冲击式水电机组转轮在西藏完成安装 - 新华网"
     },
     {
       "event": "扎波罗热核电站确认恢复外部供电 - 证券时报网",
@@ -496,54 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT2txb2RDUEFpQ3FVZUVfUHAyUHZ3bHdBanRvbXUtNVRWc01LWlVrZHpzNlRvOUtRd2hOYU81MUdObFhMU2NLMHJQQzVjSjMxenB4dzNhaXR6ZmRKV09OSXVpMVB4Y0tJWGNEblJMYng2RUVJbjVaM0hmQ3JDdFJXakxn?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "新华社消息丨国务院安委办对福建泉州、山西太原开展安全生产约谈 - 新华网"
-    },
-    {
-      "event": "辽宁发布暴雪、大风蓝色预警 局地将现大雪到暴雪 - 新华网",
-      "published": "2026-12-06T06:58:26+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZFNIc2V4djBnbEFBeWVHbHRFbmREcmFodGxWc0JpUVhsWWFFRHdhazNDVENSeFJqd1hZT3FYaXZwQTdmT1kxQVJlbVVQSUJnZk1zUndJcXNrSDk2c2liN09QN3F6Tm1uTG5tdHM0cHhmTFVLNVBxMDZFbFNhZ0U?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "辽宁发布暴雪、大风蓝色预警 局地将现大雪到暴雪 - 新华网"
-    },
-    {
-      "event": "浙江省特种机器人安全与创新联合体成立 - 证券时报网",
-      "published": "2026-12-06T06:53:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MdXhCMVBhOXVyWVFEUWNsMk02LTF0dmxqUUFUOXBWQmVIbnhwcHBPdlB1aXJYZ0pGcVBvMHNaNTI4UWFxbm96eUdhM3ZhaUFMSmJjdGxCdDBTOExT?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "浙江省特种机器人安全与创新联合体成立 - 证券时报网"
-    },
-    {
-      "event": "日本央行：计划在下一次货币政策会议上将政策利率从目前的1.25%上调至1.5% - 证券时报网",
-      "published": "2026-12-06T06:37:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CbEZCSmR6WXRBVDFLSV9FakZabFhWNTQwZ2puNzk2NDNqM0RZOEM2QmRlRnlCakRUUFNJRWVhYU1vMHlDakZMN0tKTEFlVUpVbGlEWjRlaTlCcWZj?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "日本央行：计划在下一次货币政策会议上将政策利率从目前的1.25%上调至1.5% - 证券时报网"
-    },
-    {
-      "event": "中科机器人大脑研究院落户武汉经开区 - 证券时报网",
-      "published": "2026-12-06T06:37:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IY3ZXSlpPZWZCN3VvSXUzaDQwT1BIYkhoLU9ubFZUTEFXQTcxQVJrZ2VIVHBkSEdGYjBFSHRqdEpldFZtaHdjNkNmVTFNRjZsVHZEU2dycklpb1lB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中科机器人大脑研究院落户武汉经开区 - 证券时报网"
-    },
-    {
-      "event": "以军袭击哈马斯加沙地带军事负责人 - 新华网",
-      "published": "2026-12-06T06:28:29+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IV2tMQkxNWmlad3lZclhHdVV3a2RmbGZ5ZThfWTNZWG5OQ25oMXJTbEZIWkhLRkNwZHI4UFdoZ09id2toeGcybEppVEhnZ2kwT1JUNUoxeFJXMkI1VzY4U0M2RHpEOEtfZWFGTnVWZ1lqdERYemRCLV8tRGtFbm8?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "以军袭击哈马斯加沙地带军事负责人 - 新华网"
-    },
-    {
-      "event": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引 - 证券时报网",
-      "published": "2026-12-06T06:16:51+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqd1hfSkJLSmdtTUw4QjJ4S2VjSGhaZ0FPS1FubmU0ZXJUZE1TXzc4SEF2aDV2S3lySWNWbThpMUEzeXhleXFMV0hVQ3NvS2FMMXFLM2xmeXBGeVpD?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引 - 证券时报网"
     }
   ],
   "quality": {
@@ -557,8 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError"
+      "中国证券网原文: URLError"
     ]
   }
 }
