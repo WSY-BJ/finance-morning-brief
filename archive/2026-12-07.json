@@ -1,0 +1,588 @@
+{
+  "edition": "财经晨报 · 2026-12-07",
+  "date": "更新于北京时间 2026-12-07 10:30",
+  "reportDate": "2026-12-07",
+  "updatedAt": "2026-12-07T10:30:33+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-07 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-04：7,297.07 点；较 2026-12-03 变化 -108.91 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "91.63 美元/桶；变化 -1.31 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 92.94（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.86 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 4.86（2026-12-02）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.08 %；变化 +0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-03；前值 5.07（2026-12-02）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "104.90 点；变化 -0.14 点",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 105.04（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,297.07 点；变化 -108.91 点",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 7,405.98（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,186.78 点；变化 -586.24 点",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 24,773.02（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.6600 人民币/美元；变化 -0.0006 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-04；前值 6.6606（2026-12-03）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "纽约股市启动每日23小时交易",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T10:27:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：新华社纽约12月6日电（记者 刘亚南）美国证券市场两大交易所当地时间6日开始新增隔夜交易时段交易，交易时段延长7个小时，即每个交易日可交易23个小时。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839163"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "稳市政策效果持续显现 多路资金加力入市",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T08:30:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839102"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "证监会通报上市公司治理专项行动阶段性进展",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T08:30:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：近日，中国证监会有关部门负责人就新一轮上市公司治理专项行动进展情况答记者问时表示，截至目前，违规占用资金已较峰值减少98%。下一步，证监会将保持整治违规占用担保高压态势，坚决遏制增量、化解存量、分类处置、从严追责，并积极配合有关部门推动背信"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839121"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T07:21:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/839095"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "脑机接口产业加速破局 产业链协同打开发展新空间",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T07:21:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/839096"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "DeepSeek等入股瓦力科技 后者业务含智能机器人 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T02:22:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PN0twWjRKZHJSOUc3Rm9qWng5NUUwOVNBcGotd1NXVWpaQW9DVHZFVVpPNE9zMjVXcFl4VGhBNDZldk1vaW82eU43cU5qVDRTZ3AwX2FVSExldDlt?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "以“浙商红”点亮金融报国路——浙商期货在证券基金期货行业党建创新成果展示交流会上作主题分享 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T02:11:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13eWhYMFBjUVNLV1VEUXhUU290Q1NwQVJsSHkwTERhRkwzOU5wSkJjajlyX0Z4TTZTUzRZMjJ4ZWJtMVNtT240VmpOZUFIa0FXeVFYZU9fVVFadHh6?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "燃烧的征程丨第六集 无界之燃 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T02:06:23+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWg3OXpraGM2WHphMFV0MC1mWWRKclJUTmt1Q0p5cU5yWjJ2ZmJxYTFuUnJkZ2c1VWpaby1fbXZZbU82cWFvNEJRbXNaRzBSM09HX1VLakFtOGhROUZsaEZ3anFjNDdrTENMWF9aNl9pN0dnZnlhUDI2RHFDSUVUS1hWNA?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "第十六届中国航展今日开幕 空军参展主战装备规模创历届之最 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T02:05:03+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fby0zMEI0aXplOG9LanZ1WEF4aFU2RWRpV0dxYkpiQ0oyajFkTUVoUlhwVktHdnBHbGNSVmstVXgyUmZLTWVDcUk2RWhXaTJVUFZybS01bVd0aHVw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "芯海科技携手同济大学完成专利转让 深化电池管理产学研合作 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T02:02:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yZjdqS0hLU2tScHo1QW5yVnZZbm1waERUalZqLVZnT3pIaWhFUlJLZjNuWUlhVHNvb0RRX3lBRGdGMmplRkcwOERJQjhwMDR2NFhuRGRDYW5uYXVE?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 60 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-03 前值 7405.9800，2026-12-04 现值 7297.0698，变化 -108.9102。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-03"
+    },
+    {
+      "title": "纽约股市启动每日23小时交易",
+      "url": "https://www.cnstock.com/commonDetail/839163",
+      "asOf": "2026-12-07T10:27:00+08:00"
+    },
+    {
+      "title": "稳市政策效果持续显现 多路资金加力入市",
+      "url": "https://www.cnstock.com/commonDetail/839102",
+      "asOf": "2026-12-07T08:30:00+08:00"
+    },
+    {
+      "title": "证监会通报上市公司治理专项行动阶段性进展",
+      "url": "https://www.cnstock.com/commonDetail/839121",
+      "asOf": "2026-12-07T08:30:00+08:00"
+    },
+    {
+      "title": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹",
+      "url": "https://www.cnstock.com/commonDetail/839095",
+      "asOf": "2026-12-07T07:21:00+08:00"
+    },
+    {
+      "title": "脑机接口产业加速破局 产业链协同打开发展新空间",
+      "url": "https://www.cnstock.com/commonDetail/839096",
+      "asOf": "2026-12-07T07:21:00+08:00"
+    },
+    {
+      "title": "DeepSeek等入股瓦力科技 后者业务含智能机器人 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PN0twWjRKZHJSOUc3Rm9qWng5NUUwOVNBcGotd1NXVWpaQW9DVHZFVVpPNE9zMjVXcFl4VGhBNDZldk1vaW82eU43cU5qVDRTZ3AwX2FVSExldDlt?oc=5",
+      "asOf": "2026-12-07T02:22:00+00:00"
+    },
+    {
+      "title": "以“浙商红”点亮金融报国路——浙商期货在证券基金期货行业党建创新成果展示交流会上作主题分享 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13eWhYMFBjUVNLV1VEUXhUU290Q1NwQVJsSHkwTERhRkwzOU5wSkJjajlyX0Z4TTZTUzRZMjJ4ZWJtMVNtT240VmpOZUFIa0FXeVFYZU9fVVFadHh6?oc=5",
+      "asOf": "2026-12-07T02:11:00+00:00"
+    },
+    {
+      "title": "燃烧的征程丨第六集 无界之燃 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWg3OXpraGM2WHphMFV0MC1mWWRKclJUTmt1Q0p5cU5yWjJ2ZmJxYTFuUnJkZ2c1VWpaby1fbXZZbU82cWFvNEJRbXNaRzBSM09HX1VLakFtOGhROUZsaEZ3anFjNDdrTENMWF9aNl9pN0dnZnlhUDI2RHFDSUVUS1hWNA?oc=5",
+      "asOf": "2026-12-07T02:06:23+00:00"
+    },
+    {
+      "title": "第十六届中国航展今日开幕 空军参展主战装备规模创历届之最 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fby0zMEI0aXplOG9LanZ1WEF4aFU2RWRpV0dxYkpiQ0oyajFkTUVoUlhwVktHdnBHbGNSVmstVXgyUmZLTWVDcUk2RWhXaTJVUFZybS01bVd0aHVw?oc=5",
+      "asOf": "2026-12-07T02:05:03+00:00"
+    },
+    {
+      "title": "芯海科技携手同济大学完成专利转让 深化电池管理产学研合作 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yZjdqS0hLU2tScHo1QW5yVnZZbm1waERUalZqLVZnT3pIaWhFUlJLZjNuWUlhVHNvb0RRX3lBRGdGMmplRkcwOERJQjhwMDR2NFhuRGRDYW5uYXVE?oc=5",
+      "asOf": "2026-12-07T02:02:00+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "纽约股市启动每日23小时交易",
+      "originalTitle": "纽约股市启动每日23小时交易",
+      "published": "2026-12-07T10:27:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/839163",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839163",
+        "retrievedAt": "2026-12-07T10:30:33.348224+08:00",
+        "sha256": "b325c5a8fd5986599fc8585874c3d29e66e220042ce39ea77237c33106e54f52",
+        "paragraphCount": 4,
+        "excerpt": "新华社纽约12月6日电（记者 刘亚南）美国证券市场两大交易所当地时间6日开始新增隔夜交易时段交易，交易时段延长7个小时，即每个交易日可交易23个小时。"
+      }
+    },
+    {
+      "event": "稳市政策效果持续显现 多路资金加力入市",
+      "originalTitle": "稳市政策效果持续显现 多路资金加力入市",
+      "published": "2026-12-07T08:30:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/839102",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839102",
+        "retrievedAt": "2026-12-07T10:30:33.348224+08:00",
+        "sha256": "1dd1c49c325dfef0b6c3a9db4f4e0365c3f90dc4fc800ba82f9abfacdaf71fb0",
+        "paragraphCount": 14,
+        "excerpt": "上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。"
+      }
+    },
+    {
+      "event": "证监会通报上市公司治理专项行动阶段性进展",
+      "originalTitle": "证监会通报上市公司治理专项行动阶段性进展",
+      "published": "2026-12-07T08:30:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/839121",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839121",
+        "retrievedAt": "2026-12-07T10:30:33.348224+08:00",
+        "sha256": "a0e8550779a56e5d0af1847ceccb94f773712b8a7790931899fbf6f07f2311ac",
+        "paragraphCount": 19,
+        "excerpt": "近日，中国证监会有关部门负责人就新一轮上市公司治理专项行动进展情况答记者问时表示，截至目前，违规占用资金已较峰值减少98%。下一步，证监会将保持整治违规占用担保高压态势，坚决遏制增量、化解存量、分类处置、从严追责，并积极配合有关部门推动背信"
+      }
+    },
+    {
+      "event": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹",
+      "originalTitle": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹",
+      "published": "2026-12-07T07:21:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/839095",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "脑机接口产业加速破局 产业链协同打开发展新空间",
+      "originalTitle": "脑机接口产业加速破局 产业链协同打开发展新空间",
+      "published": "2026-12-07T07:21:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/839096",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "DeepSeek等入股瓦力科技 后者业务含智能机器人 - 证券时报网",
+      "published": "2026-12-07T02:22:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PN0twWjRKZHJSOUc3Rm9qWng5NUUwOVNBcGotd1NXVWpaQW9DVHZFVVpPNE9zMjVXcFl4VGhBNDZldk1vaW82eU43cU5qVDRTZ3AwX2FVSExldDlt?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "DeepSeek等入股瓦力科技 后者业务含智能机器人 - 证券时报网"
+    },
+    {
+      "event": "以“浙商红”点亮金融报国路——浙商期货在证券基金期货行业党建创新成果展示交流会上作主题分享 - 证券时报网",
+      "published": "2026-12-07T02:11:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13eWhYMFBjUVNLV1VEUXhUU290Q1NwQVJsSHkwTERhRkwzOU5wSkJjajlyX0Z4TTZTUzRZMjJ4ZWJtMVNtT240VmpOZUFIa0FXeVFYZU9fVVFadHh6?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "以“浙商红”点亮金融报国路——浙商期货在证券基金期货行业党建创新成果展示交流会上作主题分享 - 证券时报网"
+    },
+    {
+      "event": "燃烧的征程丨第六集 无界之燃 - 新华网",
+      "published": "2026-12-07T02:06:23+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWg3OXpraGM2WHphMFV0MC1mWWRKclJUTmt1Q0p5cU5yWjJ2ZmJxYTFuUnJkZ2c1VWpaby1fbXZZbU82cWFvNEJRbXNaRzBSM09HX1VLakFtOGhROUZsaEZ3anFjNDdrTENMWF9aNl9pN0dnZnlhUDI2RHFDSUVUS1hWNA?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "燃烧的征程丨第六集 无界之燃 - 新华网"
+    },
+    {
+      "event": "第十六届中国航展今日开幕 空军参展主战装备规模创历届之最 - 证券时报网",
+      "published": "2026-12-07T02:05:03+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fby0zMEI0aXplOG9LanZ1WEF4aFU2RWRpV0dxYkpiQ0oyajFkTUVoUlhwVktHdnBHbGNSVmstVXgyUmZLTWVDcUk2RWhXaTJVUFZybS01bVd0aHVw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "第十六届中国航展今日开幕 空军参展主战装备规模创历届之最 - 证券时报网"
+    },
+    {
+      "event": "芯海科技携手同济大学完成专利转让 深化电池管理产学研合作 - 证券时报网",
+      "published": "2026-12-07T02:02:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yZjdqS0hLU2tScHo1QW5yVnZZbm1waERUalZqLVZnT3pIaWhFUlJLZjNuWUlhVHNvb0RRX3lBRGdGMmplRkcwOERJQjhwMDR2NFhuRGRDYW5uYXVE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "芯海科技携手同济大学完成专利转让 深化电池管理产学研合作 - 证券时报网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError"
+    ]
+  }
+}
