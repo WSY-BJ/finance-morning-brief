@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-07",
-  "date": "更新于北京时间 2026-12-07 15:49",
+  "date": "更新于北京时间 2026-12-07 16:15",
   "reportDate": "2026-12-07",
-  "updatedAt": "2026-12-07T15:49:33+08:00",
+  "updatedAt": "2026-12-07T16:15:21+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -177,151 +177,155 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "金融有温度，发展有底气：洪泽以金融“活水”润泽营商环境 - 新华网江苏频道",
+          "title": "超200架！C919，拿下大单",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T07:47:53+00:00；来源：新华网江苏频道。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-07T15:02:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月7日，在第十六届中国国际航空航天博览会（简称中国航展）上，中国商飞分别与中国国航、四川航空签署各20架，共计40架C919高原型飞机订单。东海集团与中国商飞签署20架C919飞机订单。中银金租与中国商飞签署60架飞机订单，包括50架C"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ReVVCbzVycDVTZXdVR0xVQm1jU01XQzFYUHFsV25TbnY3MVllU0ttdWlTMUJ4bnFTTWRYdHYxUXR0OVFhUnVmOEY5OXVJUjVUNEV3SkVNVDJKTzhFT2lYZnhVczRqWHE2cWpoZnZwb3FDVjY1?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839220"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "东安动力与AVL开启海外某混动项目合作 - 证券时报网",
+          "title": "年内获配超660亿元 公募定增重点布局科技领域",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T07:25:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-07T14:15:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯（记者 陈颖清）今年以来，公募机构参与上市公司定增的热情持续升温。公募排排网数据显示，截至12月7日，年内共有32家公募机构参与117只个股定增，合计获配金额663.27亿元，较去年同期大幅提升，参与范围也覆盖多个行业。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82QzNTYXlhWjVva0xud01xLWZISl9zLXFNdTdpVl9xS0R4VENqMmxPOGJ5SVhsVkNCZ3p5LXQ4T3JCX3p6WmJERkw0MW5icGZSbWs1TDRaRzZYUlU?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839196"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "洪宗华：以供给之“新”激发消费之“新” - 新华网",
+          "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T07:10:44+00:00；来源：新华网。",
+            "发布时间：2026-12-07T14:12:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yaXVqLXotR3EwYXBNOThVOVlFeWlYRnRnU2toLU1ta0oydkMyeTYxMVpfYkp0eGtmOVpjSlZ2TEVwNldNb2lMa21XU2JUSTlWV0Rxb2ozQkNxTXhqOUxIelBnODRIZUdzOXRqWFlDQUVlTWlmOURiZGZsRzU?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/839211"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "洪宗华：百事集团深耕中国市场 让科技创新扎根田间 - 新华网",
+          "title": "纽约股市启动每日23小时交易",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T07:10:28+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-07T10:27:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：新华社纽约12月6日电（记者 刘亚南）美国证券市场两大交易所当地时间6日开始新增隔夜交易时段交易，交易时段延长7个小时，即每个交易日可交易23个小时。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EV2hhMXBJRlFPbHJlUHJzRzlTUTFZaXR6TlRFYlBUUmtfbzFGWlFRajhGNXJGSGxvWmFGSThKWm1Yb1hiQ3FhaUV3XzkxMW9PeFRRTUttN19OdTVXWHFhbC1pV1A3Z2FFNFBLRWxKSDlhcjBGUjdJMmV0Q0o?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839163"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "孔旗：让AI在物理世界创造真实价值 - 新华网",
+          "title": "稳市政策效果持续显现 多路资金加力入市",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T07:09:38+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-07T08:30:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVJsOFg2TE4waUVyR01aTndOY1VOV0xQdkRFUjdvRW5MYzBIV3RBYlQ2N1NrT19WMWNyZ2E1bmhRY3RWNnQtcmg5NzZTU0tmNlM5OW1sXzZxUG5NRlhfU1psU3pZcTRsb0lVTmktY0dLR2ltOTVUTDl3ZmhXcXdSZjZSSEV4Zw?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839102"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "东北证券举办大湾区峰会 推出四项公司级产品和服务 - 证券时报网",
+          "title": "气派科技：并购并不局限于具体某一类先进封装产品标的 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T07:00:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-07T08:08:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TUDNqTlZPZEw0eFR3QVJBc24xTzY0bzV3OTZZZHJUbk9BWjVnNXduVFBuVTQyNmJxUDVTWnJCUjZuSXVGRHJMX2tScm1pWnd3dGlSQ3lNdU51aEp0?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiRVV5V1FhRnpUTi1ZekJYVkFfQkRWazkyMmZleDJkR0hDbHlwcjJDQ0Y4VkhmMVVvUG9LQmJGRHVwX0kyQ0V1eHNtZkgxV0FIUVc1dWZTSlpHNkdO?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "2026装备制造业发展大会|郑丽梅：以数智技能人才培育 夯实装备制造高质量发展根基 - 新华网",
+          "title": "香港金管局推出7天离岸人民币流动资金投标安排 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T06:56:15+00:00；来源：新华网。",
+            "发布时间：2026-12-07T07:57:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CN3VfUEduWkZTalJoU3hJTzVJZHNhTDZUUEdfRTVOWDcyNjM4U2tFOE8zNHd2eDJnMm9zeFo3OWM0dUlfeHVZRGNvQi05d3VhQjVIT2lNWGIteFhqaHpCTTFXRTNTWVZMVndfblBLVUJQQVRweEVEbXJKQzFmdw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xd2VKMWJLUThYT2tHcDdyYzBvOUJyZTlYY0MzQUtzMzNOY3FSNG5PWEhXZFFMQVlPWWR1NTBKMS16VGs5RDE0Z0hhUW91am01bzM1LVRyQXQzdHM?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中国移动助力呼和浩特低空经济规模化发展 - 新华网",
+          "title": "米东区亮相《300秒看家乡》：塞外稻乡铺金浪 绿电追光兴百业 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T06:53:34+00:00；来源：新华网。",
+            "发布时间：2026-12-07T07:55:27+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdWpiblB3WXFGMUtDWURIdnFKUUZlOTlDRGE0TEhPNkV3THJOT1dWdC0yTElnSjFXSTdnYW5FYWdLM0hiZkdyY1NtVWh4aWNPRndldEVLcTd3bW5TWFR4OGNXcHliblR1RG5DV0xpN3FJLW5MWXc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRCNG05Nk9Pc3UyblRVMGdxekdCa2M0UHJESnBkS0xNbXdKRzk2b2JST3dENnQtRTM3cEg3TlEwVTIwMXcyYWZjSmZDVEVUaXFCYmkzdFlodWE1TlZNbzlOSzVkYThzbjNlTTFVT2ZFaHJoTkFBUlBHMmFhbjFmSg?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "乒乓球——混合团体世界杯颁奖仪式举行 - 新华网",
+          "title": "七部中国影片亮相波兰“中国电影节” - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T06:49:52+00:00；来源：新华网。",
+            "发布时间：2026-12-07T07:55:06+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaEhhYWlqVDNQWFVNTTZtU3FjNlZUY3A3NmdXdUxQLVhwb3U4SEV2Q3gwQUoybkJZRXJLUE1jLUZLMTAxT0ZVWGdtcmFhMDNsZk9QMGNfY18zSVgzXzRuTmZYTDR5UkVZTmZlQVRDN0VqTUhCalgyTEo5Yl9TM1RYMw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VXzVMT3BYS1NZUUJfMUtCaG11S09PRWtYR0tvY1ZhVm1RQ3Q5RUFpcHMyU194QURvYWNxa2xOQ2NuMkJKSnhsSGI2NkUwSlFfa3Jsa0ZZcUN0Z2NyeEJBT1BtZ1pveGVOQWpJVjdDczhGTWxseko3Nk9QZnlTak0?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "美国国安局考虑限制AI辅助密码技术研究 - 证券时报网",
+          "title": "伊州区亮相《300秒看家乡》：瀚海丝路承古韵 甜美伊州展新貌 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T06:43:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-07T07:54:27+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fb1ZJNloyY2czMElzRkdOaE52VXd5MldiWktfRENHdlZCbHZTZXRTeEJXemktQnNNejlzdU5mcHBIUWIwTHFnZjBHUV9sSnNPa2RPc3hwbDhSVFg1?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlV1Z2V3YXRIQUl1TXpoNWhvbXVjTFFOaHFlUUdUeWhnZ2RjMW5XR1VJR3BlLVYzc0VkdFN3UVhCSXVvdFhnWkl6dWh4emVmSWNzX0hyeURBZEQ3MnBaenFxUTROd3ZfcjMzVXY3S0dwekROSFpyUHRtbWpDS0RMdg?oc=5"
             }
           ]
         }
@@ -399,11 +403,6 @@
       "asOf": "2026-12-04"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-04"
-    },
-    {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-03"
@@ -414,136 +413,169 @@
       "asOf": "2026-12-03"
     },
     {
-      "title": "金融有温度，发展有底气：洪泽以金融“活水”润泽营商环境 - 新华网江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ReVVCbzVycDVTZXdVR0xVQm1jU01XQzFYUHFsV25TbnY3MVllU0ttdWlTMUJ4bnFTTWRYdHYxUXR0OVFhUnVmOEY5OXVJUjVUNEV3SkVNVDJKTzhFT2lYZnhVczRqWHE2cWpoZnZwb3FDVjY1?oc=5",
-      "asOf": "2026-12-07T07:47:53+00:00"
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-04"
     },
     {
-      "title": "东安动力与AVL开启海外某混动项目合作 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82QzNTYXlhWjVva0xud01xLWZISl9zLXFNdTdpVl9xS0R4VENqMmxPOGJ5SVhsVkNCZ3p5LXQ4T3JCX3p6WmJERkw0MW5icGZSbWs1TDRaRzZYUlU?oc=5",
-      "asOf": "2026-12-07T07:25:00+00:00"
+      "title": "超200架！C919，拿下大单",
+      "url": "https://www.cnstock.com/commonDetail/839220",
+      "asOf": "2026-12-07T15:02:00+08:00"
     },
     {
-      "title": "洪宗华：以供给之“新”激发消费之“新” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yaXVqLXotR3EwYXBNOThVOVlFeWlYRnRnU2toLU1ta0oydkMyeTYxMVpfYkp0eGtmOVpjSlZ2TEVwNldNb2lMa21XU2JUSTlWV0Rxb2ozQkNxTXhqOUxIelBnODRIZUdzOXRqWFlDQUVlTWlmOURiZGZsRzU?oc=5",
-      "asOf": "2026-12-07T07:10:44+00:00"
+      "title": "年内获配超660亿元 公募定增重点布局科技领域",
+      "url": "https://www.cnstock.com/commonDetail/839196",
+      "asOf": "2026-12-07T14:15:00+08:00"
     },
     {
-      "title": "洪宗华：百事集团深耕中国市场 让科技创新扎根田间 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EV2hhMXBJRlFPbHJlUHJzRzlTUTFZaXR6TlRFYlBUUmtfbzFGWlFRajhGNXJGSGxvWmFGSThKWm1Yb1hiQ3FhaUV3XzkxMW9PeFRRTUttN19OdTVXWHFhbC1pV1A3Z2FFNFBLRWxKSDlhcjBGUjdJMmV0Q0o?oc=5",
-      "asOf": "2026-12-07T07:10:28+00:00"
+      "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
+      "url": "https://www.cnstock.com/commonDetail/839211",
+      "asOf": "2026-12-07T14:12:00+08:00"
     },
     {
-      "title": "孔旗：让AI在物理世界创造真实价值 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVJsOFg2TE4waUVyR01aTndOY1VOV0xQdkRFUjdvRW5MYzBIV3RBYlQ2N1NrT19WMWNyZ2E1bmhRY3RWNnQtcmg5NzZTU0tmNlM5OW1sXzZxUG5NRlhfU1psU3pZcTRsb0lVTmktY0dLR2ltOTVUTDl3ZmhXcXdSZjZSSEV4Zw?oc=5",
-      "asOf": "2026-12-07T07:09:38+00:00"
+      "title": "纽约股市启动每日23小时交易",
+      "url": "https://www.cnstock.com/commonDetail/839163",
+      "asOf": "2026-12-07T10:27:00+08:00"
     },
     {
-      "title": "东北证券举办大湾区峰会 推出四项公司级产品和服务 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TUDNqTlZPZEw0eFR3QVJBc24xTzY0bzV3OTZZZHJUbk9BWjVnNXduVFBuVTQyNmJxUDVTWnJCUjZuSXVGRHJMX2tScm1pWnd3dGlSQ3lNdU51aEp0?oc=5",
-      "asOf": "2026-12-07T07:00:00+00:00"
+      "title": "稳市政策效果持续显现 多路资金加力入市",
+      "url": "https://www.cnstock.com/commonDetail/839102",
+      "asOf": "2026-12-07T08:30:00+08:00"
     },
     {
-      "title": "2026装备制造业发展大会|郑丽梅：以数智技能人才培育 夯实装备制造高质量发展根基 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CN3VfUEduWkZTalJoU3hJTzVJZHNhTDZUUEdfRTVOWDcyNjM4U2tFOE8zNHd2eDJnMm9zeFo3OWM0dUlfeHVZRGNvQi05d3VhQjVIT2lNWGIteFhqaHpCTTFXRTNTWVZMVndfblBLVUJQQVRweEVEbXJKQzFmdw?oc=5",
-      "asOf": "2026-12-07T06:56:15+00:00"
+      "title": "气派科技：并购并不局限于具体某一类先进封装产品标的 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiRVV5V1FhRnpUTi1ZekJYVkFfQkRWazkyMmZleDJkR0hDbHlwcjJDQ0Y4VkhmMVVvUG9LQmJGRHVwX0kyQ0V1eHNtZkgxV0FIUVc1dWZTSlpHNkdO?oc=5",
+      "asOf": "2026-12-07T08:08:00+00:00"
     },
     {
-      "title": "中国移动助力呼和浩特低空经济规模化发展 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdWpiblB3WXFGMUtDWURIdnFKUUZlOTlDRGE0TEhPNkV3THJOT1dWdC0yTElnSjFXSTdnYW5FYWdLM0hiZkdyY1NtVWh4aWNPRndldEVLcTd3bW5TWFR4OGNXcHliblR1RG5DV0xpN3FJLW5MWXc?oc=5",
-      "asOf": "2026-12-07T06:53:34+00:00"
+      "title": "香港金管局推出7天离岸人民币流动资金投标安排 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xd2VKMWJLUThYT2tHcDdyYzBvOUJyZTlYY0MzQUtzMzNOY3FSNG5PWEhXZFFMQVlPWWR1NTBKMS16VGs5RDE0Z0hhUW91am01bzM1LVRyQXQzdHM?oc=5",
+      "asOf": "2026-12-07T07:57:00+00:00"
     },
     {
-      "title": "乒乓球——混合团体世界杯颁奖仪式举行 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaEhhYWlqVDNQWFVNTTZtU3FjNlZUY3A3NmdXdUxQLVhwb3U4SEV2Q3gwQUoybkJZRXJLUE1jLUZLMTAxT0ZVWGdtcmFhMDNsZk9QMGNfY18zSVgzXzRuTmZYTDR5UkVZTmZlQVRDN0VqTUhCalgyTEo5Yl9TM1RYMw?oc=5",
-      "asOf": "2026-12-07T06:49:52+00:00"
+      "title": "米东区亮相《300秒看家乡》：塞外稻乡铺金浪 绿电追光兴百业 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRCNG05Nk9Pc3UyblRVMGdxekdCa2M0UHJESnBkS0xNbXdKRzk2b2JST3dENnQtRTM3cEg3TlEwVTIwMXcyYWZjSmZDVEVUaXFCYmkzdFlodWE1TlZNbzlOSzVkYThzbjNlTTFVT2ZFaHJoTkFBUlBHMmFhbjFmSg?oc=5",
+      "asOf": "2026-12-07T07:55:27+00:00"
     },
     {
-      "title": "美国国安局考虑限制AI辅助密码技术研究 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fb1ZJNloyY2czMElzRkdOaE52VXd5MldiWktfRENHdlZCbHZTZXRTeEJXemktQnNNejlzdU5mcHBIUWIwTHFnZjBHUV9sSnNPa2RPc3hwbDhSVFg1?oc=5",
-      "asOf": "2026-12-07T06:43:00+00:00"
+      "title": "七部中国影片亮相波兰“中国电影节” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VXzVMT3BYS1NZUUJfMUtCaG11S09PRWtYR0tvY1ZhVm1RQ3Q5RUFpcHMyU194QURvYWNxa2xOQ2NuMkJKSnhsSGI2NkUwSlFfa3Jsa0ZZcUN0Z2NyeEJBT1BtZ1pveGVOQWpJVjdDczhGTWxseko3Nk9QZnlTak0?oc=5",
+      "asOf": "2026-12-07T07:55:06+00:00"
+    },
+    {
+      "title": "伊州区亮相《300秒看家乡》：瀚海丝路承古韵 甜美伊州展新貌 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlV1Z2V3YXRIQUl1TXpoNWhvbXVjTFFOaHFlUUdUeWhnZ2RjMW5XR1VJR3BlLVYzc0VkdFN3UVhCSXVvdFhnWkl6dWh4emVmSWNzX0hyeURBZEQ3MnBaenFxUTROd3ZfcjMzVXY3S0dwekROSFpyUHRtbWpDS0RMdg?oc=5",
+      "asOf": "2026-12-07T07:54:27+00:00"
     }
   ],
   "events": [
     {
-      "event": "金融有温度，发展有底气：洪泽以金融“活水”润泽营商环境 - 新华网江苏频道",
-      "published": "2026-12-07T07:47:53+00:00",
-      "publisher": "新华网江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ReVVCbzVycDVTZXdVR0xVQm1jU01XQzFYUHFsV25TbnY3MVllU0ttdWlTMUJ4bnFTTWRYdHYxUXR0OVFhUnVmOEY5OXVJUjVUNEV3SkVNVDJKTzhFT2lYZnhVczRqWHE2cWpoZnZwb3FDVjY1?oc=5",
+      "event": "超200架！C919，拿下大单",
+      "originalTitle": "超200架！C919，拿下大单",
+      "published": "2026-12-07T15:02:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839220",
       "evidenceLevel": "headline-only",
-      "originalTitle": "金融有温度，发展有底气：洪泽以金融“活水”润泽营商环境 - 新华网江苏频道"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839220",
+        "retrievedAt": "2026-12-07T16:15:21.996536+08:00",
+        "sha256": "06682bddbc4ac7709a9f0f4218215225d101e73e62907cabcf71cd997adf9c40",
+        "paragraphCount": 7,
+        "excerpt": "12月7日，在第十六届中国国际航空航天博览会（简称中国航展）上，中国商飞分别与中国国航、四川航空签署各20架，共计40架C919高原型飞机订单。东海集团与中国商飞签署20架C919飞机订单。中银金租与中国商飞签署60架飞机订单，包括50架C"
+      }
     },
     {
-      "event": "东安动力与AVL开启海外某混动项目合作 - 证券时报网",
-      "published": "2026-12-07T07:25:00+00:00",
+      "event": "年内获配超660亿元 公募定增重点布局科技领域",
+      "originalTitle": "年内获配超660亿元 公募定增重点布局科技领域",
+      "published": "2026-12-07T14:15:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839196",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839196",
+        "retrievedAt": "2026-12-07T16:15:21.996536+08:00",
+        "sha256": "c9466b10cc01eced9f6545f17a333af75ee4340dcc6667738e49ed3c5e7c66b8",
+        "paragraphCount": 8,
+        "excerpt": "上证报中国证券网讯（记者 陈颖清）今年以来，公募机构参与上市公司定增的热情持续升温。公募排排网数据显示，截至12月7日，年内共有32家公募机构参与117只个股定增，合计获配金额663.27亿元，较去年同期大幅提升，参与范围也覆盖多个行业。"
+      }
+    },
+    {
+      "event": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
+      "originalTitle": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
+      "published": "2026-12-07T14:12:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/839211",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "纽约股市启动每日23小时交易",
+      "originalTitle": "纽约股市启动每日23小时交易",
+      "published": "2026-12-07T10:27:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/839163",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839163",
+        "retrievedAt": "2026-12-07T16:15:21.996536+08:00",
+        "sha256": "e2515ddfbc92e5def20fb224a37d736d7ad3a63ca978ac4e5df288df68f0d24d",
+        "paragraphCount": 4,
+        "excerpt": "新华社纽约12月6日电（记者 刘亚南）美国证券市场两大交易所当地时间6日开始新增隔夜交易时段交易，交易时段延长7个小时，即每个交易日可交易23个小时。"
+      }
+    },
+    {
+      "event": "稳市政策效果持续显现 多路资金加力入市",
+      "originalTitle": "稳市政策效果持续显现 多路资金加力入市",
+      "published": "2026-12-07T08:30:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/839102",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839102",
+        "retrievedAt": "2026-12-07T16:15:21.996536+08:00",
+        "sha256": "27e4ba702be847856a7ef676fedb126e1fd232cd7d112889663c6df6d6735c23",
+        "paragraphCount": 14,
+        "excerpt": "上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。"
+      }
+    },
+    {
+      "event": "气派科技：并购并不局限于具体某一类先进封装产品标的 - 证券时报网",
+      "published": "2026-12-07T08:08:00+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82QzNTYXlhWjVva0xud01xLWZISl9zLXFNdTdpVl9xS0R4VENqMmxPOGJ5SVhsVkNCZ3p5LXQ4T3JCX3p6WmJERkw0MW5icGZSbWs1TDRaRzZYUlU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiRVV5V1FhRnpUTi1ZekJYVkFfQkRWazkyMmZleDJkR0hDbHlwcjJDQ0Y4VkhmMVVvUG9LQmJGRHVwX0kyQ0V1eHNtZkgxV0FIUVc1dWZTSlpHNkdO?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "东安动力与AVL开启海外某混动项目合作 - 证券时报网"
+      "originalTitle": "气派科技：并购并不局限于具体某一类先进封装产品标的 - 证券时报网"
     },
     {
-      "event": "洪宗华：以供给之“新”激发消费之“新” - 新华网",
-      "published": "2026-12-07T07:10:44+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yaXVqLXotR3EwYXBNOThVOVlFeWlYRnRnU2toLU1ta0oydkMyeTYxMVpfYkp0eGtmOVpjSlZ2TEVwNldNb2lMa21XU2JUSTlWV0Rxb2ozQkNxTXhqOUxIelBnODRIZUdzOXRqWFlDQUVlTWlmOURiZGZsRzU?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "洪宗华：以供给之“新”激发消费之“新” - 新华网"
-    },
-    {
-      "event": "洪宗华：百事集团深耕中国市场 让科技创新扎根田间 - 新华网",
-      "published": "2026-12-07T07:10:28+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EV2hhMXBJRlFPbHJlUHJzRzlTUTFZaXR6TlRFYlBUUmtfbzFGWlFRajhGNXJGSGxvWmFGSThKWm1Yb1hiQ3FhaUV3XzkxMW9PeFRRTUttN19OdTVXWHFhbC1pV1A3Z2FFNFBLRWxKSDlhcjBGUjdJMmV0Q0o?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "洪宗华：百事集团深耕中国市场 让科技创新扎根田间 - 新华网"
-    },
-    {
-      "event": "孔旗：让AI在物理世界创造真实价值 - 新华网",
-      "published": "2026-12-07T07:09:38+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVJsOFg2TE4waUVyR01aTndOY1VOV0xQdkRFUjdvRW5MYzBIV3RBYlQ2N1NrT19WMWNyZ2E1bmhRY3RWNnQtcmg5NzZTU0tmNlM5OW1sXzZxUG5NRlhfU1psU3pZcTRsb0lVTmktY0dLR2ltOTVUTDl3ZmhXcXdSZjZSSEV4Zw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "孔旗：让AI在物理世界创造真实价值 - 新华网"
-    },
-    {
-      "event": "东北证券举办大湾区峰会 推出四项公司级产品和服务 - 证券时报网",
-      "published": "2026-12-07T07:00:00+00:00",
+      "event": "香港金管局推出7天离岸人民币流动资金投标安排 - 证券时报网",
+      "published": "2026-12-07T07:57:00+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TUDNqTlZPZEw0eFR3QVJBc24xTzY0bzV3OTZZZHJUbk9BWjVnNXduVFBuVTQyNmJxUDVTWnJCUjZuSXVGRHJMX2tScm1pWnd3dGlSQ3lNdU51aEp0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xd2VKMWJLUThYT2tHcDdyYzBvOUJyZTlYY0MzQUtzMzNOY3FSNG5PWEhXZFFMQVlPWWR1NTBKMS16VGs5RDE0Z0hhUW91am01bzM1LVRyQXQzdHM?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "东北证券举办大湾区峰会 推出四项公司级产品和服务 - 证券时报网"
+      "originalTitle": "香港金管局推出7天离岸人民币流动资金投标安排 - 证券时报网"
     },
     {
-      "event": "2026装备制造业发展大会|郑丽梅：以数智技能人才培育 夯实装备制造高质量发展根基 - 新华网",
-      "published": "2026-12-07T06:56:15+00:00",
+      "event": "米东区亮相《300秒看家乡》：塞外稻乡铺金浪 绿电追光兴百业 - 新华网",
+      "published": "2026-12-07T07:55:27+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CN3VfUEduWkZTalJoU3hJTzVJZHNhTDZUUEdfRTVOWDcyNjM4U2tFOE8zNHd2eDJnMm9zeFo3OWM0dUlfeHVZRGNvQi05d3VhQjVIT2lNWGIteFhqaHpCTTFXRTNTWVZMVndfblBLVUJQQVRweEVEbXJKQzFmdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRCNG05Nk9Pc3UyblRVMGdxekdCa2M0UHJESnBkS0xNbXdKRzk2b2JST3dENnQtRTM3cEg3TlEwVTIwMXcyYWZjSmZDVEVUaXFCYmkzdFlodWE1TlZNbzlOSzVkYThzbjNlTTFVT2ZFaHJoTkFBUlBHMmFhbjFmSg?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "2026装备制造业发展大会|郑丽梅：以数智技能人才培育 夯实装备制造高质量发展根基 - 新华网"
+      "originalTitle": "米东区亮相《300秒看家乡》：塞外稻乡铺金浪 绿电追光兴百业 - 新华网"
     },
     {
-      "event": "中国移动助力呼和浩特低空经济规模化发展 - 新华网",
-      "published": "2026-12-07T06:53:34+00:00",
+      "event": "七部中国影片亮相波兰“中国电影节” - 新华网",
+      "published": "2026-12-07T07:55:06+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdWpiblB3WXFGMUtDWURIdnFKUUZlOTlDRGE0TEhPNkV3THJOT1dWdC0yTElnSjFXSTdnYW5FYWdLM0hiZkdyY1NtVWh4aWNPRndldEVLcTd3bW5TWFR4OGNXcHliblR1RG5DV0xpN3FJLW5MWXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VXzVMT3BYS1NZUUJfMUtCaG11S09PRWtYR0tvY1ZhVm1RQ3Q5RUFpcHMyU194QURvYWNxa2xOQ2NuMkJKSnhsSGI2NkUwSlFfa3Jsa0ZZcUN0Z2NyeEJBT1BtZ1pveGVOQWpJVjdDczhGTWxseko3Nk9QZnlTak0?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "中国移动助力呼和浩特低空经济规模化发展 - 新华网"
+      "originalTitle": "七部中国影片亮相波兰“中国电影节” - 新华网"
     },
     {
-      "event": "乒乓球——混合团体世界杯颁奖仪式举行 - 新华网",
-      "published": "2026-12-07T06:49:52+00:00",
+      "event": "伊州区亮相《300秒看家乡》：瀚海丝路承古韵 甜美伊州展新貌 - 新华网",
+      "published": "2026-12-07T07:54:27+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaEhhYWlqVDNQWFVNTTZtU3FjNlZUY3A3NmdXdUxQLVhwb3U4SEV2Q3gwQUoybkJZRXJLUE1jLUZLMTAxT0ZVWGdtcmFhMDNsZk9QMGNfY18zSVgzXzRuTmZYTDR5UkVZTmZlQVRDN0VqTUhCalgyTEo5Yl9TM1RYMw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlV1Z2V3YXRIQUl1TXpoNWhvbXVjTFFOaHFlUUdUeWhnZ2RjMW5XR1VJR3BlLVYzc0VkdFN3UVhCSXVvdFhnWkl6dWh4emVmSWNzX0hyeURBZEQ3MnBaenFxUTROd3ZfcjMzVXY3S0dwekROSFpyUHRtbWpDS0RMdg?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "乒乓球——混合团体世界杯颁奖仪式举行 - 新华网"
-    },
-    {
-      "event": "美国国安局考虑限制AI辅助密码技术研究 - 证券时报网",
-      "published": "2026-12-07T06:43:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fb1ZJNloyY2czMElzRkdOaE52VXd5MldiWktfRENHdlZCbHZTZXRTeEJXemktQnNNejlzdU5mcHBIUWIwTHFnZjBHUV9sSnNPa2RPc3hwbDhSVFg1?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "美国国安局考虑限制AI辅助密码技术研究 - 证券时报网"
+      "originalTitle": "伊州区亮相《300秒看家乡》：瀚海丝路承古韵 甜美伊州展新貌 - 新华网"
     }
   ],
   "quality": {
@@ -557,7 +589,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中国证券网原文: URLError"
+      "article: ValueError"
     ]
   }
 }
