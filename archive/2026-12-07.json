@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-07",
-  "date": "更新于北京时间 2026-12-07 11:47",
+  "date": "更新于北京时间 2026-12-07 12:25",
   "reportDate": "2026-12-07",
-  "updatedAt": "2026-12-07T11:47:27+08:00",
+  "updatedAt": "2026-12-07T12:25:36+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -177,6 +177,66 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "云汉芯城等成立硅域芯章科技公司 含AI业务 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T03:57:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FRmZYaUUwNXBKUVRKQW9ta1AxdGdCOWg1a1ZyeUthSkNHYlEtUk9fNVdINnRONG9UY2d6eTZVMGFmcG1TZk5EMmQ4cXdIb2RzdnJ6MjRTbkYweFFl?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "斯诺克大师赛抽签揭晓 新科世界第一吴宜泽迎战卡特 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T03:56:22+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVBrREpJbnNBS093U0xaaENOUnlwMC1zUU12WUktMXpFQlhKaWVSZGhZSURCaU9wTUlrNHBObjJ2NEI1VEdjdktkYkhRMmRHT29ERkVEMDBPalYyUEdxRGNDNzlCczFaRmdicGJ5elFoR1hiMnFBVE5qR1VxSTU1LQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "芯能科技等成立科技公司 含半导体分立器件业务 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T03:55:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ORjBkQTJsM1R3Tm05MFAyNmU3SnM3ZjR5dW5qN0JxeW5NVjl3V2pVTzVhOFQ0RFNsdjJNVHpGRjNOcHZPYzNKUDhPYlEwanFxbEYwX2NNcEpGUUk5?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "国轩高科成立新能源科技公司 含电池制造业务 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T03:47:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCS3FqV29xXy1wRWdCS0FhNzdsNFRSMlpOcnNPZ2t6Qk9kdmQ2QXlWVmRHTGZ2eVducXM5M2FXXy04Y2x6MnJCYXl2NjNlZm1Md0JLNnc0aEJvZUE4?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "软通动力与靶猎智药达成战略合作 - 证券时报网",
           "summary": "",
           "paragraphs": [
@@ -187,6 +247,51 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93azhQRldhd0U2clJIQWJaZDlHSGtOSEtHV25SbnpOQkJRWEZ4NWNwOGlkUTVKNEw4RG9GV1A4dXpBTllZYlJGVlBCZE5kR2tXMjc4UUtTSFBhcnFr?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "吉林省农业农村厅许彩丽：数字身份穿透全链条，公共信用托底“长白山人参” - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T03:17:45+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40UkM1UkpQRjBJa05WeTA2dVBSYWpWclNSVWZlajZwcXVMNDZfU3RmVDRVSzBPN08zRHlqdjUtS01TMk84N1prcEh3eXhIRWRacXc4SVQ4UmdpTnF5UlNBT0JSM2FkVVJqeGd0ZzZpVnVvTXZNZF9xQ1pqLUFJc1E?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "从“卖产品”到“扎下根” 长沙如何把生意做到全球？——长沙产业出海一线观察 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T03:16:35+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ZEd2V1JIZXVEM0RvTDl2eG91MGx1eVVmOVJMLUVJdXphd1FiRUg1WS1zSU52OXVoR05OTkJzb2lQSmh5WEcwUG5raFBOMHlicmxmRldMdmFvRFN4c1VQUGJCZmN1eGpfZFc3c1RUTE16SW9Sdnc?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "“小巨人”加速跑向“大未来”——专精特新中小企业发展大会一线观察 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-07T03:16:30+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pMUJDSVhyN3VkcG1jYlcyYnk1eVp4bzhHRUlhU3pPazVhVlZoeC1mQTZhbUk2ZVhqbXpCb2c2akFEUDR3clNEcDZVWVBFcC0zOXBoRFVUOWNXM1hnQ0ZPSzFBS2hSeGU1X001Zlh4RXZaejEtTWc?oc=5"
             }
           ]
         },
@@ -217,111 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83bU8yRml3V1JYYWxqZG9OTDdZM0g2eHh0WGg5eE91S2U4REliODBwUmptQnlJTzRaYUJkZW9nWU4wMVRHWm9YWWt1WllQUVhaMEtQYkJPLWxaN1JHamtUYjdOQXBWQ3hrOFF2TTV0N2dJRnQtRFNndTZvS3ppdw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "2026装备制造业发展大会|王雪：以人聚能、以融促新，激活装备制造新动能 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-07T03:03:52+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQjNyeEhwR3BlSDhYMjJaUk94cXA1OXJuWm16ME90ckhmeFRuNEl6UUFJeWV4andCczduMWw2WV9hR1JycVVoVk5oTzNQb2djSXAwQ2ZCZC03enk5ZTdZT2dXWUFwMWV0cmdnOGFNZlhvMkdFMWhmNnE4Nzh0UQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "海信家电、海信视像在上海新公司 含通信设备销售业务 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-07T02:57:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tUlVtbHluM2dVdjIxdzZ6TE5LN2pqN3R3TFkxYmQwd2hxVk9naVVMQTFjNml6OFloVFZ1a0RXaTg4NTZSZlVsVmxVc3hDT2ktYmxyNnlNUDNQckE?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "北京地区银行间衍生品业务交流会成功举办 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-07T02:56:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tVGVSc211d01LUmQtWHpwRzdXVVMtRkgzVGljenB1VUtrcHpUZ1lNR0taYW1oM1dTckx3cURQbElQd283TFdfREZwdGhXc0N3bVRORlBIVUlDTVk?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "俄方称将采取必要措施维护在北极的利益 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-07T02:55:18+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vRmFaNC1JMWxxdWtxWlhkSDVKSHREbmlvOHlZb09RVDZld2lmV1cxNHVCNVladUc1TWhHeC1yV0FEOHhCdG5UMXVQN2M1aTltYzFuQjNwSzFxRTlkX3FSZHREZHpqcng2c3hwN1NtRjluT01wU1Z6ZlF1Vm1hMXM?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "小马智行成立智行科技公司 含AI及智能机器人业务 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-07T02:54:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BZklZTGc0ZnBlOFo0cVpXbEZNQi1GTVFBYmVfVEpVZVNmX2FGUHFqWVM1azdTR3QwUHk2MGl6NDNGUmp2elAwWHNoNDBjWDdVXzNocHEzTHlCMDhK?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "卓创资讯：11月磷化工产业链开工负荷下降 12月磷酸价格或相对坚挺 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-07T02:45:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfaFdsSHhNSEx5aWZsajVvR2d5NUNkTUF5OThBWkFNZVJWaUk4ZWlaTGRVVXQwbzJ3bi1wTEFnMTV1ek1YQ3l1Ui1BZWJYQ1R5YUcxTjB5MHpHamRO?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "航展打卡｜难得一见的月壤同框 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-07T02:43:05+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTzZxVUU2MWo3QkR6dlZIV1N0T25zUWVNNGxFb0o5WHlHSkM4S05nZ09ld2lvQ1BVR2M1MnBWcWtPVlZ0SG1xRW9DSjBzc0owVkZ1c1lQZDh3bEdFTFhDOUlNd1lWQjBlMHlSTllyaDBGdjdpVndpWHNuLXBETlZMUlNR?oc=5"
             }
           ]
         }
@@ -379,18 +379,8 @@
   ],
   "sources": [
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-04"
-    },
-    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-04"
     },
     {
@@ -399,8 +389,13 @@
       "asOf": "2026-12-04"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-04"
     },
     {
@@ -414,9 +409,49 @@
       "asOf": "2026-12-03"
     },
     {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-04"
+    },
+    {
+      "title": "云汉芯城等成立硅域芯章科技公司 含AI业务 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FRmZYaUUwNXBKUVRKQW9ta1AxdGdCOWg1a1ZyeUthSkNHYlEtUk9fNVdINnRONG9UY2d6eTZVMGFmcG1TZk5EMmQ4cXdIb2RzdnJ6MjRTbkYweFFl?oc=5",
+      "asOf": "2026-12-07T03:57:00+00:00"
+    },
+    {
+      "title": "斯诺克大师赛抽签揭晓 新科世界第一吴宜泽迎战卡特 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVBrREpJbnNBS093U0xaaENOUnlwMC1zUU12WUktMXpFQlhKaWVSZGhZSURCaU9wTUlrNHBObjJ2NEI1VEdjdktkYkhRMmRHT29ERkVEMDBPalYyUEdxRGNDNzlCczFaRmdicGJ5elFoR1hiMnFBVE5qR1VxSTU1LQ?oc=5",
+      "asOf": "2026-12-07T03:56:22+00:00"
+    },
+    {
+      "title": "芯能科技等成立科技公司 含半导体分立器件业务 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ORjBkQTJsM1R3Tm05MFAyNmU3SnM3ZjR5dW5qN0JxeW5NVjl3V2pVTzVhOFQ0RFNsdjJNVHpGRjNOcHZPYzNKUDhPYlEwanFxbEYwX2NNcEpGUUk5?oc=5",
+      "asOf": "2026-12-07T03:55:00+00:00"
+    },
+    {
+      "title": "国轩高科成立新能源科技公司 含电池制造业务 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCS3FqV29xXy1wRWdCS0FhNzdsNFRSMlpOcnNPZ2t6Qk9kdmQ2QXlWVmRHTGZ2eVducXM5M2FXXy04Y2x6MnJCYXl2NjNlZm1Md0JLNnc0aEJvZUE4?oc=5",
+      "asOf": "2026-12-07T03:47:00+00:00"
+    },
+    {
       "title": "软通动力与靶猎智药达成战略合作 - 证券时报网",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93azhQRldhd0U2clJIQWJaZDlHSGtOSEtHV25SbnpOQkJRWEZ4NWNwOGlkUTVKNEw4RG9GV1A4dXpBTllZYlJGVlBCZE5kR2tXMjc4UUtTSFBhcnFr?oc=5",
       "asOf": "2026-12-07T03:28:00+00:00"
+    },
+    {
+      "title": "吉林省农业农村厅许彩丽：数字身份穿透全链条，公共信用托底“长白山人参” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40UkM1UkpQRjBJa05WeTA2dVBSYWpWclNSVWZlajZwcXVMNDZfU3RmVDRVSzBPN08zRHlqdjUtS01TMk84N1prcEh3eXhIRWRacXc4SVQ4UmdpTnF5UlNBT0JSM2FkVVJqeGd0ZzZpVnVvTXZNZF9xQ1pqLUFJc1E?oc=5",
+      "asOf": "2026-12-07T03:17:45+00:00"
+    },
+    {
+      "title": "从“卖产品”到“扎下根” 长沙如何把生意做到全球？——长沙产业出海一线观察 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ZEd2V1JIZXVEM0RvTDl2eG91MGx1eVVmOVJMLUVJdXphd1FiRUg1WS1zSU52OXVoR05OTkJzb2lQSmh5WEcwUG5raFBOMHlicmxmRldMdmFvRFN4c1VQUGJCZmN1eGpfZFc3c1RUTE16SW9Sdnc?oc=5",
+      "asOf": "2026-12-07T03:16:35+00:00"
+    },
+    {
+      "title": "“小巨人”加速跑向“大未来”——专精特新中小企业发展大会一线观察 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pMUJDSVhyN3VkcG1jYlcyYnk1eVp4bzhHRUlhU3pPazVhVlZoeC1mQTZhbUk2ZVhqbXpCb2c2akFEUDR3clNEcDZVWVBFcC0zOXBoRFVUOWNXM1hnQ0ZPSzFBS2hSeGU1X001Zlh4RXZaejEtTWc?oc=5",
+      "asOf": "2026-12-07T03:16:30+00:00"
     },
     {
       "title": "麦家：保持深阅读、深思考，不要做AI的俘虏 - 新华网",
@@ -427,44 +462,41 @@
       "title": "2026装备制造业发展大会|王立群：坚守长期主义，推动装备制造向高端化、智能化、绿色化、全球化迈进 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83bU8yRml3V1JYYWxqZG9OTDdZM0g2eHh0WGg5eE91S2U4REliODBwUmptQnlJTzRaYUJkZW9nWU4wMVRHWm9YWWt1WllQUVhaMEtQYkJPLWxaN1JHamtUYjdOQXBWQ3hrOFF2TTV0N2dJRnQtRFNndTZvS3ppdw?oc=5",
       "asOf": "2026-12-07T03:04:13+00:00"
-    },
-    {
-      "title": "2026装备制造业发展大会|王雪：以人聚能、以融促新，激活装备制造新动能 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQjNyeEhwR3BlSDhYMjJaUk94cXA1OXJuWm16ME90ckhmeFRuNEl6UUFJeWV4andCczduMWw2WV9hR1JycVVoVk5oTzNQb2djSXAwQ2ZCZC03enk5ZTdZT2dXWUFwMWV0cmdnOGFNZlhvMkdFMWhmNnE4Nzh0UQ?oc=5",
-      "asOf": "2026-12-07T03:03:52+00:00"
-    },
-    {
-      "title": "海信家电、海信视像在上海新公司 含通信设备销售业务 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tUlVtbHluM2dVdjIxdzZ6TE5LN2pqN3R3TFkxYmQwd2hxVk9naVVMQTFjNml6OFloVFZ1a0RXaTg4NTZSZlVsVmxVc3hDT2ktYmxyNnlNUDNQckE?oc=5",
-      "asOf": "2026-12-07T02:57:00+00:00"
-    },
-    {
-      "title": "北京地区银行间衍生品业务交流会成功举办 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tVGVSc211d01LUmQtWHpwRzdXVVMtRkgzVGljenB1VUtrcHpUZ1lNR0taYW1oM1dTckx3cURQbElQd283TFdfREZwdGhXc0N3bVRORlBIVUlDTVk?oc=5",
-      "asOf": "2026-12-07T02:56:00+00:00"
-    },
-    {
-      "title": "俄方称将采取必要措施维护在北极的利益 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vRmFaNC1JMWxxdWtxWlhkSDVKSHREbmlvOHlZb09RVDZld2lmV1cxNHVCNVladUc1TWhHeC1yV0FEOHhCdG5UMXVQN2M1aTltYzFuQjNwSzFxRTlkX3FSZHREZHpqcng2c3hwN1NtRjluT01wU1Z6ZlF1Vm1hMXM?oc=5",
-      "asOf": "2026-12-07T02:55:18+00:00"
-    },
-    {
-      "title": "小马智行成立智行科技公司 含AI及智能机器人业务 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BZklZTGc0ZnBlOFo0cVpXbEZNQi1GTVFBYmVfVEpVZVNmX2FGUHFqWVM1azdTR3QwUHk2MGl6NDNGUmp2elAwWHNoNDBjWDdVXzNocHEzTHlCMDhK?oc=5",
-      "asOf": "2026-12-07T02:54:00+00:00"
-    },
-    {
-      "title": "卓创资讯：11月磷化工产业链开工负荷下降 12月磷酸价格或相对坚挺 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfaFdsSHhNSEx5aWZsajVvR2d5NUNkTUF5OThBWkFNZVJWaUk4ZWlaTGRVVXQwbzJ3bi1wTEFnMTV1ek1YQ3l1Ui1BZWJYQ1R5YUcxTjB5MHpHamRO?oc=5",
-      "asOf": "2026-12-07T02:45:00+00:00"
-    },
-    {
-      "title": "航展打卡｜难得一见的月壤同框 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTzZxVUU2MWo3QkR6dlZIV1N0T25zUWVNNGxFb0o5WHlHSkM4S05nZ09ld2lvQ1BVR2M1MnBWcWtPVlZ0SG1xRW9DSjBzc0owVkZ1c1lQZDh3bEdFTFhDOUlNd1lWQjBlMHlSTllyaDBGdjdpVndpWHNuLXBETlZMUlNR?oc=5",
-      "asOf": "2026-12-07T02:43:05+00:00"
     }
   ],
   "events": [
+    {
+      "event": "云汉芯城等成立硅域芯章科技公司 含AI业务 - 证券时报网",
+      "published": "2026-12-07T03:57:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FRmZYaUUwNXBKUVRKQW9ta1AxdGdCOWg1a1ZyeUthSkNHYlEtUk9fNVdINnRONG9UY2d6eTZVMGFmcG1TZk5EMmQ4cXdIb2RzdnJ6MjRTbkYweFFl?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "云汉芯城等成立硅域芯章科技公司 含AI业务 - 证券时报网"
+    },
+    {
+      "event": "斯诺克大师赛抽签揭晓 新科世界第一吴宜泽迎战卡特 - 新华网",
+      "published": "2026-12-07T03:56:22+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVBrREpJbnNBS093U0xaaENOUnlwMC1zUU12WUktMXpFQlhKaWVSZGhZSURCaU9wTUlrNHBObjJ2NEI1VEdjdktkYkhRMmRHT29ERkVEMDBPalYyUEdxRGNDNzlCczFaRmdicGJ5elFoR1hiMnFBVE5qR1VxSTU1LQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "斯诺克大师赛抽签揭晓 新科世界第一吴宜泽迎战卡特 - 新华网"
+    },
+    {
+      "event": "芯能科技等成立科技公司 含半导体分立器件业务 - 证券时报网",
+      "published": "2026-12-07T03:55:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ORjBkQTJsM1R3Tm05MFAyNmU3SnM3ZjR5dW5qN0JxeW5NVjl3V2pVTzVhOFQ0RFNsdjJNVHpGRjNOcHZPYzNKUDhPYlEwanFxbEYwX2NNcEpGUUk5?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "芯能科技等成立科技公司 含半导体分立器件业务 - 证券时报网"
+    },
+    {
+      "event": "国轩高科成立新能源科技公司 含电池制造业务 - 证券时报网",
+      "published": "2026-12-07T03:47:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCS3FqV29xXy1wRWdCS0FhNzdsNFRSMlpOcnNPZ2t6Qk9kdmQ2QXlWVmRHTGZ2eVducXM5M2FXXy04Y2x6MnJCYXl2NjNlZm1Md0JLNnc0aEJvZUE4?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "国轩高科成立新能源科技公司 含电池制造业务 - 证券时报网"
+    },
     {
       "event": "软通动力与靶猎智药达成战略合作 - 证券时报网",
       "published": "2026-12-07T03:28:00+00:00",
@@ -472,6 +504,30 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93azhQRldhd0U2clJIQWJaZDlHSGtOSEtHV25SbnpOQkJRWEZ4NWNwOGlkUTVKNEw4RG9GV1A4dXpBTllZYlJGVlBCZE5kR2tXMjc4UUtTSFBhcnFr?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "软通动力与靶猎智药达成战略合作 - 证券时报网"
+    },
+    {
+      "event": "吉林省农业农村厅许彩丽：数字身份穿透全链条，公共信用托底“长白山人参” - 新华网",
+      "published": "2026-12-07T03:17:45+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40UkM1UkpQRjBJa05WeTA2dVBSYWpWclNSVWZlajZwcXVMNDZfU3RmVDRVSzBPN08zRHlqdjUtS01TMk84N1prcEh3eXhIRWRacXc4SVQ4UmdpTnF5UlNBT0JSM2FkVVJqeGd0ZzZpVnVvTXZNZF9xQ1pqLUFJc1E?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "吉林省农业农村厅许彩丽：数字身份穿透全链条，公共信用托底“长白山人参” - 新华网"
+    },
+    {
+      "event": "从“卖产品”到“扎下根” 长沙如何把生意做到全球？——长沙产业出海一线观察 - 新华网",
+      "published": "2026-12-07T03:16:35+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ZEd2V1JIZXVEM0RvTDl2eG91MGx1eVVmOVJMLUVJdXphd1FiRUg1WS1zSU52OXVoR05OTkJzb2lQSmh5WEcwUG5raFBOMHlicmxmRldMdmFvRFN4c1VQUGJCZmN1eGpfZFc3c1RUTE16SW9Sdnc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "从“卖产品”到“扎下根” 长沙如何把生意做到全球？——长沙产业出海一线观察 - 新华网"
+    },
+    {
+      "event": "“小巨人”加速跑向“大未来”——专精特新中小企业发展大会一线观察 - 新华网",
+      "published": "2026-12-07T03:16:30+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pMUJDSVhyN3VkcG1jYlcyYnk1eVp4bzhHRUlhU3pPazVhVlZoeC1mQTZhbUk2ZVhqbXpCb2c2akFEUDR3clNEcDZVWVBFcC0zOXBoRFVUOWNXM1hnQ0ZPSzFBS2hSeGU1X001Zlh4RXZaejEtTWc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "“小巨人”加速跑向“大未来”——专精特新中小企业发展大会一线观察 - 新华网"
     },
     {
       "event": "麦家：保持深阅读、深思考，不要做AI的俘虏 - 新华网",
@@ -488,62 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83bU8yRml3V1JYYWxqZG9OTDdZM0g2eHh0WGg5eE91S2U4REliODBwUmptQnlJTzRaYUJkZW9nWU4wMVRHWm9YWWt1WllQUVhaMEtQYkJPLWxaN1JHamtUYjdOQXBWQ3hrOFF2TTV0N2dJRnQtRFNndTZvS3ppdw?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "2026装备制造业发展大会|王立群：坚守长期主义，推动装备制造向高端化、智能化、绿色化、全球化迈进 - 新华网"
-    },
-    {
-      "event": "2026装备制造业发展大会|王雪：以人聚能、以融促新，激活装备制造新动能 - 新华网",
-      "published": "2026-12-07T03:03:52+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQjNyeEhwR3BlSDhYMjJaUk94cXA1OXJuWm16ME90ckhmeFRuNEl6UUFJeWV4andCczduMWw2WV9hR1JycVVoVk5oTzNQb2djSXAwQ2ZCZC03enk5ZTdZT2dXWUFwMWV0cmdnOGFNZlhvMkdFMWhmNnE4Nzh0UQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "2026装备制造业发展大会|王雪：以人聚能、以融促新，激活装备制造新动能 - 新华网"
-    },
-    {
-      "event": "海信家电、海信视像在上海新公司 含通信设备销售业务 - 证券时报网",
-      "published": "2026-12-07T02:57:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tUlVtbHluM2dVdjIxdzZ6TE5LN2pqN3R3TFkxYmQwd2hxVk9naVVMQTFjNml6OFloVFZ1a0RXaTg4NTZSZlVsVmxVc3hDT2ktYmxyNnlNUDNQckE?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "海信家电、海信视像在上海新公司 含通信设备销售业务 - 证券时报网"
-    },
-    {
-      "event": "北京地区银行间衍生品业务交流会成功举办 - 证券时报网",
-      "published": "2026-12-07T02:56:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tVGVSc211d01LUmQtWHpwRzdXVVMtRkgzVGljenB1VUtrcHpUZ1lNR0taYW1oM1dTckx3cURQbElQd283TFdfREZwdGhXc0N3bVRORlBIVUlDTVk?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "北京地区银行间衍生品业务交流会成功举办 - 证券时报网"
-    },
-    {
-      "event": "俄方称将采取必要措施维护在北极的利益 - 新华网",
-      "published": "2026-12-07T02:55:18+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vRmFaNC1JMWxxdWtxWlhkSDVKSHREbmlvOHlZb09RVDZld2lmV1cxNHVCNVladUc1TWhHeC1yV0FEOHhCdG5UMXVQN2M1aTltYzFuQjNwSzFxRTlkX3FSZHREZHpqcng2c3hwN1NtRjluT01wU1Z6ZlF1Vm1hMXM?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "俄方称将采取必要措施维护在北极的利益 - 新华网"
-    },
-    {
-      "event": "小马智行成立智行科技公司 含AI及智能机器人业务 - 证券时报网",
-      "published": "2026-12-07T02:54:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BZklZTGc0ZnBlOFo0cVpXbEZNQi1GTVFBYmVfVEpVZVNmX2FGUHFqWVM1azdTR3QwUHk2MGl6NDNGUmp2elAwWHNoNDBjWDdVXzNocHEzTHlCMDhK?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "小马智行成立智行科技公司 含AI及智能机器人业务 - 证券时报网"
-    },
-    {
-      "event": "卓创资讯：11月磷化工产业链开工负荷下降 12月磷酸价格或相对坚挺 - 证券时报网",
-      "published": "2026-12-07T02:45:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfaFdsSHhNSEx5aWZsajVvR2d5NUNkTUF5OThBWkFNZVJWaUk4ZWlaTGRVVXQwbzJ3bi1wTEFnMTV1ek1YQ3l1Ui1BZWJYQ1R5YUcxTjB5MHpHamRO?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "卓创资讯：11月磷化工产业链开工负荷下降 12月磷酸价格或相对坚挺 - 证券时报网"
-    },
-    {
-      "event": "航展打卡｜难得一见的月壤同框 - 新华网",
-      "published": "2026-12-07T02:43:05+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTzZxVUU2MWo3QkR6dlZIV1N0T25zUWVNNGxFb0o5WHlHSkM4S05nZ09ld2lvQ1BVR2M1MnBWcWtPVlZ0SG1xRW9DSjBzc0owVkZ1c1lQZDh3bEdFTFhDOUlNd1lWQjBlMHlSTllyaDBGdjdpVndpWHNuLXBETlZMUlNR?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "航展打卡｜难得一见的月壤同框 - 新华网"
     }
   ],
   "quality": {
