@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-08",
-  "date": "更新于北京时间 2026-12-08 15:05",
+  "date": "更新于北京时间 2026-12-08 15:52",
   "reportDate": "2026-12-08",
-  "updatedAt": "2026-12-08T15:05:35+08:00",
+  "updatedAt": "2026-12-08T15:52:06+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-12-07：89.89 美元/桶；较 2026-12-04 变化 -1.74 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,123 +177,91 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "前11个月我国货物贸易进出口增长20.8%",
+          "title": "我国部署开展服务业发展促就业行动 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T10:47:00+08:00；来源：新华社。",
+            "发布时间：2026-12-08T07:27:58+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839748"
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWh0QnA0Nmx3SktiR1J2SHBCN1dqMVBvRlFJMmxmYmoyc21OYUljNDFEcDBkRWhoc0xmbHBENlY1enktNTNNRzAxQmYwRzBkN0x6ZEktMk13c3cwZnVZNTllemw2TkpNN3hKdkxEWk04aTh2Q0Q5Y1k2bnZvZ2NTVFhmTQ?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
+          "title": "青海省柴达木循环经济试验区原党工委委员、管委会专职副主任吴泽忠接受审查调查 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T07:23:38+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839718"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyMEdpU2JhLU5fSi1Md01JN3M4NlVDeTVCY3ZSV1hZeDFGaGhtMjZmLVlhQUFaZV9IeTA5andwZU0yLWJtVUZ6ZU1TOWdESlNXNVdwQVR0U3NGRnZobWZzSFZtSXM0eVRpQjNBaEd6WlBENnpvRDdic2dZU0tQdw?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
+          "title": "前11个月我国货物贸易总额超去年全年 进出口连续8个月双位数增长 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月8日，厦门钨业发布公告称，公司2026年第三季度拟以实施权益分派股权登记日登记的总股本为基数分配利润，向全体股东每10股派发现金红利2元（含税），本次不进行资本公积金转增及送股。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/839720"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月8日，厦门钨业发布公告称，公司于2026年12月7日召开第十届董事会第三十四次会议，审议通过关于部分募投项目调整实施地点、调整内部投资结构并延期的议案，同意在不改变募投项目实施主体、募集资金用途及投资项目规模的情况下作出调整"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/839711"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "国产卡训练万亿大模型，巨头集体“换芯”",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T08:31:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T07:20:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839698"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kVmUzNldocE91NHRjX3JOMnV6SU9meHJwZXNrOHZtdmtzLU95ZzR4c0JXeDJWdFNabzQ5V21wN2o5ekViLXRhMThEOU5LQ0NGYjVxdDJsTllKc2xQ?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "两部门发布全国社会保障基金境内投资管理办法 优化扩大全国社保基金投资范围",
+          "title": "国防部：美方应慎之又慎处理台湾问题 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T08:18:00+08:00；来源：上海证券报。",
+            "发布时间：2026-12-08T07:13:15+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839695"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95OTdiemRLb1dLSV82RjhWcHFmOE5VV25yZXlNQVhvMFJhM2JmVVBWZ0E4ckZPWkNudm8wTEcxWXp5b29QZjYwdlktYkJnSFBxVGl2SllPdEFsM2RGUUtsdTJFQzktQ0x6LW1OdzA5NU52aXNUeHcxNWl3dVZiZ0U?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "资金“结构性”回流 债券型ETF再度逼近万亿元",
+          "title": "今年已发布近百项航空器国家标准 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T07:49:00+08:00；来源：上海证券报。",
+            "发布时间：2026-12-08T07:09:55+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839685"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUHJwVTh6NkxYZDZ0cWtVdTF2Vm5zUDVEM2xyc2JFRkZQVEdvYVhrV09HNEljcExYT3RldkJIRTBEdmpQbmYwZ0lNX0I2TTNmcVdoUWNoc0UyYUU?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国产PCB设备订单放量 部分排单至2027年底",
+          "title": "人社部等16部门印发通知 部署开展服务业发展促就业行动 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T07:33:00+08:00；来源：上海证券报。",
+            "发布时间：2026-12-08T07:06:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839678"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zb3VnLUdMaDVRQ2lvU0llUDlFZXZrMFAzNjdWV2h1dzg0UHVHUjZwZEs3YXRHeXRib3RCQXBMeDNtdWhqdHFWdi12d2h6RnlUYnhIaVpJalQ3TnZB?oc=5"
             }
           ]
         },
@@ -309,6 +277,36 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaV9SdXFWWHRQZEgwMU1KQWZ3RmhzelBuVTN4cGZ4bFJ2czNaUzZWUjBwelVqbVZMU1hhWmZkSVlxNlVtaFNkR2Z3Z0M2NUNFalYtRjJ0NE5PNFRVYUc3SENLLW5TdWcwd3k4XzZQSjFLcWNCbFdBeEZRWWhqTG5SZQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "健康我来说丨冬季进补别贪多 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T06:49:21+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVmdpQzVDU0MxcGtCbEFYeEFscHZrSlp3Wk9IVFB6clN0bUkwaEZCMUxjUTNxRDFtWGd4NmxxdU5CdjJLdkJJTW9VR0U4Yi03bEZnMjFpdkxjTXhPbEpnQ3pVWVE3VllOWjROLXFvMnBseTVRM0lZZGIzYkh0ajhYZjhBNA?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "跟着列车出发 见证马来西亚青年逐梦马东铁 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T06:48:06+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iTk4zY0ZrYXlkWDBMeXlub1NvcEMwRjEzZ1VXazZ0MXo2UU9qcHdiTWJwMi1oNHdvSDRFT3ZXeHNqZkZDb1V1VG5YeXUzMWduX3c1YnVKcnV3ZUI5aEc3TTQtM042MHJ3RnhxeGcxekpTdjJwMlBQQ2ZkVUs3WHM?oc=5"
             }
           ]
         },
@@ -381,21 +379,6 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-07"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-07"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-07"
-    },
-    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-07"
@@ -406,8 +389,13 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-07"
     },
     {
@@ -416,49 +404,59 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "前11个月我国货物贸易进出口增长20.8%",
-      "url": "https://www.cnstock.com/commonDetail/839748",
-      "asOf": "2026-12-08T10:47:00+08:00"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-07"
     },
     {
-      "title": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
-      "url": "https://www.cnstock.com/commonDetail/839718",
-      "asOf": "2026-12-08T09:24:00+08:00"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-07"
     },
     {
-      "title": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
-      "url": "https://www.cnstock.com/commonDetail/839720",
-      "asOf": "2026-12-08T09:24:00+08:00"
+      "title": "我国部署开展服务业发展促就业行动 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWh0QnA0Nmx3SktiR1J2SHBCN1dqMVBvRlFJMmxmYmoyc21OYUljNDFEcDBkRWhoc0xmbHBENlY1enktNTNNRzAxQmYwRzBkN0x6ZEktMk13c3cwZnVZNTllemw2TkpNN3hKdkxEWk04aTh2Q0Q5Y1k2bnZvZ2NTVFhmTQ?oc=5",
+      "asOf": "2026-12-08T07:27:58+00:00"
     },
     {
-      "title": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
-      "url": "https://www.cnstock.com/commonDetail/839711",
-      "asOf": "2026-12-08T09:24:00+08:00"
+      "title": "青海省柴达木循环经济试验区原党工委委员、管委会专职副主任吴泽忠接受审查调查 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyMEdpU2JhLU5fSi1Md01JN3M4NlVDeTVCY3ZSV1hZeDFGaGhtMjZmLVlhQUFaZV9IeTA5andwZU0yLWJtVUZ6ZU1TOWdESlNXNVdwQVR0U3NGRnZobWZzSFZtSXM0eVRpQjNBaEd6WlBENnpvRDdic2dZU0tQdw?oc=5",
+      "asOf": "2026-12-08T07:23:38+00:00"
     },
     {
-      "title": "国产卡训练万亿大模型，巨头集体“换芯”",
-      "url": "https://www.cnstock.com/commonDetail/839698",
-      "asOf": "2026-12-08T08:31:00+08:00"
+      "title": "前11个月我国货物贸易总额超去年全年 进出口连续8个月双位数增长 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kVmUzNldocE91NHRjX3JOMnV6SU9meHJwZXNrOHZtdmtzLU95ZzR4c0JXeDJWdFNabzQ5V21wN2o5ekViLXRhMThEOU5LQ0NGYjVxdDJsTllKc2xQ?oc=5",
+      "asOf": "2026-12-08T07:20:00+00:00"
     },
     {
-      "title": "两部门发布全国社会保障基金境内投资管理办法 优化扩大全国社保基金投资范围",
-      "url": "https://www.cnstock.com/commonDetail/839695",
-      "asOf": "2026-12-08T08:18:00+08:00"
+      "title": "国防部：美方应慎之又慎处理台湾问题 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95OTdiemRLb1dLSV82RjhWcHFmOE5VV25yZXlNQVhvMFJhM2JmVVBWZ0E4ckZPWkNudm8wTEcxWXp5b29QZjYwdlktYkJnSFBxVGl2SllPdEFsM2RGUUtsdTJFQzktQ0x6LW1OdzA5NU52aXNUeHcxNWl3dVZiZ0U?oc=5",
+      "asOf": "2026-12-08T07:13:15+00:00"
     },
     {
-      "title": "资金“结构性”回流 债券型ETF再度逼近万亿元",
-      "url": "https://www.cnstock.com/commonDetail/839685",
-      "asOf": "2026-12-08T07:49:00+08:00"
+      "title": "今年已发布近百项航空器国家标准 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUHJwVTh6NkxYZDZ0cWtVdTF2Vm5zUDVEM2xyc2JFRkZQVEdvYVhrV09HNEljcExYT3RldkJIRTBEdmpQbmYwZ0lNX0I2TTNmcVdoUWNoc0UyYUU?oc=5",
+      "asOf": "2026-12-08T07:09:55+00:00"
     },
     {
-      "title": "国产PCB设备订单放量 部分排单至2027年底",
-      "url": "https://www.cnstock.com/commonDetail/839678",
-      "asOf": "2026-12-08T07:33:00+08:00"
+      "title": "人社部等16部门印发通知 部署开展服务业发展促就业行动 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zb3VnLUdMaDVRQ2lvU0llUDlFZXZrMFAzNjdWV2h1dzg0UHVHUjZwZEs3YXRHeXRib3RCQXBMeDNtdWhqdHFWdi12d2h6RnlUYnhIaVpJalQ3TnZB?oc=5",
+      "asOf": "2026-12-08T07:06:00+00:00"
     },
     {
       "title": "港交所拟增设早晚市 延长交易时段 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaV9SdXFWWHRQZEgwMU1KQWZ3RmhzelBuVTN4cGZ4bFJ2czNaUzZWUjBwelVqbVZMU1hhWmZkSVlxNlVtaFNkR2Z3Z0M2NUNFalYtRjJ0NE5PNFRVYUc3SENLLW5TdWcwd3k4XzZQSjFLcWNCbFdBeEZRWWhqTG5SZQ?oc=5",
       "asOf": "2026-12-08T06:56:07+00:00"
+    },
+    {
+      "title": "健康我来说丨冬季进补别贪多 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVmdpQzVDU0MxcGtCbEFYeEFscHZrSlp3Wk9IVFB6clN0bUkwaEZCMUxjUTNxRDFtWGd4NmxxdU5CdjJLdkJJTW9VR0U4Yi03bEZnMjFpdkxjTXhPbEpnQ3pVWVE3VllOWjROLXFvMnBseTVRM0lZZGIzYkh0ajhYZjhBNA?oc=5",
+      "asOf": "2026-12-08T06:49:21+00:00"
+    },
+    {
+      "title": "跟着列车出发 见证马来西亚青年逐梦马东铁 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iTk4zY0ZrYXlkWDBMeXlub1NvcEMwRjEzZ1VXazZ0MXo2UU9qcHdiTWJwMi1oNHdvSDRFT3ZXeHNqZkZDb1V1VG5YeXUzMWduX3c1YnVKcnV3ZUI5aEc3TTQtM042MHJ3RnhxeGcxekpTdjJwMlBQQ2ZkVUs3WHM?oc=5",
+      "asOf": "2026-12-08T06:48:06+00:00"
     },
     {
       "title": "精进电动：北美产线改造后已在四季度投产 - 证券时报网",
@@ -468,82 +466,52 @@
   ],
   "events": [
     {
-      "event": "前11个月我国货物贸易进出口增长20.8%",
-      "originalTitle": "前11个月我国货物贸易进出口增长20.8%",
-      "published": "2026-12-08T10:47:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/839748",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
-      "originalTitle": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
-      "published": "2026-12-08T09:24:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839718",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
-      "originalTitle": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
-      "published": "2026-12-08T09:24:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839720",
+      "event": "我国部署开展服务业发展促就业行动 - 新华网",
+      "published": "2026-12-08T07:27:58+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWh0QnA0Nmx3SktiR1J2SHBCN1dqMVBvRlFJMmxmYmoyc21OYUljNDFEcDBkRWhoc0xmbHBENlY1enktNTNNRzAxQmYwRzBkN0x6ZEktMk13c3cwZnVZNTllemw2TkpNN3hKdkxEWk04aTh2Q0Q5Y1k2bnZvZ2NTVFhmTQ?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/839720",
-        "retrievedAt": "2026-12-08T15:05:35.506174+08:00",
-        "sha256": "6ef73a73ca6842fc0930b1d9dfe983d9ebfc9d49a5a4f90ff8e5fff0e2432331",
-        "paragraphCount": 3,
-        "excerpt": "上证智讯 12月8日，厦门钨业发布公告称，公司2026年第三季度拟以实施权益分派股权登记日登记的总股本为基数分配利润，向全体股东每10股派发现金红利2元（含税），本次不进行资本公积金转增及送股。"
-      }
+      "originalTitle": "我国部署开展服务业发展促就业行动 - 新华网"
     },
     {
-      "event": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
-      "originalTitle": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
-      "published": "2026-12-08T09:24:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839711",
+      "event": "青海省柴达木循环经济试验区原党工委委员、管委会专职副主任吴泽忠接受审查调查 - 新华网",
+      "published": "2026-12-08T07:23:38+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyMEdpU2JhLU5fSi1Md01JN3M4NlVDeTVCY3ZSV1hZeDFGaGhtMjZmLVlhQUFaZV9IeTA5andwZU0yLWJtVUZ6ZU1TOWdESlNXNVdwQVR0U3NGRnZobWZzSFZtSXM0eVRpQjNBaEd6WlBENnpvRDdic2dZU0tQdw?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/839711",
-        "retrievedAt": "2026-12-08T15:05:35.506174+08:00",
-        "sha256": "99de1da4a9bed6f01897709f30edba4d308db54b73fcabf8c1ccef190c17d6f0",
-        "paragraphCount": 1,
-        "excerpt": "上证智讯 12月8日，厦门钨业发布公告称，公司于2026年12月7日召开第十届董事会第三十四次会议，审议通过关于部分募投项目调整实施地点、调整内部投资结构并延期的议案，同意在不改变募投项目实施主体、募集资金用途及投资项目规模的情况下作出调整"
-      }
+      "originalTitle": "青海省柴达木循环经济试验区原党工委委员、管委会专职副主任吴泽忠接受审查调查 - 新华网"
     },
     {
-      "event": "国产卡训练万亿大模型，巨头集体“换芯”",
-      "originalTitle": "国产卡训练万亿大模型，巨头集体“换芯”",
-      "published": "2026-12-08T08:31:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839698",
-      "evidenceLevel": "headline-only"
+      "event": "前11个月我国货物贸易总额超去年全年 进出口连续8个月双位数增长 - 证券时报网",
+      "published": "2026-12-08T07:20:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kVmUzNldocE91NHRjX3JOMnV6SU9meHJwZXNrOHZtdmtzLU95ZzR4c0JXeDJWdFNabzQ5V21wN2o5ekViLXRhMThEOU5LQ0NGYjVxdDJsTllKc2xQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "前11个月我国货物贸易总额超去年全年 进出口连续8个月双位数增长 - 证券时报网"
     },
     {
-      "event": "两部门发布全国社会保障基金境内投资管理办法 优化扩大全国社保基金投资范围",
-      "originalTitle": "两部门发布全国社会保障基金境内投资管理办法 优化扩大全国社保基金投资范围",
-      "published": "2026-12-08T08:18:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/839695",
-      "evidenceLevel": "headline-only"
+      "event": "国防部：美方应慎之又慎处理台湾问题 - 新华网",
+      "published": "2026-12-08T07:13:15+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95OTdiemRLb1dLSV82RjhWcHFmOE5VV25yZXlNQVhvMFJhM2JmVVBWZ0E4ckZPWkNudm8wTEcxWXp5b29QZjYwdlktYkJnSFBxVGl2SllPdEFsM2RGUUtsdTJFQzktQ0x6LW1OdzA5NU52aXNUeHcxNWl3dVZiZ0U?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "国防部：美方应慎之又慎处理台湾问题 - 新华网"
     },
     {
-      "event": "资金“结构性”回流 债券型ETF再度逼近万亿元",
-      "originalTitle": "资金“结构性”回流 债券型ETF再度逼近万亿元",
-      "published": "2026-12-08T07:49:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/839685",
-      "evidenceLevel": "headline-only"
+      "event": "今年已发布近百项航空器国家标准 - 证券时报网",
+      "published": "2026-12-08T07:09:55+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BUHJwVTh6NkxYZDZ0cWtVdTF2Vm5zUDVEM2xyc2JFRkZQVEdvYVhrV09HNEljcExYT3RldkJIRTBEdmpQbmYwZ0lNX0I2TTNmcVdoUWNoc0UyYUU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "今年已发布近百项航空器国家标准 - 证券时报网"
     },
     {
-      "event": "国产PCB设备订单放量 部分排单至2027年底",
-      "originalTitle": "国产PCB设备订单放量 部分排单至2027年底",
-      "published": "2026-12-08T07:33:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/839678",
-      "evidenceLevel": "headline-only"
+      "event": "人社部等16部门印发通知 部署开展服务业发展促就业行动 - 证券时报网",
+      "published": "2026-12-08T07:06:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zb3VnLUdMaDVRQ2lvU0llUDlFZXZrMFAzNjdWV2h1dzg0UHVHUjZwZEs3YXRHeXRib3RCQXBMeDNtdWhqdHFWdi12d2h6RnlUYnhIaVpJalQ3TnZB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "人社部等16部门印发通知 部署开展服务业发展促就业行动 - 证券时报网"
     },
     {
       "event": "港交所拟增设早晚市 延长交易时段 - 新华网",
@@ -552,6 +520,22 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaV9SdXFWWHRQZEgwMU1KQWZ3RmhzelBuVTN4cGZ4bFJ2czNaUzZWUjBwelVqbVZMU1hhWmZkSVlxNlVtaFNkR2Z3Z0M2NUNFalYtRjJ0NE5PNFRVYUc3SENLLW5TdWcwd3k4XzZQSjFLcWNCbFdBeEZRWWhqTG5SZQ?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "港交所拟增设早晚市 延长交易时段 - 新华网"
+    },
+    {
+      "event": "健康我来说丨冬季进补别贪多 - 新华网",
+      "published": "2026-12-08T06:49:21+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVmdpQzVDU0MxcGtCbEFYeEFscHZrSlp3Wk9IVFB6clN0bUkwaEZCMUxjUTNxRDFtWGd4NmxxdU5CdjJLdkJJTW9VR0U4Yi03bEZnMjFpdkxjTXhPbEpnQ3pVWVE3VllOWjROLXFvMnBseTVRM0lZZGIzYkh0ajhYZjhBNA?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "健康我来说丨冬季进补别贪多 - 新华网"
+    },
+    {
+      "event": "跟着列车出发 见证马来西亚青年逐梦马东铁 - 新华网",
+      "published": "2026-12-08T06:48:06+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iTk4zY0ZrYXlkWDBMeXlub1NvcEMwRjEzZ1VXazZ0MXo2UU9qcHdiTWJwMi1oNHdvSDRFT3ZXeHNqZkZDb1V1VG5YeXUzMWduX3c1YnVKcnV3ZUI5aEc3TTQtM042MHJ3RnhxeGcxekpTdjJwMlBQQ2ZkVUs3WHM?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "跟着列车出发 见证马来西亚青年逐梦马东铁 - 新华网"
     },
     {
       "event": "精进电动：北美产线改造后已在四季度投产 - 证券时报网",
@@ -573,12 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
+      "中国证券网原文: URLError"
     ]
   }
 }
