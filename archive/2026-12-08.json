@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-08",
-  "date": "更新于北京时间 2026-12-08 16:56",
+  "date": "更新于北京时间 2026-12-08 18:47",
   "reportDate": "2026-12-08",
-  "updatedAt": "2026-12-08T16:56:11+08:00",
+  "updatedAt": "2026-12-08T18:47:56+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-12-07：89.89 美元/桶；较 2026-12-04 变化 -1.74 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,6 +177,69 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T18:43:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月8日，京东方Ａ发布公告称，公司本次注销回购的境内上市外资股（B股）股份数量约为12891.39万股，占注销前公司总股本的0.3498%，涉及回购注销金额约6.02亿港元（含交易费用）。本次注销完成后，公司总股本由约368.5"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839886"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T18:43:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月8日，迎丰股份发布公告称，截至2026年12月7日，公司本次通过上海证券交易所交易系统以集中竞价交易方式累计回购公司股份147.19万股，占公司目前总股本的0.33%，成交最高价为6.99元/股、最低价为6.42元/股，已支"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839890"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "东亚药业：拟合计回购注销2.45万股限制性股票",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T18:42:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/839889"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "工业和信息化部：加快建设全球领先的信息基础设施体系",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T18:33:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯 据“工信微报”微信公众号消息，12月8日，工业和信息化部在四川省成都市召开新一代通信网建设推进会，交流新一代通信网建设经验举措与进展成效，部署落实《新一代通信网建设实施方案》（以下简称《实施方案》）重点工作。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839952"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
           "summary": "",
           "paragraphs": [
@@ -237,21 +300,6 @@
         },
         {
           "type": "explainer",
-          "title": "我国提出到2030年乳制品产业全面提质升级",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T15:24:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839825"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "前11个月我国货物贸易进出口增长20.8%",
           "summary": "",
           "paragraphs": [
@@ -267,61 +315,16 @@
         },
         {
           "type": "explainer",
-          "title": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
+          "title": "习近平会见波兰总理图斯克 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T10:27:04+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839718"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839711"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839720"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "受权发布丨习近平：在中国文联十二大、中国作协十一大开幕式上的讲话 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T08:52:32+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlFjdlB3ZEpXT3F4QkRBeWI2c3A0N2JaLXAxZmpncXlZYjZXdnBodW54M2E4SVp2aHo5cEJ6Y3BWM3VqWkFKSkNRYTA4NHM0VmdVb211bjNpZFE5WV9wUjR6eGpoVjJab0k0RThxQXEwYkJ3azZoc2pJLXdiYkJqSG1hN0JxTmRaN01OdDhn?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94cHFLR2pJSnl4c0l5czJOOHNUT1hNbzFjSnZfUTI0a1BDOGhnOGJJNjJOVHhjdzMwS3VhaDNWS2lEWllTcnVvdjhLYmUwNks5ZlZmazVtU1VNc0UxNXFfU2EwRnpPUTV0Z2tJQ2daX3Q5dDJpcWhJNHZ0ODZaQQ?oc=5"
             }
           ]
         }
@@ -379,8 +382,8 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-07"
     },
     {
@@ -389,13 +392,18 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-07"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-07"
     },
     {
@@ -409,9 +417,24 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-07"
+      "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+      "url": "https://www.cnstock.com/commonDetail/839886",
+      "asOf": "2026-12-08T18:43:00+08:00"
+    },
+    {
+      "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+      "url": "https://www.cnstock.com/commonDetail/839890",
+      "asOf": "2026-12-08T18:43:00+08:00"
+    },
+    {
+      "title": "东亚药业：拟合计回购注销2.45万股限制性股票",
+      "url": "https://www.cnstock.com/commonDetail/839889",
+      "asOf": "2026-12-08T18:42:00+08:00"
+    },
+    {
+      "title": "工业和信息化部：加快建设全球领先的信息基础设施体系",
+      "url": "https://www.cnstock.com/commonDetail/839952",
+      "asOf": "2026-12-08T18:33:00+08:00"
     },
     {
       "title": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
@@ -434,37 +457,70 @@
       "asOf": "2026-12-08T15:42:00+08:00"
     },
     {
-      "title": "我国提出到2030年乳制品产业全面提质升级",
-      "url": "https://www.cnstock.com/commonDetail/839825",
-      "asOf": "2026-12-08T15:24:00+08:00"
-    },
-    {
       "title": "前11个月我国货物贸易进出口增长20.8%",
       "url": "https://www.cnstock.com/commonDetail/839748",
       "asOf": "2026-12-08T10:47:00+08:00"
     },
     {
-      "title": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
-      "url": "https://www.cnstock.com/commonDetail/839718",
-      "asOf": "2026-12-08T09:24:00+08:00"
-    },
-    {
-      "title": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
-      "url": "https://www.cnstock.com/commonDetail/839711",
-      "asOf": "2026-12-08T09:24:00+08:00"
-    },
-    {
-      "title": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
-      "url": "https://www.cnstock.com/commonDetail/839720",
-      "asOf": "2026-12-08T09:24:00+08:00"
-    },
-    {
-      "title": "受权发布丨习近平：在中国文联十二大、中国作协十一大开幕式上的讲话 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlFjdlB3ZEpXT3F4QkRBeWI2c3A0N2JaLXAxZmpncXlZYjZXdnBodW54M2E4SVp2aHo5cEJ6Y3BWM3VqWkFKSkNRYTA4NHM0VmdVb211bjNpZFE5WV9wUjR6eGpoVjJab0k0RThxQXEwYkJ3azZoc2pJLXdiYkJqSG1hN0JxTmRaN01OdDhn?oc=5",
-      "asOf": "2026-12-08T08:52:32+00:00"
+      "title": "习近平会见波兰总理图斯克 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94cHFLR2pJSnl4c0l5czJOOHNUT1hNbzFjSnZfUTI0a1BDOGhnOGJJNjJOVHhjdzMwS3VhaDNWS2lEWllTcnVvdjhLYmUwNks5ZlZmazVtU1VNc0UxNXFfU2EwRnpPUTV0Z2tJQ2daX3Q5dDJpcWhJNHZ0ODZaQQ?oc=5",
+      "asOf": "2026-12-08T10:27:04+00:00"
     }
   ],
   "events": [
+    {
+      "event": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+      "originalTitle": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+      "published": "2026-12-08T18:43:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839886",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839886",
+        "retrievedAt": "2026-12-08T18:47:56.039066+08:00",
+        "sha256": "1a7ab0eea02810419ca14b5ecc1740bec3a6c465d80c0ed39ac542e0c7e1102c",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月8日，京东方Ａ发布公告称，公司本次注销回购的境内上市外资股（B股）股份数量约为12891.39万股，占注销前公司总股本的0.3498%，涉及回购注销金额约6.02亿港元（含交易费用）。本次注销完成后，公司总股本由约368.5"
+      }
+    },
+    {
+      "event": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+      "originalTitle": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+      "published": "2026-12-08T18:43:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839890",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839890",
+        "retrievedAt": "2026-12-08T18:47:56.039066+08:00",
+        "sha256": "88bd7852f84a083ede89392462a34a4a6e79b8278966b157130e44b2bfa4ca58",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月8日，迎丰股份发布公告称，截至2026年12月7日，公司本次通过上海证券交易所交易系统以集中竞价交易方式累计回购公司股份147.19万股，占公司目前总股本的0.33%，成交最高价为6.99元/股、最低价为6.42元/股，已支"
+      }
+    },
+    {
+      "event": "东亚药业：拟合计回购注销2.45万股限制性股票",
+      "originalTitle": "东亚药业：拟合计回购注销2.45万股限制性股票",
+      "published": "2026-12-08T18:42:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839889",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "工业和信息化部：加快建设全球领先的信息基础设施体系",
+      "originalTitle": "工业和信息化部：加快建设全球领先的信息基础设施体系",
+      "published": "2026-12-08T18:33:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839952",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839952",
+        "retrievedAt": "2026-12-08T18:47:56.039066+08:00",
+        "sha256": "2177ab2c5c3748903987447f148ce98b5a05155d7590d7e7b6d201bdc7429d01",
+        "paragraphCount": 3,
+        "excerpt": "上证报中国证券网讯 据“工信微报”微信公众号消息，12月8日，工业和信息化部在四川省成都市召开新一代通信网建设推进会，交流新一代通信网建设经验举措与进展成效，部署落实《新一代通信网建设实施方案》（以下简称《实施方案》）重点工作。"
+      }
+    },
     {
       "event": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
       "originalTitle": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
@@ -498,14 +554,6 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "我国提出到2030年乳制品产业全面提质升级",
-      "originalTitle": "我国提出到2030年乳制品产业全面提质升级",
-      "published": "2026-12-08T15:24:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/839825",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "前11个月我国货物贸易进出口增长20.8%",
       "originalTitle": "前11个月我国货物贸易进出口增长20.8%",
       "published": "2026-12-08T10:47:00+08:00",
@@ -514,36 +562,12 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
-      "originalTitle": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
-      "published": "2026-12-08T09:24:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839718",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
-      "originalTitle": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
-      "published": "2026-12-08T09:24:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839711",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
-      "originalTitle": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
-      "published": "2026-12-08T09:24:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839720",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "受权发布丨习近平：在中国文联十二大、中国作协十一大开幕式上的讲话 - 新华网",
-      "published": "2026-12-08T08:52:32+00:00",
+      "event": "习近平会见波兰总理图斯克 - 新华网",
+      "published": "2026-12-08T10:27:04+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlFjdlB3ZEpXT3F4QkRBeWI2c3A0N2JaLXAxZmpncXlZYjZXdnBodW54M2E4SVp2aHo5cEJ6Y3BWM3VqWkFKSkNRYTA4NHM0VmdVb211bjNpZFE5WV9wUjR6eGpoVjJab0k0RThxQXEwYkJ3azZoc2pJLXdiYkJqSG1hN0JxTmRaN01OdDhn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94cHFLR2pJSnl4c0l5czJOOHNUT1hNbzFjSnZfUTI0a1BDOGhnOGJJNjJOVHhjdzMwS3VhaDNWS2lEWllTcnVvdjhLYmUwNks5ZlZmazVtU1VNc0UxNXFfU2EwRnpPUTV0Z2tJQ2daX3Q5dDJpcWhJNHZ0ODZaQQ?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "受权发布丨习近平：在中国文联十二大、中国作协十一大开幕式上的讲话 - 新华网"
+      "originalTitle": "习近平会见波兰总理图斯克 - 新华网"
     }
   ],
   "quality": {
@@ -557,9 +581,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
