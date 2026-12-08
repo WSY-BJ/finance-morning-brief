@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-08",
-  "date": "更新于北京时间 2026-12-08 19:51",
+  "date": "更新于北京时间 2026-12-08 23:30",
   "reportDate": "2026-12-08",
-  "updatedAt": "2026-12-08T19:51:24+08:00",
+  "updatedAt": "2026-12-08T23:30:12+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -19,6 +19,18 @@
       "title": "今天最重要的市场主线",
       "lead": "",
       "blocks": [
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
         {
           "type": "explainer",
           "title": "标普 500 指数",
@@ -40,18 +52,6 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,61 +177,78 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+          "title": "力源科技：公司董事长沈家雯增持约14.34万股，与一致行动人持股达35%",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T18:43:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-08T22:46:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月8日，力源科技发布简式权益变动报告书称，公司董事长兼总经理沈家雯于2026年12月4日通过集中竞价方式增持公司股份约14.34万股，本次权益变动比例为0.09%。沈家雯与一致行动人沈万中、沈家琪、罗文婷合并计算，合计持股数量"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839890"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/840162"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+          "title": "新瀚新材：定增申请获深交所上市审核中心审核通过",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T18:43:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-08T22:46:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月8日，江苏新瀚新材料股份有限公司（以下简称“新瀚新材”）发布公告称，公司于2026年12月8日收到深圳证券交易所（以下简称“深交所”）上市审核中心出具的《关于江苏新瀚新材料股份有限公司申请向特定对象发行股票的审核中心意见告知"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839886"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/840167"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "东亚药业：拟合计回购注销2.45万股限制性股票",
+          "title": "6G，新利好！",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T18:42:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T21:01:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839889"
+              "url": "https://www.cnstock.com/commonDetail/840134"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "工业和信息化部：加快建设全球领先的信息基础设施体系",
+          "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T18:33:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T19:52:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839952"
+              "url": "https://www.cnstock.com/commonDetail/840027"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "2026“上证智鹰·金融资”榜单揭晓！",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T19:34:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840007"
             }
           ]
         },
@@ -252,21 +269,6 @@
         },
         {
           "type": "explainer",
-          "title": "商务部等八部门：推进企业出海服务“高效办成一件事”",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T16:37:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839845"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
           "summary": "",
           "paragraphs": [
@@ -277,6 +279,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/839844"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "商务部等八部门：推进企业出海服务“高效办成一件事”",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T16:37:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/839845"
             }
           ]
         },
@@ -297,31 +314,16 @@
         },
         {
           "type": "explainer",
-          "title": "沃飞长空同近20家低空经济上下游企业签约 - 证券时报网",
+          "title": "李强同波兰总理图斯克会谈 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T11:31:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-08T15:15:23+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kaE9rUUpMS0dOdmFiQVF4cko5SlE0TTJSd3l5MXhrX3Y5c21NVHJYTHp4ZmlLSFNzdkJDYTRxZmVWR0YyVTVpMjl0YUVHRzdUdnNtYXhNb0p0TV9M?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "存储还能涨多久？答案或藏在美光的下一份财报 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T11:17:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVkpTYThodGxqSE5ycVN3Z2JwUkJDclBaQTk0c0pyQ0ozSVYxeWdQTlRsM0Q0RWtTZGJGU2xiUUtaeU9nUExULVoySkpfSWNJZnBvbkRYbzVZWFU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEFhZU1xekVNV2haVHNQeEJoWHVoMDJNZEoxMVJINGoyYVBRaTN5RW5aeGw5aFRBZUVWSjNsenk0V1pyUDBsSUVkanBnU2NxN2FqN1ZKYkJLX2QxY2pKYlUtWmhVY2w1UXBuR3R1cVhUVmZySTh1UkpvdUNfZ1Rna05RdFRTRU1ucUU0V1Rn?oc=5"
             }
           ]
         }
@@ -379,28 +381,8 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-07"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-07"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-07"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-07"
-    },
-    {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-07"
     },
     {
@@ -409,29 +391,54 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-07"
     },
     {
-      "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
-      "url": "https://www.cnstock.com/commonDetail/839890",
-      "asOf": "2026-12-08T18:43:00+08:00"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-07"
     },
     {
-      "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
-      "url": "https://www.cnstock.com/commonDetail/839886",
-      "asOf": "2026-12-08T18:43:00+08:00"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-07"
     },
     {
-      "title": "东亚药业：拟合计回购注销2.45万股限制性股票",
-      "url": "https://www.cnstock.com/commonDetail/839889",
-      "asOf": "2026-12-08T18:42:00+08:00"
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-07"
     },
     {
-      "title": "工业和信息化部：加快建设全球领先的信息基础设施体系",
-      "url": "https://www.cnstock.com/commonDetail/839952",
-      "asOf": "2026-12-08T18:33:00+08:00"
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "力源科技：公司董事长沈家雯增持约14.34万股，与一致行动人持股达35%",
+      "url": "https://www.cnstock.com/commonDetail/840162",
+      "asOf": "2026-12-08T22:46:00+08:00"
+    },
+    {
+      "title": "新瀚新材：定增申请获深交所上市审核中心审核通过",
+      "url": "https://www.cnstock.com/commonDetail/840167",
+      "asOf": "2026-12-08T22:46:00+08:00"
+    },
+    {
+      "title": "6G，新利好！",
+      "url": "https://www.cnstock.com/commonDetail/840134",
+      "asOf": "2026-12-08T21:01:00+08:00"
+    },
+    {
+      "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
+      "url": "https://www.cnstock.com/commonDetail/840027",
+      "asOf": "2026-12-08T19:52:00+08:00"
+    },
+    {
+      "title": "2026“上证智鹰·金融资”榜单揭晓！",
+      "url": "https://www.cnstock.com/commonDetail/840007",
+      "asOf": "2026-12-08T19:34:00+08:00"
     },
     {
       "title": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
@@ -439,13 +446,13 @@
       "asOf": "2026-12-08T16:44:00+08:00"
     },
     {
-      "title": "商务部等八部门：推进企业出海服务“高效办成一件事”",
-      "url": "https://www.cnstock.com/commonDetail/839845",
+      "title": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
+      "url": "https://www.cnstock.com/commonDetail/839844",
       "asOf": "2026-12-08T16:37:00+08:00"
     },
     {
-      "title": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
-      "url": "https://www.cnstock.com/commonDetail/839844",
+      "title": "商务部等八部门：推进企业出海服务“高效办成一件事”",
+      "url": "https://www.cnstock.com/commonDetail/839845",
       "asOf": "2026-12-08T16:37:00+08:00"
     },
     {
@@ -454,47 +461,64 @@
       "asOf": "2026-12-08T15:42:00+08:00"
     },
     {
-      "title": "沃飞长空同近20家低空经济上下游企业签约 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kaE9rUUpMS0dOdmFiQVF4cko5SlE0TTJSd3l5MXhrX3Y5c21NVHJYTHp4ZmlLSFNzdkJDYTRxZmVWR0YyVTVpMjl0YUVHRzdUdnNtYXhNb0p0TV9M?oc=5",
-      "asOf": "2026-12-08T11:31:00+00:00"
-    },
-    {
-      "title": "存储还能涨多久？答案或藏在美光的下一份财报 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVkpTYThodGxqSE5ycVN3Z2JwUkJDclBaQTk0c0pyQ0ozSVYxeWdQTlRsM0Q0RWtTZGJGU2xiUUtaeU9nUExULVoySkpfSWNJZnBvbkRYbzVZWFU?oc=5",
-      "asOf": "2026-12-08T11:17:00+00:00"
+      "title": "李强同波兰总理图斯克会谈 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEFhZU1xekVNV2haVHNQeEJoWHVoMDJNZEoxMVJINGoyYVBRaTN5RW5aeGw5aFRBZUVWSjNsenk0V1pyUDBsSUVkanBnU2NxN2FqN1ZKYkJLX2QxY2pKYlUtWmhVY2w1UXBuR3R1cVhUVmZySTh1UkpvdUNfZ1Rna05RdFRTRU1ucUU0V1Rn?oc=5",
+      "asOf": "2026-12-08T15:15:23+00:00"
     }
   ],
   "events": [
     {
-      "event": "迎丰股份：已斥资994.51万元回购147.19万股股份",
-      "originalTitle": "迎丰股份：已斥资994.51万元回购147.19万股股份",
-      "published": "2026-12-08T18:43:00+08:00",
+      "event": "力源科技：公司董事长沈家雯增持约14.34万股，与一致行动人持股达35%",
+      "originalTitle": "力源科技：公司董事长沈家雯增持约14.34万股，与一致行动人持股达35%",
+      "published": "2026-12-08T22:46:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839890",
+      "url": "https://www.cnstock.com/commonDetail/840162",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/840162",
+        "retrievedAt": "2026-12-08T23:30:12.470901+08:00",
+        "sha256": "97a114935538302df59f47e99d01c7eb71f7202beae6246f16f561f0bc886544",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月8日，力源科技发布简式权益变动报告书称，公司董事长兼总经理沈家雯于2026年12月4日通过集中竞价方式增持公司股份约14.34万股，本次权益变动比例为0.09%。沈家雯与一致行动人沈万中、沈家琪、罗文婷合并计算，合计持股数量"
+      }
+    },
+    {
+      "event": "新瀚新材：定增申请获深交所上市审核中心审核通过",
+      "originalTitle": "新瀚新材：定增申请获深交所上市审核中心审核通过",
+      "published": "2026-12-08T22:46:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840167",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/840167",
+        "retrievedAt": "2026-12-08T23:30:12.470901+08:00",
+        "sha256": "6eb7ad80911812b1ce5607afad399f25b5c80f50bea75f53ec547416d80b4dc4",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月8日，江苏新瀚新材料股份有限公司（以下简称“新瀚新材”）发布公告称，公司于2026年12月8日收到深圳证券交易所（以下简称“深交所”）上市审核中心出具的《关于江苏新瀚新材料股份有限公司申请向特定对象发行股票的审核中心意见告知"
+      }
+    },
+    {
+      "event": "6G，新利好！",
+      "originalTitle": "6G，新利好！",
+      "published": "2026-12-08T21:01:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840134",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
-      "originalTitle": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
-      "published": "2026-12-08T18:43:00+08:00",
+      "event": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
+      "originalTitle": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
+      "published": "2026-12-08T19:52:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839886",
+      "url": "https://www.cnstock.com/commonDetail/840027",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "东亚药业：拟合计回购注销2.45万股限制性股票",
-      "originalTitle": "东亚药业：拟合计回购注销2.45万股限制性股票",
-      "published": "2026-12-08T18:42:00+08:00",
+      "event": "2026“上证智鹰·金融资”榜单揭晓！",
+      "originalTitle": "2026“上证智鹰·金融资”榜单揭晓！",
+      "published": "2026-12-08T19:34:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839889",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "工业和信息化部：加快建设全球领先的信息基础设施体系",
-      "originalTitle": "工业和信息化部：加快建设全球领先的信息基础设施体系",
-      "published": "2026-12-08T18:33:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839952",
+      "url": "https://www.cnstock.com/commonDetail/840007",
       "evidenceLevel": "headline-only"
     },
     {
@@ -506,19 +530,19 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "商务部等八部门：推进企业出海服务“高效办成一件事”",
-      "originalTitle": "商务部等八部门：推进企业出海服务“高效办成一件事”",
-      "published": "2026-12-08T16:37:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839845",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
       "originalTitle": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
       "published": "2026-12-08T16:37:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/839844",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "商务部等八部门：推进企业出海服务“高效办成一件事”",
+      "originalTitle": "商务部等八部门：推进企业出海服务“高效办成一件事”",
+      "published": "2026-12-08T16:37:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839845",
       "evidenceLevel": "headline-only"
     },
     {
@@ -530,20 +554,12 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "沃飞长空同近20家低空经济上下游企业签约 - 证券时报网",
-      "published": "2026-12-08T11:31:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kaE9rUUpMS0dOdmFiQVF4cko5SlE0TTJSd3l5MXhrX3Y5c21NVHJYTHp4ZmlLSFNzdkJDYTRxZmVWR0YyVTVpMjl0YUVHRzdUdnNtYXhNb0p0TV9M?oc=5",
+      "event": "李强同波兰总理图斯克会谈 - 新华网",
+      "published": "2026-12-08T15:15:23+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEFhZU1xekVNV2haVHNQeEJoWHVoMDJNZEoxMVJINGoyYVBRaTN5RW5aeGw5aFRBZUVWSjNsenk0V1pyUDBsSUVkanBnU2NxN2FqN1ZKYkJLX2QxY2pKYlUtWmhVY2w1UXBuR3R1cVhUVmZySTh1UkpvdUNfZ1Rna05RdFRTRU1ucUU0V1Rn?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "沃飞长空同近20家低空经济上下游企业签约 - 证券时报网"
-    },
-    {
-      "event": "存储还能涨多久？答案或藏在美光的下一份财报 - 证券时报网",
-      "published": "2026-12-08T11:17:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVkpTYThodGxqSE5ycVN3Z2JwUkJDclBaQTk0c0pyQ0ozSVYxeWdQTlRsM0Q0RWtTZGJGU2xiUUtaeU9nUExULVoySkpfSWNJZnBvbkRYbzVZWFU?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "存储还能涨多久？答案或藏在美光的下一份财报 - 证券时报网"
+      "originalTitle": "李强同波兰总理图斯克会谈 - 新华网"
     }
   ],
   "quality": {
@@ -557,7 +573,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
