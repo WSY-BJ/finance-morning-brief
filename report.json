@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-08",
-  "date": "更新于北京时间 2026-12-08 18:56",
+  "date": "更新于北京时间 2026-12-08 19:15",
   "reportDate": "2026-12-08",
-  "updatedAt": "2026-12-08T18:56:25+08:00",
+  "updatedAt": "2026-12-08T19:15:07+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -177,21 +177,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T18:43:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839890"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
           "summary": "",
           "paragraphs": [
@@ -202,6 +187,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/839886"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T18:43:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/839890"
             }
           ]
         },
@@ -297,6 +297,21 @@
         },
         {
           "type": "explainer",
+          "title": "秦川机床：在制齿机床领域已提前进行技术储备与产能布局，相关产品已稳定出货 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T11:03:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbGZobXRfd3p0T1hGanJrNXI1bXhwbTRrRURVd2tDcHNEUVYwQ0tTT09WWmZ1RzI5c1dXX09KLWd3LXIyRmkzb05VM1VRR1NYczRmWGRvM0dYNllh?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "前11个月我国货物贸易进出口增长20.8%",
           "summary": "",
           "paragraphs": [
@@ -307,21 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/839748"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "业绩利好！603175，11月营收增长超90%！ - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T10:36:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96X1lkLWl3ZUJqZXdjdXM0bHltRDM4cU5XR1d6X2swWUN6Y0J3UGVJVU1PRk5oWVNWWi1VNW5jUXZhQ0ltUzFBZFJCWk96S3Rzdy13VjlIdDRrUE0?oc=5"
             }
           ]
         }
@@ -379,13 +379,8 @@
   ],
   "sources": [
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-07"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-07"
     },
     {
@@ -394,8 +389,13 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-07"
     },
     {
@@ -414,13 +414,13 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
-      "url": "https://www.cnstock.com/commonDetail/839890",
+      "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+      "url": "https://www.cnstock.com/commonDetail/839886",
       "asOf": "2026-12-08T18:43:00+08:00"
     },
     {
-      "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
-      "url": "https://www.cnstock.com/commonDetail/839886",
+      "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+      "url": "https://www.cnstock.com/commonDetail/839890",
       "asOf": "2026-12-08T18:43:00+08:00"
     },
     {
@@ -454,31 +454,31 @@
       "asOf": "2026-12-08T15:42:00+08:00"
     },
     {
+      "title": "秦川机床：在制齿机床领域已提前进行技术储备与产能布局，相关产品已稳定出货 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbGZobXRfd3p0T1hGanJrNXI1bXhwbTRrRURVd2tDcHNEUVYwQ0tTT09WWmZ1RzI5c1dXX09KLWd3LXIyRmkzb05VM1VRR1NYczRmWGRvM0dYNllh?oc=5",
+      "asOf": "2026-12-08T11:03:00+00:00"
+    },
+    {
       "title": "前11个月我国货物贸易进出口增长20.8%",
       "url": "https://www.cnstock.com/commonDetail/839748",
       "asOf": "2026-12-08T10:47:00+08:00"
-    },
-    {
-      "title": "业绩利好！603175，11月营收增长超90%！ - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96X1lkLWl3ZUJqZXdjdXM0bHltRDM4cU5XR1d6X2swWUN6Y0J3UGVJVU1PRk5oWVNWWi1VNW5jUXZhQ0ltUzFBZFJCWk96S3Rzdy13VjlIdDRrUE0?oc=5",
-      "asOf": "2026-12-08T10:36:00+00:00"
     }
   ],
   "events": [
-    {
-      "event": "迎丰股份：已斥资994.51万元回购147.19万股股份",
-      "originalTitle": "迎丰股份：已斥资994.51万元回购147.19万股股份",
-      "published": "2026-12-08T18:43:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839890",
-      "evidenceLevel": "headline-only"
-    },
     {
       "event": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
       "originalTitle": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
       "published": "2026-12-08T18:43:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/839886",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+      "originalTitle": "迎丰股份：已斥资994.51万元回购147.19万股股份",
+      "published": "2026-12-08T18:43:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839890",
       "evidenceLevel": "headline-only"
     },
     {
@@ -530,20 +530,20 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "秦川机床：在制齿机床领域已提前进行技术储备与产能布局，相关产品已稳定出货 - 证券时报网",
+      "published": "2026-12-08T11:03:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbGZobXRfd3p0T1hGanJrNXI1bXhwbTRrRURVd2tDcHNEUVYwQ0tTT09WWmZ1RzI5c1dXX09KLWd3LXIyRmkzb05VM1VRR1NYczRmWGRvM0dYNllh?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "秦川机床：在制齿机床领域已提前进行技术储备与产能布局，相关产品已稳定出货 - 证券时报网"
+    },
+    {
       "event": "前11个月我国货物贸易进出口增长20.8%",
       "originalTitle": "前11个月我国货物贸易进出口增长20.8%",
       "published": "2026-12-08T10:47:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/839748",
       "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "业绩利好！603175，11月营收增长超90%！ - 证券时报网",
-      "published": "2026-12-08T10:36:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96X1lkLWl3ZUJqZXdjdXM0bHltRDM4cU5XR1d6X2swWUN6Y0J3UGVJVU1PRk5oWVNWWi1VNW5jUXZhQ0ltUzFBZFJCWk96S3Rzdy13VjlIdDRrUE0?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "业绩利好！603175，11月营收增长超90%！ - 证券时报网"
     }
   ],
   "quality": {
