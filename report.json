@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-08",
-  "date": "更新于北京时间 2026-12-08 19:15",
+  "date": "更新于北京时间 2026-12-08 19:51",
   "reportDate": "2026-12-08",
-  "updatedAt": "2026-12-08T19:15:07+08:00",
+  "updatedAt": "2026-12-08T19:51:24+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-12-07：89.89 美元/桶；较 2026-12-04 变化 -1.74 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,21 +177,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T18:43:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839886"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
           "summary": "",
           "paragraphs": [
@@ -202,6 +187,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/839890"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T18:43:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/839886"
             }
           ]
         },
@@ -252,21 +252,6 @@
         },
         {
           "type": "explainer",
-          "title": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-08T16:37:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839844"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "商务部等八部门：推进企业出海服务“高效办成一件事”",
           "summary": "",
           "paragraphs": [
@@ -277,6 +262,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/839845"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-08T16:37:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/839844"
             }
           ]
         },
@@ -297,31 +297,31 @@
         },
         {
           "type": "explainer",
-          "title": "秦川机床：在制齿机床领域已提前进行技术储备与产能布局，相关产品已稳定出货 - 证券时报网",
+          "title": "沃飞长空同近20家低空经济上下游企业签约 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T11:03:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-08T11:31:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbGZobXRfd3p0T1hGanJrNXI1bXhwbTRrRURVd2tDcHNEUVYwQ0tTT09WWmZ1RzI5c1dXX09KLWd3LXIyRmkzb05VM1VRR1NYczRmWGRvM0dYNllh?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kaE9rUUpMS0dOdmFiQVF4cko5SlE0TTJSd3l5MXhrX3Y5c21NVHJYTHp4ZmlLSFNzdkJDYTRxZmVWR0YyVTVpMjl0YUVHRzdUdnNtYXhNb0p0TV9M?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "前11个月我国货物贸易进出口增长20.8%",
+          "title": "存储还能涨多久？答案或藏在美光的下一份财报 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-08T10:47:00+08:00；来源：新华社。",
+            "发布时间：2026-12-08T11:17:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839748"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVkpTYThodGxqSE5ycVN3Z2JwUkJDclBaQTk0c0pyQ0ozSVYxeWdQTlRsM0Q0RWtTZGJGU2xiUUtaeU9nUExULVoySkpfSWNJZnBvbkRYbzVZWFU?oc=5"
             }
           ]
         }
@@ -384,11 +384,6 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-07"
-    },
-    {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-07"
@@ -399,13 +394,8 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-07"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-07"
     },
     {
@@ -414,13 +404,23 @@
       "asOf": "2026-12-07"
     },
     {
-      "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
-      "url": "https://www.cnstock.com/commonDetail/839886",
-      "asOf": "2026-12-08T18:43:00+08:00"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-07"
     },
     {
       "title": "迎丰股份：已斥资994.51万元回购147.19万股股份",
       "url": "https://www.cnstock.com/commonDetail/839890",
+      "asOf": "2026-12-08T18:43:00+08:00"
+    },
+    {
+      "title": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+      "url": "https://www.cnstock.com/commonDetail/839886",
       "asOf": "2026-12-08T18:43:00+08:00"
     },
     {
@@ -439,13 +439,13 @@
       "asOf": "2026-12-08T16:44:00+08:00"
     },
     {
-      "title": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
-      "url": "https://www.cnstock.com/commonDetail/839844",
+      "title": "商务部等八部门：推进企业出海服务“高效办成一件事”",
+      "url": "https://www.cnstock.com/commonDetail/839845",
       "asOf": "2026-12-08T16:37:00+08:00"
     },
     {
-      "title": "商务部等八部门：推进企业出海服务“高效办成一件事”",
-      "url": "https://www.cnstock.com/commonDetail/839845",
+      "title": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
+      "url": "https://www.cnstock.com/commonDetail/839844",
       "asOf": "2026-12-08T16:37:00+08:00"
     },
     {
@@ -454,31 +454,31 @@
       "asOf": "2026-12-08T15:42:00+08:00"
     },
     {
-      "title": "秦川机床：在制齿机床领域已提前进行技术储备与产能布局，相关产品已稳定出货 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbGZobXRfd3p0T1hGanJrNXI1bXhwbTRrRURVd2tDcHNEUVYwQ0tTT09WWmZ1RzI5c1dXX09KLWd3LXIyRmkzb05VM1VRR1NYczRmWGRvM0dYNllh?oc=5",
-      "asOf": "2026-12-08T11:03:00+00:00"
+      "title": "沃飞长空同近20家低空经济上下游企业签约 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kaE9rUUpMS0dOdmFiQVF4cko5SlE0TTJSd3l5MXhrX3Y5c21NVHJYTHp4ZmlLSFNzdkJDYTRxZmVWR0YyVTVpMjl0YUVHRzdUdnNtYXhNb0p0TV9M?oc=5",
+      "asOf": "2026-12-08T11:31:00+00:00"
     },
     {
-      "title": "前11个月我国货物贸易进出口增长20.8%",
-      "url": "https://www.cnstock.com/commonDetail/839748",
-      "asOf": "2026-12-08T10:47:00+08:00"
+      "title": "存储还能涨多久？答案或藏在美光的下一份财报 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVkpTYThodGxqSE5ycVN3Z2JwUkJDclBaQTk0c0pyQ0ozSVYxeWdQTlRsM0Q0RWtTZGJGU2xiUUtaeU9nUExULVoySkpfSWNJZnBvbkRYbzVZWFU?oc=5",
+      "asOf": "2026-12-08T11:17:00+00:00"
     }
   ],
   "events": [
-    {
-      "event": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
-      "originalTitle": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
-      "published": "2026-12-08T18:43:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839886",
-      "evidenceLevel": "headline-only"
-    },
     {
       "event": "迎丰股份：已斥资994.51万元回购147.19万股股份",
       "originalTitle": "迎丰股份：已斥资994.51万元回购147.19万股股份",
       "published": "2026-12-08T18:43:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/839890",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+      "originalTitle": "京东方Ａ：注销回购B股约12891.39万股，总股本降至约367.25亿股",
+      "published": "2026-12-08T18:43:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839886",
       "evidenceLevel": "headline-only"
     },
     {
@@ -506,19 +506,19 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
-      "originalTitle": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
-      "published": "2026-12-08T16:37:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839844",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "商务部等八部门：推进企业出海服务“高效办成一件事”",
       "originalTitle": "商务部等八部门：推进企业出海服务“高效办成一件事”",
       "published": "2026-12-08T16:37:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/839845",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
+      "originalTitle": "从“形式合规”迈向“实质赋能” 上海上市公司重塑独董治理新格局",
+      "published": "2026-12-08T16:37:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839844",
       "evidenceLevel": "headline-only"
     },
     {
@@ -530,20 +530,20 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "秦川机床：在制齿机床领域已提前进行技术储备与产能布局，相关产品已稳定出货 - 证券时报网",
-      "published": "2026-12-08T11:03:00+00:00",
+      "event": "沃飞长空同近20家低空经济上下游企业签约 - 证券时报网",
+      "published": "2026-12-08T11:31:00+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbGZobXRfd3p0T1hGanJrNXI1bXhwbTRrRURVd2tDcHNEUVYwQ0tTT09WWmZ1RzI5c1dXX09KLWd3LXIyRmkzb05VM1VRR1NYczRmWGRvM0dYNllh?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kaE9rUUpMS0dOdmFiQVF4cko5SlE0TTJSd3l5MXhrX3Y5c21NVHJYTHp4ZmlLSFNzdkJDYTRxZmVWR0YyVTVpMjl0YUVHRzdUdnNtYXhNb0p0TV9M?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "秦川机床：在制齿机床领域已提前进行技术储备与产能布局，相关产品已稳定出货 - 证券时报网"
+      "originalTitle": "沃飞长空同近20家低空经济上下游企业签约 - 证券时报网"
     },
     {
-      "event": "前11个月我国货物贸易进出口增长20.8%",
-      "originalTitle": "前11个月我国货物贸易进出口增长20.8%",
-      "published": "2026-12-08T10:47:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/839748",
-      "evidenceLevel": "headline-only"
+      "event": "存储还能涨多久？答案或藏在美光的下一份财报 - 证券时报网",
+      "published": "2026-12-08T11:17:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVkpTYThodGxqSE5ycVN3Z2JwUkJDclBaQTk0c0pyQ0ozSVYxeWdQTlRsM0Q0RWtTZGJGU2xiUUtaeU9nUExULVoySkpfSWNJZnBvbkRYbzVZWFU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "存储还能涨多久？答案或藏在美光的下一份财报 - 证券时报网"
     }
   ],
   "quality": {
@@ -557,7 +557,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
