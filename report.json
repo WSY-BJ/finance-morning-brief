@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-07",
-  "date": "更新于北京时间 2026-12-07 23:22",
-  "reportDate": "2026-12-07",
-  "updatedAt": "2026-12-07T23:22:55+08:00",
+  "edition": "财经晨报 · 2026-12-08",
+  "date": "更新于北京时间 2026-12-08 15:05",
+  "reportDate": "2026-12-08",
+  "updatedAt": "2026-12-08T15:05:35+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-07 财经资料（待核验）",
+    "title": "2026-12-08 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -22,7 +22,7 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "2026-12-04：7,297.07 点；较 2026-12-03 变化 -108.91 点。",
+          "summary": "2026-12-07：7,222.54 点；较 2026-12-04 变化 -74.53 点。",
           "paragraphs": [],
           "links": [
             {
@@ -34,7 +34,7 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-03：5.08 %；较 2026-12-02 变化 +0.01 个百分点。",
+          "summary": "2026-12-07：5.01 %；较 2026-12-04 变化 +0.00 个百分点。",
           "paragraphs": [],
           "links": [
             {
@@ -46,7 +46,7 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "2026-12-04：91.63 美元/桶；较 2026-12-03 变化 -1.31 美元/桶。",
+          "summary": "2026-12-07：89.89 美元/桶；较 2026-12-04 变化 -1.74 美元/桶。",
           "paragraphs": [],
           "links": [
             {
@@ -66,9 +66,9 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "91.63 美元/桶；变化 -1.31 美元/桶",
+          "summary": "89.89 美元/桶；变化 -1.74 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-04；前值 92.94（2026-12-03）；来源：Yahoo Finance。"
+            "观测日 2026-12-07；前值 91.63（2026-12-04）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -80,9 +80,9 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.86 %；变化 +0.00 个百分点",
+          "summary": "4.79 %；变化 +0.00 个百分点",
           "paragraphs": [
-            "观测日 2026-12-03；前值 4.86（2026-12-02）；来源：美国财政部。"
+            "观测日 2026-12-07；前值 4.79（2026-12-04）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -94,9 +94,9 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "5.08 %；变化 +0.01 个百分点",
+          "summary": "5.01 %；变化 +0.00 个百分点",
           "paragraphs": [
-            "观测日 2026-12-03；前值 5.07（2026-12-02）；来源：美国财政部。"
+            "观测日 2026-12-07；前值 5.01（2026-12-04）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "104.90 点；变化 -0.14 点",
+          "summary": "104.64 点；变化 -0.26 点",
           "paragraphs": [
-            "观测日 2026-12-04；前值 105.04（2026-12-03）；来源：Yahoo Finance。"
+            "观测日 2026-12-07；前值 104.90（2026-12-04）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,297.07 点；变化 -108.91 点",
+          "summary": "7,222.54 点；变化 -74.53 点",
           "paragraphs": [
-            "观测日 2026-12-04；前值 7,405.98（2026-12-03）；来源：Yahoo Finance。"
+            "观测日 2026-12-07；前值 7,297.07（2026-12-04）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "24,186.78 点；变化 -586.24 点",
+          "summary": "23,826.04 点；变化 -360.74 点",
           "paragraphs": [
-            "观测日 2026-12-04；前值 24,773.02（2026-12-03）；来源：Yahoo Finance。"
+            "观测日 2026-12-07；前值 24,186.78（2026-12-04）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -150,9 +150,9 @@
         {
           "type": "explainer",
           "title": "美元兑人民币",
-          "summary": "6.6600 人民币/美元；变化 -0.0006 人民币/美元",
+          "summary": "6.6701 人民币/美元；变化 +0.0101 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-04；前值 6.6606（2026-12-03）；来源：Yahoo Finance。"
+            "观测日 2026-12-07；前值 6.6600（2026-12-04）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,153 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "中联重科：股东和一盛投资质押2200.00万股，占其所持3.22%",
+          "title": "前11个月我国货物贸易进出口增长20.8%",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T22:00:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T10:47:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839321"
+              "url": "https://www.cnstock.com/commonDetail/839748"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "金智科技：已斥资约1.19亿元回购约1420.18万股股份",
+          "title": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T22:00:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839325"
+              "url": "https://www.cnstock.com/commonDetail/839718"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "赛微电子：275.88万股限制性股票登记完成，12月11日上市",
+          "title": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T22:00:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月8日，厦门钨业发布公告称，公司2026年第三季度拟以实施权益分派股权登记日登记的总股本为基数分配利润，向全体股东每10股派发现金红利2元（含税），本次不进行资本公积金转增及送股。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839473"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839720"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "多空拉锯！恒科扩容首日大分化",
+          "title": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T19:46:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-08T09:24:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月8日，厦门钨业发布公告称，公司于2026年12月7日召开第十届董事会第三十四次会议，审议通过关于部分募投项目调整实施地点、调整内部投资结构并延期的议案，同意在不改变募投项目实施主体、募集资金用途及投资项目规模的情况下作出调整"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839421"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/839711"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中证协，最新部署",
+          "title": "国产卡训练万亿大模型，巨头集体“换芯”",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T19:46:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T08:31:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839422"
+              "url": "https://www.cnstock.com/commonDetail/839698"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "香港金融管理局推出7天离岸人民币流动资金投标安排 总额度为100亿元",
+          "title": "两部门发布全国社会保障基金境内投资管理办法 优化扩大全国社保基金投资范围",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T17:12:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T08:18:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839243"
+              "url": "https://www.cnstock.com/commonDetail/839695"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "我国央行黄金储备“25连增”",
+          "title": "资金“结构性”回流 债券型ETF再度逼近万亿元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T16:35:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T07:49:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839241"
+              "url": "https://www.cnstock.com/commonDetail/839685"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "关键时刻，资金进场",
+          "title": "国产PCB设备订单放量 部分排单至2027年底",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T16:34:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-08T07:33:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/839238"
+              "url": "https://www.cnstock.com/commonDetail/839678"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "互动影游有望从核心游戏用户向泛娱乐用户拓展 - 证券时报网",
+          "title": "港交所拟增设早晚市 延长交易时段 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T14:48:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-08T06:56:07+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16TGwwaE93dnIxZnAycjA4SHhsMnM1RHY3bVBKS2FFWTdvVkN2VHYtTTg1ZTRHOTlrbVdaN0lydENzYUJMSVRyYUdCVkZFa1FTUW03Z0N1TG9iQVcw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaV9SdXFWWHRQZEgwMU1KQWZ3RmhzelBuVTN4cGZ4bFJ2czNaUzZWUjBwelVqbVZMU1hhWmZkSVlxNlVtaFNkR2Z3Z0M2NUNFalYtRjJ0NE5PNFRVYUc3SENLLW5TdWcwd3k4XzZQSjFLcWNCbFdBeEZRWWhqTG5SZQ?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "上海市市长朱忠明会见韩国首尔市市长吴世勋 - 证券时报网",
+          "title": "精进电动：北美产线改造后已在四季度投产 - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-07T14:46:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-08T06:37:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54RU1uaDJzR2FpX1lDMEdtZFE5ZVBfaW5scVZ2MjB2NjBRUG9UbUk3T0VYTmZFc243a2J5NVNqbEwyc3FZZFV6WHpIcUlUaWtfZEs2RUFHNVNTUzRt?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtRHY0YjFwaUxUNHNheEJYUjE3S1QwcnRaMjdpcUZUbzZpZWF1MzZPTjMzSE1TcFdsWTREQTRZMDcyazhnOUNDV0dmcjhNOW51UjZmY0NWOW10UDB5?oc=5"
             }
           ]
         }
@@ -345,7 +347,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 60 课：情景分析",
+      "title": "第 61 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -353,7 +355,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-03 前值 7405.9800，2026-12-04 现值 7297.0698，变化 -108.9102。",
+            "本期实例：标普 500 指数，2026-12-04 前值 7297.0698，2026-12-07 现值 7222.5400，变化 -74.5298。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -379,171 +381,185 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-04"
-    },
-    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-04"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-03"
+      "asOf": "2026-12-07"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-03"
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-07"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-07"
     },
     {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-07"
     },
     {
-      "title": "中联重科：股东和一盛投资质押2200.00万股，占其所持3.22%",
-      "url": "https://www.cnstock.com/commonDetail/839321",
-      "asOf": "2026-12-07T22:00:00+08:00"
+      "title": "前11个月我国货物贸易进出口增长20.8%",
+      "url": "https://www.cnstock.com/commonDetail/839748",
+      "asOf": "2026-12-08T10:47:00+08:00"
     },
     {
-      "title": "金智科技：已斥资约1.19亿元回购约1420.18万股股份",
-      "url": "https://www.cnstock.com/commonDetail/839325",
-      "asOf": "2026-12-07T22:00:00+08:00"
+      "title": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
+      "url": "https://www.cnstock.com/commonDetail/839718",
+      "asOf": "2026-12-08T09:24:00+08:00"
     },
     {
-      "title": "赛微电子：275.88万股限制性股票登记完成，12月11日上市",
-      "url": "https://www.cnstock.com/commonDetail/839473",
-      "asOf": "2026-12-07T22:00:00+08:00"
+      "title": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
+      "url": "https://www.cnstock.com/commonDetail/839720",
+      "asOf": "2026-12-08T09:24:00+08:00"
     },
     {
-      "title": "多空拉锯！恒科扩容首日大分化",
-      "url": "https://www.cnstock.com/commonDetail/839421",
-      "asOf": "2026-12-07T19:46:00+08:00"
+      "title": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
+      "url": "https://www.cnstock.com/commonDetail/839711",
+      "asOf": "2026-12-08T09:24:00+08:00"
     },
     {
-      "title": "中证协，最新部署",
-      "url": "https://www.cnstock.com/commonDetail/839422",
-      "asOf": "2026-12-07T19:46:00+08:00"
+      "title": "国产卡训练万亿大模型，巨头集体“换芯”",
+      "url": "https://www.cnstock.com/commonDetail/839698",
+      "asOf": "2026-12-08T08:31:00+08:00"
     },
     {
-      "title": "香港金融管理局推出7天离岸人民币流动资金投标安排 总额度为100亿元",
-      "url": "https://www.cnstock.com/commonDetail/839243",
-      "asOf": "2026-12-07T17:12:00+08:00"
+      "title": "两部门发布全国社会保障基金境内投资管理办法 优化扩大全国社保基金投资范围",
+      "url": "https://www.cnstock.com/commonDetail/839695",
+      "asOf": "2026-12-08T08:18:00+08:00"
     },
     {
-      "title": "我国央行黄金储备“25连增”",
-      "url": "https://www.cnstock.com/commonDetail/839241",
-      "asOf": "2026-12-07T16:35:00+08:00"
+      "title": "资金“结构性”回流 债券型ETF再度逼近万亿元",
+      "url": "https://www.cnstock.com/commonDetail/839685",
+      "asOf": "2026-12-08T07:49:00+08:00"
     },
     {
-      "title": "关键时刻，资金进场",
-      "url": "https://www.cnstock.com/commonDetail/839238",
-      "asOf": "2026-12-07T16:34:00+08:00"
+      "title": "国产PCB设备订单放量 部分排单至2027年底",
+      "url": "https://www.cnstock.com/commonDetail/839678",
+      "asOf": "2026-12-08T07:33:00+08:00"
     },
     {
-      "title": "互动影游有望从核心游戏用户向泛娱乐用户拓展 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16TGwwaE93dnIxZnAycjA4SHhsMnM1RHY3bVBKS2FFWTdvVkN2VHYtTTg1ZTRHOTlrbVdaN0lydENzYUJMSVRyYUdCVkZFa1FTUW03Z0N1TG9iQVcw?oc=5",
-      "asOf": "2026-12-07T14:48:00+00:00"
+      "title": "港交所拟增设早晚市 延长交易时段 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaV9SdXFWWHRQZEgwMU1KQWZ3RmhzelBuVTN4cGZ4bFJ2czNaUzZWUjBwelVqbVZMU1hhWmZkSVlxNlVtaFNkR2Z3Z0M2NUNFalYtRjJ0NE5PNFRVYUc3SENLLW5TdWcwd3k4XzZQSjFLcWNCbFdBeEZRWWhqTG5SZQ?oc=5",
+      "asOf": "2026-12-08T06:56:07+00:00"
     },
     {
-      "title": "上海市市长朱忠明会见韩国首尔市市长吴世勋 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54RU1uaDJzR2FpX1lDMEdtZFE5ZVBfaW5scVZ2MjB2NjBRUG9UbUk3T0VYTmZFc243a2J5NVNqbEwyc3FZZFV6WHpIcUlUaWtfZEs2RUFHNVNTUzRt?oc=5",
-      "asOf": "2026-12-07T14:46:00+00:00"
+      "title": "精进电动：北美产线改造后已在四季度投产 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtRHY0YjFwaUxUNHNheEJYUjE3S1QwcnRaMjdpcUZUbzZpZWF1MzZPTjMzSE1TcFdsWTREQTRZMDcyazhnOUNDV0dmcjhNOW51UjZmY0NWOW10UDB5?oc=5",
+      "asOf": "2026-12-08T06:37:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "中联重科：股东和一盛投资质押2200.00万股，占其所持3.22%",
-      "originalTitle": "中联重科：股东和一盛投资质押2200.00万股，占其所持3.22%",
-      "published": "2026-12-07T22:00:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839321",
+      "event": "前11个月我国货物贸易进出口增长20.8%",
+      "originalTitle": "前11个月我国货物贸易进出口增长20.8%",
+      "published": "2026-12-08T10:47:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/839748",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "金智科技：已斥资约1.19亿元回购约1420.18万股股份",
-      "originalTitle": "金智科技：已斥资约1.19亿元回购约1420.18万股股份",
-      "published": "2026-12-07T22:00:00+08:00",
+      "event": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
+      "originalTitle": "天海防务：控股股东未完成业绩承诺 一审被判赔付公司补偿款约3.71亿元",
+      "published": "2026-12-08T09:24:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839325",
+      "url": "https://www.cnstock.com/commonDetail/839718",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "赛微电子：275.88万股限制性股票登记完成，12月11日上市",
-      "originalTitle": "赛微电子：275.88万股限制性股票登记完成，12月11日上市",
-      "published": "2026-12-07T22:00:00+08:00",
+      "event": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
+      "originalTitle": "厦门钨业：第三季度拟10派2元 合计派现约3.18亿元",
+      "published": "2026-12-08T09:24:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839473",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "多空拉锯！恒科扩容首日大分化",
-      "originalTitle": "多空拉锯！恒科扩容首日大分化",
-      "published": "2026-12-07T19:46:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839421",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "中证协，最新部署",
-      "originalTitle": "中证协，最新部署",
-      "published": "2026-12-07T19:46:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839422",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "香港金融管理局推出7天离岸人民币流动资金投标安排 总额度为100亿元",
-      "originalTitle": "香港金融管理局推出7天离岸人民币流动资金投标安排 总额度为100亿元",
-      "published": "2026-12-07T17:12:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839243",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "我国央行黄金储备“25连增”",
-      "originalTitle": "我国央行黄金储备“25连增”",
-      "published": "2026-12-07T16:35:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839241",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "关键时刻，资金进场",
-      "originalTitle": "关键时刻，资金进场",
-      "published": "2026-12-07T16:34:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/839238",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "互动影游有望从核心游戏用户向泛娱乐用户拓展 - 证券时报网",
-      "published": "2026-12-07T14:48:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16TGwwaE93dnIxZnAycjA4SHhsMnM1RHY3bVBKS2FFWTdvVkN2VHYtTTg1ZTRHOTlrbVdaN0lydENzYUJMSVRyYUdCVkZFa1FTUW03Z0N1TG9iQVcw?oc=5",
+      "url": "https://www.cnstock.com/commonDetail/839720",
       "evidenceLevel": "headline-only",
-      "originalTitle": "互动影游有望从核心游戏用户向泛娱乐用户拓展 - 证券时报网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839720",
+        "retrievedAt": "2026-12-08T15:05:35.506174+08:00",
+        "sha256": "6ef73a73ca6842fc0930b1d9dfe983d9ebfc9d49a5a4f90ff8e5fff0e2432331",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月8日，厦门钨业发布公告称，公司2026年第三季度拟以实施权益分派股权登记日登记的总股本为基数分配利润，向全体股东每10股派发现金红利2元（含税），本次不进行资本公积金转增及送股。"
+      }
     },
     {
-      "event": "上海市市长朱忠明会见韩国首尔市市长吴世勋 - 证券时报网",
-      "published": "2026-12-07T14:46:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54RU1uaDJzR2FpX1lDMEdtZFE5ZVBfaW5scVZ2MjB2NjBRUG9UbUk3T0VYTmZFc243a2J5NVNqbEwyc3FZZFV6WHpIcUlUaWtfZEs2RUFHNVNTUzRt?oc=5",
+      "event": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
+      "originalTitle": "厦门钨业：硬质合金切削工具扩产募项调整内部投资结构并延期",
+      "published": "2026-12-08T09:24:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839711",
       "evidenceLevel": "headline-only",
-      "originalTitle": "上海市市长朱忠明会见韩国首尔市市长吴世勋 - 证券时报网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/839711",
+        "retrievedAt": "2026-12-08T15:05:35.506174+08:00",
+        "sha256": "99de1da4a9bed6f01897709f30edba4d308db54b73fcabf8c1ccef190c17d6f0",
+        "paragraphCount": 1,
+        "excerpt": "上证智讯 12月8日，厦门钨业发布公告称，公司于2026年12月7日召开第十届董事会第三十四次会议，审议通过关于部分募投项目调整实施地点、调整内部投资结构并延期的议案，同意在不改变募投项目实施主体、募集资金用途及投资项目规模的情况下作出调整"
+      }
+    },
+    {
+      "event": "国产卡训练万亿大模型，巨头集体“换芯”",
+      "originalTitle": "国产卡训练万亿大模型，巨头集体“换芯”",
+      "published": "2026-12-08T08:31:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/839698",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "两部门发布全国社会保障基金境内投资管理办法 优化扩大全国社保基金投资范围",
+      "originalTitle": "两部门发布全国社会保障基金境内投资管理办法 优化扩大全国社保基金投资范围",
+      "published": "2026-12-08T08:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/839695",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "资金“结构性”回流 债券型ETF再度逼近万亿元",
+      "originalTitle": "资金“结构性”回流 债券型ETF再度逼近万亿元",
+      "published": "2026-12-08T07:49:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/839685",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "国产PCB设备订单放量 部分排单至2027年底",
+      "originalTitle": "国产PCB设备订单放量 部分排单至2027年底",
+      "published": "2026-12-08T07:33:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/839678",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "港交所拟增设早晚市 延长交易时段 - 新华网",
+      "published": "2026-12-08T06:56:07+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaV9SdXFWWHRQZEgwMU1KQWZ3RmhzelBuVTN4cGZ4bFJ2czNaUzZWUjBwelVqbVZMU1hhWmZkSVlxNlVtaFNkR2Z3Z0M2NUNFalYtRjJ0NE5PNFRVYUc3SENLLW5TdWcwd3k4XzZQSjFLcWNCbFdBeEZRWWhqTG5SZQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "港交所拟增设早晚市 延长交易时段 - 新华网"
+    },
+    {
+      "event": "精进电动：北美产线改造后已在四季度投产 - 证券时报网",
+      "published": "2026-12-08T06:37:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtRHY0YjFwaUxUNHNheEJYUjE3S1QwcnRaMjdpcUZUbzZpZWF1MzZPTjMzSE1TcFdsWTREQTRZMDcyazhnOUNDV0dmcjhNOW51UjZmY0NWOW10UDB5?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "精进电动：北美产线改造后已在四季度投产 - 证券时报网"
     }
   ],
   "quality": {
@@ -557,8 +573,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
