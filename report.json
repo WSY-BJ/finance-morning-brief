@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-09",
-  "date": "更新于北京时间 2026-12-09 19:24",
+  "date": "更新于北京时间 2026-12-09 19:56",
   "reportDate": "2026-12-09",
-  "updatedAt": "2026-12-09T19:24:42+08:00",
+  "updatedAt": "2026-12-09T19:56:56+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -19,18 +19,6 @@
       "title": "今天最重要的市场主线",
       "lead": "",
       "blocks": [
-        {
-          "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-08：5.01 %；较 2026-12-07 变化 +0.00 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
         {
           "type": "explainer",
           "title": "标普 500 指数",
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-08：5.01 %；较 2026-12-07 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,17 +177,46 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "上交所召开市场专家座谈会",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T19:52:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840563"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "顺钠股份：已斥资约7544.65万元回购822.07万股股份",
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-09T18:46:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月9日，顺钠股份发布公告称，截至2026年12月7日，公司通过回购专用证券账户以集中竞价交易方式累计回购公司股份822.07万股，占公司总股本的1.1900%，最高成交价为9.50元/股，最低成交价为8.28元/股，成交总金额"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/840462"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中贝通信：已斥资约1.24亿元回购804.93万股股份，占总股本1.50%",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T18:46:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840458"
             }
           ]
         },
@@ -208,32 +237,15 @@
         },
         {
           "type": "explainer",
-          "title": "中贝通信：已斥资约1.24亿元回购804.93万股股份，占总股本1.50%",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-09T18:46:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月9日，中贝通信发布公告称，截至2026年12月9日，公司通过上海证券交易所交易系统以集中竞价交易方式累计回购公司股份约804.93万股，占公司总股本的1.5007%，回购成交的最高价为16.70元/股，最低价为13.16元/"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/840458"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "我国强流重离子加速器装置实现全链条突破",
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-09T15:11:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：新华社广州12月9日电（记者 胡喆）12月9日，国家重大科技基础设施——强流重离子加速器装置（HIAF）通过国家验收，正式投入运行。作为世界上脉冲流强最高的大型全离子加速器，这一装置将为我国在核科学前沿、重离子束应用等领域取得重大原创突破提"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/840342"
             }
           ]
@@ -312,21 +324,6 @@
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yb3pha2llelFTdVA5NWZhYTRnWHZCT0NLdkgwR3ZaNlVuZWJLeVk3T2ZoMmlhRDN5Z0lMVk1aOHJOVGZud2YzcHF2VURIMWczbjF3eFY0dy1hZjQ?oc=5"
             }
           ]
-        },
-        {
-          "type": "explainer",
-          "title": "中泰证券：向中泰国际增资10亿元获中国证监会无异议复函 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-09T11:03:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54SFZwQ1F1X1lhd2c5NVJiMkRrSUFOdHo3ajdvMk5CVmdLR3dTMGNHOGNfLW0tSTIyUEtMNnpNUHR2Uk9QYlhXa0pQTzlXMmdvei03SDlZYThaWXRv?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -382,23 +379,8 @@
   ],
   "sources": [
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-08"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-08"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-08"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-08"
     },
     {
@@ -407,8 +389,13 @@
       "asOf": "2026-12-08"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-08"
     },
     {
@@ -417,18 +404,33 @@
       "asOf": "2026-12-08"
     },
     {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "上交所召开市场专家座谈会",
+      "url": "https://www.cnstock.com/commonDetail/840563",
+      "asOf": "2026-12-09T19:52:00+08:00"
+    },
+    {
       "title": "顺钠股份：已斥资约7544.65万元回购822.07万股股份",
       "url": "https://www.cnstock.com/commonDetail/840462",
       "asOf": "2026-12-09T18:46:00+08:00"
     },
     {
-      "title": "科林电气：财务负责人吴象松增持3.79万股，增持金额50.24万元",
-      "url": "https://www.cnstock.com/commonDetail/840460",
+      "title": "中贝通信：已斥资约1.24亿元回购804.93万股股份，占总股本1.50%",
+      "url": "https://www.cnstock.com/commonDetail/840458",
       "asOf": "2026-12-09T18:46:00+08:00"
     },
     {
-      "title": "中贝通信：已斥资约1.24亿元回购804.93万股股份，占总股本1.50%",
-      "url": "https://www.cnstock.com/commonDetail/840458",
+      "title": "科林电气：财务负责人吴象松增持3.79万股，增持金额50.24万元",
+      "url": "https://www.cnstock.com/commonDetail/840460",
       "asOf": "2026-12-09T18:46:00+08:00"
     },
     {
@@ -460,28 +462,32 @@
       "title": "中国电子董事长李立功与航天科工董事长陈锡明举行会谈 - 证券时报网",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yb3pha2llelFTdVA5NWZhYTRnWHZCT0NLdkgwR3ZaNlVuZWJLeVk3T2ZoMmlhRDN5Z0lMVk1aOHJOVGZud2YzcHF2VURIMWczbjF3eFY0dy1hZjQ?oc=5",
       "asOf": "2026-12-09T11:06:00+00:00"
-    },
-    {
-      "title": "中泰证券：向中泰国际增资10亿元获中国证监会无异议复函 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54SFZwQ1F1X1lhd2c5NVJiMkRrSUFOdHo3ajdvMk5CVmdLR3dTMGNHOGNfLW0tSTIyUEtMNnpNUHR2Uk9QYlhXa0pQTzlXMmdvei03SDlZYThaWXRv?oc=5",
-      "asOf": "2026-12-09T11:03:00+00:00"
     }
   ],
   "events": [
+    {
+      "event": "上交所召开市场专家座谈会",
+      "originalTitle": "上交所召开市场专家座谈会",
+      "published": "2026-12-09T19:52:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840563",
+      "evidenceLevel": "headline-only"
+    },
     {
       "event": "顺钠股份：已斥资约7544.65万元回购822.07万股股份",
       "originalTitle": "顺钠股份：已斥资约7544.65万元回购822.07万股股份",
       "published": "2026-12-09T18:46:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/840462",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/840462",
-        "retrievedAt": "2026-12-09T19:24:42.010191+08:00",
-        "sha256": "70323d1bc984e8fc5a00853981ca4e1246b56d46b28d15baa03b8b323dcb47f3",
-        "paragraphCount": 2,
-        "excerpt": "上证智讯 12月9日，顺钠股份发布公告称，截至2026年12月7日，公司通过回购专用证券账户以集中竞价交易方式累计回购公司股份822.07万股，占公司总股本的1.1900%，最高成交价为9.50元/股，最低成交价为8.28元/股，成交总金额"
-      }
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "中贝通信：已斥资约1.24亿元回购804.93万股股份，占总股本1.50%",
+      "originalTitle": "中贝通信：已斥资约1.24亿元回购804.93万股股份，占总股本1.50%",
+      "published": "2026-12-09T18:46:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840458",
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "科林电气：财务负责人吴象松增持3.79万股，增持金额50.24万元",
@@ -492,34 +498,12 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "中贝通信：已斥资约1.24亿元回购804.93万股股份，占总股本1.50%",
-      "originalTitle": "中贝通信：已斥资约1.24亿元回购804.93万股股份，占总股本1.50%",
-      "published": "2026-12-09T18:46:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840458",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/840458",
-        "retrievedAt": "2026-12-09T19:24:42.010191+08:00",
-        "sha256": "78f128367a179a31e4c06918224999a805691f0d83e4d68ebf6f0cc1cccf91fd",
-        "paragraphCount": 1,
-        "excerpt": "上证智讯 12月9日，中贝通信发布公告称，截至2026年12月9日，公司通过上海证券交易所交易系统以集中竞价交易方式累计回购公司股份约804.93万股，占公司总股本的1.5007%，回购成交的最高价为16.70元/股，最低价为13.16元/"
-      }
-    },
-    {
       "event": "我国强流重离子加速器装置实现全链条突破",
       "originalTitle": "我国强流重离子加速器装置实现全链条突破",
       "published": "2026-12-09T15:11:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/840342",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/840342",
-        "retrievedAt": "2026-12-09T19:24:42.010191+08:00",
-        "sha256": "0fed6b25e707945f84e46af181a4feb12ef438b13a7f56d83936330941e6aafd",
-        "paragraphCount": 7,
-        "excerpt": "新华社广州12月9日电（记者 胡喆）12月9日，国家重大科技基础设施——强流重离子加速器装置（HIAF）通过国家验收，正式投入运行。作为世界上脉冲流强最高的大型全离子加速器，这一装置将为我国在核科学前沿、重离子束应用等领域取得重大原创突破提"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "万亿级交易市场，迎来新办法",
@@ -560,14 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yb3pha2llelFTdVA5NWZhYTRnWHZCT0NLdkgwR3ZaNlVuZWJLeVk3T2ZoMmlhRDN5Z0lMVk1aOHJOVGZud2YzcHF2VURIMWczbjF3eFY0dy1hZjQ?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "中国电子董事长李立功与航天科工董事长陈锡明举行会谈 - 证券时报网"
-    },
-    {
-      "event": "中泰证券：向中泰国际增资10亿元获中国证监会无异议复函 - 证券时报网",
-      "published": "2026-12-09T11:03:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54SFZwQ1F1X1lhd2c5NVJiMkRrSUFOdHo3ajdvMk5CVmdLR3dTMGNHOGNfLW0tSTIyUEtMNnpNUHR2Uk9QYlhXa0pQTzlXMmdvei03SDlZYThaWXRv?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中泰证券：向中泰国际增资10亿元获中国证监会无异议复函 - 证券时报网"
     }
   ],
   "quality": {
@@ -581,6 +557,10 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"
