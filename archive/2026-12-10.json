@@ -1,0 +1,568 @@
+{
+  "edition": "财经晨报 · 2026-12-10",
+  "date": "更新于北京时间 2026-12-10 01:55",
+  "reportDate": "2026-12-10",
+  "updatedAt": "2026-12-10T01:55:44+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-10 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-08：5.01 %；较 2026-12-07 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-08：7,257.08 点；较 2026-12-07 变化 +34.54 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-08：90.75 美元/桶；较 2026-12-07 变化 +0.86 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "90.75 美元/桶；变化 +0.86 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-08；前值 89.89（2026-12-07）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.83 %；变化 +0.04 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-08；前值 4.79（2026-12-07）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.01 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-08；前值 5.01（2026-12-07）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "104.74 点；变化 +0.10 点",
+          "paragraphs": [
+            "观测日 2026-12-08；前值 104.64（2026-12-07）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,257.08 点；变化 +34.54 点",
+          "paragraphs": [
+            "观测日 2026-12-08；前值 7,222.54（2026-12-07）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,026.11 点；变化 +200.07 点",
+          "paragraphs": [
+            "观测日 2026-12-08；前值 23,826.04（2026-12-07）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.6661 人民币/美元；变化 -0.0040 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-08；前值 6.6701（2026-12-07）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "述评丨以共赢之道拓展增长边界——中国赋能全球发展的实践观察",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T22:41:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840711"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "农业银行：定增申请获中国证监会同意注册批复",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T22:41:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840693"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "工商银行：定增申请获中国证监会同意注册批复",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T22:41:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840690"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中国人保：定增申请获中国证监会同意注册批复",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T22:41:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840692"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "上交所召开市场专家座谈会",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T19:52:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840563"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "曙光数创迎13家机构调研：正稳步推进芯片级热管理方案的产业化应用 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T15:50:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lY2tJbXM4RURNLXdMa3RUVGxSak51M0NEWm1SeTJBTTBjRVVvM3V0RW1hdEUyV2NnNV8wRFhYWWUxd1dPZmtWSTd5dW9rV2FTeDkxbnlKTkdEek5o?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "津富士达推出三年股东回报规划 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T15:41:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5RjYwMGhPZ1ZjR1pLakJtb1pXalBaRUtXTjVBek5SWEctaFRsSVdsNFFGdV9sazdNZ2FRS1VtUnV6d1BRdUZnRjN6c2R4MGdpczhlakl2a0YwS2s?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华社评论员：不断开创文艺事业繁荣发展新局面——学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话精神 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T15:16:13+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmhzM255MzYtSE43WnQxWllRWXRZMGdnRllqcmtWZEd1OWM5aExLUG5EZmlyWG1mSW04Zm55WEVBOG44N3FKV2JqTEhZa1ViYURUV1oxcUQtVGNWS0VKTktoelNUUDBzT0wtVVBLS3FtUEhCa25uUW1PM3BrTnN4WE1SZDhsa2JscmEzalZB?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "国轩高科旗下公司拟引入战投 增资额不超过62.81亿元 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T15:13:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQMG5MQ3kzVDVjVFBQZzlRNHRDd0stQmxlSGNuVEVmekFWN2hsRzg4T2VRWkMyS0UyN3pCY2UtUDVHMVZ2SVZoTk5rOXhSNHJiRjhSU0xMdmVCS3Va?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "我国强流重离子加速器装置实现全链条突破",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T15:11:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840342"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 63 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-07 前值 7222.5400，2026-12-08 现值 7257.0801，变化 +34.5400。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "述评丨以共赢之道拓展增长边界——中国赋能全球发展的实践观察",
+      "url": "https://www.cnstock.com/commonDetail/840711",
+      "asOf": "2026-12-09T22:41:00+08:00"
+    },
+    {
+      "title": "农业银行：定增申请获中国证监会同意注册批复",
+      "url": "https://www.cnstock.com/commonDetail/840693",
+      "asOf": "2026-12-09T22:41:00+08:00"
+    },
+    {
+      "title": "工商银行：定增申请获中国证监会同意注册批复",
+      "url": "https://www.cnstock.com/commonDetail/840690",
+      "asOf": "2026-12-09T22:41:00+08:00"
+    },
+    {
+      "title": "中国人保：定增申请获中国证监会同意注册批复",
+      "url": "https://www.cnstock.com/commonDetail/840692",
+      "asOf": "2026-12-09T22:41:00+08:00"
+    },
+    {
+      "title": "上交所召开市场专家座谈会",
+      "url": "https://www.cnstock.com/commonDetail/840563",
+      "asOf": "2026-12-09T19:52:00+08:00"
+    },
+    {
+      "title": "曙光数创迎13家机构调研：正稳步推进芯片级热管理方案的产业化应用 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lY2tJbXM4RURNLXdMa3RUVGxSak51M0NEWm1SeTJBTTBjRVVvM3V0RW1hdEUyV2NnNV8wRFhYWWUxd1dPZmtWSTd5dW9rV2FTeDkxbnlKTkdEek5o?oc=5",
+      "asOf": "2026-12-09T15:50:00+00:00"
+    },
+    {
+      "title": "津富士达推出三年股东回报规划 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5RjYwMGhPZ1ZjR1pLakJtb1pXalBaRUtXTjVBek5SWEctaFRsSVdsNFFGdV9sazdNZ2FRS1VtUnV6d1BRdUZnRjN6c2R4MGdpczhlakl2a0YwS2s?oc=5",
+      "asOf": "2026-12-09T15:41:00+00:00"
+    },
+    {
+      "title": "新华社评论员：不断开创文艺事业繁荣发展新局面——学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话精神 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmhzM255MzYtSE43WnQxWllRWXRZMGdnRllqcmtWZEd1OWM5aExLUG5EZmlyWG1mSW04Zm55WEVBOG44N3FKV2JqTEhZa1ViYURUV1oxcUQtVGNWS0VKTktoelNUUDBzT0wtVVBLS3FtUEhCa25uUW1PM3BrTnN4WE1SZDhsa2JscmEzalZB?oc=5",
+      "asOf": "2026-12-09T15:16:13+00:00"
+    },
+    {
+      "title": "国轩高科旗下公司拟引入战投 增资额不超过62.81亿元 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQMG5MQ3kzVDVjVFBQZzlRNHRDd0stQmxlSGNuVEVmekFWN2hsRzg4T2VRWkMyS0UyN3pCY2UtUDVHMVZ2SVZoTk5rOXhSNHJiRjhSU0xMdmVCS3Va?oc=5",
+      "asOf": "2026-12-09T15:13:00+00:00"
+    },
+    {
+      "title": "我国强流重离子加速器装置实现全链条突破",
+      "url": "https://www.cnstock.com/commonDetail/840342",
+      "asOf": "2026-12-09T15:11:00+08:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "述评丨以共赢之道拓展增长边界——中国赋能全球发展的实践观察",
+      "originalTitle": "述评丨以共赢之道拓展增长边界——中国赋能全球发展的实践观察",
+      "published": "2026-12-09T22:41:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/840711",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "农业银行：定增申请获中国证监会同意注册批复",
+      "originalTitle": "农业银行：定增申请获中国证监会同意注册批复",
+      "published": "2026-12-09T22:41:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840693",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "工商银行：定增申请获中国证监会同意注册批复",
+      "originalTitle": "工商银行：定增申请获中国证监会同意注册批复",
+      "published": "2026-12-09T22:41:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840690",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "中国人保：定增申请获中国证监会同意注册批复",
+      "originalTitle": "中国人保：定增申请获中国证监会同意注册批复",
+      "published": "2026-12-09T22:41:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840692",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "上交所召开市场专家座谈会",
+      "originalTitle": "上交所召开市场专家座谈会",
+      "published": "2026-12-09T19:52:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840563",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "曙光数创迎13家机构调研：正稳步推进芯片级热管理方案的产业化应用 - 证券时报网",
+      "published": "2026-12-09T15:50:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lY2tJbXM4RURNLXdMa3RUVGxSak51M0NEWm1SeTJBTTBjRVVvM3V0RW1hdEUyV2NnNV8wRFhYWWUxd1dPZmtWSTd5dW9rV2FTeDkxbnlKTkdEek5o?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "曙光数创迎13家机构调研：正稳步推进芯片级热管理方案的产业化应用 - 证券时报网"
+    },
+    {
+      "event": "津富士达推出三年股东回报规划 - 证券时报网",
+      "published": "2026-12-09T15:41:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5RjYwMGhPZ1ZjR1pLakJtb1pXalBaRUtXTjVBek5SWEctaFRsSVdsNFFGdV9sazdNZ2FRS1VtUnV6d1BRdUZnRjN6c2R4MGdpczhlakl2a0YwS2s?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "津富士达推出三年股东回报规划 - 证券时报网"
+    },
+    {
+      "event": "新华社评论员：不断开创文艺事业繁荣发展新局面——学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话精神 - 新华网",
+      "published": "2026-12-09T15:16:13+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmhzM255MzYtSE43WnQxWllRWXRZMGdnRllqcmtWZEd1OWM5aExLUG5EZmlyWG1mSW04Zm55WEVBOG44N3FKV2JqTEhZa1ViYURUV1oxcUQtVGNWS0VKTktoelNUUDBzT0wtVVBLS3FtUEhCa25uUW1PM3BrTnN4WE1SZDhsa2JscmEzalZB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华社评论员：不断开创文艺事业繁荣发展新局面——学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话精神 - 新华网"
+    },
+    {
+      "event": "国轩高科旗下公司拟引入战投 增资额不超过62.81亿元 - 证券时报网",
+      "published": "2026-12-09T15:13:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQMG5MQ3kzVDVjVFBQZzlRNHRDd0stQmxlSGNuVEVmekFWN2hsRzg4T2VRWkMyS0UyN3pCY2UtUDVHMVZ2SVZoTk5rOXhSNHJiRjhSU0xMdmVCS3Va?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "国轩高科旗下公司拟引入战投 增资额不超过62.81亿元 - 证券时报网"
+    },
+    {
+      "event": "我国强流重离子加速器装置实现全链条突破",
+      "originalTitle": "我国强流重离子加速器装置实现全链条突破",
+      "published": "2026-12-09T15:11:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/840342",
+      "evidenceLevel": "headline-only"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
+  }
+}
