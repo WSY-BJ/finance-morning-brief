@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-09",
-  "date": "更新于北京时间 2026-12-09 15:08",
+  "date": "更新于北京时间 2026-12-09 15:48",
   "reportDate": "2026-12-09",
-  "updatedAt": "2026-12-09T15:08:19+08:00",
+  "updatedAt": "2026-12-09T15:48:37+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-08：90.75 美元/桶；较 2026-12-07 变化 +0.86 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-08：5.01 %；较 2026-12-07 变化 +0.00 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-08：90.75 美元/桶；较 2026-12-07 变化 +0.86 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -177,16 +177,16 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "新华社权威快报｜强流重离子加速器装置通过国家验收",
+          "title": "我国强流重离子加速器装置实现全链条突破",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-09T14:06:00+08:00；来源：新华社。",
+            "发布时间：2026-12-09T15:11:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/840332"
+              "url": "https://www.cnstock.com/commonDetail/840342"
             }
           ]
         },
@@ -208,33 +208,17 @@
         },
         {
           "type": "explainer",
-          "title": "千亿市值龙头，三天反弹35%",
+          "title": "*ST田野：收盘价0.70元低于1元 存在面值退市风险",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-09T13:02:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-09T09:27:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：今日早盘，A股市场延续盘整，前期领涨的大消费主线出现回落，地产、有色等板块也有所调整，使得主要股指走弱。"
+            "原文摘要：上证智讯 12月8日晚间，*ST田野发布公告称，2026年12月8日公司股票收盘价为0.70元/股，低于1元，公司股票存在可能因连续60个交易日每日收盘价均低于1元而被终止上市的风险。根据《北京证券交易所股票上市规则》第10.2.1条规定，"
           ],
           "links": [
             {
               "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/840311"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "11月CPI温和上涨 PPI涨幅有所回落",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-09T11:17:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯（记者 李苑）国家统计局12月9日发布的数据显示，11月，CPI同比上涨0.6%，继续保持温和上涨；PPI同比上涨5.3%，涨幅有所回落。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/840305"
+              "url": "https://www.cnstock.com/commonDetail/840205"
             }
           ]
         },
@@ -244,27 +228,13 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-09T09:27:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月9日，航发动力发布公告称，公司子公司中国航发南方工业有限公司（以下简称“南方公司”）拟向公司关联方中国航发资产管理有限公司（以下简称“资产公司”）转让中国航发动力控制股份有限公司（以下简称“航发控制”）不超过2630.00万"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
+              "title": "新闻原文",
               "url": "https://www.cnstock.com/commonDetail/840268"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "*ST田野：收盘价0.70元低于1元 存在面值退市风险",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-09T09:27:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/840205"
             }
           ]
         },
@@ -285,46 +255,76 @@
         },
         {
           "type": "explainer",
-          "title": "奥飞娱乐在惠州成立文旅发展新公司 - 证券时报网",
+          "title": "机构：预期全球晶圆代工产值将年增逾30% - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-09T06:43:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-09T07:37:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqWENRM1hhb0dDemwtekQ0bHlhcXN2d0NhRXdlUzU1YmUwSDB6X1JUeThzM2dKSGh6RFhDbENDWDdvTERBVEZXSWRKX2xyMElmcEN1Y0RpSzF1dHpF?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QbHlNcV95UVlVWlRXdElManVaaEpaLUlRVXZncmpzc2h1d3RzVnpIZE15ZTEtNFFzbVZuUmM4bjAxc1FuUXVQRFBPS09EaG4wRzRrLXdZV2NYM1U?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "摩根士丹利到无锡深化对接合作 - 证券时报网",
+          "title": "从向新向优向好看动能之劲（望海楼·“四看”有底气②） - 证券时报网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-09T06:38:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-09T07:29:00+00:00；来源：证券时报网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DQWlkTC1UZXRqNnVuRlBQaVktd3VfcWxzbnJ6emNycEIySjdQdnZNbWhpdENfRHI5UjRBMTlWYmRhR21ub0dncWtkd1RLZmRaZmowdEN6ZHN6QlFn?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UelFlUkYxN1dCaWFvZFdPS2lMVEo1dHdabGI1eU05UU5nVEdObjZmcUlwbHd0NlI0ckRiS0ZVajhYN0NwTy1ZaU5uaGlpWFVEYktXYjByTzFxcnFH?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "广安爱众等成立能源化工产投引导基金 - 证券时报网",
+          "title": "中企承建老挝南俄3水电站首台机组并网发电 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-09T06:32:00+00:00；来源：证券时报网。",
+            "发布时间：2026-12-09T07:25:27+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PYUk0dEt1ZGNVUUM0ZlRzbC03dEt0M2JQVGwxelJRUTBUQmJBRnE1eVROeTl6YVZzd2NZbXVOQVBzQVhnWHk1NnRyMmRIblUwUzA2Zk1tX0E4SnM?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMkNpbW1BXzBycWVQR2ZjbUdHQ1AtS2dWamVkRE85UnozQmhxUnFyTlJFSHNMR3FpbjJMQjRaVXBVb1dzUUxFY3czb0tnUzhiLXF5SGpWbGh2VXQ0UjFUYzl0MkptdXNCYm9LLWVqNUt4Nm1sVXc?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "深耕“数字金融” 广发基金两项目获2025年度中国人民银行“金融科技发展奖” - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T07:18:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uajVpQjhzNmZ4VTluMkN3SWVOZHVjU0NlUHJuQklMSWpWTkdYbHNQUnBkeTR0UWhTdUhmelRDUU13NEhlakRiMmQwV0R3TmFlTTNMbnEtOERwSk5V?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "傲意科技和奥来德签署战略合作协议 并发布首个合作产品成果 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-09T07:18:00+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FRFRPejM2M3BvVG50VTkzQzVCRjgwREYyYW1xd1MzdDRoNXFZT1JaSFhBaTBycGJaRmN0U212QjBlR1FKSlcyczJVMmVwRU5JUFhBSHVYRXBVWHZX?oc=5"
             }
           ]
         }
@@ -387,18 +387,23 @@
       "asOf": "2026-12-08"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-08"
-    },
-    {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-08"
     },
     {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-08"
+    },
+    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-08"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-08"
     },
     {
@@ -412,14 +417,9 @@
       "asOf": "2026-12-08"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-08"
-    },
-    {
-      "title": "新华社权威快报｜强流重离子加速器装置通过国家验收",
-      "url": "https://www.cnstock.com/commonDetail/840332",
-      "asOf": "2026-12-09T14:06:00+08:00"
+      "title": "我国强流重离子加速器装置实现全链条突破",
+      "url": "https://www.cnstock.com/commonDetail/840342",
+      "asOf": "2026-12-09T15:11:00+08:00"
     },
     {
       "title": "阿里巴巴，成立企业AI事业部",
@@ -427,23 +427,13 @@
       "asOf": "2026-12-09T13:34:00+08:00"
     },
     {
-      "title": "千亿市值龙头，三天反弹35%",
-      "url": "https://www.cnstock.com/commonDetail/840311",
-      "asOf": "2026-12-09T13:02:00+08:00"
-    },
-    {
-      "title": "11月CPI温和上涨 PPI涨幅有所回落",
-      "url": "https://www.cnstock.com/commonDetail/840305",
-      "asOf": "2026-12-09T11:17:00+08:00"
+      "title": "*ST田野：收盘价0.70元低于1元 存在面值退市风险",
+      "url": "https://www.cnstock.com/commonDetail/840205",
+      "asOf": "2026-12-09T09:27:00+08:00"
     },
     {
       "title": "航发动力：子公司拟向关联方转让不超2630万股航发控制股票",
       "url": "https://www.cnstock.com/commonDetail/840268",
-      "asOf": "2026-12-09T09:27:00+08:00"
-    },
-    {
-      "title": "*ST田野：收盘价0.70元低于1元 存在面值退市风险",
-      "url": "https://www.cnstock.com/commonDetail/840205",
       "asOf": "2026-12-09T09:27:00+08:00"
     },
     {
@@ -452,28 +442,38 @@
       "asOf": "2026-12-09T08:13:00+08:00"
     },
     {
-      "title": "奥飞娱乐在惠州成立文旅发展新公司 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqWENRM1hhb0dDemwtekQ0bHlhcXN2d0NhRXdlUzU1YmUwSDB6X1JUeThzM2dKSGh6RFhDbENDWDdvTERBVEZXSWRKX2xyMElmcEN1Y0RpSzF1dHpF?oc=5",
-      "asOf": "2026-12-09T06:43:00+00:00"
+      "title": "机构：预期全球晶圆代工产值将年增逾30% - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QbHlNcV95UVlVWlRXdElManVaaEpaLUlRVXZncmpzc2h1d3RzVnpIZE15ZTEtNFFzbVZuUmM4bjAxc1FuUXVQRFBPS09EaG4wRzRrLXdZV2NYM1U?oc=5",
+      "asOf": "2026-12-09T07:37:00+00:00"
     },
     {
-      "title": "摩根士丹利到无锡深化对接合作 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DQWlkTC1UZXRqNnVuRlBQaVktd3VfcWxzbnJ6emNycEIySjdQdnZNbWhpdENfRHI5UjRBMTlWYmRhR21ub0dncWtkd1RLZmRaZmowdEN6ZHN6QlFn?oc=5",
-      "asOf": "2026-12-09T06:38:00+00:00"
+      "title": "从向新向优向好看动能之劲（望海楼·“四看”有底气②） - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UelFlUkYxN1dCaWFvZFdPS2lMVEo1dHdabGI1eU05UU5nVEdObjZmcUlwbHd0NlI0ckRiS0ZVajhYN0NwTy1ZaU5uaGlpWFVEYktXYjByTzFxcnFH?oc=5",
+      "asOf": "2026-12-09T07:29:00+00:00"
     },
     {
-      "title": "广安爱众等成立能源化工产投引导基金 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PYUk0dEt1ZGNVUUM0ZlRzbC03dEt0M2JQVGwxelJRUTBUQmJBRnE1eVROeTl6YVZzd2NZbXVOQVBzQVhnWHk1NnRyMmRIblUwUzA2Zk1tX0E4SnM?oc=5",
-      "asOf": "2026-12-09T06:32:00+00:00"
+      "title": "中企承建老挝南俄3水电站首台机组并网发电 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMkNpbW1BXzBycWVQR2ZjbUdHQ1AtS2dWamVkRE85UnozQmhxUnFyTlJFSHNMR3FpbjJMQjRaVXBVb1dzUUxFY3czb0tnUzhiLXF5SGpWbGh2VXQ0UjFUYzl0MkptdXNCYm9LLWVqNUt4Nm1sVXc?oc=5",
+      "asOf": "2026-12-09T07:25:27+00:00"
+    },
+    {
+      "title": "深耕“数字金融” 广发基金两项目获2025年度中国人民银行“金融科技发展奖” - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uajVpQjhzNmZ4VTluMkN3SWVOZHVjU0NlUHJuQklMSWpWTkdYbHNQUnBkeTR0UWhTdUhmelRDUU13NEhlakRiMmQwV0R3TmFlTTNMbnEtOERwSk5V?oc=5",
+      "asOf": "2026-12-09T07:18:00+00:00"
+    },
+    {
+      "title": "傲意科技和奥来德签署战略合作协议 并发布首个合作产品成果 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FRFRPejM2M3BvVG50VTkzQzVCRjgwREYyYW1xd1MzdDRoNXFZT1JaSFhBaTBycGJaRmN0U212QjBlR1FKSlcyczJVMmVwRU5JUFhBSHVYRXBVWHZX?oc=5",
+      "asOf": "2026-12-09T07:18:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "新华社权威快报｜强流重离子加速器装置通过国家验收",
-      "originalTitle": "新华社权威快报｜强流重离子加速器装置通过国家验收",
-      "published": "2026-12-09T14:06:00+08:00",
+      "event": "我国强流重离子加速器装置实现全链条突破",
+      "originalTitle": "我国强流重离子加速器装置实现全链条突破",
+      "published": "2026-12-09T15:11:00+08:00",
       "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/840332",
+      "url": "https://www.cnstock.com/commonDetail/840342",
       "evidenceLevel": "headline-only"
     },
     {
@@ -485,40 +485,25 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/840314",
-        "retrievedAt": "2026-12-09T15:08:19.369465+08:00",
+        "retrievedAt": "2026-12-09T15:48:37.041924+08:00",
         "sha256": "b47f02688e392b074df108d492ef47145f1d02e0bb7de1ee7fca58d6f131914f",
         "paragraphCount": 4,
         "excerpt": "上证报中国证券网讯 12月9日，阿里巴巴宣布在ATH成立企业AI事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品，面向未来AI时代打造统一的解决方案，服务企业客户的AI业务升级。企业AI"
       }
     },
     {
-      "event": "千亿市值龙头，三天反弹35%",
-      "originalTitle": "千亿市值龙头，三天反弹35%",
-      "published": "2026-12-09T13:02:00+08:00",
+      "event": "*ST田野：收盘价0.70元低于1元 存在面值退市风险",
+      "originalTitle": "*ST田野：收盘价0.70元低于1元 存在面值退市风险",
+      "published": "2026-12-09T09:27:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840311",
+      "url": "https://www.cnstock.com/commonDetail/840205",
       "evidenceLevel": "headline-only",
       "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/840311",
-        "retrievedAt": "2026-12-09T15:08:19.369465+08:00",
-        "sha256": "48b131071b97ce45726b3e2910a2ea9319a563fb3f4e1ef893ee036f7fa0d6ed",
-        "paragraphCount": 10,
-        "excerpt": "今日早盘，A股市场延续盘整，前期领涨的大消费主线出现回落，地产、有色等板块也有所调整，使得主要股指走弱。"
-      }
-    },
-    {
-      "event": "11月CPI温和上涨 PPI涨幅有所回落",
-      "originalTitle": "11月CPI温和上涨 PPI涨幅有所回落",
-      "published": "2026-12-09T11:17:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840305",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/840305",
-        "retrievedAt": "2026-12-09T15:08:19.369465+08:00",
-        "sha256": "fed5e4a7bd202f4c137ff19ac6eb368dfc2220cbee75468fcde6445620070c2e",
-        "paragraphCount": 8,
-        "excerpt": "上证报中国证券网讯（记者 李苑）国家统计局12月9日发布的数据显示，11月，CPI同比上涨0.6%，继续保持温和上涨；PPI同比上涨5.3%，涨幅有所回落。"
+        "url": "https://www.cnstock.com/commonDetail/840205",
+        "retrievedAt": "2026-12-09T15:48:37.041924+08:00",
+        "sha256": "e47a1c89470005b79ffd9a3c5bc491514e5260534f67dd28f7ab5bb6c2a7bc2b",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月8日晚间，*ST田野发布公告称，2026年12月8日公司股票收盘价为0.70元/股，低于1元，公司股票存在可能因连续60个交易日每日收盘价均低于1元而被终止上市的风险。根据《北京证券交易所股票上市规则》第10.2.1条规定，"
       }
     },
     {
@@ -527,15 +512,14 @@
       "published": "2026-12-09T09:27:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/840268",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "*ST田野：收盘价0.70元低于1元 存在面值退市风险",
-      "originalTitle": "*ST田野：收盘价0.70元低于1元 存在面值退市风险",
-      "published": "2026-12-09T09:27:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840205",
-      "evidenceLevel": "headline-only"
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/840268",
+        "retrievedAt": "2026-12-09T15:48:37.041924+08:00",
+        "sha256": "482113e689051dbc32fed1cd2f192277acade3e1a486f6e9a47a7d248be68253",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月9日，航发动力发布公告称，公司子公司中国航发南方工业有限公司（以下简称“南方公司”）拟向公司关联方中国航发资产管理有限公司（以下简称“资产公司”）转让中国航发动力控制股份有限公司（以下简称“航发控制”）不超过2630.00万"
+      }
     },
     {
       "event": "资本逐新而行 产业向智而进 2026上证股权投资大会举行",
@@ -546,28 +530,44 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "奥飞娱乐在惠州成立文旅发展新公司 - 证券时报网",
-      "published": "2026-12-09T06:43:00+00:00",
+      "event": "机构：预期全球晶圆代工产值将年增逾30% - 证券时报网",
+      "published": "2026-12-09T07:37:00+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqWENRM1hhb0dDemwtekQ0bHlhcXN2d0NhRXdlUzU1YmUwSDB6X1JUeThzM2dKSGh6RFhDbENDWDdvTERBVEZXSWRKX2xyMElmcEN1Y0RpSzF1dHpF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QbHlNcV95UVlVWlRXdElManVaaEpaLUlRVXZncmpzc2h1d3RzVnpIZE15ZTEtNFFzbVZuUmM4bjAxc1FuUXVQRFBPS09EaG4wRzRrLXdZV2NYM1U?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "奥飞娱乐在惠州成立文旅发展新公司 - 证券时报网"
+      "originalTitle": "机构：预期全球晶圆代工产值将年增逾30% - 证券时报网"
     },
     {
-      "event": "摩根士丹利到无锡深化对接合作 - 证券时报网",
-      "published": "2026-12-09T06:38:00+00:00",
+      "event": "从向新向优向好看动能之劲（望海楼·“四看”有底气②） - 证券时报网",
+      "published": "2026-12-09T07:29:00+00:00",
       "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DQWlkTC1UZXRqNnVuRlBQaVktd3VfcWxzbnJ6emNycEIySjdQdnZNbWhpdENfRHI5UjRBMTlWYmRhR21ub0dncWtkd1RLZmRaZmowdEN6ZHN6QlFn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UelFlUkYxN1dCaWFvZFdPS2lMVEo1dHdabGI1eU05UU5nVEdObjZmcUlwbHd0NlI0ckRiS0ZVajhYN0NwTy1ZaU5uaGlpWFVEYktXYjByTzFxcnFH?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "摩根士丹利到无锡深化对接合作 - 证券时报网"
+      "originalTitle": "从向新向优向好看动能之劲（望海楼·“四看”有底气②） - 证券时报网"
     },
     {
-      "event": "广安爱众等成立能源化工产投引导基金 - 证券时报网",
-      "published": "2026-12-09T06:32:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PYUk0dEt1ZGNVUUM0ZlRzbC03dEt0M2JQVGwxelJRUTBUQmJBRnE1eVROeTl6YVZzd2NZbXVOQVBzQVhnWHk1NnRyMmRIblUwUzA2Zk1tX0E4SnM?oc=5",
+      "event": "中企承建老挝南俄3水电站首台机组并网发电 - 新华网",
+      "published": "2026-12-09T07:25:27+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMkNpbW1BXzBycWVQR2ZjbUdHQ1AtS2dWamVkRE85UnozQmhxUnFyTlJFSHNMR3FpbjJMQjRaVXBVb1dzUUxFY3czb0tnUzhiLXF5SGpWbGh2VXQ0UjFUYzl0MkptdXNCYm9LLWVqNUt4Nm1sVXc?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "广安爱众等成立能源化工产投引导基金 - 证券时报网"
+      "originalTitle": "中企承建老挝南俄3水电站首台机组并网发电 - 新华网"
+    },
+    {
+      "event": "深耕“数字金融” 广发基金两项目获2025年度中国人民银行“金融科技发展奖” - 证券时报网",
+      "published": "2026-12-09T07:18:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uajVpQjhzNmZ4VTluMkN3SWVOZHVjU0NlUHJuQklMSWpWTkdYbHNQUnBkeTR0UWhTdUhmelRDUU13NEhlakRiMmQwV0R3TmFlTTNMbnEtOERwSk5V?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "深耕“数字金融” 广发基金两项目获2025年度中国人民银行“金融科技发展奖” - 证券时报网"
+    },
+    {
+      "event": "傲意科技和奥来德签署战略合作协议 并发布首个合作产品成果 - 证券时报网",
+      "published": "2026-12-09T07:18:00+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FRFRPejM2M3BvVG50VTkzQzVCRjgwREYyYW1xd1MzdDRoNXFZT1JaSFhBaTBycGJaRmN0U212QjBlR1FKSlcyczJVMmVwRU5JUFhBSHVYRXBVWHZX?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "傲意科技和奥来德签署战略合作协议 并发布首个合作产品成果 - 证券时报网"
     }
   ],
   "quality": {
@@ -581,10 +581,9 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: HTTPError",
       "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
+      "article: TimeoutError"
     ]
   }
 }
