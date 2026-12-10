@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-10",
-  "date": "更新于北京时间 2026-12-10 22:16",
+  "date": "更新于北京时间 2026-12-10 22:29",
   "reportDate": "2026-12-10",
-  "updatedAt": "2026-12-10T22:16:27+08:00",
+  "updatedAt": "2026-12-10T22:29:17+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-08：101.36 美元/桶；较 2026-12-07 变化 +6.17 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "标普 500 指数",
           "summary": "2026-12-09：7,258.07 点；较 2026-12-08 变化 +0.99 点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-08：101.36 美元/桶；较 2026-12-07 变化 +6.17 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -181,12 +181,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-10T21:50:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月10日，秦川机床发布2026年前三季度分红派息实施公告称，本次利润分配以公司现有总股本约10.23亿股为基数，向全体股东每10股派发现金股利0.36元（含税），共计派发现金股利约3683.33万元（含税），本次利润分配不进行"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/841081"
             }
           ]
@@ -212,12 +211,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-10T20:57:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：国开证券近日发布公告称，刘晖自2026年12月7日起不再担任国开证券董事长、董事职务，公司董事会选举张雪峰为董事长。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/841110"
             }
           ]
@@ -228,12 +226,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-10T20:56:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：近日，Power Integrations（帕沃英蒂格盛，PI）、Semtech（升特公司）、Altera（阿尔特拉）等多家半导体公司对客户发出新一轮的涨价函件。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/841111"
             }
           ]
@@ -300,21 +297,6 @@
         },
         {
           "type": "explainer",
-          "title": "国家发展改革委：12月10日国内成品油价格不作调整",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-10T15:17:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/840910"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "加入世贸组织以来中国经济总量增长11倍多",
           "summary": "",
           "paragraphs": [
@@ -325,6 +307,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/840911"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中汽协：我国汽车1至11月出口量首次突破千万辆",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-10T14:46:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840899"
             }
           ]
         }
@@ -382,18 +379,8 @@
   ],
   "sources": [
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-08"
-    },
-    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-09"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-09"
     },
     {
@@ -402,9 +389,19 @@
       "asOf": "2026-12-09"
     },
     {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-09"
+    },
+    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-09"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-08"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
@@ -457,14 +454,14 @@
       "asOf": "2026-12-10T16:20:00+08:00"
     },
     {
-      "title": "国家发展改革委：12月10日国内成品油价格不作调整",
-      "url": "https://www.cnstock.com/commonDetail/840910",
-      "asOf": "2026-12-10T15:17:00+08:00"
-    },
-    {
       "title": "加入世贸组织以来中国经济总量增长11倍多",
       "url": "https://www.cnstock.com/commonDetail/840911",
       "asOf": "2026-12-10T15:16:00+08:00"
+    },
+    {
+      "title": "中汽协：我国汽车1至11月出口量首次突破千万辆",
+      "url": "https://www.cnstock.com/commonDetail/840899",
+      "asOf": "2026-12-10T14:46:00+08:00"
     }
   ],
   "events": [
@@ -474,14 +471,7 @@
       "published": "2026-12-10T21:50:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/841081",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/841081",
-        "retrievedAt": "2026-12-10T22:16:27.267109+08:00",
-        "sha256": "36265b4c72e9f300e4caf0b4a8457d55ac3ec3f89e2b4cace3117fbfd15e19ff",
-        "paragraphCount": 2,
-        "excerpt": "上证智讯 12月10日，秦川机床发布2026年前三季度分红派息实施公告称，本次利润分配以公司现有总股本约10.23亿股为基数，向全体股东每10股派发现金股利0.36元（含税），共计派发现金股利约3683.33万元（含税），本次利润分配不进行"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "宁波方正：控股股东方永杰解押800.00万股，占其所持36.69%",
@@ -497,14 +487,7 @@
       "published": "2026-12-10T20:57:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/841110",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/841110",
-        "retrievedAt": "2026-12-10T22:16:27.267109+08:00",
-        "sha256": "756a93007ff9d93449af6f40593a5fbafcbbb947d6d6f2b76dd8acc28b42b30c",
-        "paragraphCount": 4,
-        "excerpt": "国开证券近日发布公告称，刘晖自2026年12月7日起不再担任国开证券董事长、董事职务，公司董事会选举张雪峰为董事长。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "芯片元器件，迎来新一轮涨价",
@@ -512,14 +495,7 @@
       "published": "2026-12-10T20:56:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/841111",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/841111",
-        "retrievedAt": "2026-12-10T22:16:27.267109+08:00",
-        "sha256": "936937b6c160add1e34ed71c8857e5fc05b9ae3f1c87dfe78dae5f94f4b4c42f",
-        "paragraphCount": 8,
-        "excerpt": "近日，Power Integrations（帕沃英蒂格盛，PI）、Semtech（升特公司）、Altera（阿尔特拉）等多家半导体公司对客户发出新一轮的涨价函件。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "中央经济工作会议在北京举行 习近平发表重要讲话",
@@ -554,19 +530,19 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "国家发展改革委：12月10日国内成品油价格不作调整",
-      "originalTitle": "国家发展改革委：12月10日国内成品油价格不作调整",
-      "published": "2026-12-10T15:17:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840910",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "加入世贸组织以来中国经济总量增长11倍多",
       "originalTitle": "加入世贸组织以来中国经济总量增长11倍多",
       "published": "2026-12-10T15:16:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/840911",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "中汽协：我国汽车1至11月出口量首次突破千万辆",
+      "originalTitle": "中汽协：我国汽车1至11月出口量首次突破千万辆",
+      "published": "2026-12-10T14:46:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840899",
       "evidenceLevel": "headline-only"
     }
   ],
@@ -581,6 +557,9 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
