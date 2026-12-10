@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-10",
-  "date": "更新于北京时间 2026-12-10 18:48",
+  "date": "更新于北京时间 2026-12-10 19:25",
   "reportDate": "2026-12-10",
-  "updatedAt": "2026-12-10T18:48:34+08:00",
+  "updatedAt": "2026-12-10T19:25:53+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -177,21 +177,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "博隆技术：每10股派2元，股权登记日为12月16日",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-10T18:19:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/840987"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "顺络电子：股东恒顺通质押407.00万股，占总股本0.50%",
           "summary": "",
           "paragraphs": [
@@ -217,6 +202,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/840989"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "博隆技术：每10股派2元，股权登记日为12月16日",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-10T18:19:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840987"
             }
           ]
         },
@@ -379,6 +379,11 @@
   ],
   "sources": [
     {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-09"
+    },
+    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-09"
@@ -386,11 +391,6 @@
     {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-09"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-09"
     },
     {
@@ -414,11 +414,6 @@
       "asOf": "2026-12-09"
     },
     {
-      "title": "博隆技术：每10股派2元，股权登记日为12月16日",
-      "url": "https://www.cnstock.com/commonDetail/840987",
-      "asOf": "2026-12-10T18:19:00+08:00"
-    },
-    {
       "title": "顺络电子：股东恒顺通质押407.00万股，占总股本0.50%",
       "url": "https://www.cnstock.com/commonDetail/840990",
       "asOf": "2026-12-10T18:19:00+08:00"
@@ -426,6 +421,11 @@
     {
       "title": "义翘神州：控股股东爱力克解押1510.00万股，占总股本12.41%",
       "url": "https://www.cnstock.com/commonDetail/840989",
+      "asOf": "2026-12-10T18:19:00+08:00"
+    },
+    {
+      "title": "博隆技术：每10股派2元，股权登记日为12月16日",
+      "url": "https://www.cnstock.com/commonDetail/840987",
       "asOf": "2026-12-10T18:19:00+08:00"
     },
     {
@@ -466,14 +466,6 @@
   ],
   "events": [
     {
-      "event": "博隆技术：每10股派2元，股权登记日为12月16日",
-      "originalTitle": "博隆技术：每10股派2元，股权登记日为12月16日",
-      "published": "2026-12-10T18:19:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840987",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "顺络电子：股东恒顺通质押407.00万股，占总股本0.50%",
       "originalTitle": "顺络电子：股东恒顺通质押407.00万股，占总股本0.50%",
       "published": "2026-12-10T18:19:00+08:00",
@@ -487,6 +479,14 @@
       "published": "2026-12-10T18:19:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/840989",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "博隆技术：每10股派2元，股权登记日为12月16日",
+      "originalTitle": "博隆技术：每10股派2元，股权登记日为12月16日",
+      "published": "2026-12-10T18:19:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840987",
       "evidenceLevel": "headline-only"
     },
     {
