@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-10",
-  "date": "更新于北京时间 2026-12-10 17:31",
+  "date": "更新于北京时间 2026-12-10 18:48",
   "reportDate": "2026-12-10",
-  "updatedAt": "2026-12-10T17:31:06+08:00",
+  "updatedAt": "2026-12-10T18:48:34+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-09：4.92 %；较 2026-12-08 变化 -0.09 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-08：101.36 美元/桶；较 2026-12-07 变化 +6.17 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-09：4.92 %；较 2026-12-08 变化 -0.09 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,31 +177,91 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "德众汽车：约39.76万股限售股将于12月15日解禁 占总0.2223%",
+          "title": "博隆技术：每10股派2元，股权登记日为12月16日",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T17:06:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-10T18:19:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/840939"
+              "url": "https://www.cnstock.com/commonDetail/840987"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "重庆建工：公司及全资子公司中标4个项目",
+          "title": "顺络电子：股东恒顺通质押407.00万股，占总股本0.50%",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T17:06:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-10T18:19:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/840942"
+              "url": "https://www.cnstock.com/commonDetail/840990"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "义翘神州：控股股东爱力克解押1510.00万股，占总股本12.41%",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-10T18:19:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840989"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-10T18:11:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/841034"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "李成钢：中国是“超级买家” 已连续17年稳居全球第二大进口市场",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-10T17:34:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840975"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "天量成交！多只ETF，刷新纪录",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-10T17:27:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/840960"
             }
           ]
         },
@@ -264,66 +324,6 @@
               "url": "https://www.cnstock.com/commonDetail/840899"
             }
           ]
-        },
-        {
-          "type": "explainer",
-          "title": "王兴兴，惊人预测",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-10T14:04:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/840881"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "渔灯背后的“三本账” - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-10T09:05:25+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWFrd3lQeXA1aHZWVDBJbk10akoxNTZYT19ERnRfLTgtbF9LTnQ4WkNadkhLcVpjbUVjSEhzZklLN1d2ZW9oVXhSS3AzNW1LODNSQ2lJcDhvWXNKXy0tNkpJN2t2VnBaTmFHZFlMcGp4aWFCVlBRUmpxVlNRNUZyRkFLdw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "健康我来说丨哪类人群需检测肺功能？ - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-10T09:01:24+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdmw5eVVXc2t5SHJTU3N6M3dneWtra0xfd2Z0YnM2MVFUMDVWblhhaWxEd0k0a0hsOWxoTS15a2lUX0VPQ2hmcEphcW9iYUxKby14cnh1enljODY3ZjhSNlFWdmdrQnFzcGoxVktSNDI1TXNXYVdtOGVUbG9feHhER2VGUQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "“全民反诈 一生守护”公益宣传活动走进南通大学 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-10T08:20:46+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BcTRyYjl2VWRIOHlxZ1JzTENCNVh3ZE1wM1BhN3g0d2pGdmdkMzNIODQ5bDcyVTlYUWxMbUZiMVNUTVc3dk1vYldoaEtWOUEwWGRfTDE0TG15bGhFSllmalppU1FqYzVCVXR3dUNTY0FTb3hvc2Y3SXFLU3pkYVU?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -379,18 +379,8 @@
   ],
   "sources": [
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-09"
-    },
-    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-09"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-09"
     },
     {
@@ -404,8 +394,8 @@
       "asOf": "2026-12-09"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-09"
     },
     {
@@ -414,14 +404,44 @@
       "asOf": "2026-12-08"
     },
     {
-      "title": "德众汽车：约39.76万股限售股将于12月15日解禁 占总0.2223%",
-      "url": "https://www.cnstock.com/commonDetail/840939",
-      "asOf": "2026-12-10T17:06:00+08:00"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-09"
     },
     {
-      "title": "重庆建工：公司及全资子公司中标4个项目",
-      "url": "https://www.cnstock.com/commonDetail/840942",
-      "asOf": "2026-12-10T17:06:00+08:00"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-09"
+    },
+    {
+      "title": "博隆技术：每10股派2元，股权登记日为12月16日",
+      "url": "https://www.cnstock.com/commonDetail/840987",
+      "asOf": "2026-12-10T18:19:00+08:00"
+    },
+    {
+      "title": "顺络电子：股东恒顺通质押407.00万股，占总股本0.50%",
+      "url": "https://www.cnstock.com/commonDetail/840990",
+      "asOf": "2026-12-10T18:19:00+08:00"
+    },
+    {
+      "title": "义翘神州：控股股东爱力克解押1510.00万股，占总股本12.41%",
+      "url": "https://www.cnstock.com/commonDetail/840989",
+      "asOf": "2026-12-10T18:19:00+08:00"
+    },
+    {
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "url": "https://www.cnstock.com/commonDetail/841034",
+      "asOf": "2026-12-10T18:11:00+08:00"
+    },
+    {
+      "title": "李成钢：中国是“超级买家” 已连续17年稳居全球第二大进口市场",
+      "url": "https://www.cnstock.com/commonDetail/840975",
+      "asOf": "2026-12-10T17:34:00+08:00"
+    },
+    {
+      "title": "天量成交！多只ETF，刷新纪录",
+      "url": "https://www.cnstock.com/commonDetail/840960",
+      "asOf": "2026-12-10T17:27:00+08:00"
     },
     {
       "title": "中国人民银行：三季度末我国金融业机构总资产为567.17万亿元 同比增长6.7%",
@@ -442,43 +462,55 @@
       "title": "中汽协：我国汽车1至11月出口量首次突破千万辆",
       "url": "https://www.cnstock.com/commonDetail/840899",
       "asOf": "2026-12-10T14:46:00+08:00"
-    },
-    {
-      "title": "王兴兴，惊人预测",
-      "url": "https://www.cnstock.com/commonDetail/840881",
-      "asOf": "2026-12-10T14:04:00+08:00"
-    },
-    {
-      "title": "渔灯背后的“三本账” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWFrd3lQeXA1aHZWVDBJbk10akoxNTZYT19ERnRfLTgtbF9LTnQ4WkNadkhLcVpjbUVjSEhzZklLN1d2ZW9oVXhSS3AzNW1LODNSQ2lJcDhvWXNKXy0tNkpJN2t2VnBaTmFHZFlMcGp4aWFCVlBRUmpxVlNRNUZyRkFLdw?oc=5",
-      "asOf": "2026-12-10T09:05:25+00:00"
-    },
-    {
-      "title": "健康我来说丨哪类人群需检测肺功能？ - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdmw5eVVXc2t5SHJTU3N6M3dneWtra0xfd2Z0YnM2MVFUMDVWblhhaWxEd0k0a0hsOWxoTS15a2lUX0VPQ2hmcEphcW9iYUxKby14cnh1enljODY3ZjhSNlFWdmdrQnFzcGoxVktSNDI1TXNXYVdtOGVUbG9feHhER2VGUQ?oc=5",
-      "asOf": "2026-12-10T09:01:24+00:00"
-    },
-    {
-      "title": "“全民反诈 一生守护”公益宣传活动走进南通大学 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BcTRyYjl2VWRIOHlxZ1JzTENCNVh3ZE1wM1BhN3g0d2pGdmdkMzNIODQ5bDcyVTlYUWxMbUZiMVNUTVc3dk1vYldoaEtWOUEwWGRfTDE0TG15bGhFSllmalppU1FqYzVCVXR3dUNTY0FTb3hvc2Y3SXFLU3pkYVU?oc=5",
-      "asOf": "2026-12-10T08:20:46+00:00"
     }
   ],
   "events": [
     {
-      "event": "德众汽车：约39.76万股限售股将于12月15日解禁 占总0.2223%",
-      "originalTitle": "德众汽车：约39.76万股限售股将于12月15日解禁 占总0.2223%",
-      "published": "2026-12-10T17:06:00+08:00",
+      "event": "博隆技术：每10股派2元，股权登记日为12月16日",
+      "originalTitle": "博隆技术：每10股派2元，股权登记日为12月16日",
+      "published": "2026-12-10T18:19:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840939",
+      "url": "https://www.cnstock.com/commonDetail/840987",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "重庆建工：公司及全资子公司中标4个项目",
-      "originalTitle": "重庆建工：公司及全资子公司中标4个项目",
-      "published": "2026-12-10T17:06:00+08:00",
+      "event": "顺络电子：股东恒顺通质押407.00万股，占总股本0.50%",
+      "originalTitle": "顺络电子：股东恒顺通质押407.00万股，占总股本0.50%",
+      "published": "2026-12-10T18:19:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840942",
+      "url": "https://www.cnstock.com/commonDetail/840990",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "义翘神州：控股股东爱力克解押1510.00万股，占总股本12.41%",
+      "originalTitle": "义翘神州：控股股东爱力克解押1510.00万股，占总股本12.41%",
+      "published": "2026-12-10T18:19:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840989",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "originalTitle": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "published": "2026-12-10T18:11:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/841034",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "李成钢：中国是“超级买家” 已连续17年稳居全球第二大进口市场",
+      "originalTitle": "李成钢：中国是“超级买家” 已连续17年稳居全球第二大进口市场",
+      "published": "2026-12-10T17:34:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840975",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "天量成交！多只ETF，刷新纪录",
+      "originalTitle": "天量成交！多只ETF，刷新纪录",
+      "published": "2026-12-10T17:27:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/840960",
       "evidenceLevel": "headline-only"
     },
     {
@@ -512,38 +544,6 @@
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/840899",
       "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "王兴兴，惊人预测",
-      "originalTitle": "王兴兴，惊人预测",
-      "published": "2026-12-10T14:04:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/840881",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "渔灯背后的“三本账” - 新华网",
-      "published": "2026-12-10T09:05:25+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWFrd3lQeXA1aHZWVDBJbk10akoxNTZYT19ERnRfLTgtbF9LTnQ4WkNadkhLcVpjbUVjSEhzZklLN1d2ZW9oVXhSS3AzNW1LODNSQ2lJcDhvWXNKXy0tNkpJN2t2VnBaTmFHZFlMcGp4aWFCVlBRUmpxVlNRNUZyRkFLdw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "渔灯背后的“三本账” - 新华网"
-    },
-    {
-      "event": "健康我来说丨哪类人群需检测肺功能？ - 新华网",
-      "published": "2026-12-10T09:01:24+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdmw5eVVXc2t5SHJTU3N6M3dneWtra0xfd2Z0YnM2MVFUMDVWblhhaWxEd0k0a0hsOWxoTS15a2lUX0VPQ2hmcEphcW9iYUxKby14cnh1enljODY3ZjhSNlFWdmdrQnFzcGoxVktSNDI1TXNXYVdtOGVUbG9feHhER2VGUQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "健康我来说丨哪类人群需检测肺功能？ - 新华网"
-    },
-    {
-      "event": "“全民反诈 一生守护”公益宣传活动走进南通大学 - 新华网",
-      "published": "2026-12-10T08:20:46+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BcTRyYjl2VWRIOHlxZ1JzTENCNVh3ZE1wM1BhN3g0d2pGdmdkMzNIODQ5bDcyVTlYUWxMbUZiMVNUTVc3dk1vYldoaEtWOUEwWGRfTDE0TG15bGhFSllmalppU1FqYzVCVXR3dUNTY0FTb3hvc2Y3SXFLU3pkYVU?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "“全民反诈 一生守护”公益宣传活动走进南通大学 - 新华网"
     }
   ],
   "quality": {
@@ -561,7 +561,9 @@
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
-      "article: HTTPError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"
