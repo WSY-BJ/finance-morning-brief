@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-11",
-  "date": "更新于北京时间 2026-12-11 03:42",
+  "date": "更新于北京时间 2026-12-11 18:53",
   "reportDate": "2026-12-11",
-  "updatedAt": "2026-12-11T03:42:23+08:00",
+  "updatedAt": "2026-12-11T18:53:42+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,25 +21,25 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-09：7,258.07 点；较 2026-12-08 变化 +0.99 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-09：4.92 %；较 2026-12-08 变化 -0.09 个百分点。",
+          "summary": "2026-12-10：4.93 %；较 2026-12-09 变化 +0.01 个百分点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-10：7,046.57 点；较 2026-12-09 变化 -211.50 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -80,9 +80,9 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.78 %；变化 -0.05 个百分点",
+          "summary": "4.78 %；变化 +0.00 个百分点",
           "paragraphs": [
-            "观测日 2026-12-09；前值 4.83（2026-12-08）；来源：美国财政部。"
+            "观测日 2026-12-10；前值 4.78（2026-12-09）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -94,9 +94,9 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.92 %；变化 -0.09 个百分点",
+          "summary": "4.93 %；变化 +0.01 个百分点",
           "paragraphs": [
-            "观测日 2026-12-09；前值 5.01（2026-12-08）；来源：美国财政部。"
+            "观测日 2026-12-10；前值 4.92（2026-12-09）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "104.65 点；变化 -0.09 点",
+          "summary": "105.67 点；变化 +1.02 点",
           "paragraphs": [
-            "观测日 2026-12-09；前值 104.74（2026-12-08）；来源：Yahoo Finance。"
+            "观测日 2026-12-10；前值 104.65（2026-12-09）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,258.07 点；变化 +0.99 点",
+          "summary": "7,046.57 点；变化 -211.50 点",
           "paragraphs": [
-            "观测日 2026-12-09；前值 7,257.08（2026-12-08）；来源：Yahoo Finance。"
+            "观测日 2026-12-10；前值 7,258.07（2026-12-09）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "24,063.38 点；变化 +37.27 点",
+          "summary": "23,334.34 点；变化 -729.04 点",
           "paragraphs": [
-            "观测日 2026-12-09；前值 24,026.11（2026-12-08）；来源：Yahoo Finance。"
+            "观测日 2026-12-10；前值 24,063.38（2026-12-09）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -150,9 +150,9 @@
         {
           "type": "explainer",
           "title": "美元兑人民币",
-          "summary": "6.6743 人民币/美元；变化 +0.0082 人民币/美元",
+          "summary": "6.6739 人民币/美元；变化 -0.0004 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-09；前值 6.6661（2026-12-08）；来源：Yahoo Finance。"
+            "观测日 2026-12-10；前值 6.6743（2026-12-09）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,152 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "学习快评丨把握新情况 争取主动权 - 新华网",
+          "title": "跨境支付通（内地-澳门）将于12月14日上线 首批22家机构参与",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T17:49:53+00:00；来源：新华网。",
+            "发布时间：2026-12-11T18:21:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTUlZZ2Z4dUx0WG1pdFhWNnpFZ2prcDNzT0VYNHdGanIyajE5RE1GUnB4REJBbm95Q3hrWlFOOTJHR0pzelpJLTRhM0FYcG4zUktEM19nWTZ1YlNMNWxpRnJRc0VTaGFLbzZpT3kzOUxxSkkxbjZNa3o2UWN6NlMwd2pn?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/841575"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "学习快评丨良好开局增强信心催人奋进 - 新华网",
+          "title": "何立峰在全国金融系统工作会议上强调 深入学习贯彻党的二十届五中全会和中央经济工作会议精神 扎实做好2027年金融重点工作",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T17:32:37+00:00；来源：新华网。",
+            "发布时间：2026-12-11T18:21:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlVrS2hvQXRMZXNUS241OEV5UEcwM0xKWl9GLWwyaDlnR0prVkp4dnNLdUpPVldoOGxXZmNWRkhLUWJjNXJDQTBPN252Sjl6S1l5emRXTWpNUFVGRkJudmJGYzZETzRHRDR0TlpEMi1RMWRmTHhZSEV1ZjM5NVdKem5n?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/841523"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "“十五五”开局之年，总书记引领中国经济破浪前行 - 新华网",
+          "title": "康美特：621.81万股限售股将于12月16日解禁 占总4.3623%",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T17:05:26+00:00；来源：新华网。",
+            "发布时间：2026-12-11T18:20:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVJyVTBjNWIwQUY4WU93QjNzUVB3Q1psYVYxMm9OZDVOWi1YMVJkSjFrUXZNYjlzenA4bDMzdXp5anhsR3NSZ0hoeDZpanFNVnNVb2NELU5LS2JvRk55TENZc0JiVnNQWk5DMEZ2VncxRkE3anFWcHRVRlpXOUJWTnZ4bE53bGVwVnlxQTln?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/841497"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "“数”读中央经济工作会议 - 新华网",
+          "title": "事关房地产企业，沪深北交易所重要发布",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T17:05:00+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-11T18:19:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月11日，沪深北交易所发布关于房地产企业发行公司债券有关事项的通知，自发布之日起施行。通知提到，住宅房地产开发企业可以发行公司债券募集资金用于偿还存量债券。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lTXg4Y2M1TmFCMmQ5UVFrYVhSaUhFUnFqbzZHMlBta0N6cV9ORm50NU45endRblFaQjdUMWc2TzlQQmU0dTBNekJKckVaVjVybHJuY05uWVdGY1puUTFoXzAzTTNOQlF6VjUxeTdjNmM1WFVrcFpJ?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/841586"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中央经济工作会议新部署里的民生“含金量” - 新华网",
+          "title": "宁波建工：全资子公司中标约4.83亿元宁波技师学院迁建工程",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T16:58:50+00:00；来源：新华网。",
+            "发布时间：2026-12-11T18:19:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5Zl9ZS2hYcmZwZmNSU3hhLVhKdVBCYThlcnF1cnlqV0J6ZVdpS2d6MEY3dURqNEVhOS1IT043dFJDWGZtTzdLaVRCaGMwNnVRaHVwYlkwNHNsNHh3bWNsWk5URXU3X0NWZDdkWWJpX1daal9tdnZr?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/841473"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "长江流域大中型水库汛期拦蓄洪水超500亿立方米 - 新华网",
+          "title": "林洋能源：中标加纳ECG智能电表项目 合同总额约2.49亿元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T16:12:22+00:00；来源：新华网。",
+            "发布时间：2026-12-11T18:19:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UXVhSE02SlBXOS0wU2ZFV1FfWGxMYWxLNk5JZng0ZGdLUVNvWWppNlMwY0tOLWI4SXM2MU1yMUtrM1Y2UmpJOFFsTFdTZWpyX2s0UjhqR1JYQm0tRVJjbDJmU2V5QUlxakVtdHN3c01yVkMzeU5R?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/841478"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 - 新华网",
+          "title": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T16:01:21+00:00；来源：新华网。",
+            "发布时间：2026-12-11T16:38:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3R4SlZ2ZDNBb3k3WHJHY0NCbkw4cEl3bUVRWWdZbkN5RmFybHBhbHJ0XzdLOFFCckpidThoRFRzS3RRSkZiT2FSNy1CdEp4dGN2ZFVhbkRRaTZYYmlCeEYtRTJibDlhUGlKX0pUM2hGdHlKaHRKNTh3ZFhoYW40YkV3?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/841451"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "商务部：密切关注欧方经贸限制工具推进情况，坚决维护自身正当权益 - 新华网",
+          "title": "上海：到2030年基本建成人民币资产全球配置中心、风险管理中心",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T15:46:20+00:00；来源：新华网。",
+            "发布时间：2026-12-11T16:36:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlQ3dDbmR6dkpmUmVaY1A4ZWhiV3J6WmRPaWRkWExPQjByME9qQk5vcnptNE0tUzc0R2hPdUF2anJQM2FjUGU5aG1yeV82VHUybzdIQU5XdFNhaG5VazNwaU9zU2xaXy10WEFVU3ZVV3h2SW13cnA4?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/841444"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华时评丨加入世贸组织25载，开放中国惠及世界 - 新华网",
+          "title": "习近平将赴美国出席二十国集团领导人峰会",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T15:15:50+00:00；来源：新华网。",
+            "发布时间：2026-12-11T15:43:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenFXUndpU2ZHbWJlYmZfYTc0MW16X1FOcW5nMTFVd2FFbXdnLWlVWVpMNnBtYVJ2RWhxOGRIbWpfdklkdHRQT2hoWjBGYkc2andTanh2NzhjU3Vxai1KMzlNOFpUNE5tdkJPTmMxQVc2OWlJYkhaSkRJbmtQWDdqWkFB?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/841438"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "王毅同法国外长巴罗会谈 - 新华网",
+          "title": "王沪宁出席纪念西安事变90周年座谈会并讲话 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-10T15:09:08+00:00；来源：新华网。",
+            "发布时间：2026-12-11T10:37:16+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1V6ZHhTV05DUTJRMVVjb19xSmYtdU5QalFicnFFY1VDRGpSODRDUWtEdWU0ZlZvNWFaQTY1X2tCUEg3TnE5MjdtSmdIUGpZLW9GanJHamJyZzA3UXlBamk4N0NCeFpkZk43VEF4OGdRb1ZIeWZxS0pScHVTaHh5czlwM3lKdEFfVnhyTEZR?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzdsMEh5UzRRQXNGZ3FSOWVrWjVZcDMzQXJOOWxxd2ROTExGUkM2MDVrRkJzVzZfTUFLcFFPcF8wRm16dnpkcDJMaUVlNkdyQkxDX2ttYnd5TXlhUnVBbGprVVUxekk1alp4U00xaThNTGFHcTFGVVNyMFZWdWtEQkpMZ1NLM0VXdEY5Uldn?oc=5"
             }
           ]
         }
@@ -353,7 +354,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-08 前值 7257.0801，2026-12-09 现值 7258.0698，变化 +0.9897。",
+            "本期实例：标普 500 指数，2026-12-09 前值 7258.0698，2026-12-10 现值 7046.5698，变化 -211.5000。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -379,34 +380,34 @@
   ],
   "sources": [
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-09"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-09"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-09"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-10"
     },
     {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-09"
+      "asOf": "2026-12-10"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-09"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-10"
     },
     {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-09"
+      "asOf": "2026-12-10"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-10"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-10"
     },
     {
       "title": "Brent 原油现货 · FRED / 原始发布机构",
@@ -414,136 +415,143 @@
       "asOf": "2026-12-08"
     },
     {
-      "title": "学习快评丨把握新情况 争取主动权 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTUlZZ2Z4dUx0WG1pdFhWNnpFZ2prcDNzT0VYNHdGanIyajE5RE1GUnB4REJBbm95Q3hrWlFOOTJHR0pzelpJLTRhM0FYcG4zUktEM19nWTZ1YlNMNWxpRnJRc0VTaGFLbzZpT3kzOUxxSkkxbjZNa3o2UWN6NlMwd2pn?oc=5",
-      "asOf": "2026-12-10T17:49:53+00:00"
+      "title": "跨境支付通（内地-澳门）将于12月14日上线 首批22家机构参与",
+      "url": "https://www.cnstock.com/commonDetail/841575",
+      "asOf": "2026-12-11T18:21:00+08:00"
     },
     {
-      "title": "学习快评丨良好开局增强信心催人奋进 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlVrS2hvQXRMZXNUS241OEV5UEcwM0xKWl9GLWwyaDlnR0prVkp4dnNLdUpPVldoOGxXZmNWRkhLUWJjNXJDQTBPN252Sjl6S1l5emRXTWpNUFVGRkJudmJGYzZETzRHRDR0TlpEMi1RMWRmTHhZSEV1ZjM5NVdKem5n?oc=5",
-      "asOf": "2026-12-10T17:32:37+00:00"
+      "title": "何立峰在全国金融系统工作会议上强调 深入学习贯彻党的二十届五中全会和中央经济工作会议精神 扎实做好2027年金融重点工作",
+      "url": "https://www.cnstock.com/commonDetail/841523",
+      "asOf": "2026-12-11T18:21:00+08:00"
     },
     {
-      "title": "“十五五”开局之年，总书记引领中国经济破浪前行 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVJyVTBjNWIwQUY4WU93QjNzUVB3Q1psYVYxMm9OZDVOWi1YMVJkSjFrUXZNYjlzenA4bDMzdXp5anhsR3NSZ0hoeDZpanFNVnNVb2NELU5LS2JvRk55TENZc0JiVnNQWk5DMEZ2VncxRkE3anFWcHRVRlpXOUJWTnZ4bE53bGVwVnlxQTln?oc=5",
-      "asOf": "2026-12-10T17:05:26+00:00"
+      "title": "康美特：621.81万股限售股将于12月16日解禁 占总4.3623%",
+      "url": "https://www.cnstock.com/commonDetail/841497",
+      "asOf": "2026-12-11T18:20:00+08:00"
     },
     {
-      "title": "“数”读中央经济工作会议 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lTXg4Y2M1TmFCMmQ5UVFrYVhSaUhFUnFqbzZHMlBta0N6cV9ORm50NU45endRblFaQjdUMWc2TzlQQmU0dTBNekJKckVaVjVybHJuY05uWVdGY1puUTFoXzAzTTNOQlF6VjUxeTdjNmM1WFVrcFpJ?oc=5",
-      "asOf": "2026-12-10T17:05:00+00:00"
+      "title": "事关房地产企业，沪深北交易所重要发布",
+      "url": "https://www.cnstock.com/commonDetail/841586",
+      "asOf": "2026-12-11T18:19:00+08:00"
     },
     {
-      "title": "中央经济工作会议新部署里的民生“含金量” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5Zl9ZS2hYcmZwZmNSU3hhLVhKdVBCYThlcnF1cnlqV0J6ZVdpS2d6MEY3dURqNEVhOS1IT043dFJDWGZtTzdLaVRCaGMwNnVRaHVwYlkwNHNsNHh3bWNsWk5URXU3X0NWZDdkWWJpX1daal9tdnZr?oc=5",
-      "asOf": "2026-12-10T16:58:50+00:00"
+      "title": "宁波建工：全资子公司中标约4.83亿元宁波技师学院迁建工程",
+      "url": "https://www.cnstock.com/commonDetail/841473",
+      "asOf": "2026-12-11T18:19:00+08:00"
     },
     {
-      "title": "长江流域大中型水库汛期拦蓄洪水超500亿立方米 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UXVhSE02SlBXOS0wU2ZFV1FfWGxMYWxLNk5JZng0ZGdLUVNvWWppNlMwY0tOLWI4SXM2MU1yMUtrM1Y2UmpJOFFsTFdTZWpyX2s0UjhqR1JYQm0tRVJjbDJmU2V5QUlxakVtdHN3c01yVkMzeU5R?oc=5",
-      "asOf": "2026-12-10T16:12:22+00:00"
+      "title": "林洋能源：中标加纳ECG智能电表项目 合同总额约2.49亿元",
+      "url": "https://www.cnstock.com/commonDetail/841478",
+      "asOf": "2026-12-11T18:19:00+08:00"
     },
     {
-      "title": "坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3R4SlZ2ZDNBb3k3WHJHY0NCbkw4cEl3bUVRWWdZbkN5RmFybHBhbHJ0XzdLOFFCckpidThoRFRzS3RRSkZiT2FSNy1CdEp4dGN2ZFVhbkRRaTZYYmlCeEYtRTJibDlhUGlKX0pUM2hGdHlKaHRKNTh3ZFhoYW40YkV3?oc=5",
-      "asOf": "2026-12-10T16:01:21+00:00"
+      "title": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
+      "url": "https://www.cnstock.com/commonDetail/841451",
+      "asOf": "2026-12-11T16:38:00+08:00"
     },
     {
-      "title": "商务部：密切关注欧方经贸限制工具推进情况，坚决维护自身正当权益 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlQ3dDbmR6dkpmUmVaY1A4ZWhiV3J6WmRPaWRkWExPQjByME9qQk5vcnptNE0tUzc0R2hPdUF2anJQM2FjUGU5aG1yeV82VHUybzdIQU5XdFNhaG5VazNwaU9zU2xaXy10WEFVU3ZVV3h2SW13cnA4?oc=5",
-      "asOf": "2026-12-10T15:46:20+00:00"
+      "title": "上海：到2030年基本建成人民币资产全球配置中心、风险管理中心",
+      "url": "https://www.cnstock.com/commonDetail/841444",
+      "asOf": "2026-12-11T16:36:00+08:00"
     },
     {
-      "title": "新华时评丨加入世贸组织25载，开放中国惠及世界 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenFXUndpU2ZHbWJlYmZfYTc0MW16X1FOcW5nMTFVd2FFbXdnLWlVWVpMNnBtYVJ2RWhxOGRIbWpfdklkdHRQT2hoWjBGYkc2andTanh2NzhjU3Vxai1KMzlNOFpUNE5tdkJPTmMxQVc2OWlJYkhaSkRJbmtQWDdqWkFB?oc=5",
-      "asOf": "2026-12-10T15:15:50+00:00"
+      "title": "习近平将赴美国出席二十国集团领导人峰会",
+      "url": "https://www.cnstock.com/commonDetail/841438",
+      "asOf": "2026-12-11T15:43:00+08:00"
     },
     {
-      "title": "王毅同法国外长巴罗会谈 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1V6ZHhTV05DUTJRMVVjb19xSmYtdU5QalFicnFFY1VDRGpSODRDUWtEdWU0ZlZvNWFaQTY1X2tCUEg3TnE5MjdtSmdIUGpZLW9GanJHamJyZzA3UXlBamk4N0NCeFpkZk43VEF4OGdRb1ZIeWZxS0pScHVTaHh5czlwM3lKdEFfVnhyTEZR?oc=5",
-      "asOf": "2026-12-10T15:09:08+00:00"
+      "title": "王沪宁出席纪念西安事变90周年座谈会并讲话 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzdsMEh5UzRRQXNGZ3FSOWVrWjVZcDMzQXJOOWxxd2ROTExGUkM2MDVrRkJzVzZfTUFLcFFPcF8wRm16dnpkcDJMaUVlNkdyQkxDX2ttYnd5TXlhUnVBbGprVVUxekk1alp4U00xaThNTGFHcTFGVVNyMFZWdWtEQkpMZ1NLM0VXdEY5Uldn?oc=5",
+      "asOf": "2026-12-11T10:37:16+00:00"
     }
   ],
   "events": [
     {
-      "event": "学习快评丨把握新情况 争取主动权 - 新华网",
-      "published": "2026-12-10T17:49:53+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTUlZZ2Z4dUx0WG1pdFhWNnpFZ2prcDNzT0VYNHdGanIyajE5RE1GUnB4REJBbm95Q3hrWlFOOTJHR0pzelpJLTRhM0FYcG4zUktEM19nWTZ1YlNMNWxpRnJRc0VTaGFLbzZpT3kzOUxxSkkxbjZNa3o2UWN6NlMwd2pn?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "学习快评丨把握新情况 争取主动权 - 新华网"
+      "event": "跨境支付通（内地-澳门）将于12月14日上线 首批22家机构参与",
+      "originalTitle": "跨境支付通（内地-澳门）将于12月14日上线 首批22家机构参与",
+      "published": "2026-12-11T18:21:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/841575",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "学习快评丨良好开局增强信心催人奋进 - 新华网",
-      "published": "2026-12-10T17:32:37+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlVrS2hvQXRMZXNUS241OEV5UEcwM0xKWl9GLWwyaDlnR0prVkp4dnNLdUpPVldoOGxXZmNWRkhLUWJjNXJDQTBPN252Sjl6S1l5emRXTWpNUFVGRkJudmJGYzZETzRHRDR0TlpEMi1RMWRmTHhZSEV1ZjM5NVdKem5n?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "学习快评丨良好开局增强信心催人奋进 - 新华网"
+      "event": "何立峰在全国金融系统工作会议上强调 深入学习贯彻党的二十届五中全会和中央经济工作会议精神 扎实做好2027年金融重点工作",
+      "originalTitle": "何立峰在全国金融系统工作会议上强调 深入学习贯彻党的二十届五中全会和中央经济工作会议精神 扎实做好2027年金融重点工作",
+      "published": "2026-12-11T18:21:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/841523",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "“十五五”开局之年，总书记引领中国经济破浪前行 - 新华网",
-      "published": "2026-12-10T17:05:26+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVJyVTBjNWIwQUY4WU93QjNzUVB3Q1psYVYxMm9OZDVOWi1YMVJkSjFrUXZNYjlzenA4bDMzdXp5anhsR3NSZ0hoeDZpanFNVnNVb2NELU5LS2JvRk55TENZc0JiVnNQWk5DMEZ2VncxRkE3anFWcHRVRlpXOUJWTnZ4bE53bGVwVnlxQTln?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "“十五五”开局之年，总书记引领中国经济破浪前行 - 新华网"
+      "event": "康美特：621.81万股限售股将于12月16日解禁 占总4.3623%",
+      "originalTitle": "康美特：621.81万股限售股将于12月16日解禁 占总4.3623%",
+      "published": "2026-12-11T18:20:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/841497",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "“数”读中央经济工作会议 - 新华网",
-      "published": "2026-12-10T17:05:00+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lTXg4Y2M1TmFCMmQ5UVFrYVhSaUhFUnFqbzZHMlBta0N6cV9ORm50NU45endRblFaQjdUMWc2TzlQQmU0dTBNekJKckVaVjVybHJuY05uWVdGY1puUTFoXzAzTTNOQlF6VjUxeTdjNmM1WFVrcFpJ?oc=5",
+      "event": "事关房地产企业，沪深北交易所重要发布",
+      "originalTitle": "事关房地产企业，沪深北交易所重要发布",
+      "published": "2026-12-11T18:19:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/841586",
       "evidenceLevel": "headline-only",
-      "originalTitle": "“数”读中央经济工作会议 - 新华网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/841586",
+        "retrievedAt": "2026-12-11T18:53:42.978354+08:00",
+        "sha256": "cdecce1d7e04a86acf7bec383ad5894465421c7b44202e12571bf4d5d90aa60f",
+        "paragraphCount": 4,
+        "excerpt": "12月11日，沪深北交易所发布关于房地产企业发行公司债券有关事项的通知，自发布之日起施行。通知提到，住宅房地产开发企业可以发行公司债券募集资金用于偿还存量债券。"
+      }
     },
     {
-      "event": "中央经济工作会议新部署里的民生“含金量” - 新华网",
-      "published": "2026-12-10T16:58:50+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5Zl9ZS2hYcmZwZmNSU3hhLVhKdVBCYThlcnF1cnlqV0J6ZVdpS2d6MEY3dURqNEVhOS1IT043dFJDWGZtTzdLaVRCaGMwNnVRaHVwYlkwNHNsNHh3bWNsWk5URXU3X0NWZDdkWWJpX1daal9tdnZr?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中央经济工作会议新部署里的民生“含金量” - 新华网"
+      "event": "宁波建工：全资子公司中标约4.83亿元宁波技师学院迁建工程",
+      "originalTitle": "宁波建工：全资子公司中标约4.83亿元宁波技师学院迁建工程",
+      "published": "2026-12-11T18:19:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/841473",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "长江流域大中型水库汛期拦蓄洪水超500亿立方米 - 新华网",
-      "published": "2026-12-10T16:12:22+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UXVhSE02SlBXOS0wU2ZFV1FfWGxMYWxLNk5JZng0ZGdLUVNvWWppNlMwY0tOLWI4SXM2MU1yMUtrM1Y2UmpJOFFsTFdTZWpyX2s0UjhqR1JYQm0tRVJjbDJmU2V5QUlxakVtdHN3c01yVkMzeU5R?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "长江流域大中型水库汛期拦蓄洪水超500亿立方米 - 新华网"
+      "event": "林洋能源：中标加纳ECG智能电表项目 合同总额约2.49亿元",
+      "originalTitle": "林洋能源：中标加纳ECG智能电表项目 合同总额约2.49亿元",
+      "published": "2026-12-11T18:19:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/841478",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 - 新华网",
-      "published": "2026-12-10T16:01:21+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ3R4SlZ2ZDNBb3k3WHJHY0NCbkw4cEl3bUVRWWdZbkN5RmFybHBhbHJ0XzdLOFFCckpidThoRFRzS3RRSkZiT2FSNy1CdEp4dGN2ZFVhbkRRaTZYYmlCeEYtRTJibDlhUGlKX0pUM2hGdHlKaHRKNTh3ZFhoYW40YkV3?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "坚定信心凝聚共识推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 - 新华网"
+      "event": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
+      "originalTitle": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
+      "published": "2026-12-11T16:38:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/841451",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "商务部：密切关注欧方经贸限制工具推进情况，坚决维护自身正当权益 - 新华网",
-      "published": "2026-12-10T15:46:20+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlQ3dDbmR6dkpmUmVaY1A4ZWhiV3J6WmRPaWRkWExPQjByME9qQk5vcnptNE0tUzc0R2hPdUF2anJQM2FjUGU5aG1yeV82VHUybzdIQU5XdFNhaG5VazNwaU9zU2xaXy10WEFVU3ZVV3h2SW13cnA4?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "商务部：密切关注欧方经贸限制工具推进情况，坚决维护自身正当权益 - 新华网"
+      "event": "上海：到2030年基本建成人民币资产全球配置中心、风险管理中心",
+      "originalTitle": "上海：到2030年基本建成人民币资产全球配置中心、风险管理中心",
+      "published": "2026-12-11T16:36:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/841444",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "新华时评丨加入世贸组织25载，开放中国惠及世界 - 新华网",
-      "published": "2026-12-10T15:15:50+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenFXUndpU2ZHbWJlYmZfYTc0MW16X1FOcW5nMTFVd2FFbXdnLWlVWVpMNnBtYVJ2RWhxOGRIbWpfdklkdHRQT2hoWjBGYkc2andTanh2NzhjU3Vxai1KMzlNOFpUNE5tdkJPTmMxQVc2OWlJYkhaSkRJbmtQWDdqWkFB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华时评丨加入世贸组织25载，开放中国惠及世界 - 新华网"
+      "event": "习近平将赴美国出席二十国集团领导人峰会",
+      "originalTitle": "习近平将赴美国出席二十国集团领导人峰会",
+      "published": "2026-12-11T15:43:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/841438",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "王毅同法国外长巴罗会谈 - 新华网",
-      "published": "2026-12-10T15:09:08+00:00",
+      "event": "王沪宁出席纪念西安事变90周年座谈会并讲话 - 新华网",
+      "published": "2026-12-11T10:37:16+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1V6ZHhTV05DUTJRMVVjb19xSmYtdU5QalFicnFFY1VDRGpSODRDUWtEdWU0ZlZvNWFaQTY1X2tCUEg3TnE5MjdtSmdIUGpZLW9GanJHamJyZzA3UXlBamk4N0NCeFpkZk43VEF4OGdRb1ZIeWZxS0pScHVTaHh5czlwM3lKdEFfVnhyTEZR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzdsMEh5UzRRQXNGZ3FSOWVrWjVZcDMzQXJOOWxxd2ROTExGUkM2MDVrRkJzVzZfTUFLcFFPcF8wRm16dnpkcDJMaUVlNkdyQkxDX2ttYnd5TXlhUnVBbGprVVUxekk1alp4U00xaThNTGFHcTFGVVNyMFZWdWtEQkpMZ1NLM0VXdEY5Uldn?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "王毅同法国外长巴罗会谈 - 新华网"
+      "originalTitle": "王沪宁出席纪念西安事变90周年座谈会并讲话 - 新华网"
     }
   ],
   "quality": {
@@ -557,7 +565,14 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中国证券网原文: URLError"
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
     ]
   }
 }
