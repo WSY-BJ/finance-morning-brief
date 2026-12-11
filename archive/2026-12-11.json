@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-11",
-  "date": "更新于北京时间 2026-12-11 22:52",
+  "date": "更新于北京时间 2026-12-11 23:08",
   "reportDate": "2026-12-11",
-  "updatedAt": "2026-12-11T22:52:49+08:00",
+  "updatedAt": "2026-12-11T23:08:20+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -177,21 +177,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "国航远洋：将实施第三季度10派1元 股权登记日为12月17日",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-11T22:44:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/841748"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "华信新材：中期拟10派1元 预计派现1027.75万元",
           "summary": "",
           "paragraphs": [
@@ -202,6 +187,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/841745"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "国航远洋：将实施第三季度10派1元 股权登记日为12月17日",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-11T22:44:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/841748"
             }
           ]
         },
@@ -282,21 +282,6 @@
         },
         {
           "type": "explainer",
-          "title": "事关房地产企业，沪深北交易所重要发布",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-11T18:19:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/841586"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
           "summary": "",
           "paragraphs": [
@@ -322,6 +307,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/841444"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "习近平将赴美国出席二十国集团领导人峰会",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-11T15:43:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/841438"
             }
           ]
         }
@@ -389,22 +389,22 @@
       "asOf": "2026-12-10"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-10"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-10"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-10"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-10"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-10"
     },
@@ -414,13 +414,13 @@
       "asOf": "2026-12-08"
     },
     {
-      "title": "国航远洋：将实施第三季度10派1元 股权登记日为12月17日",
-      "url": "https://www.cnstock.com/commonDetail/841748",
+      "title": "华信新材：中期拟10派1元 预计派现1027.75万元",
+      "url": "https://www.cnstock.com/commonDetail/841745",
       "asOf": "2026-12-11T22:44:00+08:00"
     },
     {
-      "title": "华信新材：中期拟10派1元 预计派现1027.75万元",
-      "url": "https://www.cnstock.com/commonDetail/841745",
+      "title": "国航远洋：将实施第三季度10派1元 股权登记日为12月17日",
+      "url": "https://www.cnstock.com/commonDetail/841748",
       "asOf": "2026-12-11T22:44:00+08:00"
     },
     {
@@ -449,11 +449,6 @@
       "asOf": "2026-12-11T18:21:00+08:00"
     },
     {
-      "title": "事关房地产企业，沪深北交易所重要发布",
-      "url": "https://www.cnstock.com/commonDetail/841586",
-      "asOf": "2026-12-11T18:19:00+08:00"
-    },
-    {
       "title": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
       "url": "https://www.cnstock.com/commonDetail/841451",
       "asOf": "2026-12-11T16:38:00+08:00"
@@ -462,23 +457,28 @@
       "title": "上海：到2030年基本建成人民币资产全球配置中心、风险管理中心",
       "url": "https://www.cnstock.com/commonDetail/841444",
       "asOf": "2026-12-11T16:36:00+08:00"
+    },
+    {
+      "title": "习近平将赴美国出席二十国集团领导人峰会",
+      "url": "https://www.cnstock.com/commonDetail/841438",
+      "asOf": "2026-12-11T15:43:00+08:00"
     }
   ],
   "events": [
-    {
-      "event": "国航远洋：将实施第三季度10派1元 股权登记日为12月17日",
-      "originalTitle": "国航远洋：将实施第三季度10派1元 股权登记日为12月17日",
-      "published": "2026-12-11T22:44:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/841748",
-      "evidenceLevel": "headline-only"
-    },
     {
       "event": "华信新材：中期拟10派1元 预计派现1027.75万元",
       "originalTitle": "华信新材：中期拟10派1元 预计派现1027.75万元",
       "published": "2026-12-11T22:44:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/841745",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "国航远洋：将实施第三季度10派1元 股权登记日为12月17日",
+      "originalTitle": "国航远洋：将实施第三季度10派1元 股权登记日为12月17日",
+      "published": "2026-12-11T22:44:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/841748",
       "evidenceLevel": "headline-only"
     },
     {
@@ -522,14 +522,6 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "事关房地产企业，沪深北交易所重要发布",
-      "originalTitle": "事关房地产企业，沪深北交易所重要发布",
-      "published": "2026-12-11T18:19:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/841586",
-      "evidenceLevel": "headline-only"
-    },
-    {
       "event": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
       "originalTitle": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
       "published": "2026-12-11T16:38:00+08:00",
@@ -544,6 +536,14 @@
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/841444",
       "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "习近平将赴美国出席二十国集团领导人峰会",
+      "originalTitle": "习近平将赴美国出席二十国集团领导人峰会",
+      "published": "2026-12-11T15:43:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/841438",
+      "evidenceLevel": "headline-only"
     }
   ],
   "quality": {
@@ -557,6 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "中文新闻索引: HTTPError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
