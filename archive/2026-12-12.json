@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-12",
-  "date": "更新于北京时间 2026-12-12 20:24",
+  "date": "更新于北京时间 2026-12-12 20:52",
   "reportDate": "2026-12-12",
-  "updatedAt": "2026-12-12T20:24:39+08:00",
+  "updatedAt": "2026-12-12T20:52:57+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-11：7,066.17 点；较 2026-12-10 变化 +19.60 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-11：4.88 %；较 2026-12-10 变化 -0.05 个百分点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-11：7,066.17 点；较 2026-12-10 变化 +19.60 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -177,21 +177,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "高盛：全球资金考虑2027年重返亚洲股市",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T17:38:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/842047"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "涨太好的“锅”？多家大行被调出红利指数",
           "summary": "",
           "paragraphs": [
@@ -202,6 +187,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/842046"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "高盛：全球资金考虑2027年重返亚洲股市",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T17:38:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842047"
             }
           ]
         },
@@ -237,6 +237,66 @@
         },
         {
           "type": "explainer",
+          "title": "千鹤岛守鹭人 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T12:47:17+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3VzNnS3JFVTVVdy1yZkw5Z3JLVFEteHJVLXVpeXhDTWdzLUVja3VydnRYWkhDajYwNm1vTHpHY2t2ZkRLaTJSejJaeE5MeENRVkxZUmVUd0lIbEhnMjlXdGtBLTRhQU5zNVBOUHY0N195WE45Qml1WERnY3hpZEk?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "专家共话青少年生命教育在多场景落地与实践 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T12:36:03+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXRPSlFsbjdfM1JBWldRWk5JZl9yODhCSEhYSkw3UlUwRGtQTE5zbGFoUTlHM21rcWlMSzJlYUppWEc4dnRrQWJfQlB4R2VQUEZnZDZnTGJ5X0FBN1V0amFsU1FlQkx6RjhPcGdVQkZsYW55TlVtcWM2ZzQ0UjRmcW45RQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "比利时首相前往王宫提交辞呈 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T12:26:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lRmg0OFdNc2ZvV0wwamx4Z2t1SHdVVUpaR0JDNXJHbXRjaXdJY2E2czhhbzdCR2lHVkpwQU5HV2U4c3ZBNDVBalFGMHJUXzA4c2c2TW8zQWtKaHdp?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "人民日报评论员：着力推动经济转型发展——论学习贯彻中央经济工作会议精神 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T12:22:59+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxTkFadm1CME1yU2lValY3RGp6Wi1OaFFncDdQanpZWjJUVG1vUGtzeTA2NnBJeC1VZGI0TFlVR3dlWlVmeXdUQ1FQRi01bmN5Q1d2V2VMZTcxaUEtQ2R3dUFzTUFNTi1YQzc2Skl6ckJnREpzUU1V?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "西柏坡电力四期工程7号机组通过168小时满负荷试运行 - 证券时报",
           "summary": "",
           "paragraphs": [
@@ -262,66 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGdoQVV4RTN0elBHeXBVZDM1ZzgxZWRmQW1LT3ZsVFRwZkU2S2RDbkt1clpUZE9RREJ5NlRqSWJ4YVEyXzg3NEE4dHRodEdBZlJzQnMtVkh3QW1HWVpnbnR0WFpXYWJEdzNlb180OGJPc2k4cDRxa1ZmOExDQUtsdVNn?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "“红巷爷爷”的红色精神传承 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T11:41:33+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSHMwTFIwZS1yLWhxWFhTSVk3X3JWSGFlbE1QTHJXWDlCTy16OW44eW1FTzJQWGpUem8wU1FiSkhWZlRFa0JkRnFyVlpkd0dHSGRKUXZhNXNEZjZWN3BlS0dwT2x0dFY0d1hZVDdOSVUxZ0FYVWc?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "空军招飞，想和他们成为同事怎么办 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T11:37:51+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5faU03ZGZmaVlwZ21iZjduLW1oamRRalc3amtQYVRCZmZ2d0FqY2JYb2hic1NuMWVlQnFLaEMzSXBYbEk3eWlGUElZeXlBRXJoeUhBZ3ZYUTN3TnNzN2lsa0UxQmtSN2FKRVNLNXViZ2FjZ29EckVUeTZMTmMtLXc?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "2026中国国际旅游交易会在海南举办 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T11:36:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1saHR2RVBFbi00QlctMGJxRGVlSHUtRDZoM3VNaXhlaWJRQVVvY3JXeHl6M2ZDR1JwN2ItU1lLc2pVN1o4RGpiSjlyWVVxZlUtTEtBOFplWjNvbnpn?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "伊朗革命卫队称一超级油轮在霍尔木兹海峡触雷起火 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T11:31:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43OGM3TVplR2VVZXVqV1JoamdXVUYtMVdiMDJYS3RxQjFnQ2NMdFZOQlRlM080TmdiWE1TNjV5clE5c1A0YlBwRHJoRU1VSnZackIteXV1WGFfTUdX?oc=5"
             }
           ]
         }
@@ -379,13 +379,18 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-11"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-11"
     },
     {
@@ -399,13 +404,8 @@
       "asOf": "2026-12-11"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-11"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-11"
     },
     {
@@ -414,13 +414,13 @@
       "asOf": "2026-12-08"
     },
     {
-      "title": "高盛：全球资金考虑2027年重返亚洲股市",
-      "url": "https://www.cnstock.com/commonDetail/842047",
+      "title": "涨太好的“锅”？多家大行被调出红利指数",
+      "url": "https://www.cnstock.com/commonDetail/842046",
       "asOf": "2026-12-12T17:38:00+08:00"
     },
     {
-      "title": "涨太好的“锅”？多家大行被调出红利指数",
-      "url": "https://www.cnstock.com/commonDetail/842046",
+      "title": "高盛：全球资金考虑2027年重返亚洲股市",
+      "url": "https://www.cnstock.com/commonDetail/842047",
       "asOf": "2026-12-12T17:38:00+08:00"
     },
     {
@@ -434,6 +434,26 @@
       "asOf": "2026-12-12T17:15:00+08:00"
     },
     {
+      "title": "千鹤岛守鹭人 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3VzNnS3JFVTVVdy1yZkw5Z3JLVFEteHJVLXVpeXhDTWdzLUVja3VydnRYWkhDajYwNm1vTHpHY2t2ZkRLaTJSejJaeE5MeENRVkxZUmVUd0lIbEhnMjlXdGtBLTRhQU5zNVBOUHY0N195WE45Qml1WERnY3hpZEk?oc=5",
+      "asOf": "2026-12-12T12:47:17+00:00"
+    },
+    {
+      "title": "专家共话青少年生命教育在多场景落地与实践 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXRPSlFsbjdfM1JBWldRWk5JZl9yODhCSEhYSkw3UlUwRGtQTE5zbGFoUTlHM21rcWlMSzJlYUppWEc4dnRrQWJfQlB4R2VQUEZnZDZnTGJ5X0FBN1V0amFsU1FlQkx6RjhPcGdVQkZsYW55TlVtcWM2ZzQ0UjRmcW45RQ?oc=5",
+      "asOf": "2026-12-12T12:36:03+00:00"
+    },
+    {
+      "title": "比利时首相前往王宫提交辞呈 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lRmg0OFdNc2ZvV0wwamx4Z2t1SHdVVUpaR0JDNXJHbXRjaXdJY2E2czhhbzdCR2lHVkpwQU5HV2U4c3ZBNDVBalFGMHJUXzA4c2c2TW8zQWtKaHdp?oc=5",
+      "asOf": "2026-12-12T12:26:00+00:00"
+    },
+    {
+      "title": "人民日报评论员：着力推动经济转型发展——论学习贯彻中央经济工作会议精神 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxTkFadm1CME1yU2lValY3RGp6Wi1OaFFncDdQanpZWjJUVG1vUGtzeTA2NnBJeC1VZGI0TFlVR3dlWlVmeXdUQ1FQRi01bmN5Q1d2V2VMZTcxaUEtQ2R3dUFzTUFNTi1YQzc2Skl6ckJnREpzUU1V?oc=5",
+      "asOf": "2026-12-12T12:22:59+00:00"
+    },
+    {
       "title": "西柏坡电力四期工程7号机组通过168小时满负荷试运行 - 证券时报",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSUjh4b08zQmNXUlVpVFBCNjlzRjM0WERVaTlvbHBIYTRlNFlHTFNOdVhMcm40T1EwU05pZ3BENDN5UU94YW03VnhJczVudDdnR1p4NUtpdmN2Tm82?oc=5",
       "asOf": "2026-12-12T12:03:00+00:00"
@@ -442,43 +462,23 @@
       "title": "商务部回应约谈通用汽车等美国车企 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGdoQVV4RTN0elBHeXBVZDM1ZzgxZWRmQW1LT3ZsVFRwZkU2S2RDbkt1clpUZE9RREJ5NlRqSWJ4YVEyXzg3NEE4dHRodEdBZlJzQnMtVkh3QW1HWVpnbnR0WFpXYWJEdzNlb180OGJPc2k4cDRxa1ZmOExDQUtsdVNn?oc=5",
       "asOf": "2026-12-12T11:54:53+00:00"
-    },
-    {
-      "title": "“红巷爷爷”的红色精神传承 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSHMwTFIwZS1yLWhxWFhTSVk3X3JWSGFlbE1QTHJXWDlCTy16OW44eW1FTzJQWGpUem8wU1FiSkhWZlRFa0JkRnFyVlpkd0dHSGRKUXZhNXNEZjZWN3BlS0dwT2x0dFY0d1hZVDdOSVUxZ0FYVWc?oc=5",
-      "asOf": "2026-12-12T11:41:33+00:00"
-    },
-    {
-      "title": "空军招飞，想和他们成为同事怎么办 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5faU03ZGZmaVlwZ21iZjduLW1oamRRalc3amtQYVRCZmZ2d0FqY2JYb2hic1NuMWVlQnFLaEMzSXBYbEk3eWlGUElZeXlBRXJoeUhBZ3ZYUTN3TnNzN2lsa0UxQmtSN2FKRVNLNXViZ2FjZ29EckVUeTZMTmMtLXc?oc=5",
-      "asOf": "2026-12-12T11:37:51+00:00"
-    },
-    {
-      "title": "2026中国国际旅游交易会在海南举办 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1saHR2RVBFbi00QlctMGJxRGVlSHUtRDZoM3VNaXhlaWJRQVVvY3JXeHl6M2ZDR1JwN2ItU1lLc2pVN1o4RGpiSjlyWVVxZlUtTEtBOFplWjNvbnpn?oc=5",
-      "asOf": "2026-12-12T11:36:00+00:00"
-    },
-    {
-      "title": "伊朗革命卫队称一超级油轮在霍尔木兹海峡触雷起火 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43OGM3TVplR2VVZXVqV1JoamdXVUYtMVdiMDJYS3RxQjFnQ2NMdFZOQlRlM080TmdiWE1TNjV5clE5c1A0YlBwRHJoRU1VSnZackIteXV1WGFfTUdX?oc=5",
-      "asOf": "2026-12-12T11:31:00+00:00"
     }
   ],
   "events": [
-    {
-      "event": "高盛：全球资金考虑2027年重返亚洲股市",
-      "originalTitle": "高盛：全球资金考虑2027年重返亚洲股市",
-      "published": "2026-12-12T17:38:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/842047",
-      "evidenceLevel": "headline-only"
-    },
     {
       "event": "涨太好的“锅”？多家大行被调出红利指数",
       "originalTitle": "涨太好的“锅”？多家大行被调出红利指数",
       "published": "2026-12-12T17:38:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/842046",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "高盛：全球资金考虑2027年重返亚洲股市",
+      "originalTitle": "高盛：全球资金考虑2027年重返亚洲股市",
+      "published": "2026-12-12T17:38:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842047",
       "evidenceLevel": "headline-only"
     },
     {
@@ -498,6 +498,38 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "千鹤岛守鹭人 - 新华网",
+      "published": "2026-12-12T12:47:17+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3VzNnS3JFVTVVdy1yZkw5Z3JLVFEteHJVLXVpeXhDTWdzLUVja3VydnRYWkhDajYwNm1vTHpHY2t2ZkRLaTJSejJaeE5MeENRVkxZUmVUd0lIbEhnMjlXdGtBLTRhQU5zNVBOUHY0N195WE45Qml1WERnY3hpZEk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "千鹤岛守鹭人 - 新华网"
+    },
+    {
+      "event": "专家共话青少年生命教育在多场景落地与实践 - 新华网",
+      "published": "2026-12-12T12:36:03+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXRPSlFsbjdfM1JBWldRWk5JZl9yODhCSEhYSkw3UlUwRGtQTE5zbGFoUTlHM21rcWlMSzJlYUppWEc4dnRrQWJfQlB4R2VQUEZnZDZnTGJ5X0FBN1V0amFsU1FlQkx6RjhPcGdVQkZsYW55TlVtcWM2ZzQ0UjRmcW45RQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "专家共话青少年生命教育在多场景落地与实践 - 新华网"
+    },
+    {
+      "event": "比利时首相前往王宫提交辞呈 - 证券时报",
+      "published": "2026-12-12T12:26:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lRmg0OFdNc2ZvV0wwamx4Z2t1SHdVVUpaR0JDNXJHbXRjaXdJY2E2czhhbzdCR2lHVkpwQU5HV2U4c3ZBNDVBalFGMHJUXzA4c2c2TW8zQWtKaHdp?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "比利时首相前往王宫提交辞呈 - 证券时报"
+    },
+    {
+      "event": "人民日报评论员：着力推动经济转型发展——论学习贯彻中央经济工作会议精神 - 新华网",
+      "published": "2026-12-12T12:22:59+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxTkFadm1CME1yU2lValY3RGp6Wi1OaFFncDdQanpZWjJUVG1vUGtzeTA2NnBJeC1VZGI0TFlVR3dlWlVmeXdUQ1FQRi01bmN5Q1d2V2VMZTcxaUEtQ2R3dUFzTUFNTi1YQzc2Skl6ckJnREpzUU1V?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "人民日报评论员：着力推动经济转型发展——论学习贯彻中央经济工作会议精神 - 新华网"
+    },
+    {
       "event": "西柏坡电力四期工程7号机组通过168小时满负荷试运行 - 证券时报",
       "published": "2026-12-12T12:03:00+00:00",
       "publisher": "证券时报",
@@ -512,38 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGdoQVV4RTN0elBHeXBVZDM1ZzgxZWRmQW1LT3ZsVFRwZkU2S2RDbkt1clpUZE9RREJ5NlRqSWJ4YVEyXzg3NEE4dHRodEdBZlJzQnMtVkh3QW1HWVpnbnR0WFpXYWJEdzNlb180OGJPc2k4cDRxa1ZmOExDQUtsdVNn?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "商务部回应约谈通用汽车等美国车企 - 新华网"
-    },
-    {
-      "event": "“红巷爷爷”的红色精神传承 - 新华网",
-      "published": "2026-12-12T11:41:33+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSHMwTFIwZS1yLWhxWFhTSVk3X3JWSGFlbE1QTHJXWDlCTy16OW44eW1FTzJQWGpUem8wU1FiSkhWZlRFa0JkRnFyVlpkd0dHSGRKUXZhNXNEZjZWN3BlS0dwT2x0dFY0d1hZVDdOSVUxZ0FYVWc?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "“红巷爷爷”的红色精神传承 - 新华网"
-    },
-    {
-      "event": "空军招飞，想和他们成为同事怎么办 - 新华网",
-      "published": "2026-12-12T11:37:51+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5faU03ZGZmaVlwZ21iZjduLW1oamRRalc3amtQYVRCZmZ2d0FqY2JYb2hic1NuMWVlQnFLaEMzSXBYbEk3eWlGUElZeXlBRXJoeUhBZ3ZYUTN3TnNzN2lsa0UxQmtSN2FKRVNLNXViZ2FjZ29EckVUeTZMTmMtLXc?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "空军招飞，想和他们成为同事怎么办 - 新华网"
-    },
-    {
-      "event": "2026中国国际旅游交易会在海南举办 - 证券时报",
-      "published": "2026-12-12T11:36:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1saHR2RVBFbi00QlctMGJxRGVlSHUtRDZoM3VNaXhlaWJRQVVvY3JXeHl6M2ZDR1JwN2ItU1lLc2pVN1o4RGpiSjlyWVVxZlUtTEtBOFplWjNvbnpn?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "2026中国国际旅游交易会在海南举办 - 证券时报"
-    },
-    {
-      "event": "伊朗革命卫队称一超级油轮在霍尔木兹海峡触雷起火 - 证券时报",
-      "published": "2026-12-12T11:31:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43OGM3TVplR2VVZXVqV1JoamdXVUYtMVdiMDJYS3RxQjFnQ2NMdFZOQlRlM080TmdiWE1TNjV5clE5c1A0YlBwRHJoRU1VSnZackIteXV1WGFfTUdX?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "伊朗革命卫队称一超级油轮在霍尔木兹海峡触雷起火 - 证券时报"
     }
   ],
   "quality": {
