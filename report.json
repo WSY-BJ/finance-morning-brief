@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-12",
-  "date": "更新于北京时间 2026-12-12 23:34",
-  "reportDate": "2026-12-12",
-  "updatedAt": "2026-12-12T23:34:18+08:00",
+  "edition": "财经晨报 · 2026-12-13",
+  "date": "更新于北京时间 2026-12-13 03:40",
+  "reportDate": "2026-12-13",
+  "updatedAt": "2026-12-13T03:40:17+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-12 财经资料（待核验）",
+    "title": "2026-12-13 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-08：101.36 美元/桶；较 2026-12-07 变化 +6.17 美元/桶。",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-11：84.77 美元/桶；较 2026-12-10 变化 -5.41 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -65,15 +65,15 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "101.36 美元/桶；变化 +6.17 美元/桶",
+          "title": "Brent 原油期货",
+          "summary": "84.77 美元/桶；变化 -5.41 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-08；前值 95.19（2026-12-07）；来源：FRED / 原始发布机构。"
+            "观测日 2026-12-11；前值 90.18（2026-12-10）；来源：Yahoo Finance。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         },
@@ -181,12 +181,28 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-12T22:35:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：私募排排网数据显示，截至12月12日，今年以来，183家私募管理人旗下产品出现在年内披露上市交易公告书的251只ETF前十大份额持有人名单中，合计持有32.48亿份，较去年同期增长6.32%。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/842069"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "高盛：全球资金考虑2027年重返亚洲股市",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T17:38:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/842069"
+              "url": "https://www.cnstock.com/commonDetail/842047"
             }
           ]
         },
@@ -207,31 +223,16 @@
         },
         {
           "type": "explainer",
-          "title": "高盛：全球资金考虑2027年重返亚洲股市",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T17:38:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：“过去两周，我们在欧洲和美国与投资者会面。经历2026年下半年的抛售与大幅减仓后，许多投资者表示，可能在新年以新的风险预算增加亚洲股票敞口，因为市场已充分消化2027年投资环境不如2026年有利的预期。”高盛亚太区首席股票策略师慕天辉（Ti"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/842047"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "事关量子网络安全，潘建伟最新发声",
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-12T17:15:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月12日，中国科学院院士、中国科学技术大学常务副校长潘建伟在2026量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。其中提到，尽早部署向抗量子计算的密码体系迁移，到2035年有望实现容错通用量子计算机，对现行公钥密码构"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
+              "title": "新闻原文",
               "url": "https://www.cnstock.com/commonDetail/842043"
             }
           ]
@@ -253,6 +254,66 @@
         },
         {
           "type": "explainer",
+          "title": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T17:03:16+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mS2FqZDhtWmFtWUxFa0wyc01nRmdidUxVTkVPNjR6UGRKZHVSdjZPRERZbTIyNDl6dXNrSTdhYzVSX3g2NVJ5M0xiMHh5RjV4NS1vcUZoOWZCdjFoa01mcXJBZ2lXQXZkc0VFVlc2cXJnVXNqcTBMVWp3X2Q5QWM?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "逾5100股上涨！三大板块，涨停潮 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T16:46:46+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14a1NLUFpJM0F0S1NXUEV5U2gzTE9FZExzR0tkV2tSMHQtR0dHOG5HZmlRamZmeVlEbU5kZFdzUEtyak1JUnFrMXlQZWx0VTg2TWNLSDVVeFJMTFFS?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "老挝国家主席：老中铁路开启老挝历史新篇章 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T15:43:19+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5abi01eXZlaHVXazJmSWFYTzlfbjQ5OHhWNkprb3VhVHJOb1VBV2gyb3hrYmotNW9sM0FMVUkwaEFZVHFhM19EdjF3d0F2eFh1UXhSLURvcTZ4QXNqSEZsaWJMdWVDd3R0bk1odm11S2swY2hPWklPN1NoT3JhcVU?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T15:29:13+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yQXcwdjRrWDBiMU1VZGZGT0J2N2JhdmU3ekt4TnhxamVSVm1aS2F2bER5alk2QnFFNDc4U1lRdVVjYzZMUUpNUDV6S1FGMks5a19CVzBBX3VOd0s2ZldFc0k5cjFVcHczTHBMYVpHMHVUMzRZclE?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "新华社记者直击塞尔维亚军工厂爆炸救援现场 - 新华网",
           "summary": "",
           "paragraphs": [
@@ -263,66 +324,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSXpyOHBwX3c1NXdNU0NSUXQ4alNnYTMya1dlamFYTTFCVFMzSXp2allwZ2hRSDJoRzd4VlU5TldUdkhRVklBZ0dfZFJwNmZzNl9LYWxhRTdpUk5HbnZYcWhvNkVOTndOeU51TXY4bmp5eEwwRk93MmxrZU16Nlk?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "从“一线”放宽到“一线”放开 平潭开放融合增加新动力 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T15:21:46+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00dm51ZkdtRnpVazl4Z0xoRHVqMTltTVd0cHo5bTBpemN0WGd6LXNoTFZNcDl4TGdIaThTNG5jU3NuX3NvRUt3V1RacmFfdHk1ZGtaTlF0WHVaNFZVNTNfQmpTQ3ZGOXZ1dWtqaFNROWo1MmNQYWlR?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "中国经济面面观｜“中餐”申遗：烟火气里的文化自信 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T15:20:11+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sS0R0VkNRZVUwYzhlYTQ5LW1Va2h5dFFuMUZiUjI1N2l2Y0ZnUVFUYk9VeXIyQUt3WFJXXzFiS1RYRURrWjlmZ0RoTDVYc0N4anNQN3d1MGVHWnQzNHNTeENfdS10Q1ZGc1cxanBSd01CcklrZ1BZ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "海南热带雨林国家公园的生态实践 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T15:02:06+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PVzlnQWMwOFpKakZfOHBjS1FMZjR4X3BGZ05LZG00Skw1VTJrWWtnY1FtMVBreHFhQk9keE9xRWlVaVpqSHlhSEtXVVE0NXRFQUNuZThtWmp1XzkxUk1CLTVTbU5VX1pGV2R3d1R1aUVBU195Wk5n?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-12T14:48:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSWI3U1ZRNGJuUXc3SHZqX2lPc1hlRVhabklMWDlZYTFsT3lWa1lZVkprWkVFbk9oTzdEYTBteUpYWXVGM19iOWdfX0Q3b1RBV1o4MGlNVGx4cllv?oc=5"
             }
           ]
         }
@@ -346,7 +347,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 65 课：情景分析",
+      "title": "第 66 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -380,11 +381,6 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-11"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-11"
@@ -400,6 +396,11 @@
       "asOf": "2026-12-11"
     },
     {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-11"
+    },
+    {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-11"
@@ -410,9 +411,9 @@
       "asOf": "2026-12-11"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-08"
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-11"
     },
     {
       "title": "借道ETF，私募布局这些方向",
@@ -420,13 +421,13 @@
       "asOf": "2026-12-12T22:35:00+08:00"
     },
     {
-      "title": "涨太好的“锅”？多家大行被调出红利指数",
-      "url": "https://www.cnstock.com/commonDetail/842046",
+      "title": "高盛：全球资金考虑2027年重返亚洲股市",
+      "url": "https://www.cnstock.com/commonDetail/842047",
       "asOf": "2026-12-12T17:38:00+08:00"
     },
     {
-      "title": "高盛：全球资金考虑2027年重返亚洲股市",
-      "url": "https://www.cnstock.com/commonDetail/842047",
+      "title": "涨太好的“锅”？多家大行被调出红利指数",
+      "url": "https://www.cnstock.com/commonDetail/842046",
       "asOf": "2026-12-12T17:38:00+08:00"
     },
     {
@@ -440,29 +441,29 @@
       "asOf": "2026-12-12T17:15:00+08:00"
     },
     {
+      "title": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mS2FqZDhtWmFtWUxFa0wyc01nRmdidUxVTkVPNjR6UGRKZHVSdjZPRERZbTIyNDl6dXNrSTdhYzVSX3g2NVJ5M0xiMHh5RjV4NS1vcUZoOWZCdjFoa01mcXJBZ2lXQXZkc0VFVlc2cXJnVXNqcTBMVWp3X2Q5QWM?oc=5",
+      "asOf": "2026-12-12T17:03:16+00:00"
+    },
+    {
+      "title": "逾5100股上涨！三大板块，涨停潮 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14a1NLUFpJM0F0S1NXUEV5U2gzTE9FZExzR0tkV2tSMHQtR0dHOG5HZmlRamZmeVlEbU5kZFdzUEtyak1JUnFrMXlQZWx0VTg2TWNLSDVVeFJMTFFS?oc=5",
+      "asOf": "2026-12-12T16:46:46+00:00"
+    },
+    {
+      "title": "老挝国家主席：老中铁路开启老挝历史新篇章 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5abi01eXZlaHVXazJmSWFYTzlfbjQ5OHhWNkprb3VhVHJOb1VBV2gyb3hrYmotNW9sM0FMVUkwaEFZVHFhM19EdjF3d0F2eFh1UXhSLURvcTZ4QXNqSEZsaWJMdWVDd3R0bk1odm11S2swY2hPWklPN1NoT3JhcVU?oc=5",
+      "asOf": "2026-12-12T15:43:19+00:00"
+    },
+    {
+      "title": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yQXcwdjRrWDBiMU1VZGZGT0J2N2JhdmU3ekt4TnhxamVSVm1aS2F2bER5alk2QnFFNDc4U1lRdVVjYzZMUUpNUDV6S1FGMks5a19CVzBBX3VOd0s2ZldFc0k5cjFVcHczTHBMYVpHMHVUMzRZclE?oc=5",
+      "asOf": "2026-12-12T15:29:13+00:00"
+    },
+    {
       "title": "新华社记者直击塞尔维亚军工厂爆炸救援现场 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSXpyOHBwX3c1NXdNU0NSUXQ4alNnYTMya1dlamFYTTFCVFMzSXp2allwZ2hRSDJoRzd4VlU5TldUdkhRVklBZ0dfZFJwNmZzNl9LYWxhRTdpUk5HbnZYcWhvNkVOTndOeU51TXY4bmp5eEwwRk93MmxrZU16Nlk?oc=5",
       "asOf": "2026-12-12T15:23:55+00:00"
-    },
-    {
-      "title": "从“一线”放宽到“一线”放开 平潭开放融合增加新动力 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00dm51ZkdtRnpVazl4Z0xoRHVqMTltTVd0cHo5bTBpemN0WGd6LXNoTFZNcDl4TGdIaThTNG5jU3NuX3NvRUt3V1RacmFfdHk1ZGtaTlF0WHVaNFZVNTNfQmpTQ3ZGOXZ1dWtqaFNROWo1MmNQYWlR?oc=5",
-      "asOf": "2026-12-12T15:21:46+00:00"
-    },
-    {
-      "title": "中国经济面面观｜“中餐”申遗：烟火气里的文化自信 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sS0R0VkNRZVUwYzhlYTQ5LW1Va2h5dFFuMUZiUjI1N2l2Y0ZnUVFUYk9VeXIyQUt3WFJXXzFiS1RYRURrWjlmZ0RoTDVYc0N4anNQN3d1MGVHWnQzNHNTeENfdS10Q1ZGc1cxanBSd01CcklrZ1BZ?oc=5",
-      "asOf": "2026-12-12T15:20:11+00:00"
-    },
-    {
-      "title": "海南热带雨林国家公园的生态实践 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PVzlnQWMwOFpKakZfOHBjS1FMZjR4X3BGZ05LZG00Skw1VTJrWWtnY1FtMVBreHFhQk9keE9xRWlVaVpqSHlhSEtXVVE0NXRFQUNuZThtWmp1XzkxUk1CLTVTbU5VX1pGV2R3d1R1aUVBU195Wk5n?oc=5",
-      "asOf": "2026-12-12T15:02:06+00:00"
-    },
-    {
-      "title": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSWI3U1ZRNGJuUXc3SHZqX2lPc1hlRVhabklMWDlZYTFsT3lWa1lZVkprWkVFbk9oTzdEYTBteUpYWXVGM19iOWdfX0Q3b1RBV1o4MGlNVGx4cllv?oc=5",
-      "asOf": "2026-12-12T14:48:00+00:00"
     }
   ],
   "events": [
@@ -472,6 +473,21 @@
       "published": "2026-12-12T22:35:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/842069",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/842069",
+        "retrievedAt": "2026-12-13T03:40:17.505853+08:00",
+        "sha256": "215b20164df103f2d03cbd90968a396b1dd426c5619f832b22043d5a208e916b",
+        "paragraphCount": 13,
+        "excerpt": "私募排排网数据显示，截至12月12日，今年以来，183家私募管理人旗下产品出现在年内披露上市交易公告书的251只ETF前十大份额持有人名单中，合计持有32.48亿份，较去年同期增长6.32%。"
+      }
+    },
+    {
+      "event": "高盛：全球资金考虑2027年重返亚洲股市",
+      "originalTitle": "高盛：全球资金考虑2027年重返亚洲股市",
+      "published": "2026-12-12T17:38:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842047",
       "evidenceLevel": "headline-only"
     },
     {
@@ -483,27 +499,19 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "高盛：全球资金考虑2027年重返亚洲股市",
-      "originalTitle": "高盛：全球资金考虑2027年重返亚洲股市",
-      "published": "2026-12-12T17:38:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/842047",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/842047",
-        "retrievedAt": "2026-12-12T23:34:18.468635+08:00",
-        "sha256": "5169a0b675cdf98764eeac7e5fd400dfe5b63409019a1d7f7f2a19bbfb34cbbd",
-        "paragraphCount": 6,
-        "excerpt": "“过去两周，我们在欧洲和美国与投资者会面。经历2026年下半年的抛售与大幅减仓后，许多投资者表示，可能在新年以新的风险预算增加亚洲股票敞口，因为市场已充分消化2027年投资环境不如2026年有利的预期。”高盛亚太区首席股票策略师慕天辉（Ti"
-      }
-    },
-    {
       "event": "事关量子网络安全，潘建伟最新发声",
       "originalTitle": "事关量子网络安全，潘建伟最新发声",
       "published": "2026-12-12T17:15:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/842043",
-      "evidenceLevel": "headline-only"
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/842043",
+        "retrievedAt": "2026-12-13T03:40:17.505853+08:00",
+        "sha256": "9a598fac7bf456198b51b4167dfbfb2f140e6aaa5e1bef6955ff9a210450edf8",
+        "paragraphCount": 7,
+        "excerpt": "12月12日，中国科学院院士、中国科学技术大学常务副校长潘建伟在2026量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。其中提到，尽早部署向抗量子计算的密码体系迁移，到2035年有望实现容错通用量子计算机，对现行公钥密码构"
+      }
     },
     {
       "event": "追觅系，新增股权冻结",
@@ -514,44 +522,44 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天 - 新华网",
+      "published": "2026-12-12T17:03:16+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mS2FqZDhtWmFtWUxFa0wyc01nRmdidUxVTkVPNjR6UGRKZHVSdjZPRERZbTIyNDl6dXNrSTdhYzVSX3g2NVJ5M0xiMHh5RjV4NS1vcUZoOWZCdjFoa01mcXJBZ2lXQXZkc0VFVlc2cXJnVXNqcTBMVWp3X2Q5QWM?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天 - 新华网"
+    },
+    {
+      "event": "逾5100股上涨！三大板块，涨停潮 - 证券时报",
+      "published": "2026-12-12T16:46:46+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14a1NLUFpJM0F0S1NXUEV5U2gzTE9FZExzR0tkV2tSMHQtR0dHOG5HZmlRamZmeVlEbU5kZFdzUEtyak1JUnFrMXlQZWx0VTg2TWNLSDVVeFJMTFFS?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "逾5100股上涨！三大板块，涨停潮 - 证券时报"
+    },
+    {
+      "event": "老挝国家主席：老中铁路开启老挝历史新篇章 - 新华网",
+      "published": "2026-12-12T15:43:19+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5abi01eXZlaHVXazJmSWFYTzlfbjQ5OHhWNkprb3VhVHJOb1VBV2gyb3hrYmotNW9sM0FMVUkwaEFZVHFhM19EdjF3d0F2eFh1UXhSLURvcTZ4QXNqSEZsaWJMdWVDd3R0bk1odm11S2swY2hPWklPN1NoT3JhcVU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "老挝国家主席：老中铁路开启老挝历史新篇章 - 新华网"
+    },
+    {
+      "event": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇 - 新华网",
+      "published": "2026-12-12T15:29:13+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yQXcwdjRrWDBiMU1VZGZGT0J2N2JhdmU3ekt4TnhxamVSVm1aS2F2bER5alk2QnFFNDc4U1lRdVVjYzZMUUpNUDV6S1FGMks5a19CVzBBX3VOd0s2ZldFc0k5cjFVcHczTHBMYVpHMHVUMzRZclE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇 - 新华网"
+    },
+    {
       "event": "新华社记者直击塞尔维亚军工厂爆炸救援现场 - 新华网",
       "published": "2026-12-12T15:23:55+00:00",
       "publisher": "新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSXpyOHBwX3c1NXdNU0NSUXQ4alNnYTMya1dlamFYTTFCVFMzSXp2allwZ2hRSDJoRzd4VlU5TldUdkhRVklBZ0dfZFJwNmZzNl9LYWxhRTdpUk5HbnZYcWhvNkVOTndOeU51TXY4bmp5eEwwRk93MmxrZU16Nlk?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "新华社记者直击塞尔维亚军工厂爆炸救援现场 - 新华网"
-    },
-    {
-      "event": "从“一线”放宽到“一线”放开 平潭开放融合增加新动力 - 新华网",
-      "published": "2026-12-12T15:21:46+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00dm51ZkdtRnpVazl4Z0xoRHVqMTltTVd0cHo5bTBpemN0WGd6LXNoTFZNcDl4TGdIaThTNG5jU3NuX3NvRUt3V1RacmFfdHk1ZGtaTlF0WHVaNFZVNTNfQmpTQ3ZGOXZ1dWtqaFNROWo1MmNQYWlR?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "从“一线”放宽到“一线”放开 平潭开放融合增加新动力 - 新华网"
-    },
-    {
-      "event": "中国经济面面观｜“中餐”申遗：烟火气里的文化自信 - 新华网",
-      "published": "2026-12-12T15:20:11+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sS0R0VkNRZVUwYzhlYTQ5LW1Va2h5dFFuMUZiUjI1N2l2Y0ZnUVFUYk9VeXIyQUt3WFJXXzFiS1RYRURrWjlmZ0RoTDVYc0N4anNQN3d1MGVHWnQzNHNTeENfdS10Q1ZGc1cxanBSd01CcklrZ1BZ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中国经济面面观｜“中餐”申遗：烟火气里的文化自信 - 新华网"
-    },
-    {
-      "event": "海南热带雨林国家公园的生态实践 - 新华网",
-      "published": "2026-12-12T15:02:06+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PVzlnQWMwOFpKakZfOHBjS1FMZjR4X3BGZ05LZG00Skw1VTJrWWtnY1FtMVBreHFhQk9keE9xRWlVaVpqSHlhSEtXVVE0NXRFQUNuZThtWmp1XzkxUk1CLTVTbU5VX1pGV2R3d1R1aUVBU195Wk5n?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "海南热带雨林国家公园的生态实践 - 新华网"
-    },
-    {
-      "event": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤 - 证券时报",
-      "published": "2026-12-12T14:48:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSWI3U1ZRNGJuUXc3SHZqX2lPc1hlRVhabklMWDlZYTFsT3lWa1lZVkprWkVFbk9oTzdEYTBteUpYWXVGM19iOWdfX0Q3b1RBV1o4MGlNVGx4cllv?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤 - 证券时报"
     }
   ],
   "quality": {
@@ -565,7 +573,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"

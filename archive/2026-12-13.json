@@ -1,0 +1,581 @@
+{
+  "edition": "财经晨报 · 2026-12-13",
+  "date": "更新于北京时间 2026-12-13 03:40",
+  "reportDate": "2026-12-13",
+  "updatedAt": "2026-12-13T03:40:17+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-13 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-11：7,066.17 点；较 2026-12-10 变化 +19.60 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-11：4.88 %；较 2026-12-10 变化 -0.05 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-11：84.77 美元/桶；较 2026-12-10 变化 -5.41 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "84.77 美元/桶；变化 -5.41 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 90.18（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.74 %；变化 -0.04 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 4.78（2026-12-10）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "4.88 %；变化 -0.05 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 4.93（2026-12-10）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "105.51 点；变化 -0.16 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 105.67（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,066.17 点；变化 +19.60 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 7,046.57（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "23,587.96 点；变化 +253.62 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 23,334.34（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.6781 人民币/美元；变化 +0.0042 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 6.6739（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "借道ETF，私募布局这些方向",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T22:35:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：私募排排网数据显示，截至12月12日，今年以来，183家私募管理人旗下产品出现在年内披露上市交易公告书的251只ETF前十大份额持有人名单中，合计持有32.48亿份，较去年同期增长6.32%。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/842069"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "高盛：全球资金考虑2027年重返亚洲股市",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T17:38:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842047"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "涨太好的“锅”？多家大行被调出红利指数",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T17:38:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842046"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "事关量子网络安全，潘建伟最新发声",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T17:15:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月12日，中国科学院院士、中国科学技术大学常务副校长潘建伟在2026量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。其中提到，尽早部署向抗量子计算的密码体系迁移，到2035年有望实现容错通用量子计算机，对现行公钥密码构"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/842043"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "追觅系，新增股权冻结",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T17:15:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842042"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T17:03:16+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mS2FqZDhtWmFtWUxFa0wyc01nRmdidUxVTkVPNjR6UGRKZHVSdjZPRERZbTIyNDl6dXNrSTdhYzVSX3g2NVJ5M0xiMHh5RjV4NS1vcUZoOWZCdjFoa01mcXJBZ2lXQXZkc0VFVlc2cXJnVXNqcTBMVWp3X2Q5QWM?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "逾5100股上涨！三大板块，涨停潮 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T16:46:46+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14a1NLUFpJM0F0S1NXUEV5U2gzTE9FZExzR0tkV2tSMHQtR0dHOG5HZmlRamZmeVlEbU5kZFdzUEtyak1JUnFrMXlQZWx0VTg2TWNLSDVVeFJMTFFS?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "老挝国家主席：老中铁路开启老挝历史新篇章 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T15:43:19+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5abi01eXZlaHVXazJmSWFYTzlfbjQ5OHhWNkprb3VhVHJOb1VBV2gyb3hrYmotNW9sM0FMVUkwaEFZVHFhM19EdjF3d0F2eFh1UXhSLURvcTZ4QXNqSEZsaWJMdWVDd3R0bk1odm11S2swY2hPWklPN1NoT3JhcVU?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T15:29:13+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yQXcwdjRrWDBiMU1VZGZGT0J2N2JhdmU3ekt4TnhxamVSVm1aS2F2bER5alk2QnFFNDc4U1lRdVVjYzZMUUpNUDV6S1FGMks5a19CVzBBX3VOd0s2ZldFc0k5cjFVcHczTHBMYVpHMHVUMzRZclE?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华社记者直击塞尔维亚军工厂爆炸救援现场 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-12T15:23:55+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSXpyOHBwX3c1NXdNU0NSUXQ4alNnYTMya1dlamFYTTFCVFMzSXp2allwZ2hRSDJoRzd4VlU5TldUdkhRVklBZ0dfZFJwNmZzNl9LYWxhRTdpUk5HbnZYcWhvNkVOTndOeU51TXY4bmp5eEwwRk93MmxrZU16Nlk?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 66 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-10 前值 7046.5698，2026-12-11 现值 7066.1699，变化 +19.6001。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "借道ETF，私募布局这些方向",
+      "url": "https://www.cnstock.com/commonDetail/842069",
+      "asOf": "2026-12-12T22:35:00+08:00"
+    },
+    {
+      "title": "高盛：全球资金考虑2027年重返亚洲股市",
+      "url": "https://www.cnstock.com/commonDetail/842047",
+      "asOf": "2026-12-12T17:38:00+08:00"
+    },
+    {
+      "title": "涨太好的“锅”？多家大行被调出红利指数",
+      "url": "https://www.cnstock.com/commonDetail/842046",
+      "asOf": "2026-12-12T17:38:00+08:00"
+    },
+    {
+      "title": "事关量子网络安全，潘建伟最新发声",
+      "url": "https://www.cnstock.com/commonDetail/842043",
+      "asOf": "2026-12-12T17:15:00+08:00"
+    },
+    {
+      "title": "追觅系，新增股权冻结",
+      "url": "https://www.cnstock.com/commonDetail/842042",
+      "asOf": "2026-12-12T17:15:00+08:00"
+    },
+    {
+      "title": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mS2FqZDhtWmFtWUxFa0wyc01nRmdidUxVTkVPNjR6UGRKZHVSdjZPRERZbTIyNDl6dXNrSTdhYzVSX3g2NVJ5M0xiMHh5RjV4NS1vcUZoOWZCdjFoa01mcXJBZ2lXQXZkc0VFVlc2cXJnVXNqcTBMVWp3X2Q5QWM?oc=5",
+      "asOf": "2026-12-12T17:03:16+00:00"
+    },
+    {
+      "title": "逾5100股上涨！三大板块，涨停潮 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14a1NLUFpJM0F0S1NXUEV5U2gzTE9FZExzR0tkV2tSMHQtR0dHOG5HZmlRamZmeVlEbU5kZFdzUEtyak1JUnFrMXlQZWx0VTg2TWNLSDVVeFJMTFFS?oc=5",
+      "asOf": "2026-12-12T16:46:46+00:00"
+    },
+    {
+      "title": "老挝国家主席：老中铁路开启老挝历史新篇章 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5abi01eXZlaHVXazJmSWFYTzlfbjQ5OHhWNkprb3VhVHJOb1VBV2gyb3hrYmotNW9sM0FMVUkwaEFZVHFhM19EdjF3d0F2eFh1UXhSLURvcTZ4QXNqSEZsaWJMdWVDd3R0bk1odm11S2swY2hPWklPN1NoT3JhcVU?oc=5",
+      "asOf": "2026-12-12T15:43:19+00:00"
+    },
+    {
+      "title": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yQXcwdjRrWDBiMU1VZGZGT0J2N2JhdmU3ekt4TnhxamVSVm1aS2F2bER5alk2QnFFNDc4U1lRdVVjYzZMUUpNUDV6S1FGMks5a19CVzBBX3VOd0s2ZldFc0k5cjFVcHczTHBMYVpHMHVUMzRZclE?oc=5",
+      "asOf": "2026-12-12T15:29:13+00:00"
+    },
+    {
+      "title": "新华社记者直击塞尔维亚军工厂爆炸救援现场 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSXpyOHBwX3c1NXdNU0NSUXQ4alNnYTMya1dlamFYTTFCVFMzSXp2allwZ2hRSDJoRzd4VlU5TldUdkhRVklBZ0dfZFJwNmZzNl9LYWxhRTdpUk5HbnZYcWhvNkVOTndOeU51TXY4bmp5eEwwRk93MmxrZU16Nlk?oc=5",
+      "asOf": "2026-12-12T15:23:55+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "借道ETF，私募布局这些方向",
+      "originalTitle": "借道ETF，私募布局这些方向",
+      "published": "2026-12-12T22:35:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842069",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/842069",
+        "retrievedAt": "2026-12-13T03:40:17.505853+08:00",
+        "sha256": "215b20164df103f2d03cbd90968a396b1dd426c5619f832b22043d5a208e916b",
+        "paragraphCount": 13,
+        "excerpt": "私募排排网数据显示，截至12月12日，今年以来，183家私募管理人旗下产品出现在年内披露上市交易公告书的251只ETF前十大份额持有人名单中，合计持有32.48亿份，较去年同期增长6.32%。"
+      }
+    },
+    {
+      "event": "高盛：全球资金考虑2027年重返亚洲股市",
+      "originalTitle": "高盛：全球资金考虑2027年重返亚洲股市",
+      "published": "2026-12-12T17:38:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842047",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "涨太好的“锅”？多家大行被调出红利指数",
+      "originalTitle": "涨太好的“锅”？多家大行被调出红利指数",
+      "published": "2026-12-12T17:38:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842046",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "事关量子网络安全，潘建伟最新发声",
+      "originalTitle": "事关量子网络安全，潘建伟最新发声",
+      "published": "2026-12-12T17:15:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842043",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/842043",
+        "retrievedAt": "2026-12-13T03:40:17.505853+08:00",
+        "sha256": "9a598fac7bf456198b51b4167dfbfb2f140e6aaa5e1bef6955ff9a210450edf8",
+        "paragraphCount": 7,
+        "excerpt": "12月12日，中国科学院院士、中国科学技术大学常务副校长潘建伟在2026量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。其中提到，尽早部署向抗量子计算的密码体系迁移，到2035年有望实现容错通用量子计算机，对现行公钥密码构"
+      }
+    },
+    {
+      "event": "追觅系，新增股权冻结",
+      "originalTitle": "追觅系，新增股权冻结",
+      "published": "2026-12-12T17:15:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842042",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天 - 新华网",
+      "published": "2026-12-12T17:03:16+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mS2FqZDhtWmFtWUxFa0wyc01nRmdidUxVTkVPNjR6UGRKZHVSdjZPRERZbTIyNDl6dXNrSTdhYzVSX3g2NVJ5M0xiMHh5RjV4NS1vcUZoOWZCdjFoa01mcXJBZ2lXQXZkc0VFVlc2cXJnVXNqcTBMVWp3X2Q5QWM?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天 - 新华网"
+    },
+    {
+      "event": "逾5100股上涨！三大板块，涨停潮 - 证券时报",
+      "published": "2026-12-12T16:46:46+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14a1NLUFpJM0F0S1NXUEV5U2gzTE9FZExzR0tkV2tSMHQtR0dHOG5HZmlRamZmeVlEbU5kZFdzUEtyak1JUnFrMXlQZWx0VTg2TWNLSDVVeFJMTFFS?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "逾5100股上涨！三大板块，涨停潮 - 证券时报"
+    },
+    {
+      "event": "老挝国家主席：老中铁路开启老挝历史新篇章 - 新华网",
+      "published": "2026-12-12T15:43:19+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5abi01eXZlaHVXazJmSWFYTzlfbjQ5OHhWNkprb3VhVHJOb1VBV2gyb3hrYmotNW9sM0FMVUkwaEFZVHFhM19EdjF3d0F2eFh1UXhSLURvcTZ4QXNqSEZsaWJMdWVDd3R0bk1odm11S2swY2hPWklPN1NoT3JhcVU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "老挝国家主席：老中铁路开启老挝历史新篇章 - 新华网"
+    },
+    {
+      "event": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇 - 新华网",
+      "published": "2026-12-12T15:29:13+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yQXcwdjRrWDBiMU1VZGZGT0J2N2JhdmU3ekt4TnhxamVSVm1aS2F2bER5alk2QnFFNDc4U1lRdVVjYzZMUUpNUDV6S1FGMks5a19CVzBBX3VOd0s2ZldFc0k5cjFVcHczTHBMYVpHMHVUMzRZclE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "聚焦中央经济工作会议·反响｜把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇 - 新华网"
+    },
+    {
+      "event": "新华社记者直击塞尔维亚军工厂爆炸救援现场 - 新华网",
+      "published": "2026-12-12T15:23:55+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSXpyOHBwX3c1NXdNU0NSUXQ4alNnYTMya1dlamFYTTFCVFMzSXp2allwZ2hRSDJoRzd4VlU5TldUdkhRVklBZ0dfZFJwNmZzNl9LYWxhRTdpUk5HbnZYcWhvNkVOTndOeU51TXY4bmp5eEwwRk93MmxrZU16Nlk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华社记者直击塞尔维亚军工厂爆炸救援现场 - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
+  }
+}
