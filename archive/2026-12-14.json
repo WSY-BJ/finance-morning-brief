@@ -1,0 +1,565 @@
+{
+  "edition": "财经晨报 · 2026-12-14",
+  "date": "更新于北京时间 2026-12-14 03:06",
+  "reportDate": "2026-12-14",
+  "updatedAt": "2026-12-14T03:06:02+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-14 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-11：7,066.17 点；较 2026-12-10 变化 +19.60 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-11：4.88 %；较 2026-12-10 变化 -0.05 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-11：83.04 美元/桶；较 2026-12-10 变化 -7.14 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "83.04 美元/桶；变化 -7.14 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 90.18（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.74 %；变化 -0.04 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 4.78（2026-12-10）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "4.88 %；变化 -0.05 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 4.93（2026-12-10）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "105.51 点；变化 -0.16 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 105.67（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,066.17 点；变化 +19.60 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 7,046.57（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "23,587.96 点；变化 +253.62 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 23,334.34（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.6781 人民币/美元；变化 +0.0042 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 6.6739（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "房企发债融资迎新规！专家解读来了",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T15:41:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842083"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "资本赋能 “漳”显未来",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T15:41:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842082"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问：提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T14:46:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cklmS0JydVhCRldTZXdCWTJ1bnFEXzNZeFdlUEZ1UzZObzJhVjFvanNOWndXNzBjUnlzNXJ1aXZtZktRQzFkTU8tUVEtRVRnNUg3YmVhZ2k4YWpkMlE?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "华为有望进入“万亿”时代！轮值董事长徐直军：未来5年昇腾有望取得10倍增长 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T14:46:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9adkY5WlB5eEI3aGh4NWpmOGp2eHJNb1ZjNUVlWkNjMEFlbDdzYXFsQmtVaDVWelRFLTVLcEVCOTZqdlVRNmhVX0dyLUp2WUh3bkluVHg2eEUtYTVsNHc?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "绿叶制药新药ERZOFRI®新增给药方案获美国FDA批准 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T13:46:25+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zUEJuZXo3ZThZVk5aUHdKTDFBd2lTNk5UMTFHV01Fa2xZQVYxSXhVS3k2amRIa2JTQjlYdkM2d0RJQ01yZ0tjaW1Id010TlYxdlBkYURDOVlmNUlI?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中国信通院：11月国内市场手机出货量同比下降30.7% - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T13:44:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9adHVsNUNleDB1aHpXaWROek11QVpKZjBGeVhnTDdiUjBhR0pXbGRyM1hOckFYeGhBZXRsX1AwRG9RLXF6WXkwMC1DVldhLWJ4d1pUeG9ZZU1FcWs1?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中信建投化肥行业2027年投资策略：厄尔尼诺驱动国际粮价走强，看好行业景气上行及格局优化 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T13:35:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zdU5UWkdvS1JHWnJsSm90WUhUaDFIeEc0em1TaTNFajhPNDdKdENqTzdFRnVaTVhXdEF0eDA2Y2hrSGhkUl8yOVVxRVJ3MjV5cmVIanFiNV80ZE1Z?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中航成飞珠海航展收官：歼-20A首秀领衔 外贸谱系再扩容 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T13:24:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xS0tlUmRWckVzYzhWOXhYQlZFLUc3LTEzMncwNVEyaVE3SEE3Y1V4YlJENm1kalpQRzNiLWxwc2JoZkJxMmp0YUdKbDhWeDJIQ2JDWTVhWUQ2TFZv?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "四川成渝：全资子公司约2.59亿元竞得荆宜公司15%股权 - 上海证券报·中国证券网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T13:17:06+00:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ySUFyenR4VHRHbENWZDBhWjJIakExUDVUaEV2YnN4dFNkSUY3TWptZl81QWdvdTNSeWRtVzRTTlZRNExSbm1WS1VTcHF2UktuT2VN?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "超60亿元押注半导体，近20家企业已上市！这家PE做对了什么？ - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-13T13:15:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05UmFLVUllbEY3VTlfaVNyNkFfZjYwS1VkaGJOUi1tazlxREp6VXFxZWhjZDk1UDNFc2FjbTRiMkMtaFVuZTZ0WTdKOFF3QXJmZ2ltQU5iYTNFaUhF?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 67 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-10 前值 7046.5698，2026-12-11 现值 7066.1699，变化 +19.6001。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "房企发债融资迎新规！专家解读来了",
+      "url": "https://www.cnstock.com/commonDetail/842083",
+      "asOf": "2026-12-13T15:41:00+08:00"
+    },
+    {
+      "title": "资本赋能 “漳”显未来",
+      "url": "https://www.cnstock.com/commonDetail/842082",
+      "asOf": "2026-12-13T15:41:00+08:00"
+    },
+    {
+      "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问：提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cklmS0JydVhCRldTZXdCWTJ1bnFEXzNZeFdlUEZ1UzZObzJhVjFvanNOWndXNzBjUnlzNXJ1aXZtZktRQzFkTU8tUVEtRVRnNUg3YmVhZ2k4YWpkMlE?oc=5",
+      "asOf": "2026-12-13T14:46:00+00:00"
+    },
+    {
+      "title": "华为有望进入“万亿”时代！轮值董事长徐直军：未来5年昇腾有望取得10倍增长 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9adkY5WlB5eEI3aGh4NWpmOGp2eHJNb1ZjNUVlWkNjMEFlbDdzYXFsQmtVaDVWelRFLTVLcEVCOTZqdlVRNmhVX0dyLUp2WUh3bkluVHg2eEUtYTVsNHc?oc=5",
+      "asOf": "2026-12-13T14:46:00+00:00"
+    },
+    {
+      "title": "绿叶制药新药ERZOFRI®新增给药方案获美国FDA批准 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zUEJuZXo3ZThZVk5aUHdKTDFBd2lTNk5UMTFHV01Fa2xZQVYxSXhVS3k2amRIa2JTQjlYdkM2d0RJQ01yZ0tjaW1Id010TlYxdlBkYURDOVlmNUlI?oc=5",
+      "asOf": "2026-12-13T13:46:25+00:00"
+    },
+    {
+      "title": "中国信通院：11月国内市场手机出货量同比下降30.7% - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9adHVsNUNleDB1aHpXaWROek11QVpKZjBGeVhnTDdiUjBhR0pXbGRyM1hOckFYeGhBZXRsX1AwRG9RLXF6WXkwMC1DVldhLWJ4d1pUeG9ZZU1FcWs1?oc=5",
+      "asOf": "2026-12-13T13:44:00+00:00"
+    },
+    {
+      "title": "中信建投化肥行业2027年投资策略：厄尔尼诺驱动国际粮价走强，看好行业景气上行及格局优化 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zdU5UWkdvS1JHWnJsSm90WUhUaDFIeEc0em1TaTNFajhPNDdKdENqTzdFRnVaTVhXdEF0eDA2Y2hrSGhkUl8yOVVxRVJ3MjV5cmVIanFiNV80ZE1Z?oc=5",
+      "asOf": "2026-12-13T13:35:00+00:00"
+    },
+    {
+      "title": "中航成飞珠海航展收官：歼-20A首秀领衔 外贸谱系再扩容 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xS0tlUmRWckVzYzhWOXhYQlZFLUc3LTEzMncwNVEyaVE3SEE3Y1V4YlJENm1kalpQRzNiLWxwc2JoZkJxMmp0YUdKbDhWeDJIQ2JDWTVhWUQ2TFZv?oc=5",
+      "asOf": "2026-12-13T13:24:00+00:00"
+    },
+    {
+      "title": "四川成渝：全资子公司约2.59亿元竞得荆宜公司15%股权 - 上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ySUFyenR4VHRHbENWZDBhWjJIakExUDVUaEV2YnN4dFNkSUY3TWptZl81QWdvdTNSeWRtVzRTTlZRNExSbm1WS1VTcHF2UktuT2VN?oc=5",
+      "asOf": "2026-12-13T13:17:06+00:00"
+    },
+    {
+      "title": "超60亿元押注半导体，近20家企业已上市！这家PE做对了什么？ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05UmFLVUllbEY3VTlfaVNyNkFfZjYwS1VkaGJOUi1tazlxREp6VXFxZWhjZDk1UDNFc2FjbTRiMkMtaFVuZTZ0WTdKOFF3QXJmZ2ltQU5iYTNFaUhF?oc=5",
+      "asOf": "2026-12-13T13:15:00+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "房企发债融资迎新规！专家解读来了",
+      "originalTitle": "房企发债融资迎新规！专家解读来了",
+      "published": "2026-12-13T15:41:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842083",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "资本赋能 “漳”显未来",
+      "originalTitle": "资本赋能 “漳”显未来",
+      "published": "2026-12-13T15:41:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842082",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问：提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定 - 证券时报",
+      "published": "2026-12-13T14:46:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cklmS0JydVhCRldTZXdCWTJ1bnFEXzNZeFdlUEZ1UzZObzJhVjFvanNOWndXNzBjUnlzNXJ1aXZtZktRQzFkTU8tUVEtRVRnNUg3YmVhZ2k4YWpkMlE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问：提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定 - 证券时报"
+    },
+    {
+      "event": "华为有望进入“万亿”时代！轮值董事长徐直军：未来5年昇腾有望取得10倍增长 - 证券时报",
+      "published": "2026-12-13T14:46:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9adkY5WlB5eEI3aGh4NWpmOGp2eHJNb1ZjNUVlWkNjMEFlbDdzYXFsQmtVaDVWelRFLTVLcEVCOTZqdlVRNmhVX0dyLUp2WUh3bkluVHg2eEUtYTVsNHc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "华为有望进入“万亿”时代！轮值董事长徐直军：未来5年昇腾有望取得10倍增长 - 证券时报"
+    },
+    {
+      "event": "绿叶制药新药ERZOFRI®新增给药方案获美国FDA批准 - 证券时报",
+      "published": "2026-12-13T13:46:25+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zUEJuZXo3ZThZVk5aUHdKTDFBd2lTNk5UMTFHV01Fa2xZQVYxSXhVS3k2amRIa2JTQjlYdkM2d0RJQ01yZ0tjaW1Id010TlYxdlBkYURDOVlmNUlI?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "绿叶制药新药ERZOFRI®新增给药方案获美国FDA批准 - 证券时报"
+    },
+    {
+      "event": "中国信通院：11月国内市场手机出货量同比下降30.7% - 证券时报",
+      "published": "2026-12-13T13:44:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9adHVsNUNleDB1aHpXaWROek11QVpKZjBGeVhnTDdiUjBhR0pXbGRyM1hOckFYeGhBZXRsX1AwRG9RLXF6WXkwMC1DVldhLWJ4d1pUeG9ZZU1FcWs1?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国信通院：11月国内市场手机出货量同比下降30.7% - 证券时报"
+    },
+    {
+      "event": "中信建投化肥行业2027年投资策略：厄尔尼诺驱动国际粮价走强，看好行业景气上行及格局优化 - 证券时报",
+      "published": "2026-12-13T13:35:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zdU5UWkdvS1JHWnJsSm90WUhUaDFIeEc0em1TaTNFajhPNDdKdENqTzdFRnVaTVhXdEF0eDA2Y2hrSGhkUl8yOVVxRVJ3MjV5cmVIanFiNV80ZE1Z?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中信建投化肥行业2027年投资策略：厄尔尼诺驱动国际粮价走强，看好行业景气上行及格局优化 - 证券时报"
+    },
+    {
+      "event": "中航成飞珠海航展收官：歼-20A首秀领衔 外贸谱系再扩容 - 证券时报",
+      "published": "2026-12-13T13:24:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xS0tlUmRWckVzYzhWOXhYQlZFLUc3LTEzMncwNVEyaVE3SEE3Y1V4YlJENm1kalpQRzNiLWxwc2JoZkJxMmp0YUdKbDhWeDJIQ2JDWTVhWUQ2TFZv?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中航成飞珠海航展收官：歼-20A首秀领衔 外贸谱系再扩容 - 证券时报"
+    },
+    {
+      "event": "四川成渝：全资子公司约2.59亿元竞得荆宜公司15%股权 - 上海证券报·中国证券网",
+      "published": "2026-12-13T13:17:06+00:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ySUFyenR4VHRHbENWZDBhWjJIakExUDVUaEV2YnN4dFNkSUY3TWptZl81QWdvdTNSeWRtVzRTTlZRNExSbm1WS1VTcHF2UktuT2VN?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "四川成渝：全资子公司约2.59亿元竞得荆宜公司15%股权 - 上海证券报·中国证券网"
+    },
+    {
+      "event": "超60亿元押注半导体，近20家企业已上市！这家PE做对了什么？ - 证券时报",
+      "published": "2026-12-13T13:15:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05UmFLVUllbEY3VTlfaVNyNkFfZjYwS1VkaGJOUi1tazlxREp6VXFxZWhjZDk1UDNFc2FjbTRiMkMtaFVuZTZ0WTdKOFF3QXJmZ2ltQU5iYTNFaUhF?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "超60亿元押注半导体，近20家企业已上市！这家PE做对了什么？ - 证券时报"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "中文新闻索引: HTTPError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
+  }
+}
