@@ -1,0 +1,568 @@
+{
+  "edition": "财经晨报 · 2026-12-15",
+  "date": "更新于北京时间 2026-12-15 04:54",
+  "reportDate": "2026-12-15",
+  "updatedAt": "2026-12-15T04:54:33+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-15 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-11：7,066.17 点；较 2026-12-10 变化 +19.60 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-11：4.88 %；较 2026-12-10 变化 -0.05 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-11：84.77 美元/桶；较 2026-12-10 变化 -5.41 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "84.77 美元/桶；变化 -5.41 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 90.18（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.74 %；变化 -0.04 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 4.78（2026-12-10）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "4.88 %；变化 -0.05 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 4.93（2026-12-10）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "105.51 点；变化 -0.16 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 105.67（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,066.17 点；变化 +19.60 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 7,046.57（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "23,587.96 点；变化 +253.62 点",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 23,334.34（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.6781 人民币/美元；变化 +0.0042 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-11；前值 6.6739（2026-12-10）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "老百姓：每10股派2.70元，股权登记日为12月18日",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T22:59:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842502"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "威高骨科：拟以约5.58亿元收购关联方所持上海瑞邦85%股权",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T22:59:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842512"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T21:08:00+08:00；来源：商务部。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842703"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "国家外汇局进一步优化跨境投融资便利化政策",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T20:48:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842621"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "主动ETF最新调仓，来了",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T20:48:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842634"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "超8900亿元，资金进场",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T20:37:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/842614"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "伦敦股市14日下跌 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T19:51:00+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3TVJ1NmUwT2w2MGR0YzFXNFFPTXJmYkdINkNtU0lCei1DckVsQ2ZuaTM3dVplaHJJakRBZWVVcXhTcGRCajZXSWdGTDJ4UVJIc0luTVRma1kzNC1zVFNXODFveTBMZlhzUVp3LVJRblZnZ1VsLXNuNjd0MGVxeFE?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "学习快评丨读懂造福世界的中国机遇 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T19:29:55+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDJybGVJZUxRV2prVnlDMEJwVmJhRDhCUklpdHczT09MRXFJS0F0MVMySkhscjBqdXBFdjBFRUdQQ24tV1Z3UGl1U0k1b0JLYnAzVUFhejEtdEQtckxYbnZuUjBRVS0wa2RwNW5vVmN6UXdKOUZ3Ry1jZGpMS1pHaTM3TFlGTzJxb1NXcFBR?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "学习快评丨中国方案为世界经济增长指明方向 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T19:28:54+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSDlkMDdNZEZYQ1M0LUt1RU91NmlzanVzci10RnVVLVFHd0swUHB3WWNsalZ0UkM4LUlOeUFpSVJZdl9RSk5mVm9qaVJULUlMVUdqUGM5cktTRnp1ZHVyOEdzbzhzSXh0aHdRLW5kUDcwS3Q1N1k2TG5GbENMZw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "G20峰会开幕，特朗普邀请习主席发表讲话 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-14T18:59:18+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02RFcxSEZuOXpsVzNTMVZfYzdSXzc3bU9pejZwWUtXZWEyYk1mZWcxa0ZieHZ4ZVFZNWU3aEtKbWw2ZllKcmdpV1NDTEVoSjRWdmd1bExOZWZ3bDVxaXdjOXFFZG01cFp0aVpDeUFOVE53WGVzeHFN?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 68 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-10 前值 7046.5698，2026-12-11 现值 7066.1699，变化 +19.6001。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-11"
+    },
+    {
+      "title": "老百姓：每10股派2.70元，股权登记日为12月18日",
+      "url": "https://www.cnstock.com/commonDetail/842502",
+      "asOf": "2026-12-14T22:59:00+08:00"
+    },
+    {
+      "title": "威高骨科：拟以约5.58亿元收购关联方所持上海瑞邦85%股权",
+      "url": "https://www.cnstock.com/commonDetail/842512",
+      "asOf": "2026-12-14T22:59:00+08:00"
+    },
+    {
+      "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+      "url": "https://www.cnstock.com/commonDetail/842703",
+      "asOf": "2026-12-14T21:08:00+08:00"
+    },
+    {
+      "title": "国家外汇局进一步优化跨境投融资便利化政策",
+      "url": "https://www.cnstock.com/commonDetail/842621",
+      "asOf": "2026-12-14T20:48:00+08:00"
+    },
+    {
+      "title": "主动ETF最新调仓，来了",
+      "url": "https://www.cnstock.com/commonDetail/842634",
+      "asOf": "2026-12-14T20:48:00+08:00"
+    },
+    {
+      "title": "超8900亿元，资金进场",
+      "url": "https://www.cnstock.com/commonDetail/842614",
+      "asOf": "2026-12-14T20:37:00+08:00"
+    },
+    {
+      "title": "伦敦股市14日下跌 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3TVJ1NmUwT2w2MGR0YzFXNFFPTXJmYkdINkNtU0lCei1DckVsQ2ZuaTM3dVplaHJJakRBZWVVcXhTcGRCajZXSWdGTDJ4UVJIc0luTVRma1kzNC1zVFNXODFveTBMZlhzUVp3LVJRblZnZ1VsLXNuNjd0MGVxeFE?oc=5",
+      "asOf": "2026-12-14T19:51:00+00:00"
+    },
+    {
+      "title": "学习快评丨读懂造福世界的中国机遇 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDJybGVJZUxRV2prVnlDMEJwVmJhRDhCUklpdHczT09MRXFJS0F0MVMySkhscjBqdXBFdjBFRUdQQ24tV1Z3UGl1U0k1b0JLYnAzVUFhejEtdEQtckxYbnZuUjBRVS0wa2RwNW5vVmN6UXdKOUZ3Ry1jZGpMS1pHaTM3TFlGTzJxb1NXcFBR?oc=5",
+      "asOf": "2026-12-14T19:29:55+00:00"
+    },
+    {
+      "title": "学习快评丨中国方案为世界经济增长指明方向 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSDlkMDdNZEZYQ1M0LUt1RU91NmlzanVzci10RnVVLVFHd0swUHB3WWNsalZ0UkM4LUlOeUFpSVJZdl9RSk5mVm9qaVJULUlMVUdqUGM5cktTRnp1ZHVyOEdzbzhzSXh0aHdRLW5kUDcwS3Q1N1k2TG5GbENMZw?oc=5",
+      "asOf": "2026-12-14T19:28:54+00:00"
+    },
+    {
+      "title": "G20峰会开幕，特朗普邀请习主席发表讲话 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02RFcxSEZuOXpsVzNTMVZfYzdSXzc3bU9pejZwWUtXZWEyYk1mZWcxa0ZieHZ4ZVFZNWU3aEtKbWw2ZllKcmdpV1NDTEVoSjRWdmd1bExOZWZ3bDVxaXdjOXFFZG01cFp0aVpDeUFOVE53WGVzeHFN?oc=5",
+      "asOf": "2026-12-14T18:59:18+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "老百姓：每10股派2.70元，股权登记日为12月18日",
+      "originalTitle": "老百姓：每10股派2.70元，股权登记日为12月18日",
+      "published": "2026-12-14T22:59:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842502",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "威高骨科：拟以约5.58亿元收购关联方所持上海瑞邦85%股权",
+      "originalTitle": "威高骨科：拟以约5.58亿元收购关联方所持上海瑞邦85%股权",
+      "published": "2026-12-14T22:59:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842512",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+      "originalTitle": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+      "published": "2026-12-14T21:08:00+08:00",
+      "publisher": "商务部",
+      "url": "https://www.cnstock.com/commonDetail/842703",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "国家外汇局进一步优化跨境投融资便利化政策",
+      "originalTitle": "国家外汇局进一步优化跨境投融资便利化政策",
+      "published": "2026-12-14T20:48:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842621",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "主动ETF最新调仓，来了",
+      "originalTitle": "主动ETF最新调仓，来了",
+      "published": "2026-12-14T20:48:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842634",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "超8900亿元，资金进场",
+      "originalTitle": "超8900亿元，资金进场",
+      "published": "2026-12-14T20:37:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842614",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "伦敦股市14日下跌 - 新华网",
+      "published": "2026-12-14T19:51:00+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3TVJ1NmUwT2w2MGR0YzFXNFFPTXJmYkdINkNtU0lCei1DckVsQ2ZuaTM3dVplaHJJakRBZWVVcXhTcGRCajZXSWdGTDJ4UVJIc0luTVRma1kzNC1zVFNXODFveTBMZlhzUVp3LVJRblZnZ1VsLXNuNjd0MGVxeFE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "伦敦股市14日下跌 - 新华网"
+    },
+    {
+      "event": "学习快评丨读懂造福世界的中国机遇 - 新华网",
+      "published": "2026-12-14T19:29:55+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDJybGVJZUxRV2prVnlDMEJwVmJhRDhCUklpdHczT09MRXFJS0F0MVMySkhscjBqdXBFdjBFRUdQQ24tV1Z3UGl1U0k1b0JLYnAzVUFhejEtdEQtckxYbnZuUjBRVS0wa2RwNW5vVmN6UXdKOUZ3Ry1jZGpMS1pHaTM3TFlGTzJxb1NXcFBR?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "学习快评丨读懂造福世界的中国机遇 - 新华网"
+    },
+    {
+      "event": "学习快评丨中国方案为世界经济增长指明方向 - 新华网",
+      "published": "2026-12-14T19:28:54+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSDlkMDdNZEZYQ1M0LUt1RU91NmlzanVzci10RnVVLVFHd0swUHB3WWNsalZ0UkM4LUlOeUFpSVJZdl9RSk5mVm9qaVJULUlMVUdqUGM5cktTRnp1ZHVyOEdzbzhzSXh0aHdRLW5kUDcwS3Q1N1k2TG5GbENMZw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "学习快评丨中国方案为世界经济增长指明方向 - 新华网"
+    },
+    {
+      "event": "G20峰会开幕，特朗普邀请习主席发表讲话 - 新华网",
+      "published": "2026-12-14T18:59:18+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02RFcxSEZuOXpsVzNTMVZfYzdSXzc3bU9pejZwWUtXZWEyYk1mZWcxa0ZieHZ4ZVFZNWU3aEtKbWw2ZllKcmdpV1NDTEVoSjRWdmd1bExOZWZ3bDVxaXdjOXFFZG01cFp0aVpDeUFOVE53WGVzeHFN?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "G20峰会开幕，特朗普邀请习主席发表讲话 - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
+  }
+}
