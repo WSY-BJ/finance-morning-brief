@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-16",
-  "date": "更新于北京时间 2026-12-16 00:55",
+  "date": "更新于北京时间 2026-12-16 01:29",
   "reportDate": "2026-12-16",
-  "updatedAt": "2026-12-16T00:55:47+08:00",
+  "updatedAt": "2026-12-16T01:29:53+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -282,6 +282,21 @@
         },
         {
           "type": "explainer",
+          "title": "波兰东南部一架小型飞机坠毁致2人死亡 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-15T17:02:08+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pck1BUUZ5N3ZPZFJ6TVpJaXUyUEhBVVZkeDMydFhfOEZUSEVxNVozTnZjcXVPd3VpWlZZOXNRaklfSkRNWW9oTzJoWG1Xc0lWQ0xwWExtWnBVbW5BZk5pOHFNWGxPRFd3eWhoZFpxN0pUbUNXWVBkSUoxR0l1QQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "新华社评论员：为世界经济谋增长，为发展繁荣共担当 - 新华网",
           "summary": "",
           "paragraphs": [
@@ -307,21 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wSEZPLTRGa2E4MEQwUm1DSXF2S1pyRmtxZUs1VldrQlRuWkF2SXliZzdIWG5qdE9fWk9CbjNUN1QxclFENC1iT2ZzM0tTWWpyajlZOGVDYS1xaUN1S29PM1hLWFkxem5KQUwtVW90aEJkWDAxbll5ZUlvRnhVNms?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-15T16:16:49+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUTZPTndjT0wxd0xZeEtSV1lkcmNyUFpWbko3WlVOMWk1bnhVdUhFTGgyM3pwcHZaM25QTW5XWExnLU9uczd0dDFzdlVYYnZBMjVGcU1tRHJzSTlWckkyMXo5Wnh4ejVOekstZFA1WlpXZUpVc0NjZDFjRHl6SE0zdFhvTQ?oc=5"
             }
           ]
         }
@@ -379,16 +379,6 @@
   ],
   "sources": [
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-14"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-14"
-    },
-    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-14"
@@ -396,6 +386,16 @@
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-14"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-14"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-14"
     },
     {
@@ -449,6 +449,11 @@
       "asOf": "2026-12-15T17:11:00+08:00"
     },
     {
+      "title": "波兰东南部一架小型飞机坠毁致2人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pck1BUUZ5N3ZPZFJ6TVpJaXUyUEhBVVZkeDMydFhfOEZUSEVxNVozTnZjcXVPd3VpWlZZOXNRaklfSkRNWW9oTzJoWG1Xc0lWQ0xwWExtWnBVbW5BZk5pOHFNWGxPRFd3eWhoZFpxN0pUbUNXWVBkSUoxR0l1QQ?oc=5",
+      "asOf": "2026-12-15T17:02:08+00:00"
+    },
+    {
       "title": "新华社评论员：为世界经济谋增长，为发展繁荣共担当 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SVFJGdER6R0o5V1RBOXlJVVItVUVoekh4a3czOVkxaDJTZm9GNkJDR0J0bF9MRTZzVzgwTi1wN0VMZjRFbzI4QmJsdVVhMjhNRzJzcF9nQzRqaERkTGhWMWFkcHhYa0FiVi1jR2c0YzhZazFPS1NJcl8xalVvY0E?oc=5",
       "asOf": "2026-12-15T16:23:29+00:00"
@@ -457,11 +462,6 @@
       "title": "当代中国丝绸艺术国际巡展在乌兹别克斯坦开幕 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wSEZPLTRGa2E4MEQwUm1DSXF2S1pyRmtxZUs1VldrQlRuWkF2SXliZzdIWG5qdE9fWk9CbjNUN1QxclFENC1iT2ZzM0tTWWpyajlZOGVDYS1xaUN1S29PM1hLWFkxem5KQUwtVW90aEJkWDAxbll5ZUlvRnhVNms?oc=5",
       "asOf": "2026-12-15T16:23:07+00:00"
-    },
-    {
-      "title": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUTZPTndjT0wxd0xZeEtSV1lkcmNyUFpWbko3WlVOMWk1bnhVdUhFTGgyM3pwcHZaM25QTW5XWExnLU9uczd0dDFzdlVYYnZBMjVGcU1tRHJzSTlWckkyMXo5Wnh4ejVOekstZFA1WlpXZUpVc0NjZDFjRHl6SE0zdFhvTQ?oc=5",
-      "asOf": "2026-12-15T16:16:49+00:00"
     }
   ],
   "events": [
@@ -522,6 +522,14 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "波兰东南部一架小型飞机坠毁致2人死亡 - 新华网",
+      "published": "2026-12-15T17:02:08+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pck1BUUZ5N3ZPZFJ6TVpJaXUyUEhBVVZkeDMydFhfOEZUSEVxNVozTnZjcXVPd3VpWlZZOXNRaklfSkRNWW9oTzJoWG1Xc0lWQ0xwWExtWnBVbW5BZk5pOHFNWGxPRFd3eWhoZFpxN0pUbUNXWVBkSUoxR0l1QQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "波兰东南部一架小型飞机坠毁致2人死亡 - 新华网"
+    },
+    {
       "event": "新华社评论员：为世界经济谋增长，为发展繁荣共担当 - 新华网",
       "published": "2026-12-15T16:23:29+00:00",
       "publisher": "新华网",
@@ -536,14 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wSEZPLTRGa2E4MEQwUm1DSXF2S1pyRmtxZUs1VldrQlRuWkF2SXliZzdIWG5qdE9fWk9CbjNUN1QxclFENC1iT2ZzM0tTWWpyajlZOGVDYS1xaUN1S29PM1hLWFkxem5KQUwtVW90aEJkWDAxbll5ZUlvRnhVNms?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "当代中国丝绸艺术国际巡展在乌兹别克斯坦开幕 - 新华网"
-    },
-    {
-      "event": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神 - 新华网",
-      "published": "2026-12-15T16:16:49+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUTZPTndjT0wxd0xZeEtSV1lkcmNyUFpWbko3WlVOMWk1bnhVdUhFTGgyM3pwcHZaM25QTW5XWExnLU9uczd0dDFzdlVYYnZBMjVGcU1tRHJzSTlWckkyMXo5Wnh4ejVOekstZFA1WlpXZUpVc0NjZDFjRHl6SE0zdFhvTQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神 - 新华网"
     }
   ],
   "quality": {
@@ -561,9 +561,9 @@
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: HTTPError",
-      "article: ValueError",
-      "article: ValueError",
       "article: ValueError"
     ]
   }
