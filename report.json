@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-15",
-  "date": "更新于北京时间 2026-12-15 04:54",
+  "date": "更新于北京时间 2026-12-15 23:23",
   "reportDate": "2026-12-15",
-  "updatedAt": "2026-12-15T04:54:33+08:00",
+  "updatedAt": "2026-12-15T23:23:29+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -22,7 +22,7 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "2026-12-11：7,066.17 点；较 2026-12-10 变化 +19.60 点。",
+          "summary": "2026-12-14：6,984.58 点；较 2026-12-11 变化 -81.59 点。",
           "paragraphs": [],
           "links": [
             {
@@ -34,7 +34,7 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-11：4.88 %；较 2026-12-10 变化 -0.05 个百分点。",
+          "summary": "2026-12-14：4.86 %；较 2026-12-11 变化 -0.02 个百分点。",
           "paragraphs": [],
           "links": [
             {
@@ -46,7 +46,7 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "2026-12-11：84.77 美元/桶；较 2026-12-10 变化 -5.41 美元/桶。",
+          "summary": "2026-12-14：84.78 美元/桶；较 2026-12-11 变化 +0.01 美元/桶。",
           "paragraphs": [],
           "links": [
             {
@@ -66,9 +66,9 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "84.77 美元/桶；变化 -5.41 美元/桶",
+          "summary": "84.78 美元/桶；变化 +0.01 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-11；前值 90.18（2026-12-10）；来源：Yahoo Finance。"
+            "观测日 2026-12-14；前值 84.77（2026-12-11）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -80,9 +80,9 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.74 %；变化 -0.04 个百分点",
+          "summary": "4.72 %；变化 -0.02 个百分点",
           "paragraphs": [
-            "观测日 2026-12-11；前值 4.78（2026-12-10）；来源：美国财政部。"
+            "观测日 2026-12-14；前值 4.74（2026-12-11）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -94,9 +94,9 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.88 %；变化 -0.05 个百分点",
+          "summary": "4.86 %；变化 -0.02 个百分点",
           "paragraphs": [
-            "观测日 2026-12-11；前值 4.93（2026-12-10）；来源：美国财政部。"
+            "观测日 2026-12-14；前值 4.88（2026-12-11）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "105.51 点；变化 -0.16 点",
+          "summary": "105.92 点；变化 +0.41 点",
           "paragraphs": [
-            "观测日 2026-12-11；前值 105.67（2026-12-10）；来源：Yahoo Finance。"
+            "观测日 2026-12-14；前值 105.51（2026-12-11）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,066.17 点；变化 +19.60 点",
+          "summary": "6,984.58 点；变化 -81.59 点",
           "paragraphs": [
-            "观测日 2026-12-11；前值 7,046.57（2026-12-10）；来源：Yahoo Finance。"
+            "观测日 2026-12-14；前值 7,066.17（2026-12-11）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "23,587.96 点；变化 +253.62 点",
+          "summary": "23,308.75 点；变化 -279.21 点",
           "paragraphs": [
-            "观测日 2026-12-11；前值 23,334.34（2026-12-10）；来源：Yahoo Finance。"
+            "观测日 2026-12-14；前值 23,587.96（2026-12-11）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -150,9 +150,9 @@
         {
           "type": "explainer",
           "title": "美元兑人民币",
-          "summary": "6.6781 人民币/美元；变化 +0.0042 人民币/美元",
+          "summary": "6.6781 人民币/美元；变化 +0.0000 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-11；前值 6.6739（2026-12-10）；来源：Yahoo Finance。"
+            "观测日 2026-12-14；前值 6.6781（2026-12-11）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,153 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "老百姓：每10股派2.70元，股权登记日为12月18日",
+          "title": "元创股份：280.00万股首发前限售股12月18日上市流通",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T22:59:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-15T23:15:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月15日，元创股份发布公告称，本次解除限售股份为公司首次公开发行前已发行的部分股份，解除限售股东共6户，分别为周珏、杨光奎、吴笑宇、郑士旺、魏湛海、徐之光，解除限售股份数量为280.00万股，占公司目前总股本的3.5714%，"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/842502"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/843240"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "威高骨科：拟以约5.58亿元收购关联方所持上海瑞邦85%股权",
+          "title": "协鑫集成：公司、控股股东及实际控制人收到中国证监会立案告知书",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T22:59:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-15T23:14:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/842512"
+              "url": "https://www.cnstock.com/commonDetail/843239"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+          "title": "金杨精密：每10股派1.50元，股权登记日为12月21日",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T21:08:00+08:00；来源：商务部。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-15T23:14:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月15日，金杨精密发布2026年中期权益分配实施公告称，公司以总股本剔除回购专户持有21.28万股后的约16094.81万股为基数，向全体股东每10股派发现金红利1.50元（含税），合计派发现金红利约2417.39万元（含税）"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/842703"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/843193"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国家外汇局进一步优化跨境投融资便利化政策",
+          "title": "沪市公司中期分红已派发超6380亿元 尚有超千亿元待发放",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T20:48:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-15T19:30:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/842621"
+              "url": "https://www.cnstock.com/commonDetail/843115"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "主动ETF最新调仓，来了",
+          "title": "上海：以固态电池为核心攻关下一代储能技术",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T20:48:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-15T19:29:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/842634"
+              "url": "https://www.cnstock.com/commonDetail/843109"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "超8900亿元，资金进场",
+          "title": "沪市股票ETF9月以来累计净流入6799亿元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T20:37:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-15T17:15:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/842614"
+              "url": "https://www.cnstock.com/commonDetail/842986"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "伦敦股市14日下跌 - 新华网",
+          "title": "国家外汇局：11月外资净买入境内债券和股票有所回升",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T19:51:00+00:00；来源：新华网。",
+            "发布时间：2026-12-15T17:11:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3TVJ1NmUwT2w2MGR0YzFXNFFPTXJmYkdINkNtU0lCei1DckVsQ2ZuaTM3dVplaHJJakRBZWVVcXhTcGRCajZXSWdGTDJ4UVJIc0luTVRma1kzNC1zVFNXODFveTBMZlhzUVp3LVJRblZnZ1VsLXNuNjd0MGVxeFE?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/842982"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "学习快评丨读懂造福世界的中国机遇 - 新华网",
+          "title": "空中出租车飞向商用时代 迪拜空中出租车试飞成功 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T19:29:55+00:00；来源：新华网。",
+            "发布时间：2026-12-15T14:49:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDJybGVJZUxRV2prVnlDMEJwVmJhRDhCUklpdHczT09MRXFJS0F0MVMySkhscjBqdXBFdjBFRUdQQ24tV1Z3UGl1U0k1b0JLYnAzVUFhejEtdEQtckxYbnZuUjBRVS0wa2RwNW5vVmN6UXdKOUZ3Ry1jZGpMS1pHaTM3TFlGTzJxb1NXcFBR?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ULUZlNGdFTmp1RmdyY25LbmlRbEZPM2UzdmRzbWMyVW5UNUl5NXJReWRiRUhqSlNIczRQZTE5a25oUEVycVFmU2U1VGQ1WXdIR0xVQWhwdWhmZlN4?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "学习快评丨中国方案为世界经济增长指明方向 - 新华网",
+          "title": "油价回落挤压估值 化工期货遭遇重挫 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T19:28:54+00:00；来源：新华网。",
+            "发布时间：2026-12-15T14:46:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSDlkMDdNZEZYQ1M0LUt1RU91NmlzanVzci10RnVVLVFHd0swUHB3WWNsalZ0UkM4LUlOeUFpSVJZdl9RSk5mVm9qaVJULUlMVUdqUGM5cktTRnp1ZHVyOEdzbzhzSXh0aHdRLW5kUDcwS3Q1N1k2TG5GbENMZw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xazdvdUZ5dTVPMWNZRFBoRGN0YWJaS2x3MlU3RWpwVzEyWm44a1NTT2VfYTVGek1zeThJY3dKRjUzUXdxZjM1a3lsNVpEZEJCeklGcGs5UjdYZUZf?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "G20峰会开幕，特朗普邀请习主席发表讲话 - 新华网",
+          "title": "香港金管局与国际商会在港设立全球贸易融资中心 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-14T18:59:18+00:00；来源：新华网。",
+            "发布时间：2026-12-15T14:44:12+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02RFcxSEZuOXpsVzNTMVZfYzdSXzc3bU9pejZwWUtXZWEyYk1mZWcxa0ZieHZ4ZVFZNWU3aEtKbWw2ZllKcmdpV1NDTEVoSjRWdmd1bExOZWZ3bDVxaXdjOXFFZG01cFp0aVpDeUFOVE53WGVzeHFN?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanhzRXQtZDZPU2NIbjF5VjY0NHNpZmlRdHdUcUdlZ0YtOEZBQTh3TlpkTmx6UUY5MDlqdnlScGE3RkU0OWF2SUlUbUJXdHFUUU5YQ2tTNGJISTVkMHBpZV85ekc0d0RITVFuUHBnVXNZRXFSeklHMGdkSFJQYXh6Ug?oc=5"
             }
           ]
         }
@@ -353,7 +355,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-10 前值 7046.5698，2026-12-11 现值 7066.1699，变化 +19.6001。",
+            "本期实例：标普 500 指数，2026-12-11 前值 7066.1699，2026-12-14 现值 6984.5801，变化 -81.5898。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -379,171 +381,185 @@
   ],
   "sources": [
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-11"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-11"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-11"
+      "asOf": "2026-12-14"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-14"
     },
     {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-11"
+      "asOf": "2026-12-14"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-11"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-14"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-11"
+      "asOf": "2026-12-14"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-14"
     },
     {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-11"
+      "asOf": "2026-12-14"
     },
     {
-      "title": "老百姓：每10股派2.70元，股权登记日为12月18日",
-      "url": "https://www.cnstock.com/commonDetail/842502",
-      "asOf": "2026-12-14T22:59:00+08:00"
+      "title": "元创股份：280.00万股首发前限售股12月18日上市流通",
+      "url": "https://www.cnstock.com/commonDetail/843240",
+      "asOf": "2026-12-15T23:15:00+08:00"
     },
     {
-      "title": "威高骨科：拟以约5.58亿元收购关联方所持上海瑞邦85%股权",
-      "url": "https://www.cnstock.com/commonDetail/842512",
-      "asOf": "2026-12-14T22:59:00+08:00"
+      "title": "协鑫集成：公司、控股股东及实际控制人收到中国证监会立案告知书",
+      "url": "https://www.cnstock.com/commonDetail/843239",
+      "asOf": "2026-12-15T23:14:00+08:00"
     },
     {
-      "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
-      "url": "https://www.cnstock.com/commonDetail/842703",
-      "asOf": "2026-12-14T21:08:00+08:00"
+      "title": "金杨精密：每10股派1.50元，股权登记日为12月21日",
+      "url": "https://www.cnstock.com/commonDetail/843193",
+      "asOf": "2026-12-15T23:14:00+08:00"
     },
     {
-      "title": "国家外汇局进一步优化跨境投融资便利化政策",
-      "url": "https://www.cnstock.com/commonDetail/842621",
-      "asOf": "2026-12-14T20:48:00+08:00"
+      "title": "沪市公司中期分红已派发超6380亿元 尚有超千亿元待发放",
+      "url": "https://www.cnstock.com/commonDetail/843115",
+      "asOf": "2026-12-15T19:30:00+08:00"
     },
     {
-      "title": "主动ETF最新调仓，来了",
-      "url": "https://www.cnstock.com/commonDetail/842634",
-      "asOf": "2026-12-14T20:48:00+08:00"
+      "title": "上海：以固态电池为核心攻关下一代储能技术",
+      "url": "https://www.cnstock.com/commonDetail/843109",
+      "asOf": "2026-12-15T19:29:00+08:00"
     },
     {
-      "title": "超8900亿元，资金进场",
-      "url": "https://www.cnstock.com/commonDetail/842614",
-      "asOf": "2026-12-14T20:37:00+08:00"
+      "title": "沪市股票ETF9月以来累计净流入6799亿元",
+      "url": "https://www.cnstock.com/commonDetail/842986",
+      "asOf": "2026-12-15T17:15:00+08:00"
     },
     {
-      "title": "伦敦股市14日下跌 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3TVJ1NmUwT2w2MGR0YzFXNFFPTXJmYkdINkNtU0lCei1DckVsQ2ZuaTM3dVplaHJJakRBZWVVcXhTcGRCajZXSWdGTDJ4UVJIc0luTVRma1kzNC1zVFNXODFveTBMZlhzUVp3LVJRblZnZ1VsLXNuNjd0MGVxeFE?oc=5",
-      "asOf": "2026-12-14T19:51:00+00:00"
+      "title": "国家外汇局：11月外资净买入境内债券和股票有所回升",
+      "url": "https://www.cnstock.com/commonDetail/842982",
+      "asOf": "2026-12-15T17:11:00+08:00"
     },
     {
-      "title": "学习快评丨读懂造福世界的中国机遇 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDJybGVJZUxRV2prVnlDMEJwVmJhRDhCUklpdHczT09MRXFJS0F0MVMySkhscjBqdXBFdjBFRUdQQ24tV1Z3UGl1U0k1b0JLYnAzVUFhejEtdEQtckxYbnZuUjBRVS0wa2RwNW5vVmN6UXdKOUZ3Ry1jZGpMS1pHaTM3TFlGTzJxb1NXcFBR?oc=5",
-      "asOf": "2026-12-14T19:29:55+00:00"
+      "title": "空中出租车飞向商用时代 迪拜空中出租车试飞成功 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ULUZlNGdFTmp1RmdyY25LbmlRbEZPM2UzdmRzbWMyVW5UNUl5NXJReWRiRUhqSlNIczRQZTE5a25oUEVycVFmU2U1VGQ1WXdIR0xVQWhwdWhmZlN4?oc=5",
+      "asOf": "2026-12-15T14:49:00+00:00"
     },
     {
-      "title": "学习快评丨中国方案为世界经济增长指明方向 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSDlkMDdNZEZYQ1M0LUt1RU91NmlzanVzci10RnVVLVFHd0swUHB3WWNsalZ0UkM4LUlOeUFpSVJZdl9RSk5mVm9qaVJULUlMVUdqUGM5cktTRnp1ZHVyOEdzbzhzSXh0aHdRLW5kUDcwS3Q1N1k2TG5GbENMZw?oc=5",
-      "asOf": "2026-12-14T19:28:54+00:00"
+      "title": "油价回落挤压估值 化工期货遭遇重挫 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xazdvdUZ5dTVPMWNZRFBoRGN0YWJaS2x3MlU3RWpwVzEyWm44a1NTT2VfYTVGek1zeThJY3dKRjUzUXdxZjM1a3lsNVpEZEJCeklGcGs5UjdYZUZf?oc=5",
+      "asOf": "2026-12-15T14:46:00+00:00"
     },
     {
-      "title": "G20峰会开幕，特朗普邀请习主席发表讲话 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02RFcxSEZuOXpsVzNTMVZfYzdSXzc3bU9pejZwWUtXZWEyYk1mZWcxa0ZieHZ4ZVFZNWU3aEtKbWw2ZllKcmdpV1NDTEVoSjRWdmd1bExOZWZ3bDVxaXdjOXFFZG01cFp0aVpDeUFOVE53WGVzeHFN?oc=5",
-      "asOf": "2026-12-14T18:59:18+00:00"
+      "title": "香港金管局与国际商会在港设立全球贸易融资中心 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanhzRXQtZDZPU2NIbjF5VjY0NHNpZmlRdHdUcUdlZ0YtOEZBQTh3TlpkTmx6UUY5MDlqdnlScGE3RkU0OWF2SUlUbUJXdHFUUU5YQ2tTNGJISTVkMHBpZV85ekc0d0RITVFuUHBnVXNZRXFSeklHMGdkSFJQYXh6Ug?oc=5",
+      "asOf": "2026-12-15T14:44:12+00:00"
     }
   ],
   "events": [
     {
-      "event": "老百姓：每10股派2.70元，股权登记日为12月18日",
-      "originalTitle": "老百姓：每10股派2.70元，股权登记日为12月18日",
-      "published": "2026-12-14T22:59:00+08:00",
+      "event": "元创股份：280.00万股首发前限售股12月18日上市流通",
+      "originalTitle": "元创股份：280.00万股首发前限售股12月18日上市流通",
+      "published": "2026-12-15T23:15:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/842502",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "威高骨科：拟以约5.58亿元收购关联方所持上海瑞邦85%股权",
-      "originalTitle": "威高骨科：拟以约5.58亿元收购关联方所持上海瑞邦85%股权",
-      "published": "2026-12-14T22:59:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/842512",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
-      "originalTitle": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
-      "published": "2026-12-14T21:08:00+08:00",
-      "publisher": "商务部",
-      "url": "https://www.cnstock.com/commonDetail/842703",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "国家外汇局进一步优化跨境投融资便利化政策",
-      "originalTitle": "国家外汇局进一步优化跨境投融资便利化政策",
-      "published": "2026-12-14T20:48:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/842621",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "主动ETF最新调仓，来了",
-      "originalTitle": "主动ETF最新调仓，来了",
-      "published": "2026-12-14T20:48:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/842634",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "超8900亿元，资金进场",
-      "originalTitle": "超8900亿元，资金进场",
-      "published": "2026-12-14T20:37:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/842614",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "伦敦股市14日下跌 - 新华网",
-      "published": "2026-12-14T19:51:00+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3TVJ1NmUwT2w2MGR0YzFXNFFPTXJmYkdINkNtU0lCei1DckVsQ2ZuaTM3dVplaHJJakRBZWVVcXhTcGRCajZXSWdGTDJ4UVJIc0luTVRma1kzNC1zVFNXODFveTBMZlhzUVp3LVJRblZnZ1VsLXNuNjd0MGVxeFE?oc=5",
+      "url": "https://www.cnstock.com/commonDetail/843240",
       "evidenceLevel": "headline-only",
-      "originalTitle": "伦敦股市14日下跌 - 新华网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/843240",
+        "retrievedAt": "2026-12-15T23:23:29.686776+08:00",
+        "sha256": "ce224b11c6c81320412bbdd6ae11810a12cb8fc5026c37ff1b8090ab21c5a715",
+        "paragraphCount": 1,
+        "excerpt": "上证智讯 12月15日，元创股份发布公告称，本次解除限售股份为公司首次公开发行前已发行的部分股份，解除限售股东共6户，分别为周珏、杨光奎、吴笑宇、郑士旺、魏湛海、徐之光，解除限售股份数量为280.00万股，占公司目前总股本的3.5714%，"
+      }
     },
     {
-      "event": "学习快评丨读懂造福世界的中国机遇 - 新华网",
-      "published": "2026-12-14T19:29:55+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDJybGVJZUxRV2prVnlDMEJwVmJhRDhCUklpdHczT09MRXFJS0F0MVMySkhscjBqdXBFdjBFRUdQQ24tV1Z3UGl1U0k1b0JLYnAzVUFhejEtdEQtckxYbnZuUjBRVS0wa2RwNW5vVmN6UXdKOUZ3Ry1jZGpMS1pHaTM3TFlGTzJxb1NXcFBR?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "学习快评丨读懂造福世界的中国机遇 - 新华网"
+      "event": "协鑫集成：公司、控股股东及实际控制人收到中国证监会立案告知书",
+      "originalTitle": "协鑫集成：公司、控股股东及实际控制人收到中国证监会立案告知书",
+      "published": "2026-12-15T23:14:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/843239",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "学习快评丨中国方案为世界经济增长指明方向 - 新华网",
-      "published": "2026-12-14T19:28:54+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzSDlkMDdNZEZYQ1M0LUt1RU91NmlzanVzci10RnVVLVFHd0swUHB3WWNsalZ0UkM4LUlOeUFpSVJZdl9RSk5mVm9qaVJULUlMVUdqUGM5cktTRnp1ZHVyOEdzbzhzSXh0aHdRLW5kUDcwS3Q1N1k2TG5GbENMZw?oc=5",
+      "event": "金杨精密：每10股派1.50元，股权登记日为12月21日",
+      "originalTitle": "金杨精密：每10股派1.50元，股权登记日为12月21日",
+      "published": "2026-12-15T23:14:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/843193",
       "evidenceLevel": "headline-only",
-      "originalTitle": "学习快评丨中国方案为世界经济增长指明方向 - 新华网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/843193",
+        "retrievedAt": "2026-12-15T23:23:29.686776+08:00",
+        "sha256": "242f00716f162356745fd5453a7278e0c1b15d1abf2bb122a32f85c3b921b22a",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月15日，金杨精密发布2026年中期权益分配实施公告称，公司以总股本剔除回购专户持有21.28万股后的约16094.81万股为基数，向全体股东每10股派发现金红利1.50元（含税），合计派发现金红利约2417.39万元（含税）"
+      }
     },
     {
-      "event": "G20峰会开幕，特朗普邀请习主席发表讲话 - 新华网",
-      "published": "2026-12-14T18:59:18+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02RFcxSEZuOXpsVzNTMVZfYzdSXzc3bU9pejZwWUtXZWEyYk1mZWcxa0ZieHZ4ZVFZNWU3aEtKbWw2ZllKcmdpV1NDTEVoSjRWdmd1bExOZWZ3bDVxaXdjOXFFZG01cFp0aVpDeUFOVE53WGVzeHFN?oc=5",
+      "event": "沪市公司中期分红已派发超6380亿元 尚有超千亿元待发放",
+      "originalTitle": "沪市公司中期分红已派发超6380亿元 尚有超千亿元待发放",
+      "published": "2026-12-15T19:30:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/843115",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "上海：以固态电池为核心攻关下一代储能技术",
+      "originalTitle": "上海：以固态电池为核心攻关下一代储能技术",
+      "published": "2026-12-15T19:29:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/843109",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "沪市股票ETF9月以来累计净流入6799亿元",
+      "originalTitle": "沪市股票ETF9月以来累计净流入6799亿元",
+      "published": "2026-12-15T17:15:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842986",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "国家外汇局：11月外资净买入境内债券和股票有所回升",
+      "originalTitle": "国家外汇局：11月外资净买入境内债券和股票有所回升",
+      "published": "2026-12-15T17:11:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/842982",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "空中出租车飞向商用时代 迪拜空中出租车试飞成功 - 证券时报",
+      "published": "2026-12-15T14:49:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ULUZlNGdFTmp1RmdyY25LbmlRbEZPM2UzdmRzbWMyVW5UNUl5NXJReWRiRUhqSlNIczRQZTE5a25oUEVycVFmU2U1VGQ1WXdIR0xVQWhwdWhmZlN4?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "G20峰会开幕，特朗普邀请习主席发表讲话 - 新华网"
+      "originalTitle": "空中出租车飞向商用时代 迪拜空中出租车试飞成功 - 证券时报"
+    },
+    {
+      "event": "油价回落挤压估值 化工期货遭遇重挫 - 证券时报",
+      "published": "2026-12-15T14:46:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xazdvdUZ5dTVPMWNZRFBoRGN0YWJaS2x3MlU3RWpwVzEyWm44a1NTT2VfYTVGek1zeThJY3dKRjUzUXdxZjM1a3lsNVpEZEJCeklGcGs5UjdYZUZf?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "油价回落挤压估值 化工期货遭遇重挫 - 证券时报"
+    },
+    {
+      "event": "香港金管局与国际商会在港设立全球贸易融资中心 - 新华网",
+      "published": "2026-12-15T14:44:12+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanhzRXQtZDZPU2NIbjF5VjY0NHNpZmlRdHdUcUdlZ0YtOEZBQTh3TlpkTmx6UUY5MDlqdnlScGE3RkU0OWF2SUlUbUJXdHFUUU5YQ2tTNGJISTVkMHBpZV85ekc0d0RITVFuUHBnVXNZRXFSeklHMGdkSFJQYXh6Ug?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "香港金管局与国际商会在港设立全球贸易融资中心 - 新华网"
     }
   ],
   "quality": {
@@ -557,7 +573,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
