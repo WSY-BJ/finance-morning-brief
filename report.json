@@ -1,16 +1,16 @@
 {
   "edition": "财经晨报 · 2026-12-16",
-  "date": "更新于北京时间 2026-12-16 20:20",
+  "date": "更新于北京时间 2026-12-16 23:24",
   "reportDate": "2026-12-16",
-  "updatedAt": "2026-12-16T20:20:27+08:00",
+  "updatedAt": "2026-12-16T23:24:30+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
-  "intro": "7 项市场数据 · 0 条正文审核事件 · 9 条待核验线索",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
     "title": "2026-12-16 财经资料（待核验）",
-    "summary": "7 项市场数据 · 0 条正文审核事件 · 9 条待核验线索"
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
     {
@@ -22,7 +22,7 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "2026-12-14：6,984.58 点；较 2026-12-11 变化 -81.59 点。",
+          "summary": "2026-12-15：6,893.46 点；较 2026-12-14 变化 -91.12 点。",
           "paragraphs": [],
           "links": [
             {
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "105.92 点；变化 +0.41 点",
+          "summary": "105.72 点；变化 -0.20 点",
           "paragraphs": [
-            "观测日 2026-12-14；前值 105.51（2026-12-11）；来源：Yahoo Finance。"
+            "观测日 2026-12-15；前值 105.92（2026-12-14）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "6,984.58 点；变化 -81.59 点",
+          "summary": "6,893.46 点；变化 -91.12 点",
           "paragraphs": [
-            "观测日 2026-12-14；前值 7,066.17（2026-12-11）；来源：Yahoo Finance。"
+            "观测日 2026-12-15；前值 6,984.58（2026-12-14）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "23,308.75 点；变化 -279.21 点",
+          "summary": "23,106.43 点；变化 -202.32 点",
           "paragraphs": [
-            "观测日 2026-12-14；前值 23,587.96（2026-12-11）；来源：Yahoo Finance。"
+            "观测日 2026-12-15；前值 23,308.75（2026-12-14）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,48 +177,61 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "中衡设计：控股股东质押1499.00万股，占其所持14.78%",
+          "title": "致欧科技：实控人宋川2.01亿股解禁，12月21日可流通5031.70万股",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-16T20:20:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月16日，中衡设计发布公告称，公司近日接到控股股东苏州赛普成长投资管理有限公司（以下简称“赛普成长”）的通知，获悉其与东吴证券股份有限公司（以下简称“东吴证券”）已办理部分股份质押业务，本次质押1499.00万股，占其所持股份"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/843649"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "立高食品：每10股派2元，股权登记日为12月23日",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-16T20:19:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-16T22:39:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/843641"
+              "url": "https://www.cnstock.com/commonDetail/843850"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "朗姿股份：控股股东申东日解押415.00万股，质押展期1455.00万股",
+          "title": "新里程：控股股东增持完成，耗资约5000.44万元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-16T20:19:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月16日，朗姿股份发布公告称，公司近日接到控股股东、实际控制人申东日的函告，获悉其所持有公司的部分股份解除质押及部分股份质押展期。"
+            "发布时间：2026-12-16T22:39:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/843650"
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/843805"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "弘景光电：控股股东、实控人及一致行动人增持计划完成，合计增持25.20万股",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-16T22:39:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/843804"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "全国股转公司（北交所）：全力维护市场平稳健康运行 依法从严加强全链条监管",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-16T20:15:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/843739"
             }
           ]
         },
@@ -228,12 +241,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-16T17:20:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：新华社郑州12月16日电（记者邹伟）中共中央政治局常委、国务院总理李强12月14日至16日在安徽、河南调研。他强调，要深入贯彻落实习近平总书记关于“三农”工作的重要论述，按照中央经济工作会议部署，把“三农”工作放在中国式现代化全局中推进，毫"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/843548"
             }
           ]
@@ -255,61 +267,61 @@
         },
         {
           "type": "explainer",
-          "title": "习近平出席美国总统特朗普举行的晚宴",
+          "title": "香港黄金交易所计划建500吨黄金仓库 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-16T12:16:00+08:00；来源：新华社。",
+            "发布时间：2026-12-16T15:10:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/843453"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83bXoyNmQ3SnBudU5haDVqaTRCM0VZRnJwckpBaTFoN2MxRjBGVnFISElwMThEWTA2emRzS2tMel90ZDlXX3BnSC1WLWtleEEzMmNTdktGNEo3a0pU?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "字节跳动梁汝波：视频生成使用“旧卡集成” Tokens消耗仅占总量1.4%",
+          "title": "运筹帷幄谋大势自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-16T11:35:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-16T15:05:06+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/843442"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1NzA1LWNZTVZwRDR5ZjR4eV9xWnUwUDEweFpXMVlDRlVIOWFCRmw1U2Z0OWtmVFhCd08zZ2c0dGJuSkhibU9kcVN2azdwc3BBZWIwX1NaVlhpRzB0MThlZjFGRzN3aGdxdEZDSUhJVmhLY1BWcVVLWFNrQUNmSE0?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "深交所：突出稳字当头，全力维护市场平稳运行",
+          "title": "又一国家级“小巨人”，成功闯关北交所IPO！ - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-16T08:48:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-16T15:03:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/843397"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95V3dKLUF3YlRIbE5SY2h3dTBlcVp5MHA5THh2RUdjSTAxNmVQU1R0dzlBdTZxdEp3bXlaa1BOVlRRNnllb1FxNXVPS1BFTzBfZ3Zndk82UlVoV00x?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "“关键时刻该出手时就出手” 稳市机制加快转向常态化制度安排",
+          "title": "最高检：坚决维护知识产权领域国家安全 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-16T07:58:00+08:00；来源：上海证券报。",
+            "发布时间：2026-12-16T14:37:52+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/843368"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TaFhLa2xObGoxdllUZ2dxRzV3d20yZENIbFB5VzJ0ZDV6V1JUQkZZSDUwX0g1aGZCcURQN3lPSlJERGhfakxpc2xJQ09ZaFphaXV4TVJ1a0VzQlh4LW0zVmlnckR2c2hVQ0dQTDVNWm01bFcxdF9N?oc=5"
             }
           ]
         }
@@ -341,7 +353,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-11 前值 7066.1699，2026-12-14 现值 6984.5801，变化 -81.5898。",
+            "本期实例：标普 500 指数，2026-12-14 前值 6984.5801，2026-12-15 现值 6893.4600，变化 -91.1201。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -367,24 +379,24 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-15"
-    },
-    {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-14"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
     },
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-15"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-15"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
@@ -402,19 +414,24 @@
       "asOf": "2026-12-15"
     },
     {
-      "title": "中衡设计：控股股东质押1499.00万股，占其所持14.78%",
-      "url": "https://www.cnstock.com/commonDetail/843649",
-      "asOf": "2026-12-16T20:20:00+08:00"
+      "title": "致欧科技：实控人宋川2.01亿股解禁，12月21日可流通5031.70万股",
+      "url": "https://www.cnstock.com/commonDetail/843850",
+      "asOf": "2026-12-16T22:39:00+08:00"
     },
     {
-      "title": "立高食品：每10股派2元，股权登记日为12月23日",
-      "url": "https://www.cnstock.com/commonDetail/843641",
-      "asOf": "2026-12-16T20:19:00+08:00"
+      "title": "新里程：控股股东增持完成，耗资约5000.44万元",
+      "url": "https://www.cnstock.com/commonDetail/843805",
+      "asOf": "2026-12-16T22:39:00+08:00"
     },
     {
-      "title": "朗姿股份：控股股东申东日解押415.00万股，质押展期1455.00万股",
-      "url": "https://www.cnstock.com/commonDetail/843650",
-      "asOf": "2026-12-16T20:19:00+08:00"
+      "title": "弘景光电：控股股东、实控人及一致行动人增持计划完成，合计增持25.20万股",
+      "url": "https://www.cnstock.com/commonDetail/843804",
+      "asOf": "2026-12-16T22:39:00+08:00"
+    },
+    {
+      "title": "全国股转公司（北交所）：全力维护市场平稳健康运行 依法从严加强全链条监管",
+      "url": "https://www.cnstock.com/commonDetail/843739",
+      "asOf": "2026-12-16T20:15:00+08:00"
     },
     {
       "title": "李强在安徽、河南调研时强调 把“三农”工作放在中国式现代化全局中推进 持续筑牢农业农村发展基础更好促进农民增收",
@@ -427,64 +444,58 @@
       "asOf": "2026-12-16T15:24:00+08:00"
     },
     {
-      "title": "习近平出席美国总统特朗普举行的晚宴",
-      "url": "https://www.cnstock.com/commonDetail/843453",
-      "asOf": "2026-12-16T12:16:00+08:00"
+      "title": "香港黄金交易所计划建500吨黄金仓库 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83bXoyNmQ3SnBudU5haDVqaTRCM0VZRnJwckpBaTFoN2MxRjBGVnFISElwMThEWTA2emRzS2tMel90ZDlXX3BnSC1WLWtleEEzMmNTdktGNEo3a0pU?oc=5",
+      "asOf": "2026-12-16T15:10:00+00:00"
     },
     {
-      "title": "字节跳动梁汝波：视频生成使用“旧卡集成” Tokens消耗仅占总量1.4%",
-      "url": "https://www.cnstock.com/commonDetail/843442",
-      "asOf": "2026-12-16T11:35:00+08:00"
+      "title": "运筹帷幄谋大势自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1NzA1LWNZTVZwRDR5ZjR4eV9xWnUwUDEweFpXMVlDRlVIOWFCRmw1U2Z0OWtmVFhCd08zZ2c0dGJuSkhibU9kcVN2azdwc3BBZWIwX1NaVlhpRzB0MThlZjFGRzN3aGdxdEZDSUhJVmhLY1BWcVVLWFNrQUNmSE0?oc=5",
+      "asOf": "2026-12-16T15:05:06+00:00"
     },
     {
-      "title": "深交所：突出稳字当头，全力维护市场平稳运行",
-      "url": "https://www.cnstock.com/commonDetail/843397",
-      "asOf": "2026-12-16T08:48:00+08:00"
+      "title": "又一国家级“小巨人”，成功闯关北交所IPO！ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95V3dKLUF3YlRIbE5SY2h3dTBlcVp5MHA5THh2RUdjSTAxNmVQU1R0dzlBdTZxdEp3bXlaa1BOVlRRNnllb1FxNXVPS1BFTzBfZ3Zndk82UlVoV00x?oc=5",
+      "asOf": "2026-12-16T15:03:00+00:00"
     },
     {
-      "title": "“关键时刻该出手时就出手” 稳市机制加快转向常态化制度安排",
-      "url": "https://www.cnstock.com/commonDetail/843368",
-      "asOf": "2026-12-16T07:58:00+08:00"
+      "title": "最高检：坚决维护知识产权领域国家安全 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TaFhLa2xObGoxdllUZ2dxRzV3d20yZENIbFB5VzJ0ZDV6V1JUQkZZSDUwX0g1aGZCcURQN3lPSlJERGhfakxpc2xJQ09ZaFphaXV4TVJ1a0VzQlh4LW0zVmlnckR2c2hVQ0dQTDVNWm01bFcxdF9N?oc=5",
+      "asOf": "2026-12-16T14:37:52+00:00"
     }
   ],
   "events": [
     {
-      "event": "中衡设计：控股股东质押1499.00万股，占其所持14.78%",
-      "originalTitle": "中衡设计：控股股东质押1499.00万股，占其所持14.78%",
-      "published": "2026-12-16T20:20:00+08:00",
+      "event": "致欧科技：实控人宋川2.01亿股解禁，12月21日可流通5031.70万股",
+      "originalTitle": "致欧科技：实控人宋川2.01亿股解禁，12月21日可流通5031.70万股",
+      "published": "2026-12-16T22:39:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/843649",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/843649",
-        "retrievedAt": "2026-12-16T20:20:27.084688+08:00",
-        "sha256": "cda45bae7e8ae6fee3bdac3240d0d299fce714a168e1feee75166214634e26fb",
-        "paragraphCount": 2,
-        "excerpt": "上证智讯 12月16日，中衡设计发布公告称，公司近日接到控股股东苏州赛普成长投资管理有限公司（以下简称“赛普成长”）的通知，获悉其与东吴证券股份有限公司（以下简称“东吴证券”）已办理部分股份质押业务，本次质押1499.00万股，占其所持股份"
-      }
-    },
-    {
-      "event": "立高食品：每10股派2元，股权登记日为12月23日",
-      "originalTitle": "立高食品：每10股派2元，股权登记日为12月23日",
-      "published": "2026-12-16T20:19:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/843641",
+      "url": "https://www.cnstock.com/commonDetail/843850",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "朗姿股份：控股股东申东日解押415.00万股，质押展期1455.00万股",
-      "originalTitle": "朗姿股份：控股股东申东日解押415.00万股，质押展期1455.00万股",
-      "published": "2026-12-16T20:19:00+08:00",
+      "event": "新里程：控股股东增持完成，耗资约5000.44万元",
+      "originalTitle": "新里程：控股股东增持完成，耗资约5000.44万元",
+      "published": "2026-12-16T22:39:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/843650",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/843650",
-        "retrievedAt": "2026-12-16T20:20:27.084688+08:00",
-        "sha256": "52ec058b6a2d371376f5e251d93bc8a1c977056ba22edc5a957cc0ba805d03fe",
-        "paragraphCount": 3,
-        "excerpt": "上证智讯 12月16日，朗姿股份发布公告称，公司近日接到控股股东、实际控制人申东日的函告，获悉其所持有公司的部分股份解除质押及部分股份质押展期。"
-      }
+      "url": "https://www.cnstock.com/commonDetail/843805",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "弘景光电：控股股东、实控人及一致行动人增持计划完成，合计增持25.20万股",
+      "originalTitle": "弘景光电：控股股东、实控人及一致行动人增持计划完成，合计增持25.20万股",
+      "published": "2026-12-16T22:39:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/843804",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "全国股转公司（北交所）：全力维护市场平稳健康运行 依法从严加强全链条监管",
+      "originalTitle": "全国股转公司（北交所）：全力维护市场平稳健康运行 依法从严加强全链条监管",
+      "published": "2026-12-16T20:15:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/843739",
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "李强在安徽、河南调研时强调 把“三农”工作放在中国式现代化全局中推进 持续筑牢农业农村发展基础更好促进农民增收",
@@ -492,14 +503,7 @@
       "published": "2026-12-16T17:20:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/843548",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/843548",
-        "retrievedAt": "2026-12-16T20:20:27.084688+08:00",
-        "sha256": "da01d778af88d3b46243433718b5c189e01fc0df33dc2686447be39f0308e98a",
-        "paragraphCount": 3,
-        "excerpt": "新华社郑州12月16日电（记者邹伟）中共中央政治局常委、国务院总理李强12月14日至16日在安徽、河南调研。他强调，要深入贯彻落实习近平总书记关于“三农”工作的重要论述，按照中央经济工作会议部署，把“三农”工作放在中国式现代化全局中推进，毫"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "上交所：加强IPO、再融资、融资融券等逆周期调节，积极推动中长期资金入市",
@@ -510,42 +514,42 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "习近平出席美国总统特朗普举行的晚宴",
-      "originalTitle": "习近平出席美国总统特朗普举行的晚宴",
-      "published": "2026-12-16T12:16:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/843453",
-      "evidenceLevel": "headline-only"
+      "event": "香港黄金交易所计划建500吨黄金仓库 - 证券时报",
+      "published": "2026-12-16T15:10:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83bXoyNmQ3SnBudU5haDVqaTRCM0VZRnJwckpBaTFoN2MxRjBGVnFISElwMThEWTA2emRzS2tMel90ZDlXX3BnSC1WLWtleEEzMmNTdktGNEo3a0pU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "香港黄金交易所计划建500吨黄金仓库 - 证券时报"
     },
     {
-      "event": "字节跳动梁汝波：视频生成使用“旧卡集成” Tokens消耗仅占总量1.4%",
-      "originalTitle": "字节跳动梁汝波：视频生成使用“旧卡集成” Tokens消耗仅占总量1.4%",
-      "published": "2026-12-16T11:35:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/843442",
-      "evidenceLevel": "headline-only"
+      "event": "运筹帷幄谋大势自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会 - 新华网",
+      "published": "2026-12-16T15:05:06+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1NzA1LWNZTVZwRDR5ZjR4eV9xWnUwUDEweFpXMVlDRlVIOWFCRmw1U2Z0OWtmVFhCd08zZ2c0dGJuSkhibU9kcVN2azdwc3BBZWIwX1NaVlhpRzB0MThlZjFGRzN3aGdxdEZDSUhJVmhLY1BWcVVLWFNrQUNmSE0?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "运筹帷幄谋大势自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会 - 新华网"
     },
     {
-      "event": "深交所：突出稳字当头，全力维护市场平稳运行",
-      "originalTitle": "深交所：突出稳字当头，全力维护市场平稳运行",
-      "published": "2026-12-16T08:48:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/843397",
-      "evidenceLevel": "headline-only"
+      "event": "又一国家级“小巨人”，成功闯关北交所IPO！ - 证券时报",
+      "published": "2026-12-16T15:03:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95V3dKLUF3YlRIbE5SY2h3dTBlcVp5MHA5THh2RUdjSTAxNmVQU1R0dzlBdTZxdEp3bXlaa1BOVlRRNnllb1FxNXVPS1BFTzBfZ3Zndk82UlVoV00x?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "又一国家级“小巨人”，成功闯关北交所IPO！ - 证券时报"
     },
     {
-      "event": "“关键时刻该出手时就出手” 稳市机制加快转向常态化制度安排",
-      "originalTitle": "“关键时刻该出手时就出手” 稳市机制加快转向常态化制度安排",
-      "published": "2026-12-16T07:58:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/843368",
-      "evidenceLevel": "headline-only"
+      "event": "最高检：坚决维护知识产权领域国家安全 - 新华网",
+      "published": "2026-12-16T14:37:52+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TaFhLa2xObGoxdllUZ2dxRzV3d20yZENIbFB5VzJ0ZDV6V1JUQkZZSDUwX0g1aGZCcURQN3lPSlJERGhfakxpc2xJQ09ZaFphaXV4TVJ1a0VzQlh4LW0zVmlnckR2c2hVQ0dQTDVNWm01bFcxdF9N?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "最高检：坚决维护知识产权领域国家安全 - 新华网"
     }
   ],
   "quality": {
     "mode": "limited",
     "indicatorCount": 7,
-    "news24hCount": 9,
+    "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [],
@@ -553,10 +557,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
