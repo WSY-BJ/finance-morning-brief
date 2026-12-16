@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-16",
-  "date": "更新于北京时间 2026-12-16 19:45",
+  "date": "更新于北京时间 2026-12-16 19:55",
   "reportDate": "2026-12-16",
-  "updatedAt": "2026-12-16T19:45:07+08:00",
+  "updatedAt": "2026-12-16T19:55:22+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -177,6 +177,21 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "2026年并购金融大会在沪举行 两只私募投资基金揭牌成立 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-16T11:43:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaNUZHU3h6eEkxT1lwY2tsaHc2M2tUM0c0bGc2UVZaQU4wQ1ROcDlwelg1dnZ1bFJjY2ZXTDRnSDNhOVBsbGkwaDBUX0lrbHN4OW45YThjRWluOEtN?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "华菱线缆：拟投资特种柔性集成电子电路项目并收购鑫诠脑控制权 - 证券时报",
           "summary": "",
           "paragraphs": [
@@ -309,21 +324,6 @@
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vMzU4a3JyRnZYbU9LRU1kTFJyd2pwYXk5YlRZbXl3WTNwSW13MlJXLW85Q0ozOFdhbUJfRUJUcV9EX0hZVHN6RG9GT2IwdjAtNTBlV09aVmVWZHNP?oc=5"
             }
           ]
-        },
-        {
-          "type": "explainer",
-          "title": "高溢价频现 重点城市土地市场维持热度 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-16T10:15:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yVHh4TExKNHlWMUUtN0hESHRTUGhoSmtrOVQzbmg2Z192ZVp3VTNFNmtyTjlWaHc2VFRiQmVWcldyTkxFekUwdG9weklyNUVkWkNtZW04SjE4YXNI?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -384,23 +384,23 @@
       "asOf": "2026-12-14"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-14"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-14"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-15"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-14"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-15"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-15"
     },
     {
@@ -412,6 +412,11 @@
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-15"
+    },
+    {
+      "title": "2026年并购金融大会在沪举行 两只私募投资基金揭牌成立 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaNUZHU3h6eEkxT1lwY2tsaHc2M2tUM0c0bGc2UVZaQU4wQ1ROcDlwelg1dnZ1bFJjY2ZXTDRnSDNhOVBsbGkwaDBUX0lrbHN4OW45YThjRWluOEtN?oc=5",
+      "asOf": "2026-12-16T11:43:00+00:00"
     },
     {
       "title": "华菱线缆：拟投资特种柔性集成电子电路项目并收购鑫诠脑控制权 - 证券时报",
@@ -457,14 +462,17 @@
       "title": "深圳市委书记靳磊会见中国太平保险集团董事长尹兆君、总经理李可东 - 证券时报",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vMzU4a3JyRnZYbU9LRU1kTFJyd2pwYXk5YlRZbXl3WTNwSW13MlJXLW85Q0ozOFdhbUJfRUJUcV9EX0hZVHN6RG9GT2IwdjAtNTBlV09aVmVWZHNP?oc=5",
       "asOf": "2026-12-16T10:50:00+00:00"
-    },
-    {
-      "title": "高溢价频现 重点城市土地市场维持热度 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yVHh4TExKNHlWMUUtN0hESHRTUGhoSmtrOVQzbmg2Z192ZVp3VTNFNmtyTjlWaHc2VFRiQmVWcldyTkxFekUwdG9weklyNUVkWkNtZW04SjE4YXNI?oc=5",
-      "asOf": "2026-12-16T10:15:00+00:00"
     }
   ],
   "events": [
+    {
+      "event": "2026年并购金融大会在沪举行 两只私募投资基金揭牌成立 - 证券时报",
+      "published": "2026-12-16T11:43:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaNUZHU3h6eEkxT1lwY2tsaHc2M2tUM0c0bGc2UVZaQU4wQ1ROcDlwelg1dnZ1bFJjY2ZXTDRnSDNhOVBsbGkwaDBUX0lrbHN4OW45YThjRWluOEtN?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "2026年并购金融大会在沪举行 两只私募投资基金揭牌成立 - 证券时报"
+    },
     {
       "event": "华菱线缆：拟投资特种柔性集成电子电路项目并收购鑫诠脑控制权 - 证券时报",
       "published": "2026-12-16T11:36:00+00:00",
@@ -536,14 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vMzU4a3JyRnZYbU9LRU1kTFJyd2pwYXk5YlRZbXl3WTNwSW13MlJXLW85Q0ozOFdhbUJfRUJUcV9EX0hZVHN6RG9GT2IwdjAtNTBlV09aVmVWZHNP?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "深圳市委书记靳磊会见中国太平保险集团董事长尹兆君、总经理李可东 - 证券时报"
-    },
-    {
-      "event": "高溢价频现 重点城市土地市场维持热度 - 证券时报",
-      "published": "2026-12-16T10:15:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yVHh4TExKNHlWMUUtN0hESHRTUGhoSmtrOVQzbmg2Z192ZVp3VTNFNmtyTjlWaHc2VFRiQmVWcldyTkxFekUwdG9weklyNUVkWkNtZW04SjE4YXNI?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "高溢价频现 重点城市土地市场维持热度 - 证券时报"
     }
   ],
   "quality": {
