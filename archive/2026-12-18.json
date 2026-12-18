@@ -1,0 +1,563 @@
+{
+  "edition": "财经晨报 · 2026-12-18",
+  "date": "更新于北京时间 2026-12-18 08:29",
+  "reportDate": "2026-12-18",
+  "updatedAt": "2026-12-18T08:29:53+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-18 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-16：6,974.08 点；较 2026-12-15 变化 +80.62 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-17：4.99 %；较 2026-12-16 变化 +0.09 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-15：83.33 美元/桶；较 2026-12-14 变化 -0.95 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "83.33 美元/桶；变化 -0.95 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-15；前值 84.28（2026-12-14）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.81 %；变化 +0.10 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-17；前值 4.71（2026-12-16）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "4.99 %；变化 +0.09 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-17；前值 4.90（2026-12-16）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.62 点；变化 +0.90 点",
+          "paragraphs": [
+            "观测日 2026-12-16；前值 105.72（2026-12-15）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "6,974.08 点；变化 +80.62 点",
+          "paragraphs": [
+            "观测日 2026-12-16；前值 6,893.46（2026-12-15）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "23,448.50 点；变化 +342.07 点",
+          "paragraphs": [
+            "观测日 2026-12-16；前值 23,106.43（2026-12-15）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7110 人民币/美元；变化 +0.0106 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-17；前值 6.7004（2026-12-16）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "10年高增速后，绿色金融向何处去？ - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:25:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6MVgya3czVmdKLV83b2xLeTZSajNvcDBweGNEYl9wS1RYZUtDc2V0bGRoMW5RcGFHNUEwWFZWdHV5WkJyVXlhNVE5Nlh1bnZmWHp6aGZBeHh5U2I4?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "并购贷款成上市公司产业整合重要融资选项 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:24:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SR1ljanBWU0ZwYmlWMkd4bUgyWGZYdldXQ2xFSlYyMVhNbW1QcmIwc2ppak4tV3U4bVp6RlltUVV2VHZJQzBNX203Rm43eGppVnh1azBkSUtyUjZS?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "上市公司在绿色转型中培育新动能 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:24:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDaUt1V29QejJaOEROTG10YmtzMXZ4MW40VHlQUWJHR2phZXp6V2lRa2dQajdEbWF1ZDV2dXZGNHVkVnYtVWJFalZwSUVMWFBLVDZ3ZFp5UlY5cnlN?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中信建投：草铵膦原药逐步转向卖方市场 后续有望表现较好的价格弹性 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:05:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jUGZwaVRCOGhhNmp6dUlnLUd1ZWh6YTRYa3hUallUUlV6YWtodFhodlZCYmMySEM4dnJzTy1kNHJ1eklPMVEyTFpoZktmamd3cm1FWXVkckk4YVAz?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:02:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ubHFtVWV0SVVlWDZoUi00bnU5dk9kcjRtMzRzRkdSZFpGa0NjTHVIUy1udVB2bmdhX1dOMjQ1eFdlMmRLZms3alZXOVRKN1VhV2x3ODkyelBXcGNZ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "从送包裹到“卖保单” 物流企业跨界保险赛道 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:02:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYlEtelhjc1hOMENJRERqUHJHWFZMeEN3eURRckt4MThRTFI5aTFCTTdkbW1Id2djNkp1S3JCSEp0aWpCcmNWbzZsWmQ0MzVfa0JQaEdTeF9jakVT?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "首入指数样本 商业不动产REITs踏出“重要一步” - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:01:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzelVnYTgzYXlNM2xHSkIzRGtjaU16SldNeTBvZzJuYmRUOTRXdjM5em0zNlRHU2MtQkIyeEU2QnI4OEVRa3FKeXY1XzN6TTIwQkZ4ZnpkeWlpNVNY?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "今日视点：金融供给要与产业跃升同频共振 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:00:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiUVNJNmZsVjU5cEIwSVh0Wk1GWE9wdFRfQmR6XzBMQXZ0YVhnWG1lVVo1ZUxsWjdnRy02T1BWMFkwd2NNd2UtVUM4WEJfbnNEMU5KS0xDcWE1NGNN?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "用好新型政策性金融工具 助力经济转型发展 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:00:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40bVNGbDBSek5wbzMyek01UGozRzhhd0hOLTJnV3BuTkdUbWU4TTNLUUxva3Uwc3RPT0wzb2dQY3pqWjBqSm9fbk43aGJneWsxMGszZkRlSzhZU2NX?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "​锂电产业链投资逻辑转向 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T00:00:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N3ZPLUhFY01uYXI4V3R0ZThuZ3ZEc2tRWFBGZVo3MmpPeDhKNmRwTlNjN09XSUt3LXBXSjdJaURQMENIdzF4cGNJR29nY2o0ZVNENzVqSEttdnhl?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 71 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-15 前值 6893.4600，2026-12-16 现值 6974.0801，变化 +80.6201。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-16"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-17"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-17"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-17"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-15"
+    },
+    {
+      "title": "10年高增速后，绿色金融向何处去？ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6MVgya3czVmdKLV83b2xLeTZSajNvcDBweGNEYl9wS1RYZUtDc2V0bGRoMW5RcGFHNUEwWFZWdHV5WkJyVXlhNVE5Nlh1bnZmWHp6aGZBeHh5U2I4?oc=5",
+      "asOf": "2026-12-18T00:25:00+00:00"
+    },
+    {
+      "title": "并购贷款成上市公司产业整合重要融资选项 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SR1ljanBWU0ZwYmlWMkd4bUgyWGZYdldXQ2xFSlYyMVhNbW1QcmIwc2ppak4tV3U4bVp6RlltUVV2VHZJQzBNX203Rm43eGppVnh1azBkSUtyUjZS?oc=5",
+      "asOf": "2026-12-18T00:24:00+00:00"
+    },
+    {
+      "title": "上市公司在绿色转型中培育新动能 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDaUt1V29QejJaOEROTG10YmtzMXZ4MW40VHlQUWJHR2phZXp6V2lRa2dQajdEbWF1ZDV2dXZGNHVkVnYtVWJFalZwSUVMWFBLVDZ3ZFp5UlY5cnlN?oc=5",
+      "asOf": "2026-12-18T00:24:00+00:00"
+    },
+    {
+      "title": "中信建投：草铵膦原药逐步转向卖方市场 后续有望表现较好的价格弹性 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jUGZwaVRCOGhhNmp6dUlnLUd1ZWh6YTRYa3hUallUUlV6YWtodFhodlZCYmMySEM4dnJzTy1kNHJ1eklPMVEyTFpoZktmamd3cm1FWXVkckk4YVAz?oc=5",
+      "asOf": "2026-12-18T00:05:00+00:00"
+    },
+    {
+      "title": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ubHFtVWV0SVVlWDZoUi00bnU5dk9kcjRtMzRzRkdSZFpGa0NjTHVIUy1udVB2bmdhX1dOMjQ1eFdlMmRLZms3alZXOVRKN1VhV2x3ODkyelBXcGNZ?oc=5",
+      "asOf": "2026-12-18T00:02:00+00:00"
+    },
+    {
+      "title": "从送包裹到“卖保单” 物流企业跨界保险赛道 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYlEtelhjc1hOMENJRERqUHJHWFZMeEN3eURRckt4MThRTFI5aTFCTTdkbW1Id2djNkp1S3JCSEp0aWpCcmNWbzZsWmQ0MzVfa0JQaEdTeF9jakVT?oc=5",
+      "asOf": "2026-12-18T00:02:00+00:00"
+    },
+    {
+      "title": "首入指数样本 商业不动产REITs踏出“重要一步” - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzelVnYTgzYXlNM2xHSkIzRGtjaU16SldNeTBvZzJuYmRUOTRXdjM5em0zNlRHU2MtQkIyeEU2QnI4OEVRa3FKeXY1XzN6TTIwQkZ4ZnpkeWlpNVNY?oc=5",
+      "asOf": "2026-12-18T00:01:00+00:00"
+    },
+    {
+      "title": "今日视点：金融供给要与产业跃升同频共振 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiUVNJNmZsVjU5cEIwSVh0Wk1GWE9wdFRfQmR6XzBMQXZ0YVhnWG1lVVo1ZUxsWjdnRy02T1BWMFkwd2NNd2UtVUM4WEJfbnNEMU5KS0xDcWE1NGNN?oc=5",
+      "asOf": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "用好新型政策性金融工具 助力经济转型发展 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40bVNGbDBSek5wbzMyek01UGozRzhhd0hOLTJnV3BuTkdUbWU4TTNLUUxva3Uwc3RPT0wzb2dQY3pqWjBqSm9fbk43aGJneWsxMGszZkRlSzhZU2NX?oc=5",
+      "asOf": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "​锂电产业链投资逻辑转向 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N3ZPLUhFY01uYXI4V3R0ZThuZ3ZEc2tRWFBGZVo3MmpPeDhKNmRwTlNjN09XSUt3LXBXSjdJaURQMENIdzF4cGNJR29nY2o0ZVNENzVqSEttdnhl?oc=5",
+      "asOf": "2026-12-18T00:00:00+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "10年高增速后，绿色金融向何处去？ - 证券时报",
+      "published": "2026-12-18T00:25:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6MVgya3czVmdKLV83b2xLeTZSajNvcDBweGNEYl9wS1RYZUtDc2V0bGRoMW5RcGFHNUEwWFZWdHV5WkJyVXlhNVE5Nlh1bnZmWHp6aGZBeHh5U2I4?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "10年高增速后，绿色金融向何处去？ - 证券时报"
+    },
+    {
+      "event": "并购贷款成上市公司产业整合重要融资选项 - 证券时报",
+      "published": "2026-12-18T00:24:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SR1ljanBWU0ZwYmlWMkd4bUgyWGZYdldXQ2xFSlYyMVhNbW1QcmIwc2ppak4tV3U4bVp6RlltUVV2VHZJQzBNX203Rm43eGppVnh1azBkSUtyUjZS?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "并购贷款成上市公司产业整合重要融资选项 - 证券时报"
+    },
+    {
+      "event": "上市公司在绿色转型中培育新动能 - 证券时报",
+      "published": "2026-12-18T00:24:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDaUt1V29QejJaOEROTG10YmtzMXZ4MW40VHlQUWJHR2phZXp6V2lRa2dQajdEbWF1ZDV2dXZGNHVkVnYtVWJFalZwSUVMWFBLVDZ3ZFp5UlY5cnlN?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "上市公司在绿色转型中培育新动能 - 证券时报"
+    },
+    {
+      "event": "中信建投：草铵膦原药逐步转向卖方市场 后续有望表现较好的价格弹性 - 证券时报",
+      "published": "2026-12-18T00:05:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jUGZwaVRCOGhhNmp6dUlnLUd1ZWh6YTRYa3hUallUUlV6YWtodFhodlZCYmMySEM4dnJzTy1kNHJ1eklPMVEyTFpoZktmamd3cm1FWXVkckk4YVAz?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中信建投：草铵膦原药逐步转向卖方市场 后续有望表现较好的价格弹性 - 证券时报"
+    },
+    {
+      "event": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察 - 证券时报",
+      "published": "2026-12-18T00:02:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ubHFtVWV0SVVlWDZoUi00bnU5dk9kcjRtMzRzRkdSZFpGa0NjTHVIUy1udVB2bmdhX1dOMjQ1eFdlMmRLZms3alZXOVRKN1VhV2x3ODkyelBXcGNZ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "开放大门越开越大 制度红利越来越实——海南自贸港封关运作周岁观察 - 证券时报"
+    },
+    {
+      "event": "从送包裹到“卖保单” 物流企业跨界保险赛道 - 证券时报",
+      "published": "2026-12-18T00:02:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYlEtelhjc1hOMENJRERqUHJHWFZMeEN3eURRckt4MThRTFI5aTFCTTdkbW1Id2djNkp1S3JCSEp0aWpCcmNWbzZsWmQ0MzVfa0JQaEdTeF9jakVT?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "从送包裹到“卖保单” 物流企业跨界保险赛道 - 证券时报"
+    },
+    {
+      "event": "首入指数样本 商业不动产REITs踏出“重要一步” - 证券时报",
+      "published": "2026-12-18T00:01:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzelVnYTgzYXlNM2xHSkIzRGtjaU16SldNeTBvZzJuYmRUOTRXdjM5em0zNlRHU2MtQkIyeEU2QnI4OEVRa3FKeXY1XzN6TTIwQkZ4ZnpkeWlpNVNY?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "首入指数样本 商业不动产REITs踏出“重要一步” - 证券时报"
+    },
+    {
+      "event": "今日视点：金融供给要与产业跃升同频共振 - 证券时报",
+      "published": "2026-12-18T00:00:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiUVNJNmZsVjU5cEIwSVh0Wk1GWE9wdFRfQmR6XzBMQXZ0YVhnWG1lVVo1ZUxsWjdnRy02T1BWMFkwd2NNd2UtVUM4WEJfbnNEMU5KS0xDcWE1NGNN?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "今日视点：金融供给要与产业跃升同频共振 - 证券时报"
+    },
+    {
+      "event": "用好新型政策性金融工具 助力经济转型发展 - 证券时报",
+      "published": "2026-12-18T00:00:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40bVNGbDBSek5wbzMyek01UGozRzhhd0hOLTJnV3BuTkdUbWU4TTNLUUxva3Uwc3RPT0wzb2dQY3pqWjBqSm9fbk43aGJneWsxMGszZkRlSzhZU2NX?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "用好新型政策性金融工具 助力经济转型发展 - 证券时报"
+    },
+    {
+      "event": "​锂电产业链投资逻辑转向 - 证券时报",
+      "published": "2026-12-18T00:00:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N3ZPLUhFY01uYXI4V3R0ZThuZ3ZEc2tRWFBGZVo3MmpPeDhKNmRwTlNjN09XSUt3LXBXSjdJaURQMENIdzF4cGNJR29nY2o0ZVNENzVqSEttdnhl?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "​锂电产业链投资逻辑转向 - 证券时报"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: HTTPError"
+    ]
+  }
+}
