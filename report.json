@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-18",
-  "date": "更新于北京时间 2026-12-18 11:04",
+  "date": "更新于北京时间 2026-12-18 13:03",
   "reportDate": "2026-12-18",
-  "updatedAt": "2026-12-18T11:04:40+08:00",
+  "updatedAt": "2026-12-18T13:03:21+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -22,7 +22,7 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "2026-12-16：6,974.08 点；较 2026-12-15 变化 +80.62 点。",
+          "summary": "2026-12-17：7,196.60 点；较 2026-12-16 变化 +222.52 点。",
           "paragraphs": [],
           "links": [
             {
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "106.62 点；变化 +0.90 点",
+          "summary": "106.05 点；变化 -0.57 点",
           "paragraphs": [
-            "观测日 2026-12-16；前值 105.72（2026-12-15）；来源：Yahoo Finance。"
+            "观测日 2026-12-17；前值 106.62（2026-12-16）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "6,974.08 点；变化 +80.62 点",
+          "summary": "7,196.60 点；变化 +222.52 点",
           "paragraphs": [
-            "观测日 2026-12-16；前值 6,893.46（2026-12-15）；来源：Yahoo Finance。"
+            "观测日 2026-12-17；前值 6,974.08（2026-12-16）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "23,448.50 点；变化 +342.07 点",
+          "summary": "24,420.18 点；变化 +971.68 点",
           "paragraphs": [
-            "观测日 2026-12-16；前值 23,106.43（2026-12-15）；来源：Yahoo Finance。"
+            "观测日 2026-12-17；前值 23,448.50（2026-12-16）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,17 +177,46 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "习近平总书记关切事｜沃野千里产业兴",
+          "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T08:56:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：乡村振兴千头万绪，切入点在哪里？习近平总书记讲得明确：“产业振兴是乡村振兴的重中之重，也是实际工作的切入点。”"
+            "发布时间：2026-12-18T11:51:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/844456"
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/844505"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "海南板块，多股涨停",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T11:27:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/844496"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "华尔街科技老将，清仓英伟达",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-18T10:41:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/844480"
             }
           ]
         },
@@ -197,29 +226,12 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-18T08:25:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上海证券交易所投资者服务热线（400-8888-400）开通已满20周年。但许多人一定想不到，20年来这条热线“长盛不衰”的问题是什么。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/844432"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "岁末“超级央行周”“鹰”声来袭",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-18T08:11:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：在上周美联储加息之后，北京时间12月17日晚间，欧洲央行宣布加息25个基点。日本央行也将在18日公布最新利率决议，从市场预期来看，加息已是“板上钉钉”。英国央行意外维持基准利率在4%不变，但暗示最早可能在明年2月再次加息。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/844438"
             }
           ]
         },
@@ -229,103 +241,87 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-18T08:11:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上海证券报记者近日梳理发现，今年保险股投资呈现两大特点：一边是上市险企董监高频频增持，一边是上市险企之间互相投资趋势明显。这些最了解保险公司的内行纷纷用真金白银“投票”，表现出对保险股投资价值的看好。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/844437"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "“六张网”引领稳投资“量质并进”",
+          "title": "岁末“超级央行周”“鹰”声来袭",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T07:37:00+08:00；来源：上海证券报。",
+            "发布时间：2026-12-18T08:11:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/844418"
+              "url": "https://www.cnstock.com/commonDetail/844438"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "\"2026夜游经济发展大会\"求解夜游焕新提质之道 - 新华网",
+          "title": "中信建投：目前国内肿瘤mRNA疫苗研发正加速追赶 相关企业及产业链公司有望受益 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T02:55:38+00:00；来源：新华网。",
+            "发布时间：2026-12-18T04:34:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3ZaQU1hRGRRMGZuT3BrTTRGVEpNYjl5WVdsZnQyZkU5MXpLVGVlUjMxeDIyTXJMYWtOZXpfN0xpaXNWLXlaQTlsSVJmV0NQQkVHSWM0Vjg2RWF1U2c3NGFUQnZIdkc0NkpKdnlsd1pQOUxWZG9CVUZFYlhwdDdGOA?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VzBuRW5tQjVSUW1hTzhGV3dTMVphd0xXd05BaHRlVXBfcEhhTlVTa2U2dW50SjlralpvQnpFc1hidVRIQ01udnJBdTdNV1pvLVRXcDRnQUpvbWZz?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "创新为何“甬”跃——宁波跑出新型工业化加速度一线观察 - 新华网",
+          "title": "一家国有大行的跨境金融新图景 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T02:51:25+00:00；来源：新华网。",
+            "发布时间：2026-12-18T04:16:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vRTZ5Rmw1STJ4S0dkclprbWJ2Qi1hRWF4U1h4bDZmOXFQSU9HbXhGYlAxaUVXZFozdjNIWlZzdVNoblB0LWJzM004bmpINXV1djU5M1VVeUFWZ1NoMzVnLUVlVW50d1dDblpxbkFrSUFFYWZBVVE?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ybks5Sm5XVEVNVmJsb1FoWHdkWWxwTTVzMFYyaVZtZUJHQnJkWF9Kc3Flbm4tUkxGRWxTOENiVzlIb3hyLTljVkxJSy1zZVRhOHZobkVNZE96SFJ6?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "第二届国家质量强国专家论坛在京举办 - 证券时报",
+          "title": "新和成：天津尼龙产业链项目预计2027年建成投产 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T02:40:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-18T04:00:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XQXNaUXhPNzBfQWp2aUZ2S0ZQb3BTVTFBZ0s5OXI4WDdGQWhDVl9SdkVzRVQ4YnhnYTBuclhJSWhrYmtfVHplZUJyb0k0VEVCVWs4Tkx2X3dJelU2?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1teXRkdUdDUElPazBvcmwzTDQ4d3Q5ejNmMGw1dkJ0bWdjT2JnRUJuNndaekZzcTdsN2hCaS16eGhic3gzQUVQLTZ4QXdBSURfa0Nia193ODJmckwt?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "超百万手封单！002617，直线1分钟涨停 - 证券时报",
+          "title": "东南网架：目前化纤业务总产能是50万吨，未来不会继续扩产 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T02:32:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-18T03:59:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15cUQ2ZVROano5SEVwbndOcm1XWTYyWU12andqNGZQaVVzb0dkQ3lmUUxVSmcyZ2F4VFJNcTRuMk85VkllRUpsdkp4a1VqSTBFc0tEZEMxRXRDMUxL?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "把“就业优先”落到实处——从“百万英才汇南粤”2026秋招会看广东引才聚才实践 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-18T02:26:04+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81Si1zWE0zeTlnMnNULURXQ2xRM0Rkc2Z0VUdHRjFsTXVNOC0yd0xTYjUtN2h6eGVoYlBhQUhVMnRtc2JKVzhWbzRMRjA5NjVjZFpXdGdKNHBvMnowM2lHYm5QYTBwaDIxRWh4d3J4RElSUlhqRmc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wLXB5Y3JlZ3VOTUJGaGxnaURGaml4Q084UnlpdVAxTE5LMW95WWRUOWVUMWt4Qy1MUXMyeVBxY2dJOXF0R2VwYU82d2s5aXZwSGhVVUZxSTd2N0JC?oc=5"
             }
           ]
         }
@@ -357,7 +353,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-15 前值 6893.4600，2026-12-16 现值 6974.0801，变化 +80.6201。",
+            "本期实例：标普 500 指数，2026-12-16 前值 6974.0801，2026-12-17 现值 7196.6001，变化 +222.5200。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -390,25 +386,25 @@
     {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-16"
+      "asOf": "2026-12-17"
     },
     {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-16"
+      "asOf": "2026-12-17"
     },
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-16"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-17"
     },
     {
       "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-17"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-17"
     },
@@ -418,9 +414,19 @@
       "asOf": "2026-12-15"
     },
     {
-      "title": "习近平总书记关切事｜沃野千里产业兴",
-      "url": "https://www.cnstock.com/commonDetail/844456",
-      "asOf": "2026-12-18T08:56:00+08:00"
+      "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
+      "url": "https://www.cnstock.com/commonDetail/844505",
+      "asOf": "2026-12-18T11:51:00+08:00"
+    },
+    {
+      "title": "海南板块，多股涨停",
+      "url": "https://www.cnstock.com/commonDetail/844496",
+      "asOf": "2026-12-18T11:27:00+08:00"
+    },
+    {
+      "title": "华尔街科技老将，清仓英伟达",
+      "url": "https://www.cnstock.com/commonDetail/844480",
+      "asOf": "2026-12-18T10:41:00+08:00"
     },
     {
       "title": "“您有所问，我必有应”——记上交所投资者服务热线开通20周年",
@@ -428,61 +434,60 @@
       "asOf": "2026-12-18T08:25:00+08:00"
     },
     {
-      "title": "岁末“超级央行周”“鹰”声来袭",
-      "url": "https://www.cnstock.com/commonDetail/844438",
-      "asOf": "2026-12-18T08:11:00+08:00"
-    },
-    {
       "title": "谁在为保险股“投票”？",
       "url": "https://www.cnstock.com/commonDetail/844437",
       "asOf": "2026-12-18T08:11:00+08:00"
     },
     {
-      "title": "“六张网”引领稳投资“量质并进”",
-      "url": "https://www.cnstock.com/commonDetail/844418",
-      "asOf": "2026-12-18T07:37:00+08:00"
+      "title": "岁末“超级央行周”“鹰”声来袭",
+      "url": "https://www.cnstock.com/commonDetail/844438",
+      "asOf": "2026-12-18T08:11:00+08:00"
     },
     {
-      "title": "\"2026夜游经济发展大会\"求解夜游焕新提质之道 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3ZaQU1hRGRRMGZuT3BrTTRGVEpNYjl5WVdsZnQyZkU5MXpLVGVlUjMxeDIyTXJMYWtOZXpfN0xpaXNWLXlaQTlsSVJmV0NQQkVHSWM0Vjg2RWF1U2c3NGFUQnZIdkc0NkpKdnlsd1pQOUxWZG9CVUZFYlhwdDdGOA?oc=5",
-      "asOf": "2026-12-18T02:55:38+00:00"
+      "title": "中信建投：目前国内肿瘤mRNA疫苗研发正加速追赶 相关企业及产业链公司有望受益 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VzBuRW5tQjVSUW1hTzhGV3dTMVphd0xXd05BaHRlVXBfcEhhTlVTa2U2dW50SjlralpvQnpFc1hidVRIQ01udnJBdTdNV1pvLVRXcDRnQUpvbWZz?oc=5",
+      "asOf": "2026-12-18T04:34:00+00:00"
     },
     {
-      "title": "创新为何“甬”跃——宁波跑出新型工业化加速度一线观察 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vRTZ5Rmw1STJ4S0dkclprbWJ2Qi1hRWF4U1h4bDZmOXFQSU9HbXhGYlAxaUVXZFozdjNIWlZzdVNoblB0LWJzM004bmpINXV1djU5M1VVeUFWZ1NoMzVnLUVlVW50d1dDblpxbkFrSUFFYWZBVVE?oc=5",
-      "asOf": "2026-12-18T02:51:25+00:00"
+      "title": "一家国有大行的跨境金融新图景 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ybks5Sm5XVEVNVmJsb1FoWHdkWWxwTTVzMFYyaVZtZUJHQnJkWF9Kc3Flbm4tUkxGRWxTOENiVzlIb3hyLTljVkxJSy1zZVRhOHZobkVNZE96SFJ6?oc=5",
+      "asOf": "2026-12-18T04:16:00+00:00"
     },
     {
-      "title": "第二届国家质量强国专家论坛在京举办 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XQXNaUXhPNzBfQWp2aUZ2S0ZQb3BTVTFBZ0s5OXI4WDdGQWhDVl9SdkVzRVQ4YnhnYTBuclhJSWhrYmtfVHplZUJyb0k0VEVCVWs4Tkx2X3dJelU2?oc=5",
-      "asOf": "2026-12-18T02:40:00+00:00"
+      "title": "新和成：天津尼龙产业链项目预计2027年建成投产 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1teXRkdUdDUElPazBvcmwzTDQ4d3Q5ejNmMGw1dkJ0bWdjT2JnRUJuNndaekZzcTdsN2hCaS16eGhic3gzQUVQLTZ4QXdBSURfa0Nia193ODJmckwt?oc=5",
+      "asOf": "2026-12-18T04:00:00+00:00"
     },
     {
-      "title": "超百万手封单！002617，直线1分钟涨停 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15cUQ2ZVROano5SEVwbndOcm1XWTYyWU12andqNGZQaVVzb0dkQ3lmUUxVSmcyZ2F4VFJNcTRuMk85VkllRUpsdkp4a1VqSTBFc0tEZEMxRXRDMUxL?oc=5",
-      "asOf": "2026-12-18T02:32:00+00:00"
-    },
-    {
-      "title": "把“就业优先”落到实处——从“百万英才汇南粤”2026秋招会看广东引才聚才实践 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81Si1zWE0zeTlnMnNULURXQ2xRM0Rkc2Z0VUdHRjFsTXVNOC0yd0xTYjUtN2h6eGVoYlBhQUhVMnRtc2JKVzhWbzRMRjA5NjVjZFpXdGdKNHBvMnowM2lHYm5QYTBwaDIxRWh4d3J4RElSUlhqRmc?oc=5",
-      "asOf": "2026-12-18T02:26:04+00:00"
+      "title": "东南网架：目前化纤业务总产能是50万吨，未来不会继续扩产 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wLXB5Y3JlZ3VOTUJGaGxnaURGaml4Q084UnlpdVAxTE5LMW95WWRUOWVUMWt4Qy1MUXMyeVBxY2dJOXF0R2VwYU82d2s5aXZwSGhVVUZxSTd2N0JC?oc=5",
+      "asOf": "2026-12-18T03:59:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "习近平总书记关切事｜沃野千里产业兴",
-      "originalTitle": "习近平总书记关切事｜沃野千里产业兴",
-      "published": "2026-12-18T08:56:00+08:00",
+      "event": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
+      "originalTitle": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
+      "published": "2026-12-18T11:51:00+08:00",
       "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/844456",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/844456",
-        "retrievedAt": "2026-12-18T11:04:40.222186+08:00",
-        "sha256": "7a4e1792b8ac3c90cb80a66b924b76a31539ee51199eb69659e7d793b3a43eb1",
-        "paragraphCount": 33,
-        "excerpt": "乡村振兴千头万绪，切入点在哪里？习近平总书记讲得明确：“产业振兴是乡村振兴的重中之重，也是实际工作的切入点。”"
-      }
+      "url": "https://www.cnstock.com/commonDetail/844505",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "海南板块，多股涨停",
+      "originalTitle": "海南板块，多股涨停",
+      "published": "2026-12-18T11:27:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/844496",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "华尔街科技老将，清仓英伟达",
+      "originalTitle": "华尔街科技老将，清仓英伟达",
+      "published": "2026-12-18T10:41:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/844480",
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "“您有所问，我必有应”——记上交所投资者服务热线开通20周年",
@@ -490,29 +495,7 @@
       "published": "2026-12-18T08:25:00+08:00",
       "publisher": "上海证券报",
       "url": "https://www.cnstock.com/commonDetail/844432",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/844432",
-        "retrievedAt": "2026-12-18T11:04:40.222186+08:00",
-        "sha256": "591312886f1153b230cac07409ac64e4637efd174561b3a1c30a1a488cb4b7f4",
-        "paragraphCount": 35,
-        "excerpt": "上海证券交易所投资者服务热线（400-8888-400）开通已满20周年。但许多人一定想不到，20年来这条热线“长盛不衰”的问题是什么。"
-      }
-    },
-    {
-      "event": "岁末“超级央行周”“鹰”声来袭",
-      "originalTitle": "岁末“超级央行周”“鹰”声来袭",
-      "published": "2026-12-18T08:11:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/844438",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/844438",
-        "retrievedAt": "2026-12-18T11:04:40.222186+08:00",
-        "sha256": "43a07de6c4b0d5dfa054754b040a1359d19a727fb011922a5df5736aed5aa81f",
-        "paragraphCount": 17,
-        "excerpt": "在上周美联储加息之后，北京时间12月17日晚间，欧洲央行宣布加息25个基点。日本央行也将在18日公布最新利率决议，从市场预期来看，加息已是“板上钉钉”。英国央行意外维持基准利率在4%不变，但暗示最早可能在明年2月再次加息。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "谁在为保险股“投票”？",
@@ -520,62 +503,47 @@
       "published": "2026-12-18T08:11:00+08:00",
       "publisher": "上海证券报",
       "url": "https://www.cnstock.com/commonDetail/844437",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/844437",
-        "retrievedAt": "2026-12-18T11:04:40.222186+08:00",
-        "sha256": "04a16b63d6c2395afea312d43319c9a4ac3b873bc208f2b1a45dafc63f61634e",
-        "paragraphCount": 10,
-        "excerpt": "上海证券报记者近日梳理发现，今年保险股投资呈现两大特点：一边是上市险企董监高频频增持，一边是上市险企之间互相投资趋势明显。这些最了解保险公司的内行纷纷用真金白银“投票”，表现出对保险股投资价值的看好。"
-      }
-    },
-    {
-      "event": "“六张网”引领稳投资“量质并进”",
-      "originalTitle": "“六张网”引领稳投资“量质并进”",
-      "published": "2026-12-18T07:37:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/844418",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "\"2026夜游经济发展大会\"求解夜游焕新提质之道 - 新华网",
-      "published": "2026-12-18T02:55:38+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3ZaQU1hRGRRMGZuT3BrTTRGVEpNYjl5WVdsZnQyZkU5MXpLVGVlUjMxeDIyTXJMYWtOZXpfN0xpaXNWLXlaQTlsSVJmV0NQQkVHSWM0Vjg2RWF1U2c3NGFUQnZIdkc0NkpKdnlsd1pQOUxWZG9CVUZFYlhwdDdGOA?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "\"2026夜游经济发展大会\"求解夜游焕新提质之道 - 新华网"
+      "event": "岁末“超级央行周”“鹰”声来袭",
+      "originalTitle": "岁末“超级央行周”“鹰”声来袭",
+      "published": "2026-12-18T08:11:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/844438",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "创新为何“甬”跃——宁波跑出新型工业化加速度一线观察 - 新华网",
-      "published": "2026-12-18T02:51:25+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vRTZ5Rmw1STJ4S0dkclprbWJ2Qi1hRWF4U1h4bDZmOXFQSU9HbXhGYlAxaUVXZFozdjNIWlZzdVNoblB0LWJzM004bmpINXV1djU5M1VVeUFWZ1NoMzVnLUVlVW50d1dDblpxbkFrSUFFYWZBVVE?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "创新为何“甬”跃——宁波跑出新型工业化加速度一线观察 - 新华网"
-    },
-    {
-      "event": "第二届国家质量强国专家论坛在京举办 - 证券时报",
-      "published": "2026-12-18T02:40:00+00:00",
+      "event": "中信建投：目前国内肿瘤mRNA疫苗研发正加速追赶 相关企业及产业链公司有望受益 - 证券时报",
+      "published": "2026-12-18T04:34:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XQXNaUXhPNzBfQWp2aUZ2S0ZQb3BTVTFBZ0s5OXI4WDdGQWhDVl9SdkVzRVQ4YnhnYTBuclhJSWhrYmtfVHplZUJyb0k0VEVCVWs4Tkx2X3dJelU2?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00VzBuRW5tQjVSUW1hTzhGV3dTMVphd0xXd05BaHRlVXBfcEhhTlVTa2U2dW50SjlralpvQnpFc1hidVRIQ01udnJBdTdNV1pvLVRXcDRnQUpvbWZz?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "第二届国家质量强国专家论坛在京举办 - 证券时报"
+      "originalTitle": "中信建投：目前国内肿瘤mRNA疫苗研发正加速追赶 相关企业及产业链公司有望受益 - 证券时报"
     },
     {
-      "event": "超百万手封单！002617，直线1分钟涨停 - 证券时报",
-      "published": "2026-12-18T02:32:00+00:00",
+      "event": "一家国有大行的跨境金融新图景 - 证券时报",
+      "published": "2026-12-18T04:16:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15cUQ2ZVROano5SEVwbndOcm1XWTYyWU12andqNGZQaVVzb0dkQ3lmUUxVSmcyZ2F4VFJNcTRuMk85VkllRUpsdkp4a1VqSTBFc0tEZEMxRXRDMUxL?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ybks5Sm5XVEVNVmJsb1FoWHdkWWxwTTVzMFYyaVZtZUJHQnJkWF9Kc3Flbm4tUkxGRWxTOENiVzlIb3hyLTljVkxJSy1zZVRhOHZobkVNZE96SFJ6?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "超百万手封单！002617，直线1分钟涨停 - 证券时报"
+      "originalTitle": "一家国有大行的跨境金融新图景 - 证券时报"
     },
     {
-      "event": "把“就业优先”落到实处——从“百万英才汇南粤”2026秋招会看广东引才聚才实践 - 新华网",
-      "published": "2026-12-18T02:26:04+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81Si1zWE0zeTlnMnNULURXQ2xRM0Rkc2Z0VUdHRjFsTXVNOC0yd0xTYjUtN2h6eGVoYlBhQUhVMnRtc2JKVzhWbzRMRjA5NjVjZFpXdGdKNHBvMnowM2lHYm5QYTBwaDIxRWh4d3J4RElSUlhqRmc?oc=5",
+      "event": "新和成：天津尼龙产业链项目预计2027年建成投产 - 证券时报",
+      "published": "2026-12-18T04:00:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1teXRkdUdDUElPazBvcmwzTDQ4d3Q5ejNmMGw1dkJ0bWdjT2JnRUJuNndaekZzcTdsN2hCaS16eGhic3gzQUVQLTZ4QXdBSURfa0Nia193ODJmckwt?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "把“就业优先”落到实处——从“百万英才汇南粤”2026秋招会看广东引才聚才实践 - 新华网"
+      "originalTitle": "新和成：天津尼龙产业链项目预计2027年建成投产 - 证券时报"
+    },
+    {
+      "event": "东南网架：目前化纤业务总产能是50万吨，未来不会继续扩产 - 证券时报",
+      "published": "2026-12-18T03:59:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wLXB5Y3JlZ3VOTUJGaGxnaURGaml4Q084UnlpdVAxTE5LMW95WWRUOWVUMWt4Qy1MUXMyeVBxY2dJOXF0R2VwYU82d2s5aXZwSGhVVUZxSTd2N0JC?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "东南网架：目前化纤业务总产能是50万吨，未来不会继续扩产 - 证券时报"
     }
   ],
   "quality": {
@@ -589,6 +557,11 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError"
     ]
   }
