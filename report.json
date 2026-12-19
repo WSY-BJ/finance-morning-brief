@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-18",
-  "date": "更新于北京时间 2026-12-18 18:33",
-  "reportDate": "2026-12-18",
-  "updatedAt": "2026-12-18T18:33:56+08:00",
+  "edition": "财经晨报 · 2026-12-19",
+  "date": "更新于北京时间 2026-12-19 08:26",
+  "reportDate": "2026-12-19",
+  "updatedAt": "2026-12-19T08:26:34+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-18 财经资料（待核验）",
+    "title": "2026-12-19 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -34,7 +34,7 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-17：4.99 %；较 2026-12-16 变化 +0.09 个百分点。",
+          "summary": "2026-12-18：4.98 %；较 2026-12-17 变化 -0.01 个百分点。",
           "paragraphs": [],
           "links": [
             {
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-15：83.33 美元/桶；较 2026-12-14 变化 -0.95 美元/桶。",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-17：89.66 美元/桶；较 2026-12-16 变化 +3.48 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -65,24 +65,24 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "83.33 美元/桶；变化 -0.95 美元/桶",
+          "title": "Brent 原油期货",
+          "summary": "89.66 美元/桶；变化 +3.48 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-15；前值 84.28（2026-12-14）；来源：FRED / 原始发布机构。"
+            "观测日 2026-12-17；前值 86.18（2026-12-16）；来源：Yahoo Finance。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         },
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.81 %；变化 +0.10 个百分点",
+          "summary": "4.81 %；变化 +0.00 个百分点",
           "paragraphs": [
-            "观测日 2026-12-17；前值 4.71（2026-12-16）；来源：美国财政部。"
+            "观测日 2026-12-18；前值 4.81（2026-12-17）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -94,9 +94,9 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "4.99 %；变化 +0.09 个百分点",
+          "summary": "4.98 %；变化 -0.01 个百分点",
           "paragraphs": [
-            "观测日 2026-12-17；前值 4.90（2026-12-16）；来源：美国财政部。"
+            "观测日 2026-12-18；前值 4.99（2026-12-17）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -150,9 +150,9 @@
         {
           "type": "explainer",
           "title": "美元兑人民币",
-          "summary": "6.7110 人民币/美元；变化 +0.0106 人民币/美元",
+          "summary": "6.7052 人民币/美元；变化 -0.0058 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-17；前值 6.7004（2026-12-16）；来源：Yahoo Finance。"
+            "观测日 2026-12-18；前值 6.7110（2026-12-17）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "九部门发布人形机器人产业标准体系建设指南",
+          "title": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T16:52:00+08:00；来源：新华社。",
+            "发布时间：2026-12-19T00:02:08+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/844605"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "财政部：1-11月证券交易印花税2675亿元 同比增长44.2%",
+          "title": "A股缩量震荡 机器人产业链全线活跃 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T16:06:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/844576"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBNGlLTU13NnFiLXpMSC1CSWpOSHhMWWZVdXRqdm05TmgwSTVrYnJtcVdGVlJjWjctZWV2cUZqTWp0bDJIdnRRakVObkhZb0VuSlRIR2pSdU9udmxE?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
+          "title": "贸易壁垒难挡全球汽车产业技术迭代 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T11:51:00+08:00；来源：新华社。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/844505"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSazYwM2x4anA4bEt3RHN3NlJ4SmJFdURyQW1adkF3dzBVbDA2ZGlVVWVMX3JHYWxTYk5SOFRoeFhsa2o0czNJbWRPMzhlcktvemN3Q1YteS1LOVQx?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华时评丨海南自贸港建设离不开决心、信心与耐心 - 新华网",
+          "title": "北方稀土取得两公司控制权 提升产业链竞争优势 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T10:25:33+00:00；来源：新华网。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0llb20tNDBsbWVoSnNxQnJpS0FJRTd2OENNNGpHM2lBaDdmVHprN2hvTnlNQ1pKLUxoaVJGN0hoa0FRQW9iSkwxS256bzJyNDRWMkJfTy1nUENwWEppT1RsTzk4b3pIMlpLdWVIZEF6VFRZN1JjamsyUThubm9zTXlB?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oUHZCaXd6QTRIQWo1cXc4eGRCQnkzbTg0RWtmR3hNS3RJa3F5ZTZlTTQzNjhWYlhTMnhZZUlQM3dLX0ttWlJzdlpvYmdjMFRRLWd2V0ZIeVoyd1NK?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "孟凡利会见马来西亚国会下议院议长佐哈里 - 证券时报",
+          "title": "人形机器人产业标准体系建设指南出炉 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T10:22:36+00:00；来源：证券时报。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LRWdYU2R5TXhvX2haQkdoY2lERmJINnZqWmlDSC1icVpGR2RZMzRMalJpWWRDSlMxaFJDZ0tZa2hjZlkzNFdjRXFIX3NmRGp0NElFNUJ6aXBVLVlz?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RQkcwSmkzVmtzVF9LUFltR1M3Qm9IMTUyS3l3TnBRWi1zNHAwZXNmLU9FSVpCdTVwLUh5NC1TS09LNXA4M3hURTNvRkw2dUtGQnpMR2FobXhvLS0y?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "热点问答丨伊朗寻求打破海上封锁 美伊对峙会否升级 - 新华网",
+          "title": "货币政策如何实现流动性充裕与供给优化？ - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T10:05:16+00:00；来源：新华网。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlVkViZnZrWXVUaHhDdWZmLUgzTjJaN3hjamh0TDBCOWJLY0lWUVZGWVNTZ19DNkVtNGJOMk8yZElja3drUjBXMUdkNTdaX1JSNWZ3aXFkMU1yZk1NVHI0Z1pUU3VZSndPaEgzcjdPVk84WUtqT2dnNnB2WmtjOVE?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55cUFFamFXejlGRmd5bW9sMXAwNmtDRERtVEVtcW9WMTRBQTdqcGFEcklkR3ZkVUl0NG9mNHZzdUJCWE83UGR0UEhybERWYjFqZHNfaklSOUZoUmpF?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "广东省支持小微企业融资协调工作机制专题培训在广州举办 - 证券时报",
+          "title": "国产算力聚势成链 跨域调度与异构适配打开应用空间 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T09:56:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GZDkzT0VFb0FRNjdoM0t6R25GUmM1QlBzNGFfRjEwbDZuc3Y2ZjVDcTJfWnExUVczcU1MLTdtMnF5UDVCT09JRTNYNkNGS1QxR3pjSU1MNzdLTWxm?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxbGFqb3dmOTRyenpQYVBkZkdHU2FJUXhMQWplTjZEaTlIakRkcDFJdVdnN0ZQU2pLYnFVSS10OVJKb21IQnJnLWhCeTJtTTd3MDltX1hrOFcxQUZw?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "广药集团赴马来西亚交流 携手多方共拓大健康与医药市场 - 证券时报",
+          "title": "超长猪周期磨底 多方发力稳肉价 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T09:54:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XYUtVUUtiZGpnNEJiN3ZDR0t0ZzkyUmR5MXJxNVN0MFo1RjhEOTZOd1RsYWluZ2xvRFB0MnJDLW96VllwRzkwVTVlRm9JMjJCM0FtRVZvemFidzcy?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UdmVXNGVCeEhFMWY1bDJMVGpLUXRWbTIzUmVhNnBsRFB5OTRJR1VNblpwSVdjT2h1SUN5WF9HWDNOTE1kd2pUekwtTVRWZkhCZGgxYktheHhuMTNn?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "健康中国共行动丨专家呼吁：聚焦患者多元诉求，构筑慢病健康支持体系 - 新华网",
+          "title": "具身智能仍是调研主线 资本动向与前沿验证受关注 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T09:34:16+00:00；来源：新华网。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnhWb3BQbWthMzg5bWdzVjVBS2d1akxSTW41Z2M3SVFlNEVYQzFaWnpILUp2Yl9DSlIzbk91U1R5YnVMQUl6UUNvY2h2YXpPYmxuWU4zR0JVaG9pblBybTcxQ21VS3Bmdno3TXpsVTdFNmVPNlE3N3djMEtrc1hrWQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeHNSZnNqUUVNYzV4THI5MFljaW9FbmZTZTR0cDd6dkxEZ1A5VjB4Yk1vcDh4aVJFSjE2Mm5GU0tTSlpJTWpuX0VMRWJDSF95WmVtNlMyZlJCa29r?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "1至11月全国铁路发送旅客45亿人次 - 新华网",
+          "title": "【图片新闻】国产超大直径海底隧道盾构机“甬安号”长沙下线 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-18T09:22:27+00:00；来源：新华网。",
+            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ocjc4NHg5dTBGQ2V2amt0SXhrbWROX1NQWng2bmVNek9vdzdmTGU1MjJyaUloV25QQkdGR3BKNmdqaXVGUlF2aTFVTTE2QUw4bFRCRHRUQXlZdV9CMjNLaXljS1ZIM1VhUmtvNkpJS0hJdk9Lbkk0?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CTTlMZmlmOVlPWVhFcHdkbjVoWXZ5VnV1b0laMXp0M090dHJ1TlZDMTRsclYzenB0V2JLSjZxOXNNcmR3NDJvS3lFMVgyNEZZSnNYLWtBb2g3N1Zr?oc=5"
             }
           ]
         }
@@ -345,7 +345,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 71 课：情景分析",
+      "title": "第 72 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -389,161 +389,161 @@
       "asOf": "2026-12-17"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-17"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-17"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-17"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-18"
     },
     {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-17"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-15"
+      "title": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5",
+      "asOf": "2026-12-19T00:02:08+00:00"
     },
     {
-      "title": "九部门发布人形机器人产业标准体系建设指南",
-      "url": "https://www.cnstock.com/commonDetail/844605",
-      "asOf": "2026-12-18T16:52:00+08:00"
+      "title": "A股缩量震荡 机器人产业链全线活跃 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBNGlLTU13NnFiLXpMSC1CSWpOSHhMWWZVdXRqdm05TmgwSTVrYnJtcVdGVlJjWjctZWV2cUZqTWp0bDJIdnRRakVObkhZb0VuSlRIR2pSdU9udmxE?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     },
     {
-      "title": "财政部：1-11月证券交易印花税2675亿元 同比增长44.2%",
-      "url": "https://www.cnstock.com/commonDetail/844576",
-      "asOf": "2026-12-18T16:06:00+08:00"
+      "title": "贸易壁垒难挡全球汽车产业技术迭代 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSazYwM2x4anA4bEt3RHN3NlJ4SmJFdURyQW1adkF3dzBVbDA2ZGlVVWVMX3JHYWxTYk5SOFRoeFhsa2o0czNJbWRPMzhlcktvemN3Q1YteS1LOVQx?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     },
     {
-      "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
-      "url": "https://www.cnstock.com/commonDetail/844505",
-      "asOf": "2026-12-18T11:51:00+08:00"
+      "title": "北方稀土取得两公司控制权 提升产业链竞争优势 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oUHZCaXd6QTRIQWo1cXc4eGRCQnkzbTg0RWtmR3hNS3RJa3F5ZTZlTTQzNjhWYlhTMnhZZUlQM3dLX0ttWlJzdlpvYmdjMFRRLWd2V0ZIeVoyd1NK?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     },
     {
-      "title": "新华时评丨海南自贸港建设离不开决心、信心与耐心 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0llb20tNDBsbWVoSnNxQnJpS0FJRTd2OENNNGpHM2lBaDdmVHprN2hvTnlNQ1pKLUxoaVJGN0hoa0FRQW9iSkwxS256bzJyNDRWMkJfTy1nUENwWEppT1RsTzk4b3pIMlpLdWVIZEF6VFRZN1JjamsyUThubm9zTXlB?oc=5",
-      "asOf": "2026-12-18T10:25:33+00:00"
+      "title": "人形机器人产业标准体系建设指南出炉 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RQkcwSmkzVmtzVF9LUFltR1M3Qm9IMTUyS3l3TnBRWi1zNHAwZXNmLU9FSVpCdTVwLUh5NC1TS09LNXA4M3hURTNvRkw2dUtGQnpMR2FobXhvLS0y?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     },
     {
-      "title": "孟凡利会见马来西亚国会下议院议长佐哈里 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LRWdYU2R5TXhvX2haQkdoY2lERmJINnZqWmlDSC1icVpGR2RZMzRMalJpWWRDSlMxaFJDZ0tZa2hjZlkzNFdjRXFIX3NmRGp0NElFNUJ6aXBVLVlz?oc=5",
-      "asOf": "2026-12-18T10:22:36+00:00"
+      "title": "货币政策如何实现流动性充裕与供给优化？ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55cUFFamFXejlGRmd5bW9sMXAwNmtDRERtVEVtcW9WMTRBQTdqcGFEcklkR3ZkVUl0NG9mNHZzdUJCWE83UGR0UEhybERWYjFqZHNfaklSOUZoUmpF?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     },
     {
-      "title": "热点问答丨伊朗寻求打破海上封锁 美伊对峙会否升级 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlVkViZnZrWXVUaHhDdWZmLUgzTjJaN3hjamh0TDBCOWJLY0lWUVZGWVNTZ19DNkVtNGJOMk8yZElja3drUjBXMUdkNTdaX1JSNWZ3aXFkMU1yZk1NVHI0Z1pUU3VZSndPaEgzcjdPVk84WUtqT2dnNnB2WmtjOVE?oc=5",
-      "asOf": "2026-12-18T10:05:16+00:00"
+      "title": "国产算力聚势成链 跨域调度与异构适配打开应用空间 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxbGFqb3dmOTRyenpQYVBkZkdHU2FJUXhMQWplTjZEaTlIakRkcDFJdVdnN0ZQU2pLYnFVSS10OVJKb21IQnJnLWhCeTJtTTd3MDltX1hrOFcxQUZw?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     },
     {
-      "title": "广东省支持小微企业融资协调工作机制专题培训在广州举办 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GZDkzT0VFb0FRNjdoM0t6R25GUmM1QlBzNGFfRjEwbDZuc3Y2ZjVDcTJfWnExUVczcU1MLTdtMnF5UDVCT09JRTNYNkNGS1QxR3pjSU1MNzdLTWxm?oc=5",
-      "asOf": "2026-12-18T09:56:00+00:00"
+      "title": "超长猪周期磨底 多方发力稳肉价 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UdmVXNGVCeEhFMWY1bDJMVGpLUXRWbTIzUmVhNnBsRFB5OTRJR1VNblpwSVdjT2h1SUN5WF9HWDNOTE1kd2pUekwtTVRWZkhCZGgxYktheHhuMTNn?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     },
     {
-      "title": "广药集团赴马来西亚交流 携手多方共拓大健康与医药市场 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XYUtVUUtiZGpnNEJiN3ZDR0t0ZzkyUmR5MXJxNVN0MFo1RjhEOTZOd1RsYWluZ2xvRFB0MnJDLW96VllwRzkwVTVlRm9JMjJCM0FtRVZvemFidzcy?oc=5",
-      "asOf": "2026-12-18T09:54:00+00:00"
+      "title": "具身智能仍是调研主线 资本动向与前沿验证受关注 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeHNSZnNqUUVNYzV4THI5MFljaW9FbmZTZTR0cDd6dkxEZ1A5VjB4Yk1vcDh4aVJFSjE2Mm5GU0tTSlpJTWpuX0VMRWJDSF95WmVtNlMyZlJCa29r?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     },
     {
-      "title": "健康中国共行动丨专家呼吁：聚焦患者多元诉求，构筑慢病健康支持体系 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnhWb3BQbWthMzg5bWdzVjVBS2d1akxSTW41Z2M3SVFlNEVYQzFaWnpILUp2Yl9DSlIzbk91U1R5YnVMQUl6UUNvY2h2YXpPYmxuWU4zR0JVaG9pblBybTcxQ21VS3Bmdno3TXpsVTdFNmVPNlE3N3djMEtrc1hrWQ?oc=5",
-      "asOf": "2026-12-18T09:34:16+00:00"
-    },
-    {
-      "title": "1至11月全国铁路发送旅客45亿人次 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ocjc4NHg5dTBGQ2V2amt0SXhrbWROX1NQWng2bmVNek9vdzdmTGU1MjJyaUloV25QQkdGR3BKNmdqaXVGUlF2aTFVTTE2QUw4bFRCRHRUQXlZdV9CMjNLaXljS1ZIM1VhUmtvNkpJS0hJdk9Lbkk0?oc=5",
-      "asOf": "2026-12-18T09:22:27+00:00"
+      "title": "【图片新闻】国产超大直径海底隧道盾构机“甬安号”长沙下线 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CTTlMZmlmOVlPWVhFcHdkbjVoWXZ5VnV1b0laMXp0M090dHJ1TlZDMTRsclYzenB0V2JLSjZxOXNNcmR3NDJvS3lFMVgyNEZZSnNYLWtBb2g3N1Zr?oc=5",
+      "asOf": "2026-12-18T23:55:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "九部门发布人形机器人产业标准体系建设指南",
-      "originalTitle": "九部门发布人形机器人产业标准体系建设指南",
-      "published": "2026-12-18T16:52:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/844605",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "财政部：1-11月证券交易印花税2675亿元 同比增长44.2%",
-      "originalTitle": "财政部：1-11月证券交易印花税2675亿元 同比增长44.2%",
-      "published": "2026-12-18T16:06:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/844576",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
-      "originalTitle": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示 李强出席会议并讲话",
-      "published": "2026-12-18T11:51:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/844505",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "新华时评丨海南自贸港建设离不开决心、信心与耐心 - 新华网",
-      "published": "2026-12-18T10:25:33+00:00",
+      "event": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网",
+      "published": "2026-12-19T00:02:08+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0llb20tNDBsbWVoSnNxQnJpS0FJRTd2OENNNGpHM2lBaDdmVHprN2hvTnlNQ1pKLUxoaVJGN0hoa0FRQW9iSkwxS256bzJyNDRWMkJfTy1nUENwWEppT1RsTzk4b3pIMlpLdWVIZEF6VFRZN1JjamsyUThubm9zTXlB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "新华时评丨海南自贸港建设离不开决心、信心与耐心 - 新华网"
+      "originalTitle": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网"
     },
     {
-      "event": "孟凡利会见马来西亚国会下议院议长佐哈里 - 证券时报",
-      "published": "2026-12-18T10:22:36+00:00",
+      "event": "A股缩量震荡 机器人产业链全线活跃 - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LRWdYU2R5TXhvX2haQkdoY2lERmJINnZqWmlDSC1icVpGR2RZMzRMalJpWWRDSlMxaFJDZ0tZa2hjZlkzNFdjRXFIX3NmRGp0NElFNUJ6aXBVLVlz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBNGlLTU13NnFiLXpMSC1CSWpOSHhMWWZVdXRqdm05TmgwSTVrYnJtcVdGVlJjWjctZWV2cUZqTWp0bDJIdnRRakVObkhZb0VuSlRIR2pSdU9udmxE?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "孟凡利会见马来西亚国会下议院议长佐哈里 - 证券时报"
+      "originalTitle": "A股缩量震荡 机器人产业链全线活跃 - 证券时报"
     },
     {
-      "event": "热点问答丨伊朗寻求打破海上封锁 美伊对峙会否升级 - 新华网",
-      "published": "2026-12-18T10:05:16+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlVkViZnZrWXVUaHhDdWZmLUgzTjJaN3hjamh0TDBCOWJLY0lWUVZGWVNTZ19DNkVtNGJOMk8yZElja3drUjBXMUdkNTdaX1JSNWZ3aXFkMU1yZk1NVHI0Z1pUU3VZSndPaEgzcjdPVk84WUtqT2dnNnB2WmtjOVE?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "热点问答丨伊朗寻求打破海上封锁 美伊对峙会否升级 - 新华网"
-    },
-    {
-      "event": "广东省支持小微企业融资协调工作机制专题培训在广州举办 - 证券时报",
-      "published": "2026-12-18T09:56:00+00:00",
+      "event": "贸易壁垒难挡全球汽车产业技术迭代 - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GZDkzT0VFb0FRNjdoM0t6R25GUmM1QlBzNGFfRjEwbDZuc3Y2ZjVDcTJfWnExUVczcU1MLTdtMnF5UDVCT09JRTNYNkNGS1QxR3pjSU1MNzdLTWxm?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSazYwM2x4anA4bEt3RHN3NlJ4SmJFdURyQW1adkF3dzBVbDA2ZGlVVWVMX3JHYWxTYk5SOFRoeFhsa2o0czNJbWRPMzhlcktvemN3Q1YteS1LOVQx?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "广东省支持小微企业融资协调工作机制专题培训在广州举办 - 证券时报"
+      "originalTitle": "贸易壁垒难挡全球汽车产业技术迭代 - 证券时报"
     },
     {
-      "event": "广药集团赴马来西亚交流 携手多方共拓大健康与医药市场 - 证券时报",
-      "published": "2026-12-18T09:54:00+00:00",
+      "event": "北方稀土取得两公司控制权 提升产业链竞争优势 - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XYUtVUUtiZGpnNEJiN3ZDR0t0ZzkyUmR5MXJxNVN0MFo1RjhEOTZOd1RsYWluZ2xvRFB0MnJDLW96VllwRzkwVTVlRm9JMjJCM0FtRVZvemFidzcy?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oUHZCaXd6QTRIQWo1cXc4eGRCQnkzbTg0RWtmR3hNS3RJa3F5ZTZlTTQzNjhWYlhTMnhZZUlQM3dLX0ttWlJzdlpvYmdjMFRRLWd2V0ZIeVoyd1NK?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "广药集团赴马来西亚交流 携手多方共拓大健康与医药市场 - 证券时报"
+      "originalTitle": "北方稀土取得两公司控制权 提升产业链竞争优势 - 证券时报"
     },
     {
-      "event": "健康中国共行动丨专家呼吁：聚焦患者多元诉求，构筑慢病健康支持体系 - 新华网",
-      "published": "2026-12-18T09:34:16+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnhWb3BQbWthMzg5bWdzVjVBS2d1akxSTW41Z2M3SVFlNEVYQzFaWnpILUp2Yl9DSlIzbk91U1R5YnVMQUl6UUNvY2h2YXpPYmxuWU4zR0JVaG9pblBybTcxQ21VS3Bmdno3TXpsVTdFNmVPNlE3N3djMEtrc1hrWQ?oc=5",
+      "event": "人形机器人产业标准体系建设指南出炉 - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RQkcwSmkzVmtzVF9LUFltR1M3Qm9IMTUyS3l3TnBRWi1zNHAwZXNmLU9FSVpCdTVwLUh5NC1TS09LNXA4M3hURTNvRkw2dUtGQnpMR2FobXhvLS0y?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "健康中国共行动丨专家呼吁：聚焦患者多元诉求，构筑慢病健康支持体系 - 新华网"
+      "originalTitle": "人形机器人产业标准体系建设指南出炉 - 证券时报"
     },
     {
-      "event": "1至11月全国铁路发送旅客45亿人次 - 新华网",
-      "published": "2026-12-18T09:22:27+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ocjc4NHg5dTBGQ2V2amt0SXhrbWROX1NQWng2bmVNek9vdzdmTGU1MjJyaUloV25QQkdGR3BKNmdqaXVGUlF2aTFVTTE2QUw4bFRCRHRUQXlZdV9CMjNLaXljS1ZIM1VhUmtvNkpJS0hJdk9Lbkk0?oc=5",
+      "event": "货币政策如何实现流动性充裕与供给优化？ - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55cUFFamFXejlGRmd5bW9sMXAwNmtDRERtVEVtcW9WMTRBQTdqcGFEcklkR3ZkVUl0NG9mNHZzdUJCWE83UGR0UEhybERWYjFqZHNfaklSOUZoUmpF?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "1至11月全国铁路发送旅客45亿人次 - 新华网"
+      "originalTitle": "货币政策如何实现流动性充裕与供给优化？ - 证券时报"
+    },
+    {
+      "event": "国产算力聚势成链 跨域调度与异构适配打开应用空间 - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxbGFqb3dmOTRyenpQYVBkZkdHU2FJUXhMQWplTjZEaTlIakRkcDFJdVdnN0ZQU2pLYnFVSS10OVJKb21IQnJnLWhCeTJtTTd3MDltX1hrOFcxQUZw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "国产算力聚势成链 跨域调度与异构适配打开应用空间 - 证券时报"
+    },
+    {
+      "event": "超长猪周期磨底 多方发力稳肉价 - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UdmVXNGVCeEhFMWY1bDJMVGpLUXRWbTIzUmVhNnBsRFB5OTRJR1VNblpwSVdjT2h1SUN5WF9HWDNOTE1kd2pUekwtTVRWZkhCZGgxYktheHhuMTNn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "超长猪周期磨底 多方发力稳肉价 - 证券时报"
+    },
+    {
+      "event": "具身智能仍是调研主线 资本动向与前沿验证受关注 - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VeHNSZnNqUUVNYzV4THI5MFljaW9FbmZTZTR0cDd6dkxEZ1A5VjB4Yk1vcDh4aVJFSjE2Mm5GU0tTSlpJTWpuX0VMRWJDSF95WmVtNlMyZlJCa29r?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "具身智能仍是调研主线 资本动向与前沿验证受关注 - 证券时报"
+    },
+    {
+      "event": "【图片新闻】国产超大直径海底隧道盾构机“甬安号”长沙下线 - 证券时报",
+      "published": "2026-12-18T23:55:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CTTlMZmlmOVlPWVhFcHdkbjVoWXZ5VnV1b0laMXp0M090dHJ1TlZDMTRsclYzenB0V2JLSjZxOXNNcmR3NDJvS3lFMVgyNEZZSnNYLWtBb2g3N1Zr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "【图片新闻】国产超大直径海底隧道盾构机“甬安号”长沙下线 - 证券时报"
     }
   ],
   "quality": {
@@ -556,12 +556,6 @@
     "unavailableIndicators": [
       "gold"
     ],
-    "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
-    ]
+    "unavailableNewsSources": []
   }
 }
