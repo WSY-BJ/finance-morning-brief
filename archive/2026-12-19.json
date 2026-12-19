@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-19",
-  "date": "更新于北京时间 2026-12-19 13:14",
+  "date": "更新于北京时间 2026-12-19 13:42",
   "reportDate": "2026-12-19",
-  "updatedAt": "2026-12-19T13:14:51+08:00",
+  "updatedAt": "2026-12-19T13:42:12+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-18：90.02 美元/桶；较 2026-12-17 变化 +0.36 美元/桶。",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-15：83.33 美元/桶；较 2026-12-14 变化 -0.95 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         }
@@ -65,15 +65,15 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "90.02 美元/桶；变化 +0.36 美元/桶",
+          "title": "Brent 原油现货",
+          "summary": "83.33 美元/桶；变化 -0.95 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-18；前值 89.66（2026-12-17）；来源：Yahoo Finance。"
+            "观测日 2026-12-15；前值 84.28（2026-12-14）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -177,6 +177,51 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "河南：支持符合条件的企业发行绿色债券 引导保险机构推广绿色保险产品 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T05:21:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlT1l2cGE0dnZybXhyRy03UlN5VG51bGdMVDVzeE51QUNkRG9zNS15LTBQVnF5VV9JSHZ4QzY0bEJxOGE2dWxITktDbnQ3LXRIQ1JmYm0yT09OemFl?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "厄瓜多尔沿海地区强降雨致11人死亡 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T05:18:51+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxMWkySzRDclhqNE4xME9wdWNlSGx5SDAyNGFUQThrV2ViZV91TGV6eXl0eTIwNGFYaU9WWEZKTHI3MkgtelNjYlROUHVHVy16SUUyaG1hLW9UaDRVVEEwMXJTUXNYcHRQMVRzWTcydU1yMElfWDJaUjB5VnpNb2c?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "河南：推进重型卡车、公共服务车辆等新能源更新替代 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T05:16:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fR3ZSQlRKdjRfV1N3WmlMQllrN0Vacmh5Z2VTV3V5VG5yeFZsN0tIalhzWEdoMHlfMnQ3OXo4WF90dWJjVzRZNm9qbzlpVHFrUDZiTno3NmNVc3Vu?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "昔日3000亿龙头，拉响风险警报！ - 证券时报",
           "summary": "",
           "paragraphs": [
@@ -187,6 +232,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wdHhERjdSUU9yZ0Z3TFBtTkc4SlFxaFFoc2JlcktzNzlSREhrdVRrTEJ0MEQ1WWFCUVItdWVLM2dKTHdIZDZDYW9Eb0VzZVYySXN0a284NzdkT2s2?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "厄瓜多尔强降雨导致11人死亡 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T04:49:44+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lU2ZXc2ZLQ01uM09VQ3dZT0xpanYxb0VzRzBla3dHWW5mYnhlLVgwV2U2ZEpHdm9HSTNvbFNOQjNrcWN2S1pxYzlKbWEzTVBUOGJlTnp5RE45VEZCdFVFZkh6eDFqMGJ2TzY4Tmw1NEVxUGRhNzFGMWNYRTU2OGs?oc=5"
             }
           ]
         },
@@ -210,13 +270,13 @@
           "title": "古巴修订《外国投资法》以改善外资营商环境 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-19T04:25:50+00:00；来源：新华网。",
+            "发布时间：2026-12-19T04:25:49+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EMDNvMG9TcnU4OVF4c1JQS2MyUEFwaWp4WDhwTzIxN3hlNVJIN09MdHA5Znkzc1dJUkdFVnNGOWd6ZE1yejNWNWtmWHlEVGRBRjlnbzBSZDlGZlA5UG1wTE5FNDdGeGQwajNLa2NjTDYxaFpFR3pvTXh5RzdybG8?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CRXZPelc1blVTZzVncjg5ZDB4bEVfNTUtbnJaWWlNQUNzendhaDN3U2xYMFFaNFNGMHV4SGlFUnQ1bGQ1ck9MWU1McU1IaTN3bWJDMzE2NFFMNW5EbFJoNXpUb0xpTHYzS21ZSUVESC1CN0Z5NFJF?oc=5"
             }
           ]
         },
@@ -262,66 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORGlaUVVEa1ZhTkpXOEp0U095VS1BbGlRMi0tczVrcktpSWN5STdSSUNvazNfVnpYSVVlUzk5U0FZeERfWFVrTkV6MTRLd2U4V3FNd1pKT1lmbEZDdGxzdWRnNzU0bU5Hdm9Kd0Qyb09jNFBYTTdvTjI4NE00QjhuNjFRbw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "启境汽车累计交付量破万 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-19T03:49:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QalVXWGtISVd0NUxybUtRbkQ5RXlMcHRYVmJhSm5lZlRTWHhoRi1nLTBhNXR4cVdPU3dDZ2VzcEZ0ak5CSmxwN3dhaWhROGx0SkFtVmUxM3U5TVVq?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "惠康科技：销售部门对2027年计划整体持乐观积极态度 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-19T03:43:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WemJPU05oeGJZQlI0M2hsZ3FBbnp2UHdFYXZtY1lyQ0hjQXB4RlBDaDdIQWV3VFFWXzVOMmtjeHRlU0g0aGIzN1ppWUJnbXBUdjdNWXF6cWxCNVU2?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "加拿大立法推动国防投资局转型为国有公司 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-19T02:47:08+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5b2ZSbHd5REltMWpMMXZJWmZQQUlpRndOeG84WUtqc1RMeEYyZ2VGX1R2SFhwM1o1Ni1jT2puM1hlbHNJQ1Q1NnBkSkRWcjF6UWFOSnVIbTZxVV8wcjZ5cHByRzl1Y2czZXdRbTBRcUxDeXY1VC1aT1ZaR282RXc?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "中央气象台12月19日10时发布暴雪黄色预警 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-19T02:31:38+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnpvNDBEYmdwSlpyRjJRMXlUUmRwRTNleWp2MjVNT1RCN0VfTzFYcUdKYUlDVnZqV3BPOW1LZ2EwMWUxS1lrT0NIcVM1bm9UTGJ4WG9aNzhFLXUwNnpkdlJmbG9KalJ0aWFOclMydHFSTlAtRnBwckZiNmtlQXFrblF1VQ?oc=5"
             }
           ]
         }
@@ -379,6 +379,11 @@
   ],
   "sources": [
     {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-18"
+    },
+    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-18"
@@ -389,18 +394,8 @@
       "asOf": "2026-12-18"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-18"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-18"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-18"
     },
     {
@@ -409,14 +404,39 @@
       "asOf": "2026-12-18"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-18"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-15"
+    },
+    {
+      "title": "河南：支持符合条件的企业发行绿色债券 引导保险机构推广绿色保险产品 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlT1l2cGE0dnZybXhyRy03UlN5VG51bGdMVDVzeE51QUNkRG9zNS15LTBQVnF5VV9JSHZ4QzY0bEJxOGE2dWxITktDbnQ3LXRIQ1JmYm0yT09OemFl?oc=5",
+      "asOf": "2026-12-19T05:21:00+00:00"
+    },
+    {
+      "title": "厄瓜多尔沿海地区强降雨致11人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxMWkySzRDclhqNE4xME9wdWNlSGx5SDAyNGFUQThrV2ViZV91TGV6eXl0eTIwNGFYaU9WWEZKTHI3MkgtelNjYlROUHVHVy16SUUyaG1hLW9UaDRVVEEwMXJTUXNYcHRQMVRzWTcydU1yMElfWDJaUjB5VnpNb2c?oc=5",
+      "asOf": "2026-12-19T05:18:51+00:00"
+    },
+    {
+      "title": "河南：推进重型卡车、公共服务车辆等新能源更新替代 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fR3ZSQlRKdjRfV1N3WmlMQllrN0Vacmh5Z2VTV3V5VG5yeFZsN0tIalhzWEdoMHlfMnQ3OXo4WF90dWJjVzRZNm9qbzlpVHFrUDZiTno3NmNVc3Vu?oc=5",
+      "asOf": "2026-12-19T05:16:00+00:00"
     },
     {
       "title": "昔日3000亿龙头，拉响风险警报！ - 证券时报",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wdHhERjdSUU9yZ0Z3TFBtTkc4SlFxaFFoc2JlcktzNzlSREhrdVRrTEJ0MEQ1WWFCUVItdWVLM2dKTHdIZDZDYW9Eb0VzZVYySXN0a284NzdkT2s2?oc=5",
       "asOf": "2026-12-19T05:00:00+00:00"
+    },
+    {
+      "title": "厄瓜多尔强降雨导致11人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lU2ZXc2ZLQ01uM09VQ3dZT0xpanYxb0VzRzBla3dHWW5mYnhlLVgwV2U2ZEpHdm9HSTNvbFNOQjNrcWN2S1pxYzlKbWEzTVBUOGJlTnp5RE45VEZCdFVFZkh6eDFqMGJ2TzY4Tmw1NEVxUGRhNzFGMWNYRTU2OGs?oc=5",
+      "asOf": "2026-12-19T04:49:44+00:00"
     },
     {
       "title": "智利特大森林火灾案7人获刑 - 新华网",
@@ -425,8 +445,8 @@
     },
     {
       "title": "古巴修订《外国投资法》以改善外资营商环境 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EMDNvMG9TcnU4OVF4c1JQS2MyUEFwaWp4WDhwTzIxN3hlNVJIN09MdHA5Znkzc1dJUkdFVnNGOWd6ZE1yejNWNWtmWHlEVGRBRjlnbzBSZDlGZlA5UG1wTE5FNDdGeGQwajNLa2NjTDYxaFpFR3pvTXh5RzdybG8?oc=5",
-      "asOf": "2026-12-19T04:25:50+00:00"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CRXZPelc1blVTZzVncjg5ZDB4bEVfNTUtbnJaWWlNQUNzendhaDN3U2xYMFFaNFNGMHV4SGlFUnQ1bGQ1ck9MWU1McU1IaTN3bWJDMzE2NFFMNW5EbFJoNXpUb0xpTHYzS21ZSUVESC1CN0Z5NFJF?oc=5",
+      "asOf": "2026-12-19T04:25:49+00:00"
     },
     {
       "title": "长江干线荆州至马鞍山段实施临时交通管制 - 新华网",
@@ -442,29 +462,33 @@
       "title": "献爱心的路上，有我陪着你 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORGlaUVVEa1ZhTkpXOEp0U095VS1BbGlRMi0tczVrcktpSWN5STdSSUNvazNfVnpYSVVlUzk5U0FZeERfWFVrTkV6MTRLd2U4V3FNd1pKT1lmbEZDdGxzdWRnNzU0bU5Hdm9Kd0Qyb09jNFBYTTdvTjI4NE00QjhuNjFRbw?oc=5",
       "asOf": "2026-12-19T03:56:48+00:00"
-    },
-    {
-      "title": "启境汽车累计交付量破万 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QalVXWGtISVd0NUxybUtRbkQ5RXlMcHRYVmJhSm5lZlRTWHhoRi1nLTBhNXR4cVdPU3dDZ2VzcEZ0ak5CSmxwN3dhaWhROGx0SkFtVmUxM3U5TVVq?oc=5",
-      "asOf": "2026-12-19T03:49:00+00:00"
-    },
-    {
-      "title": "惠康科技：销售部门对2027年计划整体持乐观积极态度 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WemJPU05oeGJZQlI0M2hsZ3FBbnp2UHdFYXZtY1lyQ0hjQXB4RlBDaDdIQWV3VFFWXzVOMmtjeHRlU0g0aGIzN1ppWUJnbXBUdjdNWXF6cWxCNVU2?oc=5",
-      "asOf": "2026-12-19T03:43:00+00:00"
-    },
-    {
-      "title": "加拿大立法推动国防投资局转型为国有公司 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5b2ZSbHd5REltMWpMMXZJWmZQQUlpRndOeG84WUtqc1RMeEYyZ2VGX1R2SFhwM1o1Ni1jT2puM1hlbHNJQ1Q1NnBkSkRWcjF6UWFOSnVIbTZxVV8wcjZ5cHByRzl1Y2czZXdRbTBRcUxDeXY1VC1aT1ZaR282RXc?oc=5",
-      "asOf": "2026-12-19T02:47:08+00:00"
-    },
-    {
-      "title": "中央气象台12月19日10时发布暴雪黄色预警 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnpvNDBEYmdwSlpyRjJRMXlUUmRwRTNleWp2MjVNT1RCN0VfTzFYcUdKYUlDVnZqV3BPOW1LZ2EwMWUxS1lrT0NIcVM1bm9UTGJ4WG9aNzhFLXUwNnpkdlJmbG9KalJ0aWFOclMydHFSTlAtRnBwckZiNmtlQXFrblF1VQ?oc=5",
-      "asOf": "2026-12-19T02:31:38+00:00"
     }
   ],
   "events": [
+    {
+      "event": "河南：支持符合条件的企业发行绿色债券 引导保险机构推广绿色保险产品 - 证券时报",
+      "published": "2026-12-19T05:21:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlT1l2cGE0dnZybXhyRy03UlN5VG51bGdMVDVzeE51QUNkRG9zNS15LTBQVnF5VV9JSHZ4QzY0bEJxOGE2dWxITktDbnQ3LXRIQ1JmYm0yT09OemFl?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "河南：支持符合条件的企业发行绿色债券 引导保险机构推广绿色保险产品 - 证券时报"
+    },
+    {
+      "event": "厄瓜多尔沿海地区强降雨致11人死亡 - 新华网",
+      "published": "2026-12-19T05:18:51+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxMWkySzRDclhqNE4xME9wdWNlSGx5SDAyNGFUQThrV2ViZV91TGV6eXl0eTIwNGFYaU9WWEZKTHI3MkgtelNjYlROUHVHVy16SUUyaG1hLW9UaDRVVEEwMXJTUXNYcHRQMVRzWTcydU1yMElfWDJaUjB5VnpNb2c?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "厄瓜多尔沿海地区强降雨致11人死亡 - 新华网"
+    },
+    {
+      "event": "河南：推进重型卡车、公共服务车辆等新能源更新替代 - 证券时报",
+      "published": "2026-12-19T05:16:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fR3ZSQlRKdjRfV1N3WmlMQllrN0Vacmh5Z2VTV3V5VG5yeFZsN0tIalhzWEdoMHlfMnQ3OXo4WF90dWJjVzRZNm9qbzlpVHFrUDZiTno3NmNVc3Vu?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "河南：推进重型卡车、公共服务车辆等新能源更新替代 - 证券时报"
+    },
     {
       "event": "昔日3000亿龙头，拉响风险警报！ - 证券时报",
       "published": "2026-12-19T05:00:00+00:00",
@@ -472,6 +496,14 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wdHhERjdSUU9yZ0Z3TFBtTkc4SlFxaFFoc2JlcktzNzlSREhrdVRrTEJ0MEQ1WWFCUVItdWVLM2dKTHdIZDZDYW9Eb0VzZVYySXN0a284NzdkT2s2?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "昔日3000亿龙头，拉响风险警报！ - 证券时报"
+    },
+    {
+      "event": "厄瓜多尔强降雨导致11人死亡 - 新华网",
+      "published": "2026-12-19T04:49:44+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lU2ZXc2ZLQ01uM09VQ3dZT0xpanYxb0VzRzBla3dHWW5mYnhlLVgwV2U2ZEpHdm9HSTNvbFNOQjNrcWN2S1pxYzlKbWEzTVBUOGJlTnp5RE45VEZCdFVFZkh6eDFqMGJ2TzY4Tmw1NEVxUGRhNzFGMWNYRTU2OGs?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "厄瓜多尔强降雨导致11人死亡 - 新华网"
     },
     {
       "event": "智利特大森林火灾案7人获刑 - 新华网",
@@ -483,9 +515,9 @@
     },
     {
       "event": "古巴修订《外国投资法》以改善外资营商环境 - 新华网",
-      "published": "2026-12-19T04:25:50+00:00",
+      "published": "2026-12-19T04:25:49+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EMDNvMG9TcnU4OVF4c1JQS2MyUEFwaWp4WDhwTzIxN3hlNVJIN09MdHA5Znkzc1dJUkdFVnNGOWd6ZE1yejNWNWtmWHlEVGRBRjlnbzBSZDlGZlA5UG1wTE5FNDdGeGQwajNLa2NjTDYxaFpFR3pvTXh5RzdybG8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CRXZPelc1blVTZzVncjg5ZDB4bEVfNTUtbnJaWWlNQUNzendhaDN3U2xYMFFaNFNGMHV4SGlFUnQ1bGQ1ck9MWU1McU1IaTN3bWJDMzE2NFFMNW5EbFJoNXpUb0xpTHYzS21ZSUVESC1CN0Z5NFJF?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "古巴修订《外国投资法》以改善外资营商环境 - 新华网"
     },
@@ -512,38 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORGlaUVVEa1ZhTkpXOEp0U095VS1BbGlRMi0tczVrcktpSWN5STdSSUNvazNfVnpYSVVlUzk5U0FZeERfWFVrTkV6MTRLd2U4V3FNd1pKT1lmbEZDdGxzdWRnNzU0bU5Hdm9Kd0Qyb09jNFBYTTdvTjI4NE00QjhuNjFRbw?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "献爱心的路上，有我陪着你 - 新华网"
-    },
-    {
-      "event": "启境汽车累计交付量破万 - 证券时报",
-      "published": "2026-12-19T03:49:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QalVXWGtISVd0NUxybUtRbkQ5RXlMcHRYVmJhSm5lZlRTWHhoRi1nLTBhNXR4cVdPU3dDZ2VzcEZ0ak5CSmxwN3dhaWhROGx0SkFtVmUxM3U5TVVq?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "启境汽车累计交付量破万 - 证券时报"
-    },
-    {
-      "event": "惠康科技：销售部门对2027年计划整体持乐观积极态度 - 证券时报",
-      "published": "2026-12-19T03:43:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WemJPU05oeGJZQlI0M2hsZ3FBbnp2UHdFYXZtY1lyQ0hjQXB4RlBDaDdIQWV3VFFWXzVOMmtjeHRlU0g0aGIzN1ppWUJnbXBUdjdNWXF6cWxCNVU2?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "惠康科技：销售部门对2027年计划整体持乐观积极态度 - 证券时报"
-    },
-    {
-      "event": "加拿大立法推动国防投资局转型为国有公司 - 新华网",
-      "published": "2026-12-19T02:47:08+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5b2ZSbHd5REltMWpMMXZJWmZQQUlpRndOeG84WUtqc1RMeEYyZ2VGX1R2SFhwM1o1Ni1jT2puM1hlbHNJQ1Q1NnBkSkRWcjF6UWFOSnVIbTZxVV8wcjZ5cHByRzl1Y2czZXdRbTBRcUxDeXY1VC1aT1ZaR282RXc?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "加拿大立法推动国防投资局转型为国有公司 - 新华网"
-    },
-    {
-      "event": "中央气象台12月19日10时发布暴雪黄色预警 - 新华网",
-      "published": "2026-12-19T02:31:38+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnpvNDBEYmdwSlpyRjJRMXlUUmRwRTNleWp2MjVNT1RCN0VfTzFYcUdKYUlDVnZqV3BPOW1LZ2EwMWUxS1lrT0NIcVM1bm9UTGJ4WG9aNzhFLXUwNnpkdlJmbG9KalJ0aWFOclMydHFSTlAtRnBwckZiNmtlQXFrblF1VQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中央气象台12月19日10时发布暴雪黄色预警 - 新华网"
     }
   ],
   "quality": {
@@ -556,8 +556,6 @@
     "unavailableIndicators": [
       "gold"
     ],
-    "unavailableNewsSources": [
-      "中国证券网原文: URLError"
-    ]
+    "unavailableNewsSources": []
   }
 }
