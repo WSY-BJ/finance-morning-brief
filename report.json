@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-19",
-  "date": "更新于北京时间 2026-12-19 10:27",
+  "date": "更新于北京时间 2026-12-19 10:58",
   "reportDate": "2026-12-19",
-  "updatedAt": "2026-12-19T10:27:56+08:00",
+  "updatedAt": "2026-12-19T10:58:59+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-15：83.33 美元/桶；较 2026-12-14 变化 -0.95 美元/桶。",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-17：89.66 美元/桶；较 2026-12-16 变化 +3.48 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -65,15 +65,15 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "83.33 美元/桶；变化 -0.95 美元/桶",
+          "title": "Brent 原油期货",
+          "summary": "89.66 美元/桶；变化 +3.48 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-15；前值 84.28（2026-12-14）；来源：FRED / 原始发布机构。"
+            "观测日 2026-12-17；前值 86.18（2026-12-16）；来源：Yahoo Finance。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         },
@@ -177,6 +177,36 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "加拿大立法推动国防投资局转型为国有公司 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T02:47:08+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwcGdldDJMZFVYQ01Yb2VJSVNuTl85czlIYUY3QVBiR3hMS1JEd3VWbDQ3VXRsVXBBLU4wUExaRWh0b2Y0WEdTcEF1eDVCX2JKcHExSmYtMkpsUVhjdXJMeU5BOG53SGdZbE9YVnVEaVpCYXo5RWlaNXRzbTQxZw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中央气象台12月19日10时发布暴雪黄色预警 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T02:31:38+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnpvNDBEYmdwSlpyRjJRMXlUUmRwRTNleWp2MjVNT1RCN0VfTzFYcUdKYUlDVnZqV3BPOW1LZ2EwMWUxS1lrT0NIcVM1bm9UTGJ4WG9aNzhFLXUwNnpkdlJmbG9KalJ0aWFOclMydHFSTlAtRnBwckZiNmtlQXFrblF1VQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平 - 证券时报",
           "summary": "",
           "paragraphs": [
@@ -210,13 +240,13 @@
           "title": "黄河滩涂 东方白鹳尽享冬日美味 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-19T01:51:48+00:00；来源：新华网。",
+            "发布时间：2026-12-19T01:51:42+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUHNpS0JlbkZhQXA2R3IzYXBvUlJrdUFkWjJpNWpHcUdWRGVfX3lFN1cxTTNXWFg1d2VmWTYyLUJ5cjdVSTFLZEsyZWk5VnVrUERoLV9EMzVraWFQTFNYbGd5WWFPbVZBVVlEdXpOWTlsdGlEdGc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TnZnd2xMcG5EMndSQ0h2bXBSRl9xREtwbEdXaGNlMEZ3WDVHb1N2a3Z0ODNLblFIMW4xazVyZzBRNEpKZTJHTlZKdGx4MW5RWllibmZ3V1ltczZ0ZFlGY2VGRnNUU2g0M1pJYVNFUk10bV83OVh5QTlWX2s5dHM?oc=5"
             }
           ]
         },
@@ -232,6 +262,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54MlRpcUlCbEt6anFaT2dMZHRYY0VuUzllSXJDZWNrd1Q3ZVpsMVBwazZUd09UNWN6cEtLUW0wNDdUaTFCb2pZZnVVTEoxM1J3VDFqdjJ3T3FUSUxxQno1SEJVSVFMdkxtSUE0RXQ2aWxiZHJxNnc3VmdlLTZrWGc?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "超话车｜让尊界事件成为中国汽车向上的一个“支点” - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T01:16:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjMnJmekhyaTlzaFczdUFaWFIxOU5MVldQVWhUMmNBZjdoSGpzQTBzV0x3Uk1hd2VrUV9sdm80XzB5LTF3M0M4dEdZV2V3NUcwbWJ6RjI3c25CY3Fi?oc=5"
             }
           ]
         },
@@ -277,51 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42dUNmdVkwckd0by14aHBBcHFKYXc0aUsxY3lhX2pXTVJ1M3lyUGNLUUo4NC1NeEZOc3czV09vQkdrajdmdENmMzFmYjUzWWhwU1RyWnlRQ0tjUGpQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "稀土龙头，宣布大动作！ - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-19T00:40:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Yi1UUTdnTE0xd3RSaVJTLUUwMThreEtYaHE5WkhrejEyS2JCLVVMZ1BYWE93Ni03YlNsdU9kaG5UbzRRMXRDenhoR2RsWEVKRHNNWFNaQmNkeGR1?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "特朗普暗示韩国应承担更多驻韩美军费用 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-19T00:15:04+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mc2trRzRVTWVERl9ITGlSU3BLY0FOSDhuaFFCTnp5WVpEZFV4TlZvZmtBQVowakFqeWZhLWp0V0I0ZEVXOHhXak80YzNhcExIMjJSRjlabjJGTmk2VzlmcEcyVldqTUlNQkdqU21zZjNncEtGQXQ4R1pCMGlmMnc?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-19T00:02:08+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5"
             }
           ]
         }
@@ -384,24 +384,14 @@
       "asOf": "2026-12-18"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-17"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-17"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-17"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-18"
     },
     {
       "title": "美国 10 年期国债收益率 · 美国财政部",
@@ -409,9 +399,29 @@
       "asOf": "2026-12-18"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-15"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-17"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-17"
+    },
+    {
+      "title": "加拿大立法推动国防投资局转型为国有公司 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwcGdldDJMZFVYQ01Yb2VJSVNuTl85czlIYUY3QVBiR3hMS1JEd3VWbDQ3VXRsVXBBLU4wUExaRWh0b2Y0WEdTcEF1eDVCX2JKcHExSmYtMkpsUVhjdXJMeU5BOG53SGdZbE9YVnVEaVpCYXo5RWlaNXRzbTQxZw?oc=5",
+      "asOf": "2026-12-19T02:47:08+00:00"
+    },
+    {
+      "title": "中央气象台12月19日10时发布暴雪黄色预警 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnpvNDBEYmdwSlpyRjJRMXlUUmRwRTNleWp2MjVNT1RCN0VfTzFYcUdKYUlDVnZqV3BPOW1LZ2EwMWUxS1lrT0NIcVM1bm9UTGJ4WG9aNzhFLXUwNnpkdlJmbG9KalJ0aWFOclMydHFSTlAtRnBwckZiNmtlQXFrblF1VQ?oc=5",
+      "asOf": "2026-12-19T02:31:38+00:00"
     },
     {
       "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平 - 证券时报",
@@ -425,13 +435,18 @@
     },
     {
       "title": "黄河滩涂 东方白鹳尽享冬日美味 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUHNpS0JlbkZhQXA2R3IzYXBvUlJrdUFkWjJpNWpHcUdWRGVfX3lFN1cxTTNXWFg1d2VmWTYyLUJ5cjdVSTFLZEsyZWk5VnVrUERoLV9EMzVraWFQTFNYbGd5WWFPbVZBVVlEdXpOWTlsdGlEdGc?oc=5",
-      "asOf": "2026-12-19T01:51:48+00:00"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TnZnd2xMcG5EMndSQ0h2bXBSRl9xREtwbEdXaGNlMEZ3WDVHb1N2a3Z0ODNLblFIMW4xazVyZzBRNEpKZTJHTlZKdGx4MW5RWllibmZ3V1ltczZ0ZFlGY2VGRnNUU2g0M1pJYVNFUk10bV83OVh5QTlWX2s5dHM?oc=5",
+      "asOf": "2026-12-19T01:51:42+00:00"
     },
     {
       "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54MlRpcUlCbEt6anFaT2dMZHRYY0VuUzllSXJDZWNrd1Q3ZVpsMVBwazZUd09UNWN6cEtLUW0wNDdUaTFCb2pZZnVVTEoxM1J3VDFqdjJ3T3FUSUxxQno1SEJVSVFMdkxtSUE0RXQ2aWxiZHJxNnc3VmdlLTZrWGc?oc=5",
       "asOf": "2026-12-19T01:21:12+00:00"
+    },
+    {
+      "title": "超话车｜让尊界事件成为中国汽车向上的一个“支点” - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjMnJmekhyaTlzaFczdUFaWFIxOU5MVldQVWhUMmNBZjdoSGpzQTBzV0x3Uk1hd2VrUV9sdm80XzB5LTF3M0M4dEdZV2V3NUcwbWJ6RjI3c25CY3Fi?oc=5",
+      "asOf": "2026-12-19T01:16:00+00:00"
     },
     {
       "title": "中国人民对外友好协会会长杨万明访问德国和匈牙利 - 新华网",
@@ -447,24 +462,25 @@
       "title": "一场关乎锂电产业长远稳定的定价机制改革 - 证券时报",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42dUNmdVkwckd0by14aHBBcHFKYXc0aUsxY3lhX2pXTVJ1M3lyUGNLUUo4NC1NeEZOc3czV09vQkdrajdmdENmMzFmYjUzWWhwU1RyWnlRQ0tjUGpQ?oc=5",
       "asOf": "2026-12-19T00:52:00+00:00"
-    },
-    {
-      "title": "稀土龙头，宣布大动作！ - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Yi1UUTdnTE0xd3RSaVJTLUUwMThreEtYaHE5WkhrejEyS2JCLVVMZ1BYWE93Ni03YlNsdU9kaG5UbzRRMXRDenhoR2RsWEVKRHNNWFNaQmNkeGR1?oc=5",
-      "asOf": "2026-12-19T00:40:00+00:00"
-    },
-    {
-      "title": "特朗普暗示韩国应承担更多驻韩美军费用 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mc2trRzRVTWVERl9ITGlSU3BLY0FOSDhuaFFCTnp5WVpEZFV4TlZvZmtBQVowakFqeWZhLWp0V0I0ZEVXOHhXak80YzNhcExIMjJSRjlabjJGTmk2VzlmcEcyVldqTUlNQkdqU21zZjNncEtGQXQ4R1pCMGlmMnc?oc=5",
-      "asOf": "2026-12-19T00:15:04+00:00"
-    },
-    {
-      "title": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5",
-      "asOf": "2026-12-19T00:02:08+00:00"
     }
   ],
   "events": [
+    {
+      "event": "加拿大立法推动国防投资局转型为国有公司 - 新华网",
+      "published": "2026-12-19T02:47:08+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwcGdldDJMZFVYQ01Yb2VJSVNuTl85czlIYUY3QVBiR3hMS1JEd3VWbDQ3VXRsVXBBLU4wUExaRWh0b2Y0WEdTcEF1eDVCX2JKcHExSmYtMkpsUVhjdXJMeU5BOG53SGdZbE9YVnVEaVpCYXo5RWlaNXRzbTQxZw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "加拿大立法推动国防投资局转型为国有公司 - 新华网"
+    },
+    {
+      "event": "中央气象台12月19日10时发布暴雪黄色预警 - 新华网",
+      "published": "2026-12-19T02:31:38+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnpvNDBEYmdwSlpyRjJRMXlUUmRwRTNleWp2MjVNT1RCN0VfTzFYcUdKYUlDVnZqV3BPOW1LZ2EwMWUxS1lrT0NIcVM1bm9UTGJ4WG9aNzhFLXUwNnpkdlJmbG9KalJ0aWFOclMydHFSTlAtRnBwckZiNmtlQXFrblF1VQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中央气象台12月19日10时发布暴雪黄色预警 - 新华网"
+    },
     {
       "event": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平 - 证券时报",
       "published": "2026-12-19T02:06:00+00:00",
@@ -483,9 +499,9 @@
     },
     {
       "event": "黄河滩涂 东方白鹳尽享冬日美味 - 新华网",
-      "published": "2026-12-19T01:51:48+00:00",
+      "published": "2026-12-19T01:51:42+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUHNpS0JlbkZhQXA2R3IzYXBvUlJrdUFkWjJpNWpHcUdWRGVfX3lFN1cxTTNXWFg1d2VmWTYyLUJ5cjdVSTFLZEsyZWk5VnVrUERoLV9EMzVraWFQTFNYbGd5WWFPbVZBVVlEdXpOWTlsdGlEdGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TnZnd2xMcG5EMndSQ0h2bXBSRl9xREtwbEdXaGNlMEZ3WDVHb1N2a3Z0ODNLblFIMW4xazVyZzBRNEpKZTJHTlZKdGx4MW5RWllibmZ3V1ltczZ0ZFlGY2VGRnNUU2g0M1pJYVNFUk10bV83OVh5QTlWX2s5dHM?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "黄河滩涂 东方白鹳尽享冬日美味 - 新华网"
     },
@@ -496,6 +512,14 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54MlRpcUlCbEt6anFaT2dMZHRYY0VuUzllSXJDZWNrd1Q3ZVpsMVBwazZUd09UNWN6cEtLUW0wNDdUaTFCb2pZZnVVTEoxM1J3VDFqdjJ3T3FUSUxxQno1SEJVSVFMdkxtSUE0RXQ2aWxiZHJxNnc3VmdlLTZrWGc?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网"
+    },
+    {
+      "event": "超话车｜让尊界事件成为中国汽车向上的一个“支点” - 证券时报",
+      "published": "2026-12-19T01:16:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjMnJmekhyaTlzaFczdUFaWFIxOU5MVldQVWhUMmNBZjdoSGpzQTBzV0x3Uk1hd2VrUV9sdm80XzB5LTF3M0M4dEdZV2V3NUcwbWJ6RjI3c25CY3Fi?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "超话车｜让尊界事件成为中国汽车向上的一个“支点” - 证券时报"
     },
     {
       "event": "中国人民对外友好协会会长杨万明访问德国和匈牙利 - 新华网",
@@ -520,30 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42dUNmdVkwckd0by14aHBBcHFKYXc0aUsxY3lhX2pXTVJ1M3lyUGNLUUo4NC1NeEZOc3czV09vQkdrajdmdENmMzFmYjUzWWhwU1RyWnlRQ0tjUGpQ?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "一场关乎锂电产业长远稳定的定价机制改革 - 证券时报"
-    },
-    {
-      "event": "稀土龙头，宣布大动作！ - 证券时报",
-      "published": "2026-12-19T00:40:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Yi1UUTdnTE0xd3RSaVJTLUUwMThreEtYaHE5WkhrejEyS2JCLVVMZ1BYWE93Ni03YlNsdU9kaG5UbzRRMXRDenhoR2RsWEVKRHNNWFNaQmNkeGR1?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "稀土龙头，宣布大动作！ - 证券时报"
-    },
-    {
-      "event": "特朗普暗示韩国应承担更多驻韩美军费用 - 新华网",
-      "published": "2026-12-19T00:15:04+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mc2trRzRVTWVERl9ITGlSU3BLY0FOSDhuaFFCTnp5WVpEZFV4TlZvZmtBQVowakFqeWZhLWp0V0I0ZEVXOHhXak80YzNhcExIMjJSRjlabjJGTmk2VzlmcEcyVldqTUlNQkdqU21zZjNncEtGQXQ4R1pCMGlmMnc?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "特朗普暗示韩国应承担更多驻韩美军费用 - 新华网"
-    },
-    {
-      "event": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网",
-      "published": "2026-12-19T00:02:08+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网"
     }
   ],
   "quality": {
