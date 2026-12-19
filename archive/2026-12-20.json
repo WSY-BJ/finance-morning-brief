@@ -1,0 +1,563 @@
+{
+  "edition": "财经晨报 · 2026-12-20",
+  "date": "更新于北京时间 2026-12-20 07:51",
+  "reportDate": "2026-12-20",
+  "updatedAt": "2026-12-20T07:51:12+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-20 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-18：4.98 %；较 2026-12-17 变化 -0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-18：7,301.33 点；较 2026-12-17 变化 +104.73 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-18：90.02 美元/桶；较 2026-12-17 变化 +0.36 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "90.02 美元/桶；变化 +0.36 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 89.66（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.81 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 4.81（2026-12-17）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "4.98 %；变化 -0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 4.99（2026-12-17）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.29 点；变化 +0.24 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 106.05（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,301.33 点；变化 +104.73 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 7,196.60（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,888.18 点；变化 +468.00 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 24,420.18（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 -0.0058 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 6.7110（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "乌方称袭击俄罗斯南部一处炼油厂 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T23:29:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTcUVGeVJIc1F3NTVzMnN6czhfenQ5YkhMRjJOdTkwMUQ3RERGVFhJWGx5c2RhdC01N3RxYmowYURvMnBTMUs4MlRRUGFYZFVNQUd1UjhyRENwUmdP?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "欧盟称将加大投资以加强黑海海上安全 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T23:29:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvZnR4cHpGbGlOck9KWnFFVkJVVTNmN3l6YWpJNWpLeFo3VkpSclAwLTk1UGNNbXBqYmd3NlBSMWpibnk2ekxOWWJEWVlyYWcxSVRiSmpMTkdBZnBv?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T23:29:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiSHJWMFJqSUF2aGdIalY5VlQxb25ZdC1fQUJoMzg2dFJYSVBTTGtIUkw3TF9XSndPNDNSSVNMb1hjbjVEd3NIRldvWG9wVkJUNHRoRGVkbHhmT3Vn?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T23:28:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ObFU1SkcxZk9pbk5ZVFFVd0k2WkFvZldRWjFyQndnaHlNY0ZWZ3lVanlvVVBCZW8zQk5YWm5razV2OXNSOHR3anR4U1B3XzA3bm5yaDVXNTdRekd2?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "法媒：法国总统安全组车辆涉嫌撞死一名行人 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T22:44:26+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4VXVhUHFNZFloMlRlQWd1MkJoRFNDM0drbDJNRDY4czVCRkpkT2wxbGRQazZjbG5veFF2MUdSU2xQanFOZ3VidXV0NlVMY1NPQmFkdFJWMUZlVHFTSy1Uczk4V3NMOFl1LUVCNXcyV2s5UEJBVHpF?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "土耳其东部发生5.7级地震 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T22:17:16+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S2xIcmhrWVR6VkkxUXAyUVBtV1dLSVJqR0Z4dmI0cWpKY3dsUm5zdWRlNmFBNnhnamE0ZUFzczlIOEgyVFpQcDg3cnl2S20xMXMyUjlJeDFjcHhUSnhNREFsTE82NUItaDh4NnNVV0J3N2Nka0Jj?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美军在东太平洋打击一艘所谓“贩毒船” - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T21:53:12+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QM0RmUGFxMnNwdUNYUXJQWXpjbnMxaEd0WVhVck1YTWZrd3BfWFZ2cVNpbllnT2EtYmRwdEtHaTVxVnpPS052RnhVVmhyeXhSaDFwVmROMUREcGJCUGNSZzVHVzZmbnpLNmw0U0lpNHBNdXJIbGxZ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "沙特主导联军称打击也门胡塞武装控制的港口 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T21:53:08+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82eVVSQ1VLMnA4Y19MTWNpWGdWS3ZfQ1lfQkN6azYtSHJScTBKRkNveTNzODR0NFRLTnB3djRLZlRVWHBOUGxyUGVrXzBZb0l5MS1LUnQxdkMwYmJYaUdsMHZjRGo3UnNuV0Mwc0RUb1pNY2kyZ2VXeGx6VE85TXM?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "湖北发布重大气象灾害（低温雨雪冰冻）三级应急响应 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T18:14:18+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xcnNoV2NlMzhWSTRydHNpXzEzYkNCSkM1ODdkNzQxSlNmOWRkRWFpdXU3X3kzeEpUdWxJc0E2NVdIdXBiN1BYZ1VLcWRVQnpJUUZrOTlRczBIY01O?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T17:28:56+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56WkRQSllMY0w1VDZLVE43UVFqU1lZOWQwTUFnQmxLdHh4SEZVNDh4dVpyX0J3UVZxa0dRZE12am55RGJ1Z3BHZWRzb2d4WllXWlJRQldFR0V4MEJteW1FMm10QU5reDZkaFFHa09pb1QtVnRqN3IxejVsdVVKRG8?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 73 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-17 前值 7196.6001，2026-12-18 现值 7301.3301，变化 +104.7300。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "乌方称袭击俄罗斯南部一处炼油厂 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTcUVGeVJIc1F3NTVzMnN6czhfenQ5YkhMRjJOdTkwMUQ3RERGVFhJWGx5c2RhdC01N3RxYmowYURvMnBTMUs4MlRRUGFYZFVNQUd1UjhyRENwUmdP?oc=5",
+      "asOf": "2026-12-19T23:29:00+00:00"
+    },
+    {
+      "title": "欧盟称将加大投资以加强黑海海上安全 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvZnR4cHpGbGlOck9KWnFFVkJVVTNmN3l6YWpJNWpLeFo3VkpSclAwLTk1UGNNbXBqYmd3NlBSMWpibnk2ekxOWWJEWVlyYWcxSVRiSmpMTkdBZnBv?oc=5",
+      "asOf": "2026-12-19T23:29:00+00:00"
+    },
+    {
+      "title": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiSHJWMFJqSUF2aGdIalY5VlQxb25ZdC1fQUJoMzg2dFJYSVBTTGtIUkw3TF9XSndPNDNSSVNMb1hjbjVEd3NIRldvWG9wVkJUNHRoRGVkbHhmT3Vn?oc=5",
+      "asOf": "2026-12-19T23:29:00+00:00"
+    },
+    {
+      "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ObFU1SkcxZk9pbk5ZVFFVd0k2WkFvZldRWjFyQndnaHlNY0ZWZ3lVanlvVVBCZW8zQk5YWm5razV2OXNSOHR3anR4U1B3XzA3bm5yaDVXNTdRekd2?oc=5",
+      "asOf": "2026-12-19T23:28:00+00:00"
+    },
+    {
+      "title": "法媒：法国总统安全组车辆涉嫌撞死一名行人 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4VXVhUHFNZFloMlRlQWd1MkJoRFNDM0drbDJNRDY4czVCRkpkT2wxbGRQazZjbG5veFF2MUdSU2xQanFOZ3VidXV0NlVMY1NPQmFkdFJWMUZlVHFTSy1Uczk4V3NMOFl1LUVCNXcyV2s5UEJBVHpF?oc=5",
+      "asOf": "2026-12-19T22:44:26+00:00"
+    },
+    {
+      "title": "土耳其东部发生5.7级地震 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S2xIcmhrWVR6VkkxUXAyUVBtV1dLSVJqR0Z4dmI0cWpKY3dsUm5zdWRlNmFBNnhnamE0ZUFzczlIOEgyVFpQcDg3cnl2S20xMXMyUjlJeDFjcHhUSnhNREFsTE82NUItaDh4NnNVV0J3N2Nka0Jj?oc=5",
+      "asOf": "2026-12-19T22:17:16+00:00"
+    },
+    {
+      "title": "美军在东太平洋打击一艘所谓“贩毒船” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QM0RmUGFxMnNwdUNYUXJQWXpjbnMxaEd0WVhVck1YTWZrd3BfWFZ2cVNpbllnT2EtYmRwdEtHaTVxVnpPS052RnhVVmhyeXhSaDFwVmROMUREcGJCUGNSZzVHVzZmbnpLNmw0U0lpNHBNdXJIbGxZ?oc=5",
+      "asOf": "2026-12-19T21:53:12+00:00"
+    },
+    {
+      "title": "沙特主导联军称打击也门胡塞武装控制的港口 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82eVVSQ1VLMnA4Y19MTWNpWGdWS3ZfQ1lfQkN6azYtSHJScTBKRkNveTNzODR0NFRLTnB3djRLZlRVWHBOUGxyUGVrXzBZb0l5MS1LUnQxdkMwYmJYaUdsMHZjRGo3UnNuV0Mwc0RUb1pNY2kyZ2VXeGx6VE85TXM?oc=5",
+      "asOf": "2026-12-19T21:53:08+00:00"
+    },
+    {
+      "title": "湖北发布重大气象灾害（低温雨雪冰冻）三级应急响应 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xcnNoV2NlMzhWSTRydHNpXzEzYkNCSkM1ODdkNzQxSlNmOWRkRWFpdXU3X3kzeEpUdWxJc0E2NVdIdXBiN1BYZ1VLcWRVQnpJUUZrOTlRczBIY01O?oc=5",
+      "asOf": "2026-12-19T18:14:18+00:00"
+    },
+    {
+      "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56WkRQSllMY0w1VDZLVE43UVFqU1lZOWQwTUFnQmxLdHh4SEZVNDh4dVpyX0J3UVZxa0dRZE12am55RGJ1Z3BHZWRzb2d4WllXWlJRQldFR0V4MEJteW1FMm10QU5reDZkaFFHa09pb1QtVnRqN3IxejVsdVVKRG8?oc=5",
+      "asOf": "2026-12-19T17:28:56+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "乌方称袭击俄罗斯南部一处炼油厂 - 证券时报",
+      "published": "2026-12-19T23:29:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTcUVGeVJIc1F3NTVzMnN6czhfenQ5YkhMRjJOdTkwMUQ3RERGVFhJWGx5c2RhdC01N3RxYmowYURvMnBTMUs4MlRRUGFYZFVNQUd1UjhyRENwUmdP?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "乌方称袭击俄罗斯南部一处炼油厂 - 证券时报"
+    },
+    {
+      "event": "欧盟称将加大投资以加强黑海海上安全 - 证券时报",
+      "published": "2026-12-19T23:29:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvZnR4cHpGbGlOck9KWnFFVkJVVTNmN3l6YWpJNWpLeFo3VkpSclAwLTk1UGNNbXBqYmd3NlBSMWpibnk2ekxOWWJEWVlyYWcxSVRiSmpMTkdBZnBv?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "欧盟称将加大投资以加强黑海海上安全 - 证券时报"
+    },
+    {
+      "event": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判 - 证券时报",
+      "published": "2026-12-19T23:29:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiSHJWMFJqSUF2aGdIalY5VlQxb25ZdC1fQUJoMzg2dFJYSVBTTGtIUkw3TF9XSndPNDNSSVNMb1hjbjVEd3NIRldvWG9wVkJUNHRoRGVkbHhmT3Vn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判 - 证券时报"
+    },
+    {
+      "event": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 证券时报",
+      "published": "2026-12-19T23:28:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ObFU1SkcxZk9pbk5ZVFFVd0k2WkFvZldRWjFyQndnaHlNY0ZWZ3lVanlvVVBCZW8zQk5YWm5razV2OXNSOHR3anR4U1B3XzA3bm5yaDVXNTdRekd2?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 证券时报"
+    },
+    {
+      "event": "法媒：法国总统安全组车辆涉嫌撞死一名行人 - 新华网",
+      "published": "2026-12-19T22:44:26+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4VXVhUHFNZFloMlRlQWd1MkJoRFNDM0drbDJNRDY4czVCRkpkT2wxbGRQazZjbG5veFF2MUdSU2xQanFOZ3VidXV0NlVMY1NPQmFkdFJWMUZlVHFTSy1Uczk4V3NMOFl1LUVCNXcyV2s5UEJBVHpF?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "法媒：法国总统安全组车辆涉嫌撞死一名行人 - 新华网"
+    },
+    {
+      "event": "土耳其东部发生5.7级地震 - 新华网",
+      "published": "2026-12-19T22:17:16+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S2xIcmhrWVR6VkkxUXAyUVBtV1dLSVJqR0Z4dmI0cWpKY3dsUm5zdWRlNmFBNnhnamE0ZUFzczlIOEgyVFpQcDg3cnl2S20xMXMyUjlJeDFjcHhUSnhNREFsTE82NUItaDh4NnNVV0J3N2Nka0Jj?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "土耳其东部发生5.7级地震 - 新华网"
+    },
+    {
+      "event": "美军在东太平洋打击一艘所谓“贩毒船” - 新华网",
+      "published": "2026-12-19T21:53:12+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QM0RmUGFxMnNwdUNYUXJQWXpjbnMxaEd0WVhVck1YTWZrd3BfWFZ2cVNpbllnT2EtYmRwdEtHaTVxVnpPS052RnhVVmhyeXhSaDFwVmROMUREcGJCUGNSZzVHVzZmbnpLNmw0U0lpNHBNdXJIbGxZ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "美军在东太平洋打击一艘所谓“贩毒船” - 新华网"
+    },
+    {
+      "event": "沙特主导联军称打击也门胡塞武装控制的港口 - 新华网",
+      "published": "2026-12-19T21:53:08+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82eVVSQ1VLMnA4Y19MTWNpWGdWS3ZfQ1lfQkN6azYtSHJScTBKRkNveTNzODR0NFRLTnB3djRLZlRVWHBOUGxyUGVrXzBZb0l5MS1LUnQxdkMwYmJYaUdsMHZjRGo3UnNuV0Mwc0RUb1pNY2kyZ2VXeGx6VE85TXM?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "沙特主导联军称打击也门胡塞武装控制的港口 - 新华网"
+    },
+    {
+      "event": "湖北发布重大气象灾害（低温雨雪冰冻）三级应急响应 - 证券时报",
+      "published": "2026-12-19T18:14:18+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xcnNoV2NlMzhWSTRydHNpXzEzYkNCSkM1ODdkNzQxSlNmOWRkRWFpdXU3X3kzeEpUdWxJc0E2NVdIdXBiN1BYZ1VLcWRVQnpJUUZrOTlRczBIY01O?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "湖北发布重大气象灾害（低温雨雪冰冻）三级应急响应 - 证券时报"
+    },
+    {
+      "event": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 新华网",
+      "published": "2026-12-19T17:28:56+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56WkRQSllMY0w1VDZLVE43UVFqU1lZOWQwTUFnQmxLdHh4SEZVNDh4dVpyX0J3UVZxa0dRZE12am55RGJ1Z3BHZWRzb2d4WllXWlJRQldFR0V4MEJteW1FMm10QU5reDZkaFFHa09pb1QtVnRqN3IxejVsdVVKRG8?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "中国证券网原文: URLError"
+    ]
+  }
+}
