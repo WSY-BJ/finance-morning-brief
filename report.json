@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-19",
-  "date": "更新于北京时间 2026-12-19 09:41",
+  "date": "更新于北京时间 2026-12-19 10:27",
   "reportDate": "2026-12-19",
-  "updatedAt": "2026-12-19T09:41:05+08:00",
+  "updatedAt": "2026-12-19T10:27:56+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-17：89.66 美元/桶；较 2026-12-16 变化 +3.48 美元/桶。",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-15：83.33 美元/桶；较 2026-12-14 变化 -0.95 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         }
@@ -65,15 +65,15 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "89.66 美元/桶；变化 +3.48 美元/桶",
+          "title": "Brent 原油现货",
+          "summary": "83.33 美元/桶；变化 -0.95 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-17；前值 86.18（2026-12-16）；来源：Yahoo Finance。"
+            "观测日 2026-12-15；前值 84.28（2026-12-14）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -175,6 +175,51 @@
       "title": "过去 24 小时财经线索",
       "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
       "blocks": [
+        {
+          "type": "explainer",
+          "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T02:06:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KN3NqUG9TYjFvVDhJSmxIQVlhR0tIVHdpNEdyeEhlckJodE9uYWVIUk5lS0V2Z1lnTjJYaGpEcXBwTnp4R2xYTE9rM0xtS2YwSTRoaVRUaldTWFdr?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "金融投资联盟山西省调研对接活动在太原举行 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T01:53:46+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHpEODctVDN3alhiWVdQZjgzUGFTY3pTRW5seU1tejd1Qkh3SzNsRVM3bWZYUFI5YWRsdVhGeTh4aldfX1dwY1RxRlFwcENHYlkydlZwT3dadUxqTVBFSy1BUHJsRm1IbVFGSi1Vb1JrTXQ0bDkwbVpPeHQ3NDRnVg?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "黄河滩涂 东方白鹳尽享冬日美味 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-19T01:51:48+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUHNpS0JlbkZhQXA2R3IzYXBvUlJrdUFkWjJpNWpHcUdWRGVfX3lFN1cxTTNXWFg1d2VmWTYyLUJ5cjdVSTFLZEsyZWk5VnVrUERoLV9EMzVraWFQTFNYbGd5WWFPbVZBVVlEdXpOWTlsdGlEdGc?oc=5"
+            }
+          ]
+        },
         {
           "type": "explainer",
           "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
@@ -279,51 +324,6 @@
               "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5"
             }
           ]
-        },
-        {
-          "type": "explainer",
-          "title": "A股缩量震荡 机器人产业链全线活跃 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBNGlLTU13NnFiLXpMSC1CSWpOSHhMWWZVdXRqdm05TmgwSTVrYnJtcVdGVlJjWjctZWV2cUZqTWp0bDJIdnRRakVObkhZb0VuSlRIR2pSdU9udmxE?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "贸易壁垒难挡全球汽车产业技术迭代 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSazYwM2x4anA4bEt3RHN3NlJ4SmJFdURyQW1adkF3dzBVbDA2ZGlVVWVMX3JHYWxTYk5SOFRoeFhsa2o0czNJbWRPMzhlcktvemN3Q1YteS1LOVQx?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "北方稀土取得两公司控制权 提升产业链竞争优势 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-18T23:55:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oUHZCaXd6QTRIQWo1cXc4eGRCQnkzbTg0RWtmR3hNS3RJa3F5ZTZlTTQzNjhWYlhTMnhZZUlQM3dLX0ttWlJzdlpvYmdjMFRRLWd2V0ZIeVoyd1NK?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -379,16 +379,6 @@
   ],
   "sources": [
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-17"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-17"
-    },
-    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-18"
@@ -399,9 +389,14 @@
       "asOf": "2026-12-17"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-18"
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-17"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-17"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
@@ -409,9 +404,29 @@
       "asOf": "2026-12-18"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-17"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-15"
+    },
+    {
+      "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KN3NqUG9TYjFvVDhJSmxIQVlhR0tIVHdpNEdyeEhlckJodE9uYWVIUk5lS0V2Z1lnTjJYaGpEcXBwTnp4R2xYTE9rM0xtS2YwSTRoaVRUaldTWFdr?oc=5",
+      "asOf": "2026-12-19T02:06:00+00:00"
+    },
+    {
+      "title": "金融投资联盟山西省调研对接活动在太原举行 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHpEODctVDN3alhiWVdQZjgzUGFTY3pTRW5seU1tejd1Qkh3SzNsRVM3bWZYUFI5YWRsdVhGeTh4aldfX1dwY1RxRlFwcENHYlkydlZwT3dadUxqTVBFSy1BUHJsRm1IbVFGSi1Vb1JrTXQ0bDkwbVpPeHQ3NDRnVg?oc=5",
+      "asOf": "2026-12-19T01:53:46+00:00"
+    },
+    {
+      "title": "黄河滩涂 东方白鹳尽享冬日美味 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUHNpS0JlbkZhQXA2R3IzYXBvUlJrdUFkWjJpNWpHcUdWRGVfX3lFN1cxTTNXWFg1d2VmWTYyLUJ5cjdVSTFLZEsyZWk5VnVrUERoLV9EMzVraWFQTFNYbGd5WWFPbVZBVVlEdXpOWTlsdGlEdGc?oc=5",
+      "asOf": "2026-12-19T01:51:48+00:00"
     },
     {
       "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
@@ -447,24 +462,33 @@
       "title": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5",
       "asOf": "2026-12-19T00:02:08+00:00"
-    },
-    {
-      "title": "A股缩量震荡 机器人产业链全线活跃 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBNGlLTU13NnFiLXpMSC1CSWpOSHhMWWZVdXRqdm05TmgwSTVrYnJtcVdGVlJjWjctZWV2cUZqTWp0bDJIdnRRakVObkhZb0VuSlRIR2pSdU9udmxE?oc=5",
-      "asOf": "2026-12-18T23:55:00+00:00"
-    },
-    {
-      "title": "贸易壁垒难挡全球汽车产业技术迭代 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSazYwM2x4anA4bEt3RHN3NlJ4SmJFdURyQW1adkF3dzBVbDA2ZGlVVWVMX3JHYWxTYk5SOFRoeFhsa2o0czNJbWRPMzhlcktvemN3Q1YteS1LOVQx?oc=5",
-      "asOf": "2026-12-18T23:55:00+00:00"
-    },
-    {
-      "title": "北方稀土取得两公司控制权 提升产业链竞争优势 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oUHZCaXd6QTRIQWo1cXc4eGRCQnkzbTg0RWtmR3hNS3RJa3F5ZTZlTTQzNjhWYlhTMnhZZUlQM3dLX0ttWlJzdlpvYmdjMFRRLWd2V0ZIeVoyd1NK?oc=5",
-      "asOf": "2026-12-18T23:55:00+00:00"
     }
   ],
   "events": [
+    {
+      "event": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平 - 证券时报",
+      "published": "2026-12-19T02:06:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KN3NqUG9TYjFvVDhJSmxIQVlhR0tIVHdpNEdyeEhlckJodE9uYWVIUk5lS0V2Z1lnTjJYaGpEcXBwTnp4R2xYTE9rM0xtS2YwSTRoaVRUaldTWFdr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平 - 证券时报"
+    },
+    {
+      "event": "金融投资联盟山西省调研对接活动在太原举行 - 新华网",
+      "published": "2026-12-19T01:53:46+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHpEODctVDN3alhiWVdQZjgzUGFTY3pTRW5seU1tejd1Qkh3SzNsRVM3bWZYUFI5YWRsdVhGeTh4aldfX1dwY1RxRlFwcENHYlkydlZwT3dadUxqTVBFSy1BUHJsRm1IbVFGSi1Vb1JrTXQ0bDkwbVpPeHQ3NDRnVg?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "金融投资联盟山西省调研对接活动在太原举行 - 新华网"
+    },
+    {
+      "event": "黄河滩涂 东方白鹳尽享冬日美味 - 新华网",
+      "published": "2026-12-19T01:51:48+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUHNpS0JlbkZhQXA2R3IzYXBvUlJrdUFkWjJpNWpHcUdWRGVfX3lFN1cxTTNXWFg1d2VmWTYyLUJ5cjdVSTFLZEsyZWk5VnVrUERoLV9EMzVraWFQTFNYbGd5WWFPbVZBVVlEdXpOWTlsdGlEdGc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "黄河滩涂 东方白鹳尽享冬日美味 - 新华网"
+    },
     {
       "event": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
       "published": "2026-12-19T01:21:12+00:00",
@@ -520,30 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXgyLVdNY0RyazFGWk92Tzd3OVVhekYwSjhvUTBOZlVfV3FmZjNZLUFEeEotc2RNZ1daNkRaSmtweTFLX3NVMHpkQTNsSzhHcVhELUYxSjRPTzltYXlud2NQc0pPVVhlM18xODJCVWdyNHlXc19SbDFzZkdwU3gyWjJn?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "前11月数据显示：快递业务收入增速“跑赢”业务量增速 - 新华网"
-    },
-    {
-      "event": "A股缩量震荡 机器人产业链全线活跃 - 证券时报",
-      "published": "2026-12-18T23:55:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBNGlLTU13NnFiLXpMSC1CSWpOSHhMWWZVdXRqdm05TmgwSTVrYnJtcVdGVlJjWjctZWV2cUZqTWp0bDJIdnRRakVObkhZb0VuSlRIR2pSdU9udmxE?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "A股缩量震荡 机器人产业链全线活跃 - 证券时报"
-    },
-    {
-      "event": "贸易壁垒难挡全球汽车产业技术迭代 - 证券时报",
-      "published": "2026-12-18T23:55:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSazYwM2x4anA4bEt3RHN3NlJ4SmJFdURyQW1adkF3dzBVbDA2ZGlVVWVMX3JHYWxTYk5SOFRoeFhsa2o0czNJbWRPMzhlcktvemN3Q1YteS1LOVQx?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "贸易壁垒难挡全球汽车产业技术迭代 - 证券时报"
-    },
-    {
-      "event": "北方稀土取得两公司控制权 提升产业链竞争优势 - 证券时报",
-      "published": "2026-12-18T23:55:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oUHZCaXd6QTRIQWo1cXc4eGRCQnkzbTg0RWtmR3hNS3RJa3F5ZTZlTTQzNjhWYlhTMnhZZUlQM3dLX0ttWlJzdlpvYmdjMFRRLWd2V0ZIeVoyd1NK?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "北方稀土取得两公司控制权 提升产业链竞争优势 - 证券时报"
     }
   ],
   "quality": {
