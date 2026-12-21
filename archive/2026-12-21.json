@@ -1,0 +1,561 @@
+{
+  "edition": "财经晨报 · 2026-12-21",
+  "date": "更新于北京时间 2026-12-21 08:22",
+  "reportDate": "2026-12-21",
+  "updatedAt": "2026-12-21T08:22:42+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-21 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-18：7,301.33 点；较 2026-12-17 变化 +104.73 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-18：4.98 %；较 2026-12-17 变化 -0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-18：90.02 美元/桶；较 2026-12-17 变化 +0.36 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "90.02 美元/桶；变化 +0.36 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 89.66（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.81 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 4.81（2026-12-17）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "4.98 %；变化 -0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 4.99（2026-12-17）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.29 点；变化 +0.24 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 106.05（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,301.33 点；变化 +104.73 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 7,196.60（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,888.18 点；变化 +468.00 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 24,420.18（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.6950 人民币/美元；变化 -0.0102 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-20；前值 6.7052（2026-12-18）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "若羽臣：抖音发布《全球购营养保健品行业内容场管理规范》征求意见稿对公司整体影响幅度可控 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T00:18:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53VWNRU0s1MGdBRzRmaml6UHNDbkNxOVQ2d1htNUhMNURVLWJxbTNscmJqRXlSQVl1Wlk5MXF6V1N5U1BLM3I0NmVOejU4MU1OZlJQWTJJenJkU3pB?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "深水规院：深圳市国资委筹划将深投控所持公司部分股权无偿划转至深圳环水集团 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:57:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PNXhWeVlGWjJzZmJOclpsMG1xZXZNRElJZ3JOa29GYzVDVFNXQXB6aTJWX0VCd0FMYk1zbWQ2dDBmdnZJcXI3V2ZTUC1BZ1lDODhYMnVpNzVMN0J4?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "本周，2只新股申购 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:49:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZXNVX3UwTnpsZG5zRHlvbVE4OC1aUVRubXlOd0Ytc2NlVXFYTlRXbFZrSW50UWFXb0YtQ1pLck41ZVBqNmdnX1RreHNzbTBaOEhUQnU5eE5aMTZO?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "早新闻 | 这些重要消息将影响股市 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:48:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVFZlMlp4eDdaeHB4UXV4QWEtUWVJcUlmOTZOTGJhTlhhYkJJMUh3VDJzQ09VVTZzTDV3TDR2UzJfeFJIMDJFVFllMFZKMnFNOFQzZWRPMTZoek1Q?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中信建投：看好网安、国产GPU和率先释放业绩的SaaS企业 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:48:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93bFlJemhZaHd0Y0tIYmdUaDJLMHBpelh2QnJEelBidmNJcmZNYmpzR20yUkw4YzQ4UWlNR1F0Wk5qcE1kNHRYMXpGb0RjblV1bVVvY3Y3QTlWLTYz?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "巴西总统卢拉宣布新外长人选 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:39:19+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03bU00X0l2WWk5NGU3aEJGb2M3cEt5T2lhZXBKQTJtMGVJWlIyR280QllMcGQwVkR0VEdab2JialVtOFItQm9tX3BSQTdPUVFLeXkzNXFIV0hjbzlqRk5zM3l5bWpla0VOWnBtVWN1bVpEd2ZzWHBkSFBScEpaWVk?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "华泰证券港股策略：短期进一步下行的空间有限 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:33:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMENYNjVRU3c0RFRabmZScVRsSzE3VFJfQU9oSy1kM1Qwd1V0ZXdXQkdwME5CcDdiNWVqcHJlNW5PLXg5Q3FxZEk4WGQ3WWdWM004XzRpRGpLX3ZF?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "碳配额成刚性约束 钢企应调结构挖掘增量市场 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:17:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hcG8wMGpVSUhiQVNQbEhHMjBRa0RFTXo0cmh0d3VLcnIyNjVua2JuajAya29USVNyQmdkTldmZ1pqaWl1a3Z5cHJLWk9heGtwOUoxek02SmxYUUxZ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "告别“拼价差”，售电转向“拼能力” - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:14:14+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFpxS2NCeU9NNkoydUxiXzZGekI5emFqYW9UNmt4RWE1Mi1DT1RqbkdCOG5ORmR4UWFSZUhiUEVGemNSN2ZtSTlVTnd1M0hrWE9yR2FHTXBXcmlWS0VOaVRScjhhb1dIV0syNmszcnlLVDhHemVLUEtMVnRZUWhvTlZn?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "光大保德信基金姚石： 机器人产业进入量产验证期 看好上游核心零部件环节 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-20T23:02:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JOFJlXzJva280VGV0QzNSS1FUYW53UERXeXI1UUxlNmQwbm9sc2R2eTMtakY4U0JpUFN2LXFEQmpmTjJ1TG5XUHljRUJ3WkdWSGI2c2VLbzk5a3ZQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 74 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-17 前值 7196.6001，2026-12-18 现值 7301.3301，变化 +104.7300。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-20"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "若羽臣：抖音发布《全球购营养保健品行业内容场管理规范》征求意见稿对公司整体影响幅度可控 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53VWNRU0s1MGdBRzRmaml6UHNDbkNxOVQ2d1htNUhMNURVLWJxbTNscmJqRXlSQVl1Wlk5MXF6V1N5U1BLM3I0NmVOejU4MU1OZlJQWTJJenJkU3pB?oc=5",
+      "asOf": "2026-12-21T00:18:00+00:00"
+    },
+    {
+      "title": "深水规院：深圳市国资委筹划将深投控所持公司部分股权无偿划转至深圳环水集团 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PNXhWeVlGWjJzZmJOclpsMG1xZXZNRElJZ3JOa29GYzVDVFNXQXB6aTJWX0VCd0FMYk1zbWQ2dDBmdnZJcXI3V2ZTUC1BZ1lDODhYMnVpNzVMN0J4?oc=5",
+      "asOf": "2026-12-20T23:57:00+00:00"
+    },
+    {
+      "title": "本周，2只新股申购 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZXNVX3UwTnpsZG5zRHlvbVE4OC1aUVRubXlOd0Ytc2NlVXFYTlRXbFZrSW50UWFXb0YtQ1pLck41ZVBqNmdnX1RreHNzbTBaOEhUQnU5eE5aMTZO?oc=5",
+      "asOf": "2026-12-20T23:49:00+00:00"
+    },
+    {
+      "title": "早新闻 | 这些重要消息将影响股市 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVFZlMlp4eDdaeHB4UXV4QWEtUWVJcUlmOTZOTGJhTlhhYkJJMUh3VDJzQ09VVTZzTDV3TDR2UzJfeFJIMDJFVFllMFZKMnFNOFQzZWRPMTZoek1Q?oc=5",
+      "asOf": "2026-12-20T23:48:00+00:00"
+    },
+    {
+      "title": "中信建投：看好网安、国产GPU和率先释放业绩的SaaS企业 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93bFlJemhZaHd0Y0tIYmdUaDJLMHBpelh2QnJEelBidmNJcmZNYmpzR20yUkw4YzQ4UWlNR1F0Wk5qcE1kNHRYMXpGb0RjblV1bVVvY3Y3QTlWLTYz?oc=5",
+      "asOf": "2026-12-20T23:48:00+00:00"
+    },
+    {
+      "title": "巴西总统卢拉宣布新外长人选 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03bU00X0l2WWk5NGU3aEJGb2M3cEt5T2lhZXBKQTJtMGVJWlIyR280QllMcGQwVkR0VEdab2JialVtOFItQm9tX3BSQTdPUVFLeXkzNXFIV0hjbzlqRk5zM3l5bWpla0VOWnBtVWN1bVpEd2ZzWHBkSFBScEpaWVk?oc=5",
+      "asOf": "2026-12-20T23:39:19+00:00"
+    },
+    {
+      "title": "华泰证券港股策略：短期进一步下行的空间有限 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMENYNjVRU3c0RFRabmZScVRsSzE3VFJfQU9oSy1kM1Qwd1V0ZXdXQkdwME5CcDdiNWVqcHJlNW5PLXg5Q3FxZEk4WGQ3WWdWM004XzRpRGpLX3ZF?oc=5",
+      "asOf": "2026-12-20T23:33:00+00:00"
+    },
+    {
+      "title": "碳配额成刚性约束 钢企应调结构挖掘增量市场 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hcG8wMGpVSUhiQVNQbEhHMjBRa0RFTXo0cmh0d3VLcnIyNjVua2JuajAya29USVNyQmdkTldmZ1pqaWl1a3Z5cHJLWk9heGtwOUoxek02SmxYUUxZ?oc=5",
+      "asOf": "2026-12-20T23:17:00+00:00"
+    },
+    {
+      "title": "告别“拼价差”，售电转向“拼能力” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFpxS2NCeU9NNkoydUxiXzZGekI5emFqYW9UNmt4RWE1Mi1DT1RqbkdCOG5ORmR4UWFSZUhiUEVGemNSN2ZtSTlVTnd1M0hrWE9yR2FHTXBXcmlWS0VOaVRScjhhb1dIV0syNmszcnlLVDhHemVLUEtMVnRZUWhvTlZn?oc=5",
+      "asOf": "2026-12-20T23:14:14+00:00"
+    },
+    {
+      "title": "光大保德信基金姚石： 机器人产业进入量产验证期 看好上游核心零部件环节 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JOFJlXzJva280VGV0QzNSS1FUYW53UERXeXI1UUxlNmQwbm9sc2R2eTMtakY4U0JpUFN2LXFEQmpmTjJ1TG5XUHljRUJ3WkdWSGI2c2VLbzk5a3ZQ?oc=5",
+      "asOf": "2026-12-20T23:02:00+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "若羽臣：抖音发布《全球购营养保健品行业内容场管理规范》征求意见稿对公司整体影响幅度可控 - 证券时报",
+      "published": "2026-12-21T00:18:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53VWNRU0s1MGdBRzRmaml6UHNDbkNxOVQ2d1htNUhMNURVLWJxbTNscmJqRXlSQVl1Wlk5MXF6V1N5U1BLM3I0NmVOejU4MU1OZlJQWTJJenJkU3pB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "若羽臣：抖音发布《全球购营养保健品行业内容场管理规范》征求意见稿对公司整体影响幅度可控 - 证券时报"
+    },
+    {
+      "event": "深水规院：深圳市国资委筹划将深投控所持公司部分股权无偿划转至深圳环水集团 - 证券时报",
+      "published": "2026-12-20T23:57:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PNXhWeVlGWjJzZmJOclpsMG1xZXZNRElJZ3JOa29GYzVDVFNXQXB6aTJWX0VCd0FMYk1zbWQ2dDBmdnZJcXI3V2ZTUC1BZ1lDODhYMnVpNzVMN0J4?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "深水规院：深圳市国资委筹划将深投控所持公司部分股权无偿划转至深圳环水集团 - 证券时报"
+    },
+    {
+      "event": "本周，2只新股申购 - 证券时报",
+      "published": "2026-12-20T23:49:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZXNVX3UwTnpsZG5zRHlvbVE4OC1aUVRubXlOd0Ytc2NlVXFYTlRXbFZrSW50UWFXb0YtQ1pLck41ZVBqNmdnX1RreHNzbTBaOEhUQnU5eE5aMTZO?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "本周，2只新股申购 - 证券时报"
+    },
+    {
+      "event": "早新闻 | 这些重要消息将影响股市 - 证券时报",
+      "published": "2026-12-20T23:48:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVFZlMlp4eDdaeHB4UXV4QWEtUWVJcUlmOTZOTGJhTlhhYkJJMUh3VDJzQ09VVTZzTDV3TDR2UzJfeFJIMDJFVFllMFZKMnFNOFQzZWRPMTZoek1Q?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "早新闻 | 这些重要消息将影响股市 - 证券时报"
+    },
+    {
+      "event": "中信建投：看好网安、国产GPU和率先释放业绩的SaaS企业 - 证券时报",
+      "published": "2026-12-20T23:48:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93bFlJemhZaHd0Y0tIYmdUaDJLMHBpelh2QnJEelBidmNJcmZNYmpzR20yUkw4YzQ4UWlNR1F0Wk5qcE1kNHRYMXpGb0RjblV1bVVvY3Y3QTlWLTYz?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中信建投：看好网安、国产GPU和率先释放业绩的SaaS企业 - 证券时报"
+    },
+    {
+      "event": "巴西总统卢拉宣布新外长人选 - 新华网",
+      "published": "2026-12-20T23:39:19+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03bU00X0l2WWk5NGU3aEJGb2M3cEt5T2lhZXBKQTJtMGVJWlIyR280QllMcGQwVkR0VEdab2JialVtOFItQm9tX3BSQTdPUVFLeXkzNXFIV0hjbzlqRk5zM3l5bWpla0VOWnBtVWN1bVpEd2ZzWHBkSFBScEpaWVk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "巴西总统卢拉宣布新外长人选 - 新华网"
+    },
+    {
+      "event": "华泰证券港股策略：短期进一步下行的空间有限 - 证券时报",
+      "published": "2026-12-20T23:33:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMENYNjVRU3c0RFRabmZScVRsSzE3VFJfQU9oSy1kM1Qwd1V0ZXdXQkdwME5CcDdiNWVqcHJlNW5PLXg5Q3FxZEk4WGQ3WWdWM004XzRpRGpLX3ZF?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "华泰证券港股策略：短期进一步下行的空间有限 - 证券时报"
+    },
+    {
+      "event": "碳配额成刚性约束 钢企应调结构挖掘增量市场 - 证券时报",
+      "published": "2026-12-20T23:17:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hcG8wMGpVSUhiQVNQbEhHMjBRa0RFTXo0cmh0d3VLcnIyNjVua2JuajAya29USVNyQmdkTldmZ1pqaWl1a3Z5cHJLWk9heGtwOUoxek02SmxYUUxZ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "碳配额成刚性约束 钢企应调结构挖掘增量市场 - 证券时报"
+    },
+    {
+      "event": "告别“拼价差”，售电转向“拼能力” - 新华网",
+      "published": "2026-12-20T23:14:14+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFpxS2NCeU9NNkoydUxiXzZGekI5emFqYW9UNmt4RWE1Mi1DT1RqbkdCOG5ORmR4UWFSZUhiUEVGemNSN2ZtSTlVTnd1M0hrWE9yR2FHTXBXcmlWS0VOaVRScjhhb1dIV0syNmszcnlLVDhHemVLUEtMVnRZUWhvTlZn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "告别“拼价差”，售电转向“拼能力” - 新华网"
+    },
+    {
+      "event": "光大保德信基金姚石： 机器人产业进入量产验证期 看好上游核心零部件环节 - 证券时报",
+      "published": "2026-12-20T23:02:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JOFJlXzJva280VGV0QzNSS1FUYW53UERXeXI1UUxlNmQwbm9sc2R2eTMtakY4U0JpUFN2LXFEQmpmTjJ1TG5XUHljRUJ3WkdWSGI2c2VLbzk5a3ZQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "光大保德信基金姚石： 机器人产业进入量产验证期 看好上游核心零部件环节 - 证券时报"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": []
+  }
+}
