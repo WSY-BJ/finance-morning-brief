@@ -1,16 +1,16 @@
 {
   "edition": "财经晨报 · 2026-12-21",
-  "date": "更新于北京时间 2026-12-21 14:15",
+  "date": "更新于北京时间 2026-12-21 15:13",
   "reportDate": "2026-12-21",
-  "updatedAt": "2026-12-21T14:15:54+08:00",
+  "updatedAt": "2026-12-21T15:13:41+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
-  "intro": "7 项市场数据 · 0 条正文审核事件 · 0 条待核验线索",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
     "title": "2026-12-21 财经资料（待核验）",
-    "summary": "7 项市场数据 · 0 条正文审核事件 · 0 条待核验线索"
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
     {
@@ -174,7 +174,162 @@
       "eyebrow": "03 · 财经新闻",
       "title": "过去 24 小时财经线索",
       "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "中际旭创，成交额A股第一",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T13:05:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月21日早盘，A股市场震荡拉升，主要指数集体上涨。截至午间收盘，上证指数报3632.42点，涨0.35%；深证成指涨1.30%，创业板指涨1.65%，科创综指涨1.25%。沪深北三市半日成交9056亿元，较上个交易日同期放量655亿元；"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/845341"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "世行上调2026年中国经济增速预期",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T10:44:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/845318"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "ST龙元：相关方筹划涉及公司重大事项 今日起停牌",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T10:44:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月21日早间，ST龙元发布公告称，公司接相关方通知，正在筹划涉及公司的重大事项。鉴于上述事项尚存在重大不确定性，为保证公平信息披露，维护投资者利益，避免公司股价异常波动，经向上海证券交易所申请，公司股票将于2026年12月21"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/845313"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T09:26:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/845308"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "深水规院：深投控所持部分股权拟无偿划转 控股股东或变更为深圳环水集团",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T08:48:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月21日早间，深水规院发布公告称，公司于近日收到控股股东深圳市投资控股有限公司（以下简称“深投控”）的通知，为优化深圳市国有资产布局，推动产业专业化，深圳市人民政府国有资产监督管理委员会（以下简称“深圳市国资委”）正在筹划将深"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/845304"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "艾布鲁：向参股公司发函主张股份回购权利 子公司算力业务逐步暂停运营",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T08:31:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月20日晚间，艾布鲁发布公告称，公司于2026年12月18日关注到参股公司中昊芯英（杭州）科技股份有限公司（以下简称“中昊芯英”）收到中国证券监督管理委员会行政处罚相关事项。截至本公告披露日，公司控股子公司杭州星罗中昊科技有限"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/845233"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "AI视频：图解“史上最强”厄尔尼诺 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T06:49:28+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00eXRSdEVMcUFaWi1ta2oxelBObVE4Tkk1VHlBdGNsSG91RWRuYkVGdEdTZFZqbTlvaVlJeUthemlZQ0p2czVFQzJqcFZzRzRkVG5RMzhLTW9HTnM3YlZQS2VMUE9uODJwcVJtSFNRU3puclNaek81VTBOenV2Zw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "京津冀“抱团”攻关 北京发布协同创新联合体建设指引 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T06:46:57+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tYkdyMkl3d1JraFAyVlBnbG5lQkFHMk5Od1dXWnIzeng2Q2hELUF2N3c5eVB0akRna2JNc0ZxYXBRMlk3LTMyVVhfRkVqTUNOX0NJZmZ0dTJ3UklWV1duck01ajUyLUk5ZURXampJVjJ5OHNaVDJn?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "普惠—善新贷 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T06:44:36+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNV1IxdkdsV3VGLUltR0ZzTVg1RXJiYklBSFVXRDNzbTc2QzkxUFBDb1BKblpvY2RfbFZGYzRidHFWUXQwYWN3amZJMmNicGNybVRLWXZad25WTHdhVkQxa3M3RVpOeGlieXpBc0RjdnlqOXJmMnRDcGU5T3h0N2c?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华社论学习贯彻中央经济工作会议精神 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-21T06:40:46+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wVThpM1hWdG9YUVROakFuTnEybXctWDVyOXUtSVJ6eDVrb203ZlVUWTYxZjVROEV4WUlodFg2LVlvZUVfNmJYQ05XbzFzWWxzckhNYUdfODBsNmdKb2ZwUUl2OA?oc=5"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "radar",
@@ -228,6 +383,11 @@
   ],
   "sources": [
     {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-18"
+    },
+    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-18"
@@ -238,18 +398,8 @@
       "asOf": "2026-12-18"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-18"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-18"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-18"
     },
     {
@@ -258,16 +408,180 @@
       "asOf": "2026-12-18"
     },
     {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-18"
+    },
+    {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-18"
+    },
+    {
+      "title": "中际旭创，成交额A股第一",
+      "url": "https://www.cnstock.com/commonDetail/845341",
+      "asOf": "2026-12-21T13:05:00+08:00"
+    },
+    {
+      "title": "世行上调2026年中国经济增速预期",
+      "url": "https://www.cnstock.com/commonDetail/845318",
+      "asOf": "2026-12-21T10:44:00+08:00"
+    },
+    {
+      "title": "ST龙元：相关方筹划涉及公司重大事项 今日起停牌",
+      "url": "https://www.cnstock.com/commonDetail/845313",
+      "asOf": "2026-12-21T10:44:00+08:00"
+    },
+    {
+      "title": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+      "url": "https://www.cnstock.com/commonDetail/845308",
+      "asOf": "2026-12-21T09:26:00+08:00"
+    },
+    {
+      "title": "深水规院：深投控所持部分股权拟无偿划转 控股股东或变更为深圳环水集团",
+      "url": "https://www.cnstock.com/commonDetail/845304",
+      "asOf": "2026-12-21T08:48:00+08:00"
+    },
+    {
+      "title": "艾布鲁：向参股公司发函主张股份回购权利 子公司算力业务逐步暂停运营",
+      "url": "https://www.cnstock.com/commonDetail/845233",
+      "asOf": "2026-12-21T08:31:00+08:00"
+    },
+    {
+      "title": "AI视频：图解“史上最强”厄尔尼诺 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00eXRSdEVMcUFaWi1ta2oxelBObVE4Tkk1VHlBdGNsSG91RWRuYkVGdEdTZFZqbTlvaVlJeUthemlZQ0p2czVFQzJqcFZzRzRkVG5RMzhLTW9HTnM3YlZQS2VMUE9uODJwcVJtSFNRU3puclNaek81VTBOenV2Zw?oc=5",
+      "asOf": "2026-12-21T06:49:28+00:00"
+    },
+    {
+      "title": "京津冀“抱团”攻关 北京发布协同创新联合体建设指引 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tYkdyMkl3d1JraFAyVlBnbG5lQkFHMk5Od1dXWnIzeng2Q2hELUF2N3c5eVB0akRna2JNc0ZxYXBRMlk3LTMyVVhfRkVqTUNOX0NJZmZ0dTJ3UklWV1duck01ajUyLUk5ZURXampJVjJ5OHNaVDJn?oc=5",
+      "asOf": "2026-12-21T06:46:57+00:00"
+    },
+    {
+      "title": "普惠—善新贷 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNV1IxdkdsV3VGLUltR0ZzTVg1RXJiYklBSFVXRDNzbTc2QzkxUFBDb1BKblpvY2RfbFZGYzRidHFWUXQwYWN3amZJMmNicGNybVRLWXZad25WTHdhVkQxa3M3RVpOeGlieXpBc0RjdnlqOXJmMnRDcGU5T3h0N2c?oc=5",
+      "asOf": "2026-12-21T06:44:36+00:00"
+    },
+    {
+      "title": "新华社论学习贯彻中央经济工作会议精神 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wVThpM1hWdG9YUVROakFuTnEybXctWDVyOXUtSVJ6eDVrb203ZlVUWTYxZjVROEV4WUlodFg2LVlvZUVfNmJYQ05XbzFzWWxzckhNYUdfODBsNmdKb2ZwUUl2OA?oc=5",
+      "asOf": "2026-12-21T06:40:46+00:00"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event": "中际旭创，成交额A股第一",
+      "originalTitle": "中际旭创，成交额A股第一",
+      "published": "2026-12-21T13:05:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845341",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845341",
+        "retrievedAt": "2026-12-21T15:13:41.499525+08:00",
+        "sha256": "b82e22c7bffe3818d97f3d4f70cfb2e290972e1b07a9ca5b82246ee8fe74e187",
+        "paragraphCount": 9,
+        "excerpt": "12月21日早盘，A股市场震荡拉升，主要指数集体上涨。截至午间收盘，上证指数报3632.42点，涨0.35%；深证成指涨1.30%，创业板指涨1.65%，科创综指涨1.25%。沪深北三市半日成交9056亿元，较上个交易日同期放量655亿元；"
+      }
+    },
+    {
+      "event": "世行上调2026年中国经济增速预期",
+      "originalTitle": "世行上调2026年中国经济增速预期",
+      "published": "2026-12-21T10:44:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/845318",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "ST龙元：相关方筹划涉及公司重大事项 今日起停牌",
+      "originalTitle": "ST龙元：相关方筹划涉及公司重大事项 今日起停牌",
+      "published": "2026-12-21T10:44:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845313",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845313",
+        "retrievedAt": "2026-12-21T15:13:41.499525+08:00",
+        "sha256": "64af1f13384d190409ef3015a0fee6b9a16db82e0e2bdbcfbe5cfc62073bb32a",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月21日早间，ST龙元发布公告称，公司接相关方通知，正在筹划涉及公司的重大事项。鉴于上述事项尚存在重大不确定性，为保证公平信息披露，维护投资者利益，避免公司股价异常波动，经向上海证券交易所申请，公司股票将于2026年12月21"
+      }
+    },
+    {
+      "event": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+      "originalTitle": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+      "published": "2026-12-21T09:26:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845308",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "深水规院：深投控所持部分股权拟无偿划转 控股股东或变更为深圳环水集团",
+      "originalTitle": "深水规院：深投控所持部分股权拟无偿划转 控股股东或变更为深圳环水集团",
+      "published": "2026-12-21T08:48:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845304",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845304",
+        "retrievedAt": "2026-12-21T15:13:41.499525+08:00",
+        "sha256": "b5395d7c0a3fcf8d4f4bfb38741fae0ad11ca1b316bd2758ab816009508b1ff1",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月21日早间，深水规院发布公告称，公司于近日收到控股股东深圳市投资控股有限公司（以下简称“深投控”）的通知，为优化深圳市国有资产布局，推动产业专业化，深圳市人民政府国有资产监督管理委员会（以下简称“深圳市国资委”）正在筹划将深"
+      }
+    },
+    {
+      "event": "艾布鲁：向参股公司发函主张股份回购权利 子公司算力业务逐步暂停运营",
+      "originalTitle": "艾布鲁：向参股公司发函主张股份回购权利 子公司算力业务逐步暂停运营",
+      "published": "2026-12-21T08:31:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845233",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845233",
+        "retrievedAt": "2026-12-21T15:13:41.499525+08:00",
+        "sha256": "2f5461a70f59fd46b954fa3b6db21b98480f5f9fda71ae3aed12850d0d6227ba",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月20日晚间，艾布鲁发布公告称，公司于2026年12月18日关注到参股公司中昊芯英（杭州）科技股份有限公司（以下简称“中昊芯英”）收到中国证券监督管理委员会行政处罚相关事项。截至本公告披露日，公司控股子公司杭州星罗中昊科技有限"
+      }
+    },
+    {
+      "event": "AI视频：图解“史上最强”厄尔尼诺 - 新华网",
+      "published": "2026-12-21T06:49:28+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00eXRSdEVMcUFaWi1ta2oxelBObVE4Tkk1VHlBdGNsSG91RWRuYkVGdEdTZFZqbTlvaVlJeUthemlZQ0p2czVFQzJqcFZzRzRkVG5RMzhLTW9HTnM3YlZQS2VMUE9uODJwcVJtSFNRU3puclNaek81VTBOenV2Zw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "AI视频：图解“史上最强”厄尔尼诺 - 新华网"
+    },
+    {
+      "event": "京津冀“抱团”攻关 北京发布协同创新联合体建设指引 - 新华网",
+      "published": "2026-12-21T06:46:57+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tYkdyMkl3d1JraFAyVlBnbG5lQkFHMk5Od1dXWnIzeng2Q2hELUF2N3c5eVB0akRna2JNc0ZxYXBRMlk3LTMyVVhfRkVqTUNOX0NJZmZ0dTJ3UklWV1duck01ajUyLUk5ZURXampJVjJ5OHNaVDJn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "京津冀“抱团”攻关 北京发布协同创新联合体建设指引 - 新华网"
+    },
+    {
+      "event": "普惠—善新贷 - 新华网",
+      "published": "2026-12-21T06:44:36+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNV1IxdkdsV3VGLUltR0ZzTVg1RXJiYklBSFVXRDNzbTc2QzkxUFBDb1BKblpvY2RfbFZGYzRidHFWUXQwYWN3amZJMmNicGNybVRLWXZad25WTHdhVkQxa3M3RVpOeGlieXpBc0RjdnlqOXJmMnRDcGU5T3h0N2c?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "普惠—善新贷 - 新华网"
+    },
+    {
+      "event": "新华社论学习贯彻中央经济工作会议精神 - 新华网",
+      "published": "2026-12-21T06:40:46+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wVThpM1hWdG9YUVROakFuTnEybXctWDVyOXUtSVJ6eDVrb203ZlVUWTYxZjVROEV4WUlodFg2LVlvZUVfNmJYQ05XbzFzWWxzckhNYUdfODBsNmdKb2ZwUUl2OA?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华社论学习贯彻中央经济工作会议精神 - 新华网"
+    }
+  ],
   "quality": {
     "mode": "limited",
     "indicatorCount": 7,
-    "news24hCount": 0,
+    "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [],
@@ -275,11 +589,8 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中国证券网原文: URLError"
+      "article: ValueError",
+      "article: ValueError"
     ]
   }
 }
