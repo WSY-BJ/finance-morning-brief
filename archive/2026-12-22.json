@@ -1,0 +1,596 @@
+{
+  "edition": "财经晨报 · 2026-12-22",
+  "date": "更新于北京时间 2026-12-22 10:39",
+  "reportDate": "2026-12-22",
+  "updatedAt": "2026-12-22T10:39:39+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-22 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-18：7,301.33 点；较 2026-12-17 变化 +104.73 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-21：5.02 %；较 2026-12-18 变化 +0.04 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-18：90.02 美元/桶；较 2026-12-17 变化 +0.36 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "90.02 美元/桶；变化 +0.36 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 89.66（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.86 %；变化 +0.05 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-21；前值 4.81（2026-12-18）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.02 %；变化 +0.04 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-21；前值 4.98（2026-12-18）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.29 点；变化 +0.24 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 106.05（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,301.33 点；变化 +104.73 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 7,196.60（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,888.18 点；变化 +468.00 点",
+          "paragraphs": [
+            "观测日 2026-12-18；前值 24,420.18（2026-12-17）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-21；前值 6.7052（2026-12-18）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "ST易购：股票收盘价0.92元首次低于1元 存在面值退市风险",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T09:46:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月21日晚间，ST易购发布公告称，公司股票2026年12月21日收盘价为0.92元/股，首次出现公司股票收盘价低于1元。根据《深圳证券交易所股票上市规则》第9.2.3条（一），公司首次出现股票收盘价低于1元，应当在次一交易日开"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/845755"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "绿地控股：部分董高拟合计1500万元至2000万元增持公司股份",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T08:54:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月21日晚间，绿地控股发布公告称，公司部分董事、高级管理人员计划自本公告披露之日起6个月内，通过上海证券交易所交易系统以集中竞价交易方式增持公司股份，拟合计增持金额不低于1500万元（含）、不超过2000万元（含），本次增持不"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/845766"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T08:54:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月21日晚间，绿地控股发布公告称，公司拟以集中竞价交易方式回购公司股份，回购资金总额不低于0.50亿元（含）、不超过1.00亿元（含），资金来源为公司自有资金，回购价格不超过1.10元/股（含），回购期限为自董事会审议通过本次"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/845765"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "年末分红与回购增持齐升温 A股上市公司持续释放回报信号",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T08:18:00+08:00；来源：中国证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：临近年末，一大批A股上市公司三季度分红方案进入集中实施窗口期，以真金白银积极回馈投资者，其中包括贵州茅台等行业头部公司。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/845809"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "百万元“抗癌针”诊疗服务有了收费规范",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T08:03:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/845811"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "近40家机构入局 融资逾20亿元 中昊芯英被指或涉合同诈骗",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T07:30:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/845803"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "可控核聚变概念活跃 融发核电涨停 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T02:34:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00cXI0Q0RfZy1pRXhDNDVkRlkzbTFGMmdFMVkyZEhheTA4SHp3MGQ0VHdmb0dSMktLekdwMXlGWkE5NHVhcTFLX2tPNkJqWExqUTkzTlVMX2ZhcUZX?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华深读丨“破译”超强厄尔尼诺 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T02:30:45+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xd0pmMTFyVUZobjFwYVBmNnM1Q1dBaVYxMmc2MXM0VDU3M0Z6Wm5YNVhhXzA4UEl4MjBCbDdvTXhZNWl5aTMweWp0NE1kZ3NwRDM4cnEtZnptOG5FRnVNR0ZKekJKUElyU2tUVG9IYW1iTUdFUVE?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "总量充裕 结构适配——金融支持实体经济更加精准 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T02:26:34+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUWVRcllQdlJTWWVLMklaVmRSU2tPWUc3Vzd2MlFZTTZiUURWT3JpQXQ2dHpsQXUzYTkyaWJMaENzSmtTYVNHYjA0eGxKSHJ1VVZEeWxmbE1teXd2blJqV1VhZk9aZzctbElPMVhTWWNjendzMWdv?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "000837，2分钟直线涨停！这个板块，多股封板 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T02:26:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hSElYNmFFSEZkalBXcmFCcTBIMnk4Q0lUMHVyNGxwdVhXRmgyV1djc01OaVJvUENzalZQMGNWVDFEMkh2RVN2aktDSV90bWRRak1nejFjM3JOdlZJ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 75 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-17 前值 7196.6001，2026-12-18 现值 7301.3301，变化 +104.7300。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-18"
+    },
+    {
+      "title": "ST易购：股票收盘价0.92元首次低于1元 存在面值退市风险",
+      "url": "https://www.cnstock.com/commonDetail/845755",
+      "asOf": "2026-12-22T09:46:00+08:00"
+    },
+    {
+      "title": "绿地控股：部分董高拟合计1500万元至2000万元增持公司股份",
+      "url": "https://www.cnstock.com/commonDetail/845766",
+      "asOf": "2026-12-22T08:54:00+08:00"
+    },
+    {
+      "title": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
+      "url": "https://www.cnstock.com/commonDetail/845765",
+      "asOf": "2026-12-22T08:54:00+08:00"
+    },
+    {
+      "title": "年末分红与回购增持齐升温 A股上市公司持续释放回报信号",
+      "url": "https://www.cnstock.com/commonDetail/845809",
+      "asOf": "2026-12-22T08:18:00+08:00"
+    },
+    {
+      "title": "百万元“抗癌针”诊疗服务有了收费规范",
+      "url": "https://www.cnstock.com/commonDetail/845811",
+      "asOf": "2026-12-22T08:03:00+08:00"
+    },
+    {
+      "title": "近40家机构入局 融资逾20亿元 中昊芯英被指或涉合同诈骗",
+      "url": "https://www.cnstock.com/commonDetail/845803",
+      "asOf": "2026-12-22T07:30:00+08:00"
+    },
+    {
+      "title": "可控核聚变概念活跃 融发核电涨停 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00cXI0Q0RfZy1pRXhDNDVkRlkzbTFGMmdFMVkyZEhheTA4SHp3MGQ0VHdmb0dSMktLekdwMXlGWkE5NHVhcTFLX2tPNkJqWExqUTkzTlVMX2ZhcUZX?oc=5",
+      "asOf": "2026-12-22T02:34:00+00:00"
+    },
+    {
+      "title": "新华深读丨“破译”超强厄尔尼诺 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xd0pmMTFyVUZobjFwYVBmNnM1Q1dBaVYxMmc2MXM0VDU3M0Z6Wm5YNVhhXzA4UEl4MjBCbDdvTXhZNWl5aTMweWp0NE1kZ3NwRDM4cnEtZnptOG5FRnVNR0ZKekJKUElyU2tUVG9IYW1iTUdFUVE?oc=5",
+      "asOf": "2026-12-22T02:30:45+00:00"
+    },
+    {
+      "title": "总量充裕 结构适配——金融支持实体经济更加精准 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUWVRcllQdlJTWWVLMklaVmRSU2tPWUc3Vzd2MlFZTTZiUURWT3JpQXQ2dHpsQXUzYTkyaWJMaENzSmtTYVNHYjA0eGxKSHJ1VVZEeWxmbE1teXd2blJqV1VhZk9aZzctbElPMVhTWWNjendzMWdv?oc=5",
+      "asOf": "2026-12-22T02:26:34+00:00"
+    },
+    {
+      "title": "000837，2分钟直线涨停！这个板块，多股封板 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hSElYNmFFSEZkalBXcmFCcTBIMnk4Q0lUMHVyNGxwdVhXRmgyV1djc01OaVJvUENzalZQMGNWVDFEMkh2RVN2aktDSV90bWRRak1nejFjM3JOdlZJ?oc=5",
+      "asOf": "2026-12-22T02:26:00+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "ST易购：股票收盘价0.92元首次低于1元 存在面值退市风险",
+      "originalTitle": "ST易购：股票收盘价0.92元首次低于1元 存在面值退市风险",
+      "published": "2026-12-22T09:46:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845755",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845755",
+        "retrievedAt": "2026-12-22T10:39:39.560374+08:00",
+        "sha256": "aa2100da2962a351324efcb961ffdb7f6f6991b432253c5718922a5f6743c8be",
+        "paragraphCount": 4,
+        "excerpt": "上证智讯 12月21日晚间，ST易购发布公告称，公司股票2026年12月21日收盘价为0.92元/股，首次出现公司股票收盘价低于1元。根据《深圳证券交易所股票上市规则》第9.2.3条（一），公司首次出现股票收盘价低于1元，应当在次一交易日开"
+      }
+    },
+    {
+      "event": "绿地控股：部分董高拟合计1500万元至2000万元增持公司股份",
+      "originalTitle": "绿地控股：部分董高拟合计1500万元至2000万元增持公司股份",
+      "published": "2026-12-22T08:54:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845766",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845766",
+        "retrievedAt": "2026-12-22T10:39:39.560374+08:00",
+        "sha256": "1c27ee09b29be1ac2205c473a300970f524666f67b861751319841ea90e25a58",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月21日晚间，绿地控股发布公告称，公司部分董事、高级管理人员计划自本公告披露之日起6个月内，通过上海证券交易所交易系统以集中竞价交易方式增持公司股份，拟合计增持金额不低于1500万元（含）、不超过2000万元（含），本次增持不"
+      }
+    },
+    {
+      "event": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
+      "originalTitle": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
+      "published": "2026-12-22T08:54:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845765",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845765",
+        "retrievedAt": "2026-12-22T10:39:39.560374+08:00",
+        "sha256": "1a79ec8734d57ee5acdcba74985fd3632ef353f74b1283ba0fca0505903e5975",
+        "paragraphCount": 4,
+        "excerpt": "上证智讯 12月21日晚间，绿地控股发布公告称，公司拟以集中竞价交易方式回购公司股份，回购资金总额不低于0.50亿元（含）、不超过1.00亿元（含），资金来源为公司自有资金，回购价格不超过1.10元/股（含），回购期限为自董事会审议通过本次"
+      }
+    },
+    {
+      "event": "年末分红与回购增持齐升温 A股上市公司持续释放回报信号",
+      "originalTitle": "年末分红与回购增持齐升温 A股上市公司持续释放回报信号",
+      "published": "2026-12-22T08:18:00+08:00",
+      "publisher": "中国证券报",
+      "url": "https://www.cnstock.com/commonDetail/845809",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845809",
+        "retrievedAt": "2026-12-22T10:39:39.560374+08:00",
+        "sha256": "4d7a614d99d1f82d3ee14bebc9e6326dd9bd6518a621e9cc70d2126cdb3ab7db",
+        "paragraphCount": 15,
+        "excerpt": "临近年末，一大批A股上市公司三季度分红方案进入集中实施窗口期，以真金白银积极回馈投资者，其中包括贵州茅台等行业头部公司。"
+      }
+    },
+    {
+      "event": "百万元“抗癌针”诊疗服务有了收费规范",
+      "originalTitle": "百万元“抗癌针”诊疗服务有了收费规范",
+      "published": "2026-12-22T08:03:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/845811",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "近40家机构入局 融资逾20亿元 中昊芯英被指或涉合同诈骗",
+      "originalTitle": "近40家机构入局 融资逾20亿元 中昊芯英被指或涉合同诈骗",
+      "published": "2026-12-22T07:30:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/845803",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "可控核聚变概念活跃 融发核电涨停 - 证券时报",
+      "published": "2026-12-22T02:34:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00cXI0Q0RfZy1pRXhDNDVkRlkzbTFGMmdFMVkyZEhheTA4SHp3MGQ0VHdmb0dSMktLekdwMXlGWkE5NHVhcTFLX2tPNkJqWExqUTkzTlVMX2ZhcUZX?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "可控核聚变概念活跃 融发核电涨停 - 证券时报"
+    },
+    {
+      "event": "新华深读丨“破译”超强厄尔尼诺 - 新华网",
+      "published": "2026-12-22T02:30:45+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xd0pmMTFyVUZobjFwYVBmNnM1Q1dBaVYxMmc2MXM0VDU3M0Z6Wm5YNVhhXzA4UEl4MjBCbDdvTXhZNWl5aTMweWp0NE1kZ3NwRDM4cnEtZnptOG5FRnVNR0ZKekJKUElyU2tUVG9IYW1iTUdFUVE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华深读丨“破译”超强厄尔尼诺 - 新华网"
+    },
+    {
+      "event": "总量充裕 结构适配——金融支持实体经济更加精准 - 新华网",
+      "published": "2026-12-22T02:26:34+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUWVRcllQdlJTWWVLMklaVmRSU2tPWUc3Vzd2MlFZTTZiUURWT3JpQXQ2dHpsQXUzYTkyaWJMaENzSmtTYVNHYjA0eGxKSHJ1VVZEeWxmbE1teXd2blJqV1VhZk9aZzctbElPMVhTWWNjendzMWdv?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "总量充裕 结构适配——金融支持实体经济更加精准 - 新华网"
+    },
+    {
+      "event": "000837，2分钟直线涨停！这个板块，多股封板 - 证券时报",
+      "published": "2026-12-22T02:26:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hSElYNmFFSEZkalBXcmFCcTBIMnk4Q0lUMHVyNGxwdVhXRmgyV1djc01OaVJvUENzalZQMGNWVDFEMkh2RVN2aktDSV90bWRRak1nejFjM3JOdlZJ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "000837，2分钟直线涨停！这个板块，多股封板 - 证券时报"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError"
+    ]
+  }
+}
