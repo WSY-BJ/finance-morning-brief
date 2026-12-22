@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-22",
-  "date": "更新于北京时间 2026-12-22 14:32",
+  "date": "更新于北京时间 2026-12-22 14:44",
   "reportDate": "2026-12-22",
-  "updatedAt": "2026-12-22T14:32:50+08:00",
+  "updatedAt": "2026-12-22T14:44:56+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-21：5.02 %；较 2026-12-18 变化 +0.04 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-12-21：90.61 美元/桶；较 2026-12-18 变化 +0.59 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-21：5.02 %；较 2026-12-18 变化 +0.04 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -197,11 +197,12 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-22T13:49:00+08:00；来源：新华社客户端。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：问：美东时间2026年12月21日，美国国会审议通过《2026年出口管制现代化法案》，涵盖此前《硬件技术控制多边协同法案》（MATCH法案）《人工智能监管法案》《芯片安全法案》《阻止美国人工智能被窃取法案》以及《2018年出口管制改革法》修"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
+              "title": "新闻原文",
               "url": "https://www.cnstock.com/commonDetail/845894"
             }
           ]
@@ -224,23 +225,23 @@
         },
         {
           "type": "explainer",
-          "title": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
+          "title": "绿地控股：部分董高拟合计1500万元至2000万元增持公司股份",
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-22T08:54:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月21日晚间，绿地控股发布公告称，公司拟以集中竞价交易方式回购公司股份，回购资金总额不低于0.50亿元（含）、不超过1.00亿元（含），资金来源为公司自有资金，回购价格不超过1.10元/股（含），回购期限为自董事会审议通过本次"
+            "原文摘要：上证智讯 12月21日晚间，绿地控股发布公告称，公司部分董事、高级管理人员计划自本公告披露之日起6个月内，通过上海证券交易所交易系统以集中竞价交易方式增持公司股份，拟合计增持金额不低于1500万元（含）、不超过2000万元（含），本次增持不"
           ],
           "links": [
             {
               "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/845765"
+              "url": "https://www.cnstock.com/commonDetail/845766"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "绿地控股：部分董高拟合计1500万元至2000万元增持公司股份",
+          "title": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-22T08:54:00+08:00；来源：上海证券报·中国证券网。",
@@ -249,7 +250,7 @@
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/845766"
+              "url": "https://www.cnstock.com/commonDetail/845765"
             }
           ]
         },
@@ -259,12 +260,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-22T08:18:00+08:00；来源：中国证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：临近年末，一大批A股上市公司三季度分红方案进入集中实施窗口期，以真金白银积极回馈投资者，其中包括贵州茅台等行业头部公司。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/845809"
             }
           ]
@@ -275,11 +275,12 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-22T08:03:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：新华社北京12月22日电（记者 彭韵佳）CAR-T细胞治疗俗称百万元“抗癌针”，其配套诊疗服务有了收费规范。国家医保局12月22日发布通知，试行新增CAR-T细胞治疗相关医疗服务价格项目，并同步纳入医保支付范围。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
+              "title": "新闻原文",
               "url": "https://www.cnstock.com/commonDetail/845811"
             }
           ]
@@ -301,6 +302,21 @@
         },
         {
           "type": "explainer",
+          "title": "传将于2027年上半年赴港上市？无忧传媒：一切以公司官方公开信息为准 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-22T06:37:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyS3NhUUUybDROcklBb0FxS05ZeFpWcDI2SHpsR05pN2dNOVgtdng4NWFSdlJqVEhDeURWSkFWOGxicGdsdEFOcUpDUVNqQmZ4Z01GQWpEY0ZTd05t?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "海螺集团与阿联酋Stevin Rock签署产业与技术合作框架谅解备忘录 - 证券时报",
           "summary": "",
           "paragraphs": [
@@ -311,21 +327,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1obkVyaDdpUm5ZSHdualFtSVNpRUlYUjZVUFNMTjZ3SlFhQUlWaDkyWDllV0VjYjJxOXk1SVItelpWY21xSk81ZUVIdE1UbTY3allQTmgwYURyUHpi?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华读报丨蛋壳力学机制获破解 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-22T06:17:14+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Z0lkdWprZ0RPcjVNSkpkN2VfVEdPZEtUNTMwMTRBRmpYb2ZDeF9odkVYQUFXYmdBM3ZhYXJTRWV4S2w3WnpTMWlmY2JrNHp5ZUVHRjN4VEJKcVQxV3lWbEFJSGVjbklCa25yYUFCbEo1bXBSRFVDQi00S3Q1dw?oc=5"
             }
           ]
         }
@@ -383,8 +384,8 @@
   ],
   "sources": [
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-21"
     },
     {
@@ -393,13 +394,18 @@
       "asOf": "2026-12-21"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-21"
     },
     {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-21"
     },
     {
@@ -410,11 +416,6 @@
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-21"
-    },
-    {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-21"
     },
     {
@@ -433,13 +434,13 @@
       "asOf": "2026-12-22T09:46:00+08:00"
     },
     {
-      "title": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
-      "url": "https://www.cnstock.com/commonDetail/845765",
+      "title": "绿地控股：部分董高拟合计1500万元至2000万元增持公司股份",
+      "url": "https://www.cnstock.com/commonDetail/845766",
       "asOf": "2026-12-22T08:54:00+08:00"
     },
     {
-      "title": "绿地控股：部分董高拟合计1500万元至2000万元增持公司股份",
-      "url": "https://www.cnstock.com/commonDetail/845766",
+      "title": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
+      "url": "https://www.cnstock.com/commonDetail/845765",
       "asOf": "2026-12-22T08:54:00+08:00"
     },
     {
@@ -458,14 +459,14 @@
       "asOf": "2026-12-22T07:30:00+08:00"
     },
     {
+      "title": "传将于2027年上半年赴港上市？无忧传媒：一切以公司官方公开信息为准 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyS3NhUUUybDROcklBb0FxS05ZeFpWcDI2SHpsR05pN2dNOVgtdng4NWFSdlJqVEhDeURWSkFWOGxicGdsdEFOcUpDUVNqQmZ4Z01GQWpEY0ZTd05t?oc=5",
+      "asOf": "2026-12-22T06:37:00+00:00"
+    },
+    {
       "title": "海螺集团与阿联酋Stevin Rock签署产业与技术合作框架谅解备忘录 - 证券时报",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1obkVyaDdpUm5ZSHdualFtSVNpRUlYUjZVUFNMTjZ3SlFhQUlWaDkyWDllV0VjYjJxOXk1SVItelpWY21xSk81ZUVIdE1UbTY3allQTmgwYURyUHpi?oc=5",
       "asOf": "2026-12-22T06:23:00+00:00"
-    },
-    {
-      "title": "新华读报丨蛋壳力学机制获破解 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Z0lkdWprZ0RPcjVNSkpkN2VfVEdPZEtUNTMwMTRBRmpYb2ZDeF9odkVYQUFXYmdBM3ZhYXJTRWV4S2w3WnpTMWlmY2JrNHp5ZUVHRjN4VEJKcVQxV3lWbEFJSGVjbklCa25yYUFCbEo1bXBSRFVDQi00S3Q1dw?oc=5",
-      "asOf": "2026-12-22T06:17:14+00:00"
     }
   ],
   "events": [
@@ -478,7 +479,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/845898",
-        "retrievedAt": "2026-12-22T14:32:50.022711+08:00",
+        "retrievedAt": "2026-12-22T14:44:56.838709+08:00",
         "sha256": "65d82e0f836010e56bffa832e1bd16a3f3d9e3b6c6090c794ece4e4c086c1b81",
         "paragraphCount": 4,
         "excerpt": "新华社北京12月22日电 中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持会议并发表重要讲话。"
@@ -490,7 +491,14 @@
       "published": "2026-12-22T13:49:00+08:00",
       "publisher": "新华社客户端",
       "url": "https://www.cnstock.com/commonDetail/845894",
-      "evidenceLevel": "headline-only"
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845894",
+        "retrievedAt": "2026-12-22T14:44:56.838709+08:00",
+        "sha256": "24c75837d3f4dc59fbcb9af2f5c13432d1b532791011f47c389eb3b62e996ab0",
+        "paragraphCount": 5,
+        "excerpt": "问：美东时间2026年12月21日，美国国会审议通过《2026年出口管制现代化法案》，涵盖此前《硬件技术控制多边协同法案》（MATCH法案）《人工智能监管法案》《芯片安全法案》《阻止美国人工智能被窃取法案》以及《2018年出口管制改革法》修"
+      }
     },
     {
       "event": "ST易购：股票收盘价0.92元首次低于1元 存在面值退市风险",
@@ -501,25 +509,10 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/845755",
-        "retrievedAt": "2026-12-22T14:32:50.022711+08:00",
+        "retrievedAt": "2026-12-22T14:44:56.838709+08:00",
         "sha256": "a4f9da74d303d52791214510b7afe29f69e9c2d885554cc5883ad060386934b6",
         "paragraphCount": 4,
         "excerpt": "上证智讯 12月21日晚间，ST易购发布公告称，公司股票2026年12月21日收盘价为0.92元/股，首次出现公司股票收盘价低于1元。根据《深圳证券交易所股票上市规则》第9.2.3条（一），公司首次出现股票收盘价低于1元，应当在次一交易日开"
-      }
-    },
-    {
-      "event": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
-      "originalTitle": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
-      "published": "2026-12-22T08:54:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/845765",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/845765",
-        "retrievedAt": "2026-12-22T14:32:50.022711+08:00",
-        "sha256": "22712da974310891828bf9edc66e513869a978b981b4da68a75b3894b4939223",
-        "paragraphCount": 4,
-        "excerpt": "上证智讯 12月21日晚间，绿地控股发布公告称，公司拟以集中竞价交易方式回购公司股份，回购资金总额不低于0.50亿元（含）、不超过1.00亿元（含），资金来源为公司自有资金，回购价格不超过1.10元/股（含），回购期限为自董事会审议通过本次"
       }
     },
     {
@@ -528,6 +521,21 @@
       "published": "2026-12-22T08:54:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/845766",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845766",
+        "retrievedAt": "2026-12-22T14:44:56.838709+08:00",
+        "sha256": "32bed2d6232ff5ea696f16cfe1046f110fd155583b968e209d26a0d5fa1552e7",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月21日晚间，绿地控股发布公告称，公司部分董事、高级管理人员计划自本公告披露之日起6个月内，通过上海证券交易所交易系统以集中竞价交易方式增持公司股份，拟合计增持金额不低于1500万元（含）、不超过2000万元（含），本次增持不"
+      }
+    },
+    {
+      "event": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
+      "originalTitle": "绿地控股：拟0.5亿元至1亿元回购股份用于维护公司价值及股东权益",
+      "published": "2026-12-22T08:54:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845765",
       "evidenceLevel": "headline-only"
     },
     {
@@ -536,14 +544,7 @@
       "published": "2026-12-22T08:18:00+08:00",
       "publisher": "中国证券报",
       "url": "https://www.cnstock.com/commonDetail/845809",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/845809",
-        "retrievedAt": "2026-12-22T14:32:50.022711+08:00",
-        "sha256": "0f47fd2be2c0fc7cf80bdb7011f03e2b2fc4bd56ddb490ea8d5b5d75024bcb2b",
-        "paragraphCount": 15,
-        "excerpt": "临近年末，一大批A股上市公司三季度分红方案进入集中实施窗口期，以真金白银积极回馈投资者，其中包括贵州茅台等行业头部公司。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "百万元“抗癌针”诊疗服务有了收费规范",
@@ -551,7 +552,14 @@
       "published": "2026-12-22T08:03:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/845811",
-      "evidenceLevel": "headline-only"
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/845811",
+        "retrievedAt": "2026-12-22T14:44:56.838709+08:00",
+        "sha256": "7fdba2ca5b6b425ae2272964481365291e38b41d53f2a6f9412e6a25307023f6",
+        "paragraphCount": 4,
+        "excerpt": "新华社北京12月22日电（记者 彭韵佳）CAR-T细胞治疗俗称百万元“抗癌针”，其配套诊疗服务有了收费规范。国家医保局12月22日发布通知，试行新增CAR-T细胞治疗相关医疗服务价格项目，并同步纳入医保支付范围。"
+      }
     },
     {
       "event": "近40家机构入局 融资逾20亿元 中昊芯英被指或涉合同诈骗",
@@ -562,20 +570,20 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "传将于2027年上半年赴港上市？无忧传媒：一切以公司官方公开信息为准 - 证券时报",
+      "published": "2026-12-22T06:37:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyS3NhUUUybDROcklBb0FxS05ZeFpWcDI2SHpsR05pN2dNOVgtdng4NWFSdlJqVEhDeURWSkFWOGxicGdsdEFOcUpDUVNqQmZ4Z01GQWpEY0ZTd05t?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "传将于2027年上半年赴港上市？无忧传媒：一切以公司官方公开信息为准 - 证券时报"
+    },
+    {
       "event": "海螺集团与阿联酋Stevin Rock签署产业与技术合作框架谅解备忘录 - 证券时报",
       "published": "2026-12-22T06:23:00+00:00",
       "publisher": "证券时报",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1obkVyaDdpUm5ZSHdualFtSVNpRUlYUjZVUFNMTjZ3SlFhQUlWaDkyWDllV0VjYjJxOXk1SVItelpWY21xSk81ZUVIdE1UbTY3allQTmgwYURyUHpi?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "海螺集团与阿联酋Stevin Rock签署产业与技术合作框架谅解备忘录 - 证券时报"
-    },
-    {
-      "event": "新华读报丨蛋壳力学机制获破解 - 新华网",
-      "published": "2026-12-22T06:17:14+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Z0lkdWprZ0RPcjVNSkpkN2VfVEdPZEtUNTMwMTRBRmpYb2ZDeF9odkVYQUFXYmdBM3ZhYXJTRWV4S2w3WnpTMWlmY2JrNHp5ZUVHRjN4VEJKcVQxV3lWbEFJSGVjbklCa25yYUFCbEo1bXBSRFVDQi00S3Q1dw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华读报丨蛋壳力学机制获破解 - 新华网"
     }
   ],
   "quality": {
@@ -589,7 +597,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"
