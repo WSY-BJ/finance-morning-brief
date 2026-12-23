@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-23",
-  "date": "更新于北京时间 2026-12-23 11:56",
+  "date": "更新于北京时间 2026-12-23 13:48",
   "reportDate": "2026-12-23",
-  "updatedAt": "2026-12-23T11:56:26+08:00",
+  "updatedAt": "2026-12-23T13:48:44+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-21：90.61 美元/桶；较 2026-12-18 变化 +0.59 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-22：5.02 %；较 2026-12-21 变化 +0.00 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-22：93.90 美元/桶；较 2026-12-21 变化 +3.29 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -66,9 +66,9 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "90.61 美元/桶；变化 +0.59 美元/桶",
+          "summary": "93.90 美元/桶；变化 +3.29 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-21；前值 90.02（2026-12-18）；来源：Yahoo Finance。"
+            "观测日 2026-12-22；前值 90.61（2026-12-21）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "刘小明与安联（中国）保险控股有限公司总经理林顺才一行会谈 - 证券时报",
+          "title": "习近平对全国老干部工作作出重要指示",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T03:47:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-23T13:24:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BT0VuNFRheXBtVldlZ3pXSEg3VG5rM3hBT0IxUndnTU5YSno3VXMwYmVWY0E2cW9lRDFidDAwXzMwSzRZQlRrT0VuMkFaOVJuc1ZPVXBCT2R1RF93?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846436"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "王沪宁对柬埔寨进行正式友好访问 - 新华网",
+          "title": "商务部新闻发言人就两起行政处罚案答记者问",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T03:31:58+00:00；来源：新华网。",
+            "发布时间：2026-12-23T13:10:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZmg0UnhSd0IxcWVaRHlZc0pGVnJreUdKRFVqZVU3Vklua1MxeEpzUWdqaTRDMHI4Ym9pWU80dXVDWktFXzBudV9IanVZSmZ2OVRYRm5lcFUtM2I3NVcwYXBiRTgyRVU2T2htUTFDaWEwOEhuaWVN?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846432"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "看中国丨上海：百年砥砺辟新天，勇立潮头敢为先 - 新华网",
+          "title": "美“星舰”首次在同一次任务中实现“双回收”",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T03:18:40+00:00；来源：新华网。",
+            "发布时间：2026-12-23T11:51:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsUzNPVHZfei1lWl9ETnBvaWY0a05iT295NjgxNm45VkdTLVFheVVVVkdEaHJ5dU05aFlsRTJDT2ExbnlxSzJYTHBQOTE3cXhoUG12a3FQeGNGejVzUE5IY0JIRFVnMGxvTXV5MnROeTlHTVctMmlv?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846420"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "2027年工业经济预计保持平稳运行 向新向优支撑条件更为坚实 - 证券时报",
+          "title": "四大方向协同发力 两部门开展数据赋能服务业扩能提质行动",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T03:02:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-23T10:30:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HcHZiaTQyTW1TR2x2cGUxaFA3SExoT05HRzZiQTRTenFNeDgxU2J6a1RqeVoxNnlqb0piblhfSjh4c2hoY0pYbTc2QnJrNHhWVFpoNGNIMmZhRkFN?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846387"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "西湖大学用阿里达摩院AI研发帕金森新药 获FDA人体试验许可 - 证券时报",
+          "title": "上海出台一揽子政策支持OPC创新创业 将发放词元补贴",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T02:59:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-23T10:27:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta0g5MEt6bDVhaS1zZzBzWlAxU1hXSVNaWGxqdjdjWW8tZWNtZEZIc3F2d1BuMFhROWU5cWpNNHlTT0JnX2hOR2NvZHl0Z2RvbEVfd2hGT1ZMMlpu?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846390"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "深圳：科技首店扎堆，商圈变身“未来体验场” - 新华网",
+          "title": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T02:44:45+00:00；来源：新华网。",
+            "发布时间：2026-12-23T09:47:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1pPbjhqQ211bzg5ZEJSZkdOSUpuclBZSWtZXzJGYmtXME1MMU9za3QybjFtNFR3N055NmJIa2Rva1hWT2E2a2ZjY2RhbWdBVWJtZ2pZZ2x3bFZ1UXRQbDBILU5NbW1ObE85QVItLUgxYVoyUnoxUUxfaWg4N3NjcXNQbw?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846377"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "香港金管局成立量子金融专家小组 - 新华网",
+          "title": "山鹰国际：股价连续13个交易日低于1元 可能被终止上市",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T02:41:28+00:00；来源：新华网。",
+            "发布时间：2026-12-23T09:02:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMG5qaHhWQzZCM2gxYUVwTzhicHFKcU9SVkJyM2RuS2h1aXFneEJ0RVNldDFDal9sRlFkbHRlR3AyTVFmSC1XRW9GQUJPd0JJdXQwaXBEdmJqMjltazREOWItS1A3MGx0SDVHUTdMMmRUVVcybGtMT1Nhb1BNT2V6eDNB?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846358"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "日本央行警示AI热潮可能触发金融风险 - 证券时报",
+          "title": "金科股份：收到终止上市事先告知书 股票自12月23日起停牌",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T02:37:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-23T08:34:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwZzNCeHlFcVg0OU5qSWpISW9iNVEzNlVZZlNYN0U1aW9pUTAyeXYxY01HRmxPSlJuZ3k1Vkw1NDExeDYtX21vNkRCc2ptaVdRSHM2R2podV9peGhZ?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846281"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "上海出台一揽子政策支持OPC创新创业 将发放词元补贴 - 证券时报",
+          "title": "算力之城话AI 潮涌中原启新程——2026上市公司高质量发展大会在郑州举行",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T02:36:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-23T08:13:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbjh2X3pta1U2SktiQ1hhQlFOLV95cGp5T0t2TDZQQ1c2T3lTdUtKeUNaNnJNOTVnLTlyUGY2R2NIN2xKSFJ1eFJUS3hoa1FZM0RJeEIyUWEyZkth?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/846345"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "研究机构：美国12月消费者信心指数大幅回落 - 新华网",
+          "title": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T02:28:24+00:00；来源：新华网。",
+            "发布时间：2026-12-23T05:27:21+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81RU02dzlNRm0zeUFZSWZkMkF5S2M3dVlQRy1qd1pYUnlFTDRtbFZNWjFVY2VrbkUxMU5RRXk0QldSTE9uQklObFJZeXlRczhMMTIzZTlMX01TTE9qMTcxdm5PVWFPbHVMemc0c0h5bGhIRWxzS0VlajB5OE9kT1E?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNekdaYXJFeG5rMUpodDFUMm5nYU5HWVNqQjBJNmlTZDNzckZtSTkwRk5MWjJDa05uTDVfY2EzTDRTaUFEeGg3TWdCejEwSkp2NFR6cE81dnJkcnZZZTMxMmJrek1sSkp2cFl1clVEeFdIMGJiUWQ1R1dZTk9ra3c0djdn?oc=5"
             }
           ]
         }
@@ -379,6 +379,11 @@
   ],
   "sources": [
     {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-21"
+    },
+    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-21"
@@ -389,23 +394,18 @@
       "asOf": "2026-12-21"
     },
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-21"
-    },
-    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-22"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-21"
-    },
-    {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-22"
     },
     {
@@ -414,136 +414,136 @@
       "asOf": "2026-12-22"
     },
     {
-      "title": "刘小明与安联（中国）保险控股有限公司总经理林顺才一行会谈 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BT0VuNFRheXBtVldlZ3pXSEg3VG5rM3hBT0IxUndnTU5YSno3VXMwYmVWY0E2cW9lRDFidDAwXzMwSzRZQlRrT0VuMkFaOVJuc1ZPVXBCT2R1RF93?oc=5",
-      "asOf": "2026-12-23T03:47:00+00:00"
+      "title": "习近平对全国老干部工作作出重要指示",
+      "url": "https://www.cnstock.com/commonDetail/846436",
+      "asOf": "2026-12-23T13:24:00+08:00"
     },
     {
-      "title": "王沪宁对柬埔寨进行正式友好访问 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZmg0UnhSd0IxcWVaRHlZc0pGVnJreUdKRFVqZVU3Vklua1MxeEpzUWdqaTRDMHI4Ym9pWU80dXVDWktFXzBudV9IanVZSmZ2OVRYRm5lcFUtM2I3NVcwYXBiRTgyRVU2T2htUTFDaWEwOEhuaWVN?oc=5",
-      "asOf": "2026-12-23T03:31:58+00:00"
+      "title": "商务部新闻发言人就两起行政处罚案答记者问",
+      "url": "https://www.cnstock.com/commonDetail/846432",
+      "asOf": "2026-12-23T13:10:00+08:00"
     },
     {
-      "title": "看中国丨上海：百年砥砺辟新天，勇立潮头敢为先 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsUzNPVHZfei1lWl9ETnBvaWY0a05iT295NjgxNm45VkdTLVFheVVVVkdEaHJ5dU05aFlsRTJDT2ExbnlxSzJYTHBQOTE3cXhoUG12a3FQeGNGejVzUE5IY0JIRFVnMGxvTXV5MnROeTlHTVctMmlv?oc=5",
-      "asOf": "2026-12-23T03:18:40+00:00"
+      "title": "美“星舰”首次在同一次任务中实现“双回收”",
+      "url": "https://www.cnstock.com/commonDetail/846420",
+      "asOf": "2026-12-23T11:51:00+08:00"
     },
     {
-      "title": "2027年工业经济预计保持平稳运行 向新向优支撑条件更为坚实 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HcHZiaTQyTW1TR2x2cGUxaFA3SExoT05HRzZiQTRTenFNeDgxU2J6a1RqeVoxNnlqb0piblhfSjh4c2hoY0pYbTc2QnJrNHhWVFpoNGNIMmZhRkFN?oc=5",
-      "asOf": "2026-12-23T03:02:00+00:00"
+      "title": "四大方向协同发力 两部门开展数据赋能服务业扩能提质行动",
+      "url": "https://www.cnstock.com/commonDetail/846387",
+      "asOf": "2026-12-23T10:30:00+08:00"
     },
     {
-      "title": "西湖大学用阿里达摩院AI研发帕金森新药 获FDA人体试验许可 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta0g5MEt6bDVhaS1zZzBzWlAxU1hXSVNaWGxqdjdjWW8tZWNtZEZIc3F2d1BuMFhROWU5cWpNNHlTT0JnX2hOR2NvZHl0Z2RvbEVfd2hGT1ZMMlpu?oc=5",
-      "asOf": "2026-12-23T02:59:00+00:00"
+      "title": "上海出台一揽子政策支持OPC创新创业 将发放词元补贴",
+      "url": "https://www.cnstock.com/commonDetail/846390",
+      "asOf": "2026-12-23T10:27:00+08:00"
     },
     {
-      "title": "深圳：科技首店扎堆，商圈变身“未来体验场” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1pPbjhqQ211bzg5ZEJSZkdOSUpuclBZSWtZXzJGYmtXME1MMU9za3QybjFtNFR3N055NmJIa2Rva1hWT2E2a2ZjY2RhbWdBVWJtZ2pZZ2x3bFZ1UXRQbDBILU5NbW1ObE85QVItLUgxYVoyUnoxUUxfaWg4N3NjcXNQbw?oc=5",
-      "asOf": "2026-12-23T02:44:45+00:00"
+      "title": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
+      "url": "https://www.cnstock.com/commonDetail/846377",
+      "asOf": "2026-12-23T09:47:00+08:00"
     },
     {
-      "title": "香港金管局成立量子金融专家小组 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMG5qaHhWQzZCM2gxYUVwTzhicHFKcU9SVkJyM2RuS2h1aXFneEJ0RVNldDFDal9sRlFkbHRlR3AyTVFmSC1XRW9GQUJPd0JJdXQwaXBEdmJqMjltazREOWItS1A3MGx0SDVHUTdMMmRUVVcybGtMT1Nhb1BNT2V6eDNB?oc=5",
-      "asOf": "2026-12-23T02:41:28+00:00"
+      "title": "山鹰国际：股价连续13个交易日低于1元 可能被终止上市",
+      "url": "https://www.cnstock.com/commonDetail/846358",
+      "asOf": "2026-12-23T09:02:00+08:00"
     },
     {
-      "title": "日本央行警示AI热潮可能触发金融风险 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwZzNCeHlFcVg0OU5qSWpISW9iNVEzNlVZZlNYN0U1aW9pUTAyeXYxY01HRmxPSlJuZ3k1Vkw1NDExeDYtX21vNkRCc2ptaVdRSHM2R2podV9peGhZ?oc=5",
-      "asOf": "2026-12-23T02:37:00+00:00"
+      "title": "金科股份：收到终止上市事先告知书 股票自12月23日起停牌",
+      "url": "https://www.cnstock.com/commonDetail/846281",
+      "asOf": "2026-12-23T08:34:00+08:00"
     },
     {
-      "title": "上海出台一揽子政策支持OPC创新创业 将发放词元补贴 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbjh2X3pta1U2SktiQ1hhQlFOLV95cGp5T0t2TDZQQ1c2T3lTdUtKeUNaNnJNOTVnLTlyUGY2R2NIN2xKSFJ1eFJUS3hoa1FZM0RJeEIyUWEyZkth?oc=5",
-      "asOf": "2026-12-23T02:36:00+00:00"
+      "title": "算力之城话AI 潮涌中原启新程——2026上市公司高质量发展大会在郑州举行",
+      "url": "https://www.cnstock.com/commonDetail/846345",
+      "asOf": "2026-12-23T08:13:00+08:00"
     },
     {
-      "title": "研究机构：美国12月消费者信心指数大幅回落 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81RU02dzlNRm0zeUFZSWZkMkF5S2M3dVlQRy1qd1pYUnlFTDRtbFZNWjFVY2VrbkUxMU5RRXk0QldSTE9uQklObFJZeXlRczhMMTIzZTlMX01TTE9qMTcxdm5PVWFPbHVMemc0c0h5bGhIRWxzS0VlajB5OE9kT1E?oc=5",
-      "asOf": "2026-12-23T02:28:24+00:00"
+      "title": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNekdaYXJFeG5rMUpodDFUMm5nYU5HWVNqQjBJNmlTZDNzckZtSTkwRk5MWjJDa05uTDVfY2EzTDRTaUFEeGg3TWdCejEwSkp2NFR6cE81dnJkcnZZZTMxMmJrek1sSkp2cFl1clVEeFdIMGJiUWQ1R1dZTk9ra3c0djdn?oc=5",
+      "asOf": "2026-12-23T05:27:21+00:00"
     }
   ],
   "events": [
     {
-      "event": "刘小明与安联（中国）保险控股有限公司总经理林顺才一行会谈 - 证券时报",
-      "published": "2026-12-23T03:47:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BT0VuNFRheXBtVldlZ3pXSEg3VG5rM3hBT0IxUndnTU5YSno3VXMwYmVWY0E2cW9lRDFidDAwXzMwSzRZQlRrT0VuMkFaOVJuc1ZPVXBCT2R1RF93?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "刘小明与安联（中国）保险控股有限公司总经理林顺才一行会谈 - 证券时报"
+      "event": "习近平对全国老干部工作作出重要指示",
+      "originalTitle": "习近平对全国老干部工作作出重要指示",
+      "published": "2026-12-23T13:24:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/846436",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "王沪宁对柬埔寨进行正式友好访问 - 新华网",
-      "published": "2026-12-23T03:31:58+00:00",
+      "event": "商务部新闻发言人就两起行政处罚案答记者问",
+      "originalTitle": "商务部新闻发言人就两起行政处罚案答记者问",
+      "published": "2026-12-23T13:10:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846432",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "美“星舰”首次在同一次任务中实现“双回收”",
+      "originalTitle": "美“星舰”首次在同一次任务中实现“双回收”",
+      "published": "2026-12-23T11:51:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/846420",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "四大方向协同发力 两部门开展数据赋能服务业扩能提质行动",
+      "originalTitle": "四大方向协同发力 两部门开展数据赋能服务业扩能提质行动",
+      "published": "2026-12-23T10:30:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846387",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "上海出台一揽子政策支持OPC创新创业 将发放词元补贴",
+      "originalTitle": "上海出台一揽子政策支持OPC创新创业 将发放词元补贴",
+      "published": "2026-12-23T10:27:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846390",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
+      "originalTitle": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
+      "published": "2026-12-23T09:47:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846377",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "山鹰国际：股价连续13个交易日低于1元 可能被终止上市",
+      "originalTitle": "山鹰国际：股价连续13个交易日低于1元 可能被终止上市",
+      "published": "2026-12-23T09:02:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846358",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "金科股份：收到终止上市事先告知书 股票自12月23日起停牌",
+      "originalTitle": "金科股份：收到终止上市事先告知书 股票自12月23日起停牌",
+      "published": "2026-12-23T08:34:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846281",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "算力之城话AI 潮涌中原启新程——2026上市公司高质量发展大会在郑州举行",
+      "originalTitle": "算力之城话AI 潮涌中原启新程——2026上市公司高质量发展大会在郑州举行",
+      "published": "2026-12-23T08:13:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846345",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网",
+      "published": "2026-12-23T05:27:21+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZmg0UnhSd0IxcWVaRHlZc0pGVnJreUdKRFVqZVU3Vklua1MxeEpzUWdqaTRDMHI4Ym9pWU80dXVDWktFXzBudV9IanVZSmZ2OVRYRm5lcFUtM2I3NVcwYXBiRTgyRVU2T2htUTFDaWEwOEhuaWVN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNekdaYXJFeG5rMUpodDFUMm5nYU5HWVNqQjBJNmlTZDNzckZtSTkwRk5MWjJDa05uTDVfY2EzTDRTaUFEeGg3TWdCejEwSkp2NFR6cE81dnJkcnZZZTMxMmJrek1sSkp2cFl1clVEeFdIMGJiUWQ1R1dZTk9ra3c0djdn?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "王沪宁对柬埔寨进行正式友好访问 - 新华网"
-    },
-    {
-      "event": "看中国丨上海：百年砥砺辟新天，勇立潮头敢为先 - 新华网",
-      "published": "2026-12-23T03:18:40+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsUzNPVHZfei1lWl9ETnBvaWY0a05iT295NjgxNm45VkdTLVFheVVVVkdEaHJ5dU05aFlsRTJDT2ExbnlxSzJYTHBQOTE3cXhoUG12a3FQeGNGejVzUE5IY0JIRFVnMGxvTXV5MnROeTlHTVctMmlv?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "看中国丨上海：百年砥砺辟新天，勇立潮头敢为先 - 新华网"
-    },
-    {
-      "event": "2027年工业经济预计保持平稳运行 向新向优支撑条件更为坚实 - 证券时报",
-      "published": "2026-12-23T03:02:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HcHZiaTQyTW1TR2x2cGUxaFA3SExoT05HRzZiQTRTenFNeDgxU2J6a1RqeVoxNnlqb0piblhfSjh4c2hoY0pYbTc2QnJrNHhWVFpoNGNIMmZhRkFN?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "2027年工业经济预计保持平稳运行 向新向优支撑条件更为坚实 - 证券时报"
-    },
-    {
-      "event": "西湖大学用阿里达摩院AI研发帕金森新药 获FDA人体试验许可 - 证券时报",
-      "published": "2026-12-23T02:59:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta0g5MEt6bDVhaS1zZzBzWlAxU1hXSVNaWGxqdjdjWW8tZWNtZEZIc3F2d1BuMFhROWU5cWpNNHlTT0JnX2hOR2NvZHl0Z2RvbEVfd2hGT1ZMMlpu?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "西湖大学用阿里达摩院AI研发帕金森新药 获FDA人体试验许可 - 证券时报"
-    },
-    {
-      "event": "深圳：科技首店扎堆，商圈变身“未来体验场” - 新华网",
-      "published": "2026-12-23T02:44:45+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1pPbjhqQ211bzg5ZEJSZkdOSUpuclBZSWtZXzJGYmtXME1MMU9za3QybjFtNFR3N055NmJIa2Rva1hWT2E2a2ZjY2RhbWdBVWJtZ2pZZ2x3bFZ1UXRQbDBILU5NbW1ObE85QVItLUgxYVoyUnoxUUxfaWg4N3NjcXNQbw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "深圳：科技首店扎堆，商圈变身“未来体验场” - 新华网"
-    },
-    {
-      "event": "香港金管局成立量子金融专家小组 - 新华网",
-      "published": "2026-12-23T02:41:28+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMG5qaHhWQzZCM2gxYUVwTzhicHFKcU9SVkJyM2RuS2h1aXFneEJ0RVNldDFDal9sRlFkbHRlR3AyTVFmSC1XRW9GQUJPd0JJdXQwaXBEdmJqMjltazREOWItS1A3MGx0SDVHUTdMMmRUVVcybGtMT1Nhb1BNT2V6eDNB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "香港金管局成立量子金融专家小组 - 新华网"
-    },
-    {
-      "event": "日本央行警示AI热潮可能触发金融风险 - 证券时报",
-      "published": "2026-12-23T02:37:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwZzNCeHlFcVg0OU5qSWpISW9iNVEzNlVZZlNYN0U1aW9pUTAyeXYxY01HRmxPSlJuZ3k1Vkw1NDExeDYtX21vNkRCc2ptaVdRSHM2R2podV9peGhZ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "日本央行警示AI热潮可能触发金融风险 - 证券时报"
-    },
-    {
-      "event": "上海出台一揽子政策支持OPC创新创业 将发放词元补贴 - 证券时报",
-      "published": "2026-12-23T02:36:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbjh2X3pta1U2SktiQ1hhQlFOLV95cGp5T0t2TDZQQ1c2T3lTdUtKeUNaNnJNOTVnLTlyUGY2R2NIN2xKSFJ1eFJUS3hoa1FZM0RJeEIyUWEyZkth?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "上海出台一揽子政策支持OPC创新创业 将发放词元补贴 - 证券时报"
-    },
-    {
-      "event": "研究机构：美国12月消费者信心指数大幅回落 - 新华网",
-      "published": "2026-12-23T02:28:24+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81RU02dzlNRm0zeUFZSWZkMkF5S2M3dVlQRy1qd1pYUnlFTDRtbFZNWjFVY2VrbkUxMU5RRXk0QldSTE9uQklObFJZeXlRczhMMTIzZTlMX01TTE9qMTcxdm5PVWFPbHVMemc0c0h5bGhIRWxzS0VlajB5OE9kT1E?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "研究机构：美国12月消费者信心指数大幅回落 - 新华网"
+      "originalTitle": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网"
     }
   ],
   "quality": {
@@ -557,7 +557,15 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中国证券网原文: TimeoutError"
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
     ]
   }
 }
