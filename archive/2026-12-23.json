@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-23",
-  "date": "更新于北京时间 2026-12-23 13:48",
+  "date": "更新于北京时间 2026-12-23 14:01",
   "reportDate": "2026-12-23",
-  "updatedAt": "2026-12-23T13:48:44+08:00",
+  "updatedAt": "2026-12-23T14:01:36+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-22：5.02 %；较 2026-12-21 变化 +0.00 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-12-22：93.90 美元/桶；较 2026-12-21 变化 +3.29 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-22：5.02 %；较 2026-12-21 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -315,13 +315,13 @@
           "title": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-23T05:27:21+00:00；来源：新华网。",
+            "发布时间：2026-12-23T05:27:35+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNekdaYXJFeG5rMUpodDFUMm5nYU5HWVNqQjBJNmlTZDNzckZtSTkwRk5MWjJDa05uTDVfY2EzTDRTaUFEeGg3TWdCejEwSkp2NFR6cE81dnJkcnZZZTMxMmJrek1sSkp2cFl1clVEeFdIMGJiUWQ1R1dZTk9ra3c0djdn?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zOWhfd3l1ZGEyYVU2ajlLUURPZmpybnByd0ZqdHBBMGlGYjg4QjJQZ2VRUEJOdnVNUk9MZGZjcm8xc2VaRmNRbXJpV0JWcnE4LVpqTEVtXzNZME9sdW9aSDNqblI0OEp4YXhEMERKNDQyOE5aNXNV?oc=5"
             }
           ]
         }
@@ -384,11 +384,6 @@
       "asOf": "2026-12-21"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-21"
-    },
-    {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-21"
@@ -399,7 +394,12 @@
       "asOf": "2026-12-22"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-22"
     },
@@ -409,7 +409,7 @@
       "asOf": "2026-12-22"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-22"
     },
@@ -460,8 +460,8 @@
     },
     {
       "title": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNekdaYXJFeG5rMUpodDFUMm5nYU5HWVNqQjBJNmlTZDNzckZtSTkwRk5MWjJDa05uTDVfY2EzTDRTaUFEeGg3TWdCejEwSkp2NFR6cE81dnJkcnZZZTMxMmJrek1sSkp2cFl1clVEeFdIMGJiUWQ1R1dZTk9ra3c0djdn?oc=5",
-      "asOf": "2026-12-23T05:27:21+00:00"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zOWhfd3l1ZGEyYVU2ajlLUURPZmpybnByd0ZqdHBBMGlGYjg4QjJQZ2VRUEJOdnVNUk9MZGZjcm8xc2VaRmNRbXJpV0JWcnE4LVpqTEVtXzNZME9sdW9aSDNqblI0OEp4YXhEMERKNDQyOE5aNXNV?oc=5",
+      "asOf": "2026-12-23T05:27:35+00:00"
     }
   ],
   "events": [
@@ -539,9 +539,9 @@
     },
     {
       "event": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网",
-      "published": "2026-12-23T05:27:21+00:00",
+      "published": "2026-12-23T05:27:35+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNekdaYXJFeG5rMUpodDFUMm5nYU5HWVNqQjBJNmlTZDNzckZtSTkwRk5MWjJDa05uTDVfY2EzTDRTaUFEeGg3TWdCejEwSkp2NFR6cE81dnJkcnZZZTMxMmJrek1sSkp2cFl1clVEeFdIMGJiUWQ1R1dZTk9ra3c0djdn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zOWhfd3l1ZGEyYVU2ajlLUURPZmpybnByd0ZqdHBBMGlGYjg4QjJQZ2VRUEJOdnVNUk9MZGZjcm8xc2VaRmNRbXJpV0JWcnE4LVpqTEVtXzNZME9sdW9aSDNqblI0OEp4YXhEMERKNDQyOE5aNXNV?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "中国经济面面观丨解码房地产发展新模式，如何稳住市场、建好房子？ - 新华网"
     }
@@ -557,6 +557,8 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
@@ -564,6 +566,7 @@
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
+      "article: HTTPError",
       "article: ValueError",
       "article: ValueError"
     ]
