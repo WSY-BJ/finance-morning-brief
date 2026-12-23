@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-23",
-  "date": "更新于北京时间 2026-12-23 14:30",
+  "date": "更新于北京时间 2026-12-23 15:12",
   "reportDate": "2026-12-23",
-  "updatedAt": "2026-12-23T14:30:27+08:00",
+  "updatedAt": "2026-12-23T15:12:12+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-22：93.90 美元/桶；较 2026-12-21 变化 +3.29 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-22：5.02 %；较 2026-12-21 变化 +0.00 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-22：93.90 美元/桶；较 2026-12-21 变化 +3.29 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -177,6 +177,66 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "截至10月 我国已有1245款生成式人工智能服务完成备案 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T07:01:40+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SMVUtQmU3Yng0dUxCaGVMYkh5SEFBT2VtMThfWDRXRjk2QVJyZ0ttZ0h6ZG0tMWc5dFJhRGh0ME5GYkVVTzBLd01Gc0g3eUlqRXEtWXZjOTJmR1Y3?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "全国公物仓应用服务平台累计盘活资产原值39.4亿元 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T07:00:34+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTQ1Z2ZtYmd5X2VFZDBRTUl6dkdXd1FURjN5cWpEUHprMGJIMTRDSmtzRlVSQVRaRzhCa2JIaFJmTk9KdUZXYnRIV28tVlZSaUZWUWFlZklXcHc3b2p1QmF2b1lFTjJuX2REZXlJZVg3ZUpmbnJWWFh1bWNkTWcxOWgwWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "发票数据显示：前11个月全国省际贸易持续向好 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T06:51:56+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSmRKY1NDRVVOZkFyQ3JqN3czRWZyUl9URjNaSVQ5cVdTTjJyMi1xR19oMWpkUEtHamJnMXRRaHdRd3MyTjRSNklXZW9WbEhqX0FYVmNocDZlR3dnVm1mb3lOcTNwUVNScGhzSnZoXzJuVGk1MTRQVWRTVl9CWmFYUVFn?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "霸王茶姬发布2025年度ESG报告：以循环经济助力茶产业发展 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T06:39:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SRDlQTUxHMWpSbEVvTnJzRXh6QzdZV1hRUHplZXlwdWZxZzc5OFNlUkdfY0d5NHZWYjZTSXpyYjFvMWpaNUVCSXZzOFB4UHlfMm81b0lwMk9kWFRO?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "海信RGB-Mini LED、激光电视斩获科技创新奖 多基色RGB技术定档CES 2027首发 - 证券时报",
           "summary": "",
           "paragraphs": [
@@ -264,66 +324,6 @@
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ObE9KSUY5M2otOU9SUHJVTmY5dHRVNUl4T3JxM04zSmRjaWdvUVN0ZUtqNzJscG5RLU5SSGR5WWx2TFpPMFZzUWRUU1pFZ2FYUkFzdThrUTFXRVpZ?oc=5"
             }
           ]
-        },
-        {
-          "type": "explainer",
-          "title": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-23T04:54:38+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcy1aMmZvSTZlTktJWnlaWExGd0dZeXpDY1NVTU5JMnc1TEdoY3djVlVlclhITFZoSEM1djAwSzRKZWlyd05sdDdYdDlpNllvMWl6QmVKZ2ZZUUQwX2lUYmVlMWNwNnhJUjZYNkVSbWxTampkNFVLVEdiWEpET0FqUUtn?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "明年新疆经济这么干 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-23T04:33:02+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2cXk0Sl9BWUF1ZV9yX1RwSE4tVFpFUFVKYWpKQmNDWVFXQi11bUcyd0V5SVF0NUk2dlZkWW9oWjVVY2dWdWllZWwxcGFMd3FNVHNmTXBqRWVkZVRzMU1IWnBVTGJNNXVyZ3FwTjdaNkVpZkpkTGs2OENidw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "中信建投证券林煊：金融服务逻辑与科技产业发展同步重塑 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-23T04:31:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zQkNpUFFRa1dFLUJzVEhJRWdUTW1LNEdlWU92Q0h5bkk4Slk1bmFNNkdya1FvMFlqaVpNQkNmdFByTVZZUUtLdmlRTHgzTUtDV05NalJKOElyYVJq?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "韩国计划将央行等174家机构迁离首尔 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-23T03:52:03+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QUkpxd19HTUhEbEFDanRwN2pfV0swN1Q0ZFhFZmVWTkJLRXJQRHJnUnpTLWM0STl0MXRmRUxObnRFMDdELXlUMWVIaHFHQnJ1R2pXRkRqTVJwUGN6ajB6dUZuSUEzb1FlMlJxaFhlLUktV2x4NGRySS1VeUw3Z1U?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -379,13 +379,13 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-21"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-21"
     },
     {
@@ -394,13 +394,13 @@
       "asOf": "2026-12-22"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-21"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-22"
     },
     {
@@ -409,9 +409,29 @@
       "asOf": "2026-12-22"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-22"
+    },
+    {
+      "title": "截至10月 我国已有1245款生成式人工智能服务完成备案 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SMVUtQmU3Yng0dUxCaGVMYkh5SEFBT2VtMThfWDRXRjk2QVJyZ0ttZ0h6ZG0tMWc5dFJhRGh0ME5GYkVVTzBLd01Gc0g3eUlqRXEtWXZjOTJmR1Y3?oc=5",
+      "asOf": "2026-12-23T07:01:40+00:00"
+    },
+    {
+      "title": "全国公物仓应用服务平台累计盘活资产原值39.4亿元 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTQ1Z2ZtYmd5X2VFZDBRTUl6dkdXd1FURjN5cWpEUHprMGJIMTRDSmtzRlVSQVRaRzhCa2JIaFJmTk9KdUZXYnRIV28tVlZSaUZWUWFlZklXcHc3b2p1QmF2b1lFTjJuX2REZXlJZVg3ZUpmbnJWWFh1bWNkTWcxOWgwWQ?oc=5",
+      "asOf": "2026-12-23T07:00:34+00:00"
+    },
+    {
+      "title": "发票数据显示：前11个月全国省际贸易持续向好 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSmRKY1NDRVVOZkFyQ3JqN3czRWZyUl9URjNaSVQ5cVdTTjJyMi1xR19oMWpkUEtHamJnMXRRaHdRd3MyTjRSNklXZW9WbEhqX0FYVmNocDZlR3dnVm1mb3lOcTNwUVNScGhzSnZoXzJuVGk1MTRQVWRTVl9CWmFYUVFn?oc=5",
+      "asOf": "2026-12-23T06:51:56+00:00"
+    },
+    {
+      "title": "霸王茶姬发布2025年度ESG报告：以循环经济助力茶产业发展 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SRDlQTUxHMWpSbEVvTnJzRXh6QzdZV1hRUHplZXlwdWZxZzc5OFNlUkdfY0d5NHZWYjZTSXpyYjFvMWpaNUVCSXZzOFB4UHlfMm81b0lwMk9kWFRO?oc=5",
+      "asOf": "2026-12-23T06:39:00+00:00"
     },
     {
       "title": "海信RGB-Mini LED、激光电视斩获科技创新奖 多基色RGB技术定档CES 2027首发 - 证券时报",
@@ -442,29 +462,41 @@
       "title": "浙江自然2.1亿元半导体材料项目备案落地 - 证券时报",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ObE9KSUY5M2otOU9SUHJVTmY5dHRVNUl4T3JxM04zSmRjaWdvUVN0ZUtqNzJscG5RLU5SSGR5WWx2TFpPMFZzUWRUU1pFZ2FYUkFzdThrUTFXRVpZ?oc=5",
       "asOf": "2026-12-23T04:56:00+00:00"
-    },
-    {
-      "title": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcy1aMmZvSTZlTktJWnlaWExGd0dZeXpDY1NVTU5JMnc1TEdoY3djVlVlclhITFZoSEM1djAwSzRKZWlyd05sdDdYdDlpNllvMWl6QmVKZ2ZZUUQwX2lUYmVlMWNwNnhJUjZYNkVSbWxTampkNFVLVEdiWEpET0FqUUtn?oc=5",
-      "asOf": "2026-12-23T04:54:38+00:00"
-    },
-    {
-      "title": "明年新疆经济这么干 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2cXk0Sl9BWUF1ZV9yX1RwSE4tVFpFUFVKYWpKQmNDWVFXQi11bUcyd0V5SVF0NUk2dlZkWW9oWjVVY2dWdWllZWwxcGFMd3FNVHNmTXBqRWVkZVRzMU1IWnBVTGJNNXVyZ3FwTjdaNkVpZkpkTGs2OENidw?oc=5",
-      "asOf": "2026-12-23T04:33:02+00:00"
-    },
-    {
-      "title": "中信建投证券林煊：金融服务逻辑与科技产业发展同步重塑 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zQkNpUFFRa1dFLUJzVEhJRWdUTW1LNEdlWU92Q0h5bkk4Slk1bmFNNkdya1FvMFlqaVpNQkNmdFByTVZZUUtLdmlRTHgzTUtDV05NalJKOElyYVJq?oc=5",
-      "asOf": "2026-12-23T04:31:00+00:00"
-    },
-    {
-      "title": "韩国计划将央行等174家机构迁离首尔 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QUkpxd19HTUhEbEFDanRwN2pfV0swN1Q0ZFhFZmVWTkJLRXJQRHJnUnpTLWM0STl0MXRmRUxObnRFMDdELXlUMWVIaHFHQnJ1R2pXRkRqTVJwUGN6ajB6dUZuSUEzb1FlMlJxaFhlLUktV2x4NGRySS1VeUw3Z1U?oc=5",
-      "asOf": "2026-12-23T03:52:03+00:00"
     }
   ],
   "events": [
+    {
+      "event": "截至10月 我国已有1245款生成式人工智能服务完成备案 - 证券时报",
+      "published": "2026-12-23T07:01:40+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SMVUtQmU3Yng0dUxCaGVMYkh5SEFBT2VtMThfWDRXRjk2QVJyZ0ttZ0h6ZG0tMWc5dFJhRGh0ME5GYkVVTzBLd01Gc0g3eUlqRXEtWXZjOTJmR1Y3?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "截至10月 我国已有1245款生成式人工智能服务完成备案 - 证券时报"
+    },
+    {
+      "event": "全国公物仓应用服务平台累计盘活资产原值39.4亿元 - 新华网",
+      "published": "2026-12-23T07:00:34+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTQ1Z2ZtYmd5X2VFZDBRTUl6dkdXd1FURjN5cWpEUHprMGJIMTRDSmtzRlVSQVRaRzhCa2JIaFJmTk9KdUZXYnRIV28tVlZSaUZWUWFlZklXcHc3b2p1QmF2b1lFTjJuX2REZXlJZVg3ZUpmbnJWWFh1bWNkTWcxOWgwWQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "全国公物仓应用服务平台累计盘活资产原值39.4亿元 - 新华网"
+    },
+    {
+      "event": "发票数据显示：前11个月全国省际贸易持续向好 - 新华网",
+      "published": "2026-12-23T06:51:56+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSmRKY1NDRVVOZkFyQ3JqN3czRWZyUl9URjNaSVQ5cVdTTjJyMi1xR19oMWpkUEtHamJnMXRRaHdRd3MyTjRSNklXZW9WbEhqX0FYVmNocDZlR3dnVm1mb3lOcTNwUVNScGhzSnZoXzJuVGk1MTRQVWRTVl9CWmFYUVFn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "发票数据显示：前11个月全国省际贸易持续向好 - 新华网"
+    },
+    {
+      "event": "霸王茶姬发布2025年度ESG报告：以循环经济助力茶产业发展 - 证券时报",
+      "published": "2026-12-23T06:39:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SRDlQTUxHMWpSbEVvTnJzRXh6QzdZV1hRUHplZXlwdWZxZzc5OFNlUkdfY0d5NHZWYjZTSXpyYjFvMWpaNUVCSXZzOFB4UHlfMm81b0lwMk9kWFRO?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "霸王茶姬发布2025年度ESG报告：以循环经济助力茶产业发展 - 证券时报"
+    },
     {
       "event": "海信RGB-Mini LED、激光电视斩获科技创新奖 多基色RGB技术定档CES 2027首发 - 证券时报",
       "published": "2026-12-23T06:04:00+00:00",
@@ -512,38 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ObE9KSUY5M2otOU9SUHJVTmY5dHRVNUl4T3JxM04zSmRjaWdvUVN0ZUtqNzJscG5RLU5SSGR5WWx2TFpPMFZzUWRUU1pFZ2FYUkFzdThrUTFXRVpZ?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "浙江自然2.1亿元半导体材料项目备案落地 - 证券时报"
-    },
-    {
-      "event": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知 - 新华网",
-      "published": "2026-12-23T04:54:38+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcy1aMmZvSTZlTktJWnlaWExGd0dZeXpDY1NVTU5JMnc1TEdoY3djVlVlclhITFZoSEM1djAwSzRKZWlyd05sdDdYdDlpNllvMWl6QmVKZ2ZZUUQwX2lUYmVlMWNwNnhJUjZYNkVSbWxTampkNFVLVEdiWEpET0FqUUtn?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知 - 新华网"
-    },
-    {
-      "event": "明年新疆经济这么干 - 新华网",
-      "published": "2026-12-23T04:33:02+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2cXk0Sl9BWUF1ZV9yX1RwSE4tVFpFUFVKYWpKQmNDWVFXQi11bUcyd0V5SVF0NUk2dlZkWW9oWjVVY2dWdWllZWwxcGFMd3FNVHNmTXBqRWVkZVRzMU1IWnBVTGJNNXVyZ3FwTjdaNkVpZkpkTGs2OENidw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "明年新疆经济这么干 - 新华网"
-    },
-    {
-      "event": "中信建投证券林煊：金融服务逻辑与科技产业发展同步重塑 - 证券时报",
-      "published": "2026-12-23T04:31:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zQkNpUFFRa1dFLUJzVEhJRWdUTW1LNEdlWU92Q0h5bkk4Slk1bmFNNkdya1FvMFlqaVpNQkNmdFByTVZZUUtLdmlRTHgzTUtDV05NalJKOElyYVJq?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中信建投证券林煊：金融服务逻辑与科技产业发展同步重塑 - 证券时报"
-    },
-    {
-      "event": "韩国计划将央行等174家机构迁离首尔 - 新华网",
-      "published": "2026-12-23T03:52:03+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QUkpxd19HTUhEbEFDanRwN2pfV0swN1Q0ZFhFZmVWTkJLRXJQRHJnUnpTLWM0STl0MXRmRUxObnRFMDdELXlUMWVIaHFHQnJ1R2pXRkRqTVJwUGN6ajB6dUZuSUEzb1FlMlJxaFhlLUktV2x4NGRySS1VeUw3Z1U?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "韩国计划将央行等174家机构迁离首尔 - 新华网"
     }
   ],
   "quality": {
@@ -557,11 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "中国证券网原文: URLError",
-      "article: HTTPError",
-      "article: HTTPError",
-      "article: HTTPError"
+      "中国证券网原文: URLError"
     ]
   }
 }
