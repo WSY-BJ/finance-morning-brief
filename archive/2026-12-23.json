@@ -1,0 +1,605 @@
+{
+  "edition": "财经晨报 · 2026-12-23",
+  "date": "更新于北京时间 2026-12-23 09:20",
+  "reportDate": "2026-12-23",
+  "updatedAt": "2026-12-23T09:20:21+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-23 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-21：7,349.16 点；较 2026-12-18 变化 +47.83 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-22：5.02 %；较 2026-12-21 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-21：90.61 美元/桶；较 2026-12-18 变化 +0.59 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "90.61 美元/桶；变化 +0.59 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-21；前值 90.02（2026-12-18）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.85 %；变化 -0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-22；前值 4.86（2026-12-21）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.02 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-22；前值 5.02（2026-12-21）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.16 点；变化 -0.13 点",
+          "paragraphs": [
+            "观测日 2026-12-21；前值 106.29（2026-12-18）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,349.16 点；变化 +47.83 点",
+          "paragraphs": [
+            "观测日 2026-12-21；前值 7,301.33（2026-12-18）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "25,017.28 点；变化 +129.10 点",
+          "paragraphs": [
+            "观测日 2026-12-21；前值 24,888.18（2026-12-18）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-22；前值 6.7052（2026-12-21）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "山鹰国际：股价连续13个交易日低于1元 可能被终止上市",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T09:02:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月22日晚间，山鹰国际发布公告称，公司股票2026年12月22日收盘价为0.71元/股，已连续13个交易日低于人民币1元。根据《上海证券交易所股票上市规则》第9.2.1条第一款规定，在上交所仅发行A股股票的上市公司，如果公司股"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846358"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "上证早知道｜688498，获24.6亿元大功率激光器芯片订单；300394，1.5亿元回购股份全部注销",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T09:01:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：•八部门近日印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。其中明确，严禁违法违规设置参与障碍。不得对民营企业公平参与国家重大项目建设违法违规设置障碍，在项目申报、招标投标、资质许可、要素保障、政府资金安排等方面不得违法违规"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846363"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "八部门发文支持民企参与国家重大项目建设 进一步明确鼓励民企参与的重点领域和范围",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T08:35:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月22日，国家发展改革委等8部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》（简称“实施方案”），支持民营企业融入和服务国家重大战略，引导符合条件的民营企业参与国家重大项目建设。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846359"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "金科股份：收到终止上市事先告知书 股票自12月23日起停牌",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T08:34:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月22日晚间，金科股份发布关于收到终止上市事先告知书的公告称，金科地产集团股份有限公司（以下简称“公司”）于2026年12月22日收到深圳证券交易所（以下简称“深交所”）下发的《终止上市事先告知书》（主板函[2026]第308"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846281"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "算力之城话AI 潮涌中原启新程——2026上市公司高质量发展大会在郑州举行",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T08:13:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/846345"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "券商前瞻2027年AI投资 国产算力产业链受青睐",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T08:03:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月以来，多家券商相继举行2027年度策略会并发布2027年投资策略展望。其中，海外科技巨头资本开支能否持续、AI产业景气度能否延续、AI板块的投资机会将如何演绎等成为机构热议的话题。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846339"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "指数集中调样 机构解析跨年红利投资逻辑",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T08:02:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/846338"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新旧动能转换的压力，为何也是中国经济前行的动力（读者点题·共同关注） - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T01:16:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44WGFzWFJWejVKLUdxdmJsXzRPUHE2LWowaFZ5T0xpbE9mZEFneFZRT1UtOXFzZm9UVkJjaU5aRDF3a1dKZDhrVkMzaXFUQno5UkNRY0ZPR2t5THBo?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "玻色量子与鸿之微联合推出量子计算材料解决方案 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T01:12:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DSWZWZTBMSGM1b0N6aVBSMjFGV21ZRDFKdV9sSlI4SXRLUEh6M2dKWi1kQ2lBcVJ3Q3F1dkFqckx3RW9tTEZfdjJnSHdmN0Exb1kxWW9pRkxsOWEy?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "陈晓勇当选宝鸡市委书记 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-23T01:03:29+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0RWeXREU0FpQ051dG1YUUpPellCTVZJZFh1dDFWTWhOeGltbzFSelppNFI4dnFhd1NhYnlBZnNYRGxMZE9nV2lXMndnU2FERzkya213MnQ5OXpVMTB4Q0o4dUFzX21WM3YxZkNFdE45eElYajJob19kTXRZSUFfb3Bsbw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 76 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-18 前值 7301.3301，2026-12-21 现值 7349.1602，变化 +47.8301。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-21"
+    },
+    {
+      "title": "山鹰国际：股价连续13个交易日低于1元 可能被终止上市",
+      "url": "https://www.cnstock.com/commonDetail/846358",
+      "asOf": "2026-12-23T09:02:00+08:00"
+    },
+    {
+      "title": "上证早知道｜688498，获24.6亿元大功率激光器芯片订单；300394，1.5亿元回购股份全部注销",
+      "url": "https://www.cnstock.com/commonDetail/846363",
+      "asOf": "2026-12-23T09:01:00+08:00"
+    },
+    {
+      "title": "八部门发文支持民企参与国家重大项目建设 进一步明确鼓励民企参与的重点领域和范围",
+      "url": "https://www.cnstock.com/commonDetail/846359",
+      "asOf": "2026-12-23T08:35:00+08:00"
+    },
+    {
+      "title": "金科股份：收到终止上市事先告知书 股票自12月23日起停牌",
+      "url": "https://www.cnstock.com/commonDetail/846281",
+      "asOf": "2026-12-23T08:34:00+08:00"
+    },
+    {
+      "title": "算力之城话AI 潮涌中原启新程——2026上市公司高质量发展大会在郑州举行",
+      "url": "https://www.cnstock.com/commonDetail/846345",
+      "asOf": "2026-12-23T08:13:00+08:00"
+    },
+    {
+      "title": "券商前瞻2027年AI投资 国产算力产业链受青睐",
+      "url": "https://www.cnstock.com/commonDetail/846339",
+      "asOf": "2026-12-23T08:03:00+08:00"
+    },
+    {
+      "title": "指数集中调样 机构解析跨年红利投资逻辑",
+      "url": "https://www.cnstock.com/commonDetail/846338",
+      "asOf": "2026-12-23T08:02:00+08:00"
+    },
+    {
+      "title": "新旧动能转换的压力，为何也是中国经济前行的动力（读者点题·共同关注） - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44WGFzWFJWejVKLUdxdmJsXzRPUHE2LWowaFZ5T0xpbE9mZEFneFZRT1UtOXFzZm9UVkJjaU5aRDF3a1dKZDhrVkMzaXFUQno5UkNRY0ZPR2t5THBo?oc=5",
+      "asOf": "2026-12-23T01:16:00+00:00"
+    },
+    {
+      "title": "玻色量子与鸿之微联合推出量子计算材料解决方案 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DSWZWZTBMSGM1b0N6aVBSMjFGV21ZRDFKdV9sSlI4SXRLUEh6M2dKWi1kQ2lBcVJ3Q3F1dkFqckx3RW9tTEZfdjJnSHdmN0Exb1kxWW9pRkxsOWEy?oc=5",
+      "asOf": "2026-12-23T01:12:00+00:00"
+    },
+    {
+      "title": "陈晓勇当选宝鸡市委书记 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0RWeXREU0FpQ051dG1YUUpPellCTVZJZFh1dDFWTWhOeGltbzFSelppNFI4dnFhd1NhYnlBZnNYRGxMZE9nV2lXMndnU2FERzkya213MnQ5OXpVMTB4Q0o4dUFzX21WM3YxZkNFdE45eElYajJob19kTXRZSUFfb3Bsbw?oc=5",
+      "asOf": "2026-12-23T01:03:29+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "山鹰国际：股价连续13个交易日低于1元 可能被终止上市",
+      "originalTitle": "山鹰国际：股价连续13个交易日低于1元 可能被终止上市",
+      "published": "2026-12-23T09:02:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846358",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846358",
+        "retrievedAt": "2026-12-23T09:20:21.983111+08:00",
+        "sha256": "c3f70f844eeda136bd6cd7daef06878d73bc1183f57ce67d66b1fc7a59613379",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月22日晚间，山鹰国际发布公告称，公司股票2026年12月22日收盘价为0.71元/股，已连续13个交易日低于人民币1元。根据《上海证券交易所股票上市规则》第9.2.1条第一款规定，在上交所仅发行A股股票的上市公司，如果公司股"
+      }
+    },
+    {
+      "event": "上证早知道｜688498，获24.6亿元大功率激光器芯片订单；300394，1.5亿元回购股份全部注销",
+      "originalTitle": "上证早知道｜688498，获24.6亿元大功率激光器芯片订单；300394，1.5亿元回购股份全部注销",
+      "published": "2026-12-23T09:01:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846363",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846363",
+        "retrievedAt": "2026-12-23T09:20:21.983111+08:00",
+        "sha256": "a3231ed867c095bf3f563a0fbe260c401cef1f7edfd6db4a95687c5d396f01d0",
+        "paragraphCount": 25,
+        "excerpt": "•八部门近日印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。其中明确，严禁违法违规设置参与障碍。不得对民营企业公平参与国家重大项目建设违法违规设置障碍，在项目申报、招标投标、资质许可、要素保障、政府资金安排等方面不得违法违规"
+      }
+    },
+    {
+      "event": "八部门发文支持民企参与国家重大项目建设 进一步明确鼓励民企参与的重点领域和范围",
+      "originalTitle": "八部门发文支持民企参与国家重大项目建设 进一步明确鼓励民企参与的重点领域和范围",
+      "published": "2026-12-23T08:35:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846359",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846359",
+        "retrievedAt": "2026-12-23T09:20:21.983111+08:00",
+        "sha256": "bbb481c3b0f6fde01abd300164521ccd0356587c991f5bb625c60cf83e634c7c",
+        "paragraphCount": 13,
+        "excerpt": "12月22日，国家发展改革委等8部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》（简称“实施方案”），支持民营企业融入和服务国家重大战略，引导符合条件的民营企业参与国家重大项目建设。"
+      }
+    },
+    {
+      "event": "金科股份：收到终止上市事先告知书 股票自12月23日起停牌",
+      "originalTitle": "金科股份：收到终止上市事先告知书 股票自12月23日起停牌",
+      "published": "2026-12-23T08:34:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846281",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846281",
+        "retrievedAt": "2026-12-23T09:20:21.983111+08:00",
+        "sha256": "a37a4a0bed3725e36b641417aeafabc352ab7ca6c38db7d9a04a1bf58190730d",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月22日晚间，金科股份发布关于收到终止上市事先告知书的公告称，金科地产集团股份有限公司（以下简称“公司”）于2026年12月22日收到深圳证券交易所（以下简称“深交所”）下发的《终止上市事先告知书》（主板函[2026]第308"
+      }
+    },
+    {
+      "event": "算力之城话AI 潮涌中原启新程——2026上市公司高质量发展大会在郑州举行",
+      "originalTitle": "算力之城话AI 潮涌中原启新程——2026上市公司高质量发展大会在郑州举行",
+      "published": "2026-12-23T08:13:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846345",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "券商前瞻2027年AI投资 国产算力产业链受青睐",
+      "originalTitle": "券商前瞻2027年AI投资 国产算力产业链受青睐",
+      "published": "2026-12-23T08:03:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846339",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846339",
+        "retrievedAt": "2026-12-23T09:20:21.983111+08:00",
+        "sha256": "191f114693073d083af438c61cabdf0a16f63555d75849608a045505e5e82bb2",
+        "paragraphCount": 11,
+        "excerpt": "12月以来，多家券商相继举行2027年度策略会并发布2027年投资策略展望。其中，海外科技巨头资本开支能否持续、AI产业景气度能否延续、AI板块的投资机会将如何演绎等成为机构热议的话题。"
+      }
+    },
+    {
+      "event": "指数集中调样 机构解析跨年红利投资逻辑",
+      "originalTitle": "指数集中调样 机构解析跨年红利投资逻辑",
+      "published": "2026-12-23T08:02:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846338",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "新旧动能转换的压力，为何也是中国经济前行的动力（读者点题·共同关注） - 证券时报",
+      "published": "2026-12-23T01:16:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44WGFzWFJWejVKLUdxdmJsXzRPUHE2LWowaFZ5T0xpbE9mZEFneFZRT1UtOXFzZm9UVkJjaU5aRDF3a1dKZDhrVkMzaXFUQno5UkNRY0ZPR2t5THBo?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新旧动能转换的压力，为何也是中国经济前行的动力（读者点题·共同关注） - 证券时报"
+    },
+    {
+      "event": "玻色量子与鸿之微联合推出量子计算材料解决方案 - 证券时报",
+      "published": "2026-12-23T01:12:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DSWZWZTBMSGM1b0N6aVBSMjFGV21ZRDFKdV9sSlI4SXRLUEh6M2dKWi1kQ2lBcVJ3Q3F1dkFqckx3RW9tTEZfdjJnSHdmN0Exb1kxWW9pRkxsOWEy?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "玻色量子与鸿之微联合推出量子计算材料解决方案 - 证券时报"
+    },
+    {
+      "event": "陈晓勇当选宝鸡市委书记 - 新华网",
+      "published": "2026-12-23T01:03:29+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS0RWeXREU0FpQ051dG1YUUpPellCTVZJZFh1dDFWTWhOeGltbzFSelppNFI4dnFhd1NhYnlBZnNYRGxMZE9nV2lXMndnU2FERzkya213MnQ5OXpVMTB4Q0o4dUFzX21WM3YxZkNFdE45eElYajJob19kTXRZSUFfb3Bsbw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "陈晓勇当选宝鸡市委书记 - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: HTTPError"
+    ]
+  }
+}
