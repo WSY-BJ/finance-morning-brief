@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-24",
-  "date": "更新于北京时间 2026-12-24 10:55",
+  "date": "更新于北京时间 2026-12-24 11:35",
   "reportDate": "2026-12-24",
-  "updatedAt": "2026-12-24T10:55:16+08:00",
+  "updatedAt": "2026-12-24T11:35:07+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-23：5.03 %；较 2026-12-22 变化 +0.01 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-23：5.03 %；较 2026-12-22 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,6 +177,21 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "2026年育儿补贴已发放超2900万人",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T10:53:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/846953"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
           "summary": "",
           "paragraphs": [
@@ -241,21 +256,6 @@
         },
         {
           "type": "explainer",
-          "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T07:35:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846897"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
           "summary": "",
           "paragraphs": [
@@ -271,61 +271,62 @@
         },
         {
           "type": "explainer",
-          "title": "红灯路口，车主纷纷主动让行出警的消防车。谢谢你们！ - 新华网",
+          "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T02:43:19+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-24T07:35:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：受AI算力需求驱动，今年以来高端PCB（印制电路板）景气度持续向好，头部企业纷纷扩产。上海证券报记者近日在江西采访了解到，与高端市场形成反差的是，生产中低端PCB产品的企业正面临“有订单、缺材料”的困境，部分企业开工率回落至五成左右。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GX1pGT25aVkhWaVJ4bU1DWGp0dE5Xa0RnZy1IT3BmN1VhckVDYnhzWktIZWhtZmlYcVRpYUtMa3drb0pmeWdPbktIcmxPTHhqcUQxblZsZkNFeHNIRWw4anpLVVE2aEF4UWFoYkU2cVZoQTd1cERBT1diNG15Zw?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846897"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "注意！擦微波炉千万别以为直接擦就可以了 - 新华网",
+          "title": "马来西亚最高元首要求巫统部长和副部长继续留任 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T02:43:16+00:00；来源：新华网。",
+            "发布时间：2026-12-24T03:23:21+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85czRjVFhLcExIZGxObHRmZHpYVHZfMlhZb1BtSEZMcEM0VlNjRkJWcDVhX2lRZmpFMnNEQ2xCZE91dUZsWERjXzhwb1B2Z1BKMERTU1RQN3hxRXZDR0daLTJaWDNMYy16dUMyc1d1YVhtaW9VTlZsa0hrMUxxUQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05NkpvTlFRNkhYeXVFTVhpd0RFMHRmWTVrZUdrVDRVX2R3Yzh0QUpqMEZHV04xaEg0RjExTm9kNWZsTG56d25OblgxOFBRQklKZkhLbFhHaVFuN0ZBYlp4b05uNDMxTjA0QVhhcFNYMGZMSDh0dzV5U1ViLXJzeVk?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "乒乓球——全锦赛女单：蒯曼夺冠 - 新华网",
+          "title": "中央批准：杨瑞杰任北京市委常委 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T02:40:00+00:00；来源：新华网。",
+            "发布时间：2026-12-24T03:10:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0SUlXNVE5VTN5S0tiTlFYVVdfU19Vc1dtT2lUV0lwbTVpSFkwUk5jb3lCTWk4YVpXcVp5YVljNUhEV094MmUzZE5pUzFoNFI1LUVyaV9nZWRfUW9Fcy1IQ3dNOXI4aUt2dnlSbEdPZ1V1eGpCZXRpOE5tZ2JjTG8?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xX2ZpcFVVb3V1ZHR6LWljWXlDQ1RIWjNISU1RdmhuRVdyVlRoXzFWZTk4ZjVvcDFDT1pyYVZ1MjJhdGFMd2tPWFFRLWRraGZoUFBTUFJyaUxQTVhi?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "CBA常规赛：新疆广汇能源胜广东东阳光 - 新华网",
+          "title": "畅链赋能！青岛港打通港产联动物流“高速通道” - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T02:39:57+00:00；来源：新华网。",
+            "发布时间：2026-12-24T03:08:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50eVM1aWhhMW5MWlg2OXJrX0tZRUVxMjhLWkpaY0RleUxYRnpmT3pfQUxHX2dTSk5mUkR6MEhrd0xGSVhGS3FhV3htTVRTamQyM3JYMWE4QlV5YWp5djk0UTRPLUtWdVN2RDhXaG1OY3Y0dWxhOHMtVGFRZXluaG8?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ydHY5c19LdkRoeUFKeGxQc2pzMV8yOURXSE5ZZ200Z3c3c3BOeDBsVElsbzZwc3RCeThIbmY1R2xyRmNUc2tmdkZsampJVnpQaEsxOHdBTnlObUZC?oc=5"
             }
           ]
         }
@@ -383,8 +384,13 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-23"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-22"
     },
     {
@@ -393,13 +399,18 @@
       "asOf": "2026-12-22"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-22"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-23"
     },
     {
@@ -408,14 +419,9 @@
       "asOf": "2026-12-23"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-23"
-    },
-    {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-22"
+      "title": "2026年育儿补贴已发放超2900万人",
+      "url": "https://www.cnstock.com/commonDetail/846953",
+      "asOf": "2026-12-24T10:53:00+08:00"
     },
     {
       "title": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
@@ -438,37 +444,40 @@
       "asOf": "2026-12-24T08:08:00+08:00"
     },
     {
-      "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-      "url": "https://www.cnstock.com/commonDetail/846897",
-      "asOf": "2026-12-24T07:35:00+08:00"
-    },
-    {
       "title": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
       "url": "https://www.cnstock.com/commonDetail/846899",
       "asOf": "2026-12-24T07:35:00+08:00"
     },
     {
-      "title": "红灯路口，车主纷纷主动让行出警的消防车。谢谢你们！ - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GX1pGT25aVkhWaVJ4bU1DWGp0dE5Xa0RnZy1IT3BmN1VhckVDYnhzWktIZWhtZmlYcVRpYUtMa3drb0pmeWdPbktIcmxPTHhqcUQxblZsZkNFeHNIRWw4anpLVVE2aEF4UWFoYkU2cVZoQTd1cERBT1diNG15Zw?oc=5",
-      "asOf": "2026-12-24T02:43:19+00:00"
+      "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+      "url": "https://www.cnstock.com/commonDetail/846897",
+      "asOf": "2026-12-24T07:35:00+08:00"
     },
     {
-      "title": "注意！擦微波炉千万别以为直接擦就可以了 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85czRjVFhLcExIZGxObHRmZHpYVHZfMlhZb1BtSEZMcEM0VlNjRkJWcDVhX2lRZmpFMnNEQ2xCZE91dUZsWERjXzhwb1B2Z1BKMERTU1RQN3hxRXZDR0daLTJaWDNMYy16dUMyc1d1YVhtaW9VTlZsa0hrMUxxUQ?oc=5",
-      "asOf": "2026-12-24T02:43:16+00:00"
+      "title": "马来西亚最高元首要求巫统部长和副部长继续留任 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05NkpvTlFRNkhYeXVFTVhpd0RFMHRmWTVrZUdrVDRVX2R3Yzh0QUpqMEZHV04xaEg0RjExTm9kNWZsTG56d25OblgxOFBRQklKZkhLbFhHaVFuN0ZBYlp4b05uNDMxTjA0QVhhcFNYMGZMSDh0dzV5U1ViLXJzeVk?oc=5",
+      "asOf": "2026-12-24T03:23:21+00:00"
     },
     {
-      "title": "乒乓球——全锦赛女单：蒯曼夺冠 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0SUlXNVE5VTN5S0tiTlFYVVdfU19Vc1dtT2lUV0lwbTVpSFkwUk5jb3lCTWk4YVpXcVp5YVljNUhEV094MmUzZE5pUzFoNFI1LUVyaV9nZWRfUW9Fcy1IQ3dNOXI4aUt2dnlSbEdPZ1V1eGpCZXRpOE5tZ2JjTG8?oc=5",
-      "asOf": "2026-12-24T02:40:00+00:00"
+      "title": "中央批准：杨瑞杰任北京市委常委 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xX2ZpcFVVb3V1ZHR6LWljWXlDQ1RIWjNISU1RdmhuRVdyVlRoXzFWZTk4ZjVvcDFDT1pyYVZ1MjJhdGFMd2tPWFFRLWRraGZoUFBTUFJyaUxQTVhi?oc=5",
+      "asOf": "2026-12-24T03:10:00+00:00"
     },
     {
-      "title": "CBA常规赛：新疆广汇能源胜广东东阳光 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50eVM1aWhhMW5MWlg2OXJrX0tZRUVxMjhLWkpaY0RleUxYRnpmT3pfQUxHX2dTSk5mUkR6MEhrd0xGSVhGS3FhV3htTVRTamQyM3JYMWE4QlV5YWp5djk0UTRPLUtWdVN2RDhXaG1OY3Y0dWxhOHMtVGFRZXluaG8?oc=5",
-      "asOf": "2026-12-24T02:39:57+00:00"
+      "title": "畅链赋能！青岛港打通港产联动物流“高速通道” - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ydHY5c19LdkRoeUFKeGxQc2pzMV8yOURXSE5ZZ200Z3c3c3BOeDBsVElsbzZwc3RCeThIbmY1R2xyRmNUc2tmdkZsampJVnpQaEsxOHdBTnlObUZC?oc=5",
+      "asOf": "2026-12-24T03:08:00+00:00"
     }
   ],
   "events": [
+    {
+      "event": "2026年育儿补贴已发放超2900万人",
+      "originalTitle": "2026年育儿补贴已发放超2900万人",
+      "published": "2026-12-24T10:53:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/846953",
+      "evidenceLevel": "headline-only"
+    },
     {
       "event": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
       "originalTitle": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
@@ -478,7 +487,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/846864",
-        "retrievedAt": "2026-12-24T10:55:16.843362+08:00",
+        "retrievedAt": "2026-12-24T11:35:07.859813+08:00",
         "sha256": "faf70a98cfc412c8d3af8c515c869c8a6b454453d850817f304e3dc53a4d1bea",
         "paragraphCount": 4,
         "excerpt": "上证智讯 12月23日晚间，剑桥科技发布公告称，公司于12月23日以公开竞拍方式竞得嘉善县中新产业发展投资有限公司（以下简称“中新产发”）所持浙江剑桥通信设备有限公司（以下简称“浙江剑桥”）全部33.33%股权，转让价约1.78亿元。"
@@ -493,7 +502,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/846847",
-        "retrievedAt": "2026-12-24T10:55:16.843362+08:00",
+        "retrievedAt": "2026-12-24T11:35:07.859813+08:00",
         "sha256": "1443e7acf45a55c0480370ac91613109c3a8fe95a7a861b0e73424c0e42ab791",
         "paragraphCount": 2,
         "excerpt": "上证智讯 12月23日晚间，济高发展发布公告称，因公司及控股股东诉讼相关事项，截至目前公司银行账户累计被冻结约6.71亿元，占公司最近一期经审计货币资金余额的82.41%，触及《上海证券交易所股票上市规则》第9.8.1条第一款第（五）项“主"
@@ -508,7 +517,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/846846",
-        "retrievedAt": "2026-12-24T10:55:16.843362+08:00",
+        "retrievedAt": "2026-12-24T11:35:07.859813+08:00",
         "sha256": "f3c62b35ea7ee144f56417c573a343d0f079e410a17c387a6ca46ac768a5a8b7",
         "paragraphCount": 2,
         "excerpt": "上证智讯 12月23日晚间，成都先导发布公告称，公司于近日与辉瑞公司（Pfizer Inc.，以下简称“辉瑞”）达成一项研究合作与许可协议。根据协议，成都先导将在多个研究项目中利用其专有技术平台，与辉瑞共同发现和优化针对多个靶点的潜在临床前"
@@ -523,19 +532,11 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/846904",
-        "retrievedAt": "2026-12-24T10:55:16.843362+08:00",
+        "retrievedAt": "2026-12-24T11:35:07.859813+08:00",
         "sha256": "f6c227a015be9cbee460ecf1cfd48c590d511bec91f577495f9da1a032bf0b8c",
         "paragraphCount": 17,
         "excerpt": "龙虎榜向来是观测资金动向、捕捉市场热点的重要窗口。据东方财富Choice数据，2026年，截至12月21日，年内龙虎榜上榜营业部席位累计成交金额超10.25万亿元，刷新历史纪录，较2025年全年增长58.69%。"
       }
-    },
-    {
-      "event": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-      "originalTitle": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-      "published": "2026-12-24T07:35:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/846897",
-      "evidenceLevel": "headline-only"
     },
     {
       "event": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
@@ -546,36 +547,43 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "红灯路口，车主纷纷主动让行出警的消防车。谢谢你们！ - 新华网",
-      "published": "2026-12-24T02:43:19+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GX1pGT25aVkhWaVJ4bU1DWGp0dE5Xa0RnZy1IT3BmN1VhckVDYnhzWktIZWhtZmlYcVRpYUtMa3drb0pmeWdPbktIcmxPTHhqcUQxblZsZkNFeHNIRWw4anpLVVE2aEF4UWFoYkU2cVZoQTd1cERBT1diNG15Zw?oc=5",
+      "event": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+      "originalTitle": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+      "published": "2026-12-24T07:35:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846897",
       "evidenceLevel": "headline-only",
-      "originalTitle": "红灯路口，车主纷纷主动让行出警的消防车。谢谢你们！ - 新华网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846897",
+        "retrievedAt": "2026-12-24T11:35:07.859813+08:00",
+        "sha256": "a24516954ccf5a55293e809b07608f17aab54086d2366ad2c3b31057f72a5bd7",
+        "paragraphCount": 17,
+        "excerpt": "受AI算力需求驱动，今年以来高端PCB（印制电路板）景气度持续向好，头部企业纷纷扩产。上海证券报记者近日在江西采访了解到，与高端市场形成反差的是，生产中低端PCB产品的企业正面临“有订单、缺材料”的困境，部分企业开工率回落至五成左右。"
+      }
     },
     {
-      "event": "注意！擦微波炉千万别以为直接擦就可以了 - 新华网",
-      "published": "2026-12-24T02:43:16+00:00",
+      "event": "马来西亚最高元首要求巫统部长和副部长继续留任 - 新华网",
+      "published": "2026-12-24T03:23:21+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85czRjVFhLcExIZGxObHRmZHpYVHZfMlhZb1BtSEZMcEM0VlNjRkJWcDVhX2lRZmpFMnNEQ2xCZE91dUZsWERjXzhwb1B2Z1BKMERTU1RQN3hxRXZDR0daLTJaWDNMYy16dUMyc1d1YVhtaW9VTlZsa0hrMUxxUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05NkpvTlFRNkhYeXVFTVhpd0RFMHRmWTVrZUdrVDRVX2R3Yzh0QUpqMEZHV04xaEg0RjExTm9kNWZsTG56d25OblgxOFBRQklKZkhLbFhHaVFuN0ZBYlp4b05uNDMxTjA0QVhhcFNYMGZMSDh0dzV5U1ViLXJzeVk?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "注意！擦微波炉千万别以为直接擦就可以了 - 新华网"
+      "originalTitle": "马来西亚最高元首要求巫统部长和副部长继续留任 - 新华网"
     },
     {
-      "event": "乒乓球——全锦赛女单：蒯曼夺冠 - 新华网",
-      "published": "2026-12-24T02:40:00+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0SUlXNVE5VTN5S0tiTlFYVVdfU19Vc1dtT2lUV0lwbTVpSFkwUk5jb3lCTWk4YVpXcVp5YVljNUhEV094MmUzZE5pUzFoNFI1LUVyaV9nZWRfUW9Fcy1IQ3dNOXI4aUt2dnlSbEdPZ1V1eGpCZXRpOE5tZ2JjTG8?oc=5",
+      "event": "中央批准：杨瑞杰任北京市委常委 - 证券时报",
+      "published": "2026-12-24T03:10:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xX2ZpcFVVb3V1ZHR6LWljWXlDQ1RIWjNISU1RdmhuRVdyVlRoXzFWZTk4ZjVvcDFDT1pyYVZ1MjJhdGFMd2tPWFFRLWRraGZoUFBTUFJyaUxQTVhi?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "乒乓球——全锦赛女单：蒯曼夺冠 - 新华网"
+      "originalTitle": "中央批准：杨瑞杰任北京市委常委 - 证券时报"
     },
     {
-      "event": "CBA常规赛：新疆广汇能源胜广东东阳光 - 新华网",
-      "published": "2026-12-24T02:39:57+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50eVM1aWhhMW5MWlg2OXJrX0tZRUVxMjhLWkpaY0RleUxYRnpmT3pfQUxHX2dTSk5mUkR6MEhrd0xGSVhGS3FhV3htTVRTamQyM3JYMWE4QlV5YWp5djk0UTRPLUtWdVN2RDhXaG1OY3Y0dWxhOHMtVGFRZXluaG8?oc=5",
+      "event": "畅链赋能！青岛港打通港产联动物流“高速通道” - 证券时报",
+      "published": "2026-12-24T03:08:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ydHY5c19LdkRoeUFKeGxQc2pzMV8yOURXSE5ZZ200Z3c3c3BOeDBsVElsbzZwc3RCeThIbmY1R2xyRmNUc2tmdkZsampJVnpQaEsxOHdBTnlObUZC?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "CBA常规赛：新疆广汇能源胜广东东阳光 - 新华网"
+      "originalTitle": "畅链赋能！青岛港打通港产联动物流“高速通道” - 证券时报"
     }
   ],
   "quality": {
