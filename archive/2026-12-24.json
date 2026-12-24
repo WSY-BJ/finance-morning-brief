@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-24",
-  "date": "更新于北京时间 2026-12-24 13:52",
+  "date": "更新于北京时间 2026-12-24 14:06",
   "reportDate": "2026-12-24",
-  "updatedAt": "2026-12-24T13:52:53+08:00",
+  "updatedAt": "2026-12-24T14:06:42+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,13 +21,13 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-23：5.03 %；较 2026-12-22 变化 +0.01 个百分点。",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-23：5.03 %；较 2026-12-22 变化 +0.01 个百分点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -229,12 +229,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-24T12:45:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯（记者 于祥明）12月23日至24日，全国住房城乡建设工作会议在北京召开。住房城乡建设部“圈定”2027年重点抓好的4方面工作，住房和房地产是其中重要一项。包括：努力稳住房地产市场。落实土地供应与房地产库存挂钩机制，“一项"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/846976"
             }
           ]
@@ -383,9 +382,14 @@
   ],
   "sources": [
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-23"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-22"
     },
     {
       "title": "美元指数 DXY · Yahoo Finance",
@@ -395,11 +399,6 @@
     {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-23"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-23"
     },
     {
@@ -413,9 +412,9 @@
       "asOf": "2026-12-23"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-22"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-23"
     },
     {
       "title": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
@@ -478,7 +477,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/846994",
-        "retrievedAt": "2026-12-24T13:52:53.666136+08:00",
+        "retrievedAt": "2026-12-24T14:06:42.036427+08:00",
         "sha256": "a0e5bc216c7739e8ebf90b1dc3b59924891e566ec85baefb33f557408835b11c",
         "paragraphCount": 2,
         "excerpt": "上证智讯 12月24日午间，永泰能源发布公告称，公司于2026年12月24日收到董事长窦红平提交的《关于提议永泰能源集团股份有限公司回购公司股份的函》。窦红平提议公司使用自有资金及自筹资金，通过上海证券交易所交易系统以集中竞价交易方式回购公"
@@ -493,7 +492,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/846971",
-        "retrievedAt": "2026-12-24T13:52:53.666136+08:00",
+        "retrievedAt": "2026-12-24T14:06:42.036427+08:00",
         "sha256": "4eda9ad2c26733e8f16e206ad792f10b36dc85d9d68b64a571c0309d58fc518c",
         "paragraphCount": 3,
         "excerpt": "上证智讯 12月24日午间，重庆钢铁发布公告称，公司于2026年12月18日、12月24日分别收到董事长王虎祥提交的《关于提议重庆钢铁股份有限公司回购公司A股股份的函》《关于提议重庆钢铁股份有限公司增加回购公司A股股份总金额的函》，其增加提"
@@ -508,7 +507,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/846972",
-        "retrievedAt": "2026-12-24T13:52:53.666136+08:00",
+        "retrievedAt": "2026-12-24T14:06:42.036427+08:00",
         "sha256": "d4912361a2b9fd3b628c6ca74832954837b80e9147b3fbe68c454ea3b3ecf0cc",
         "paragraphCount": 2,
         "excerpt": "上证智讯 12月24日午间，山东钢铁发布公告称，公司于2026年12月24日召开第八届董事会第三十五次会议，审议通过《关于以集中竞价交易方式回购公司股份的议案》，表决结果为同意9票、反对0票、弃权0票，本议案无需提交公司股东会审议。"
@@ -520,14 +519,7 @@
       "published": "2026-12-24T12:45:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/846976",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/846976",
-        "retrievedAt": "2026-12-24T13:52:53.666136+08:00",
-        "sha256": "cc3fd5d24809687ff8eddf1ecdc62917f0cebdee401d9a5c352ebec412f78400",
-        "paragraphCount": 7,
-        "excerpt": "上证报中国证券网讯（记者 于祥明）12月23日至24日，全国住房城乡建设工作会议在北京召开。住房城乡建设部“圈定”2027年重点抓好的4方面工作，住房和房地产是其中重要一项。包括：努力稳住房地产市场。落实土地供应与房地产库存挂钩机制，“一项"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "中美就吉隆坡经贸磋商联合安排延期达成共识",
@@ -589,6 +581,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"
