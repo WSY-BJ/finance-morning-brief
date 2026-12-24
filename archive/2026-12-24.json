@@ -1,16 +1,16 @@
 {
   "edition": "财经晨报 · 2026-12-24",
-  "date": "更新于北京时间 2026-12-24 14:40",
+  "date": "更新于北京时间 2026-12-24 15:23",
   "reportDate": "2026-12-24",
-  "updatedAt": "2026-12-24T14:40:37+08:00",
+  "updatedAt": "2026-12-24T15:23:36+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
-  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 0 条待核验线索",
   "notification": {
     "title": "2026-12-24 财经资料（待核验）",
-    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 0 条待核验线索"
   },
   "pages": [
     {
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "标普 500 指数",
           "summary": "2026-12-23：7,378.44 点；较 2026-12-22 变化 +60.37 点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -174,160 +174,7 @@
       "eyebrow": "03 · 财经新闻",
       "title": "过去 24 小时财经线索",
       "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
-      "blocks": [
-        {
-          "type": "explainer",
-          "title": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T14:03:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847005"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T13:40:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846994"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "重庆钢铁：公司董事长提议将回购资金总额上调至5亿至10亿元",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T13:30:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846971"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "山东钢铁：拟0.75亿至1.5亿元回购股份用于维护公司价值及股东权益",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T13:27:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月24日午间，山东钢铁发布公告称，公司于2026年12月24日召开第八届董事会第三十五次会议，审议通过《关于以集中竞价交易方式回购公司股份的议案》，表决结果为同意9票、反对0票、弃权0票，本议案无需提交公司股东会审议。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/846972"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "住房城乡建设部：“一项目一策”推动库存处置",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T12:45:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯（记者 于祥明）12月23日至24日，全国住房城乡建设工作会议在北京召开。住房城乡建设部“圈定”2027年重点抓好的4方面工作，住房和房地产是其中重要一项。包括：努力稳住房地产市场。落实土地供应与房地产库存挂钩机制，“一项"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/846976"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T12:37:00+08:00；来源：新华社客户端。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846973"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "2026年育儿补贴已发放超2900万人",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T10:53:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846953"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T07:35:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846899"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "算力背后的电缆成本：中粮期货“累购+累沽”护航电网产业链 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T06:32:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ONV92TTB1NEg0WVJSR19IcG16aW01MDZlWkJ2dmtxOEZaNW9uOVZ3NmNLSEQxdDZwOFJYWF9ReFRZMFVlX1dmNGxOYlZtZ3dFX09QY1h4MS1mUVV6?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "深耕智慧显示创新赛道 亚世光电斩获第十八届华显奖创新应用金奖 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T06:09:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GcThBRG5vdk55VGppSmpCTnNmX0doamVCeTZoN3NiSXNKRVRuRjVKTVR5aTU0TTNJVS1nQ2pUX1ZsUk9HcWl2WVpRUjZZQktaZDVYeGFkOHF0ejFI?oc=5"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "radar",
@@ -381,11 +228,6 @@
   ],
   "sources": [
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-22"
-    },
-    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-23"
@@ -406,6 +248,11 @@
       "asOf": "2026-12-23"
     },
     {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-22"
+    },
+    {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-23"
@@ -414,158 +261,13 @@
       "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-23"
-    },
-    {
-      "title": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
-      "url": "https://www.cnstock.com/commonDetail/847005",
-      "asOf": "2026-12-24T14:03:00+08:00"
-    },
-    {
-      "title": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
-      "url": "https://www.cnstock.com/commonDetail/846994",
-      "asOf": "2026-12-24T13:40:00+08:00"
-    },
-    {
-      "title": "重庆钢铁：公司董事长提议将回购资金总额上调至5亿至10亿元",
-      "url": "https://www.cnstock.com/commonDetail/846971",
-      "asOf": "2026-12-24T13:30:00+08:00"
-    },
-    {
-      "title": "山东钢铁：拟0.75亿至1.5亿元回购股份用于维护公司价值及股东权益",
-      "url": "https://www.cnstock.com/commonDetail/846972",
-      "asOf": "2026-12-24T13:27:00+08:00"
-    },
-    {
-      "title": "住房城乡建设部：“一项目一策”推动库存处置",
-      "url": "https://www.cnstock.com/commonDetail/846976",
-      "asOf": "2026-12-24T12:45:00+08:00"
-    },
-    {
-      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "url": "https://www.cnstock.com/commonDetail/846973",
-      "asOf": "2026-12-24T12:37:00+08:00"
-    },
-    {
-      "title": "2026年育儿补贴已发放超2900万人",
-      "url": "https://www.cnstock.com/commonDetail/846953",
-      "asOf": "2026-12-24T10:53:00+08:00"
-    },
-    {
-      "title": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
-      "url": "https://www.cnstock.com/commonDetail/846899",
-      "asOf": "2026-12-24T07:35:00+08:00"
-    },
-    {
-      "title": "算力背后的电缆成本：中粮期货“累购+累沽”护航电网产业链 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ONV92TTB1NEg0WVJSR19IcG16aW01MDZlWkJ2dmtxOEZaNW9uOVZ3NmNLSEQxdDZwOFJYWF9ReFRZMFVlX1dmNGxOYlZtZ3dFX09QY1h4MS1mUVV6?oc=5",
-      "asOf": "2026-12-24T06:32:00+00:00"
-    },
-    {
-      "title": "深耕智慧显示创新赛道 亚世光电斩获第十八届华显奖创新应用金奖 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GcThBRG5vdk55VGppSmpCTnNmX0doamVCeTZoN3NiSXNKRVRuRjVKTVR5aTU0TTNJVS1nQ2pUX1ZsUk9HcWl2WVpRUjZZQktaZDVYeGFkOHF0ejFI?oc=5",
-      "asOf": "2026-12-24T06:09:00+00:00"
     }
   ],
-  "events": [
-    {
-      "event": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
-      "originalTitle": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
-      "published": "2026-12-24T14:03:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/847005",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
-      "originalTitle": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
-      "published": "2026-12-24T13:40:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/846994",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "重庆钢铁：公司董事长提议将回购资金总额上调至5亿至10亿元",
-      "originalTitle": "重庆钢铁：公司董事长提议将回购资金总额上调至5亿至10亿元",
-      "published": "2026-12-24T13:30:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/846971",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "山东钢铁：拟0.75亿至1.5亿元回购股份用于维护公司价值及股东权益",
-      "originalTitle": "山东钢铁：拟0.75亿至1.5亿元回购股份用于维护公司价值及股东权益",
-      "published": "2026-12-24T13:27:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/846972",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/846972",
-        "retrievedAt": "2026-12-24T14:40:37.338532+08:00",
-        "sha256": "af6aecced9207420911b3f90d281da334ce1e26da5645defc140354023daa789",
-        "paragraphCount": 2,
-        "excerpt": "上证智讯 12月24日午间，山东钢铁发布公告称，公司于2026年12月24日召开第八届董事会第三十五次会议，审议通过《关于以集中竞价交易方式回购公司股份的议案》，表决结果为同意9票、反对0票、弃权0票，本议案无需提交公司股东会审议。"
-      }
-    },
-    {
-      "event": "住房城乡建设部：“一项目一策”推动库存处置",
-      "originalTitle": "住房城乡建设部：“一项目一策”推动库存处置",
-      "published": "2026-12-24T12:45:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/846976",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/846976",
-        "retrievedAt": "2026-12-24T14:40:37.338532+08:00",
-        "sha256": "cc3fd5d24809687ff8eddf1ecdc62917f0cebdee401d9a5c352ebec412f78400",
-        "paragraphCount": 7,
-        "excerpt": "上证报中国证券网讯（记者 于祥明）12月23日至24日，全国住房城乡建设工作会议在北京召开。住房城乡建设部“圈定”2027年重点抓好的4方面工作，住房和房地产是其中重要一项。包括：努力稳住房地产市场。落实土地供应与房地产库存挂钩机制，“一项"
-      }
-    },
-    {
-      "event": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "originalTitle": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "published": "2026-12-24T12:37:00+08:00",
-      "publisher": "新华社客户端",
-      "url": "https://www.cnstock.com/commonDetail/846973",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "2026年育儿补贴已发放超2900万人",
-      "originalTitle": "2026年育儿补贴已发放超2900万人",
-      "published": "2026-12-24T10:53:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/846953",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
-      "originalTitle": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
-      "published": "2026-12-24T07:35:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/846899",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "算力背后的电缆成本：中粮期货“累购+累沽”护航电网产业链 - 证券时报",
-      "published": "2026-12-24T06:32:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ONV92TTB1NEg0WVJSR19IcG16aW01MDZlWkJ2dmtxOEZaNW9uOVZ3NmNLSEQxdDZwOFJYWF9ReFRZMFVlX1dmNGxOYlZtZ3dFX09QY1h4MS1mUVV6?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "算力背后的电缆成本：中粮期货“累购+累沽”护航电网产业链 - 证券时报"
-    },
-    {
-      "event": "深耕智慧显示创新赛道 亚世光电斩获第十八届华显奖创新应用金奖 - 证券时报",
-      "published": "2026-12-24T06:09:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GcThBRG5vdk55VGppSmpCTnNmX0doamVCeTZoN3NiSXNKRVRuRjVKTVR5aTU0TTNJVS1nQ2pUX1ZsUk9HcWl2WVpRUjZZQktaZDVYeGFkOHF0ejFI?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "深耕智慧显示创新赛道 亚世光电斩获第十八届华显奖创新应用金奖 - 证券时报"
-    }
-  ],
+  "events": [],
   "quality": {
     "mode": "limited",
     "indicatorCount": 7,
-    "news24hCount": 10,
+    "news24hCount": 0,
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [],
@@ -573,12 +275,11 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "中文新闻索引: HTTPError",
+      "中国证券网原文: URLError"
     ]
   }
 }
