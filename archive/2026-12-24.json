@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-24",
-  "date": "更新于北京时间 2026-12-24 11:59",
+  "date": "更新于北京时间 2026-12-24 13:52",
   "reportDate": "2026-12-24",
-  "updatedAt": "2026-12-24T11:59:33+08:00",
+  "updatedAt": "2026-12-24T13:52:53+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-22：7,318.07 点；较 2026-12-21 变化 -31.09 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-23：5.03 %；较 2026-12-22 变化 +0.01 个百分点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-23：7,378.44 点；较 2026-12-22 变化 +60.37 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "106.11 点；变化 -0.05 点",
+          "summary": "106.37 点；变化 +0.26 点",
           "paragraphs": [
-            "观测日 2026-12-22；前值 106.16（2026-12-21）；来源：Yahoo Finance。"
+            "观测日 2026-12-23；前值 106.11（2026-12-22）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,318.07 点；变化 -31.09 点",
+          "summary": "7,378.44 点；变化 +60.37 点",
           "paragraphs": [
-            "观测日 2026-12-22；前值 7,349.16（2026-12-21）；来源：Yahoo Finance。"
+            "观测日 2026-12-23；前值 7,318.07（2026-12-22）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "24,745.98 点；变化 -271.30 点",
+          "summary": "25,028.96 点；变化 +282.98 点",
           "paragraphs": [
-            "观测日 2026-12-22；前值 25,017.28（2026-12-21）；来源：Yahoo Finance。"
+            "观测日 2026-12-23；前值 24,745.98（2026-12-22）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,6 +177,85 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T13:40:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月24日午间，永泰能源发布公告称，公司于2026年12月24日收到董事长窦红平提交的《关于提议永泰能源集团股份有限公司回购公司股份的函》。窦红平提议公司使用自有资金及自筹资金，通过上海证券交易所交易系统以集中竞价交易方式回购公"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846994"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "重庆钢铁：公司董事长提议将回购资金总额上调至5亿至10亿元",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T13:30:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月24日午间，重庆钢铁发布公告称，公司于2026年12月18日、12月24日分别收到董事长王虎祥提交的《关于提议重庆钢铁股份有限公司回购公司A股股份的函》《关于提议重庆钢铁股份有限公司增加回购公司A股股份总金额的函》，其增加提"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846971"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "山东钢铁：拟0.75亿至1.5亿元回购股份用于维护公司价值及股东权益",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T13:27:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月24日午间，山东钢铁发布公告称，公司于2026年12月24日召开第八届董事会第三十五次会议，审议通过《关于以集中竞价交易方式回购公司股份的议案》，表决结果为同意9票、反对0票、弃权0票，本议案无需提交公司股东会审议。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846972"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "住房城乡建设部：“一项目一策”推动库存处置",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T12:45:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯（记者 于祥明）12月23日至24日，全国住房城乡建设工作会议在北京召开。住房城乡建设部“圈定”2027年重点抓好的4方面工作，住房和房地产是其中重要一项。包括：努力稳住房地产市场。落实土地供应与房地产库存挂钩机制，“一项"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846976"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T12:37:00+08:00；来源：新华社客户端。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/846973"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "2026年育儿补贴已发放超2900万人",
           "summary": "",
           "paragraphs": [
@@ -187,69 +266,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/846953"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T08:52:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月23日晚间，剑桥科技发布公告称，公司于12月23日以公开竞拍方式竞得嘉善县中新产业发展投资有限公司（以下简称“中新产发”）所持浙江剑桥通信设备有限公司（以下简称“浙江剑桥”）全部33.33%股权，转让价约1.78亿元。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/846864"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "济高发展：主要银行账户被冻结 12月24日停牌、12月25日起实施ST",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T08:42:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月23日晚间，济高发展发布公告称，因公司及控股股东诉讼相关事项，截至目前公司银行账户累计被冻结约6.71亿元，占公司最近一期经审计货币资金余额的82.41%，触及《上海证券交易所股票上市规则》第9.8.1条第一款第（五）项“主"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/846847"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "成都先导：与辉瑞签署研究合作与许可协议 单个项目潜在付款超2.5亿美元",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T08:41:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月23日晚间，成都先导发布公告称，公司于近日与辉瑞公司（Pfizer Inc.，以下简称“辉瑞”）达成一项研究合作与许可协议。根据协议，成都先导将在多个研究项目中利用其专有技术平台，与辉瑞共同发现和优化针对多个靶点的潜在临床前"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/846846"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "10.25万亿资金激战龙虎榜：有人隐匿锋芒，有人成为黑马",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T08:08:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846904"
             }
           ]
         },
@@ -270,62 +286,46 @@
         },
         {
           "type": "explainer",
-          "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+          "title": "牛股突发！603580，急速拉至涨停！ - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T07:35:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：受AI算力需求驱动，今年以来高端PCB（印制电路板）景气度持续向好，头部企业纷纷扩产。上海证券报记者近日在江西采访了解到，与高端市场形成反差的是，生产中低端PCB产品的企业正面临“有订单、缺材料”的困境，部分企业开工率回落至五成左右。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/846897"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "苏州：1—11月全市实现规模以上工业总产值47848.9亿元，同比增长7.3% - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-24T03:48:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-24T05:41:10+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hczJfUFl6c2REeFFkTlctWVVJdktMTUVrSEJ2N0RuRlAwQ1dIRWotNWhEeVV2VWNhY0ZzdE1oYjIteVRkTmtnTkhGUU41ekdxZmhHNS1TUU1NSUFE?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uUERUbnE5VElTOFE5SjJZX01hMndLVWlPM2wzbjkxV1dOUktpVVV1REdnTjRPYktVejhRMTcwYTZUWl8xNGhnUmRqa2VUTGlRajJYUWNoSmJFVG1C?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "荣科科技旗下神州视翰签署“鸿图计划”合作备忘录 - 证券时报",
+          "title": "钱大妈在东北新增多个源头基地 “辽农优品”“黑土优品”直连全国社区生鲜 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T03:33:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-24T05:39:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ady1idkhFV0xpOVdKelN4bmNGeHlicGFyVkg4b0xqQ3VQYnM3UldwbnI5d2tvNndaZGRhSXl4N0lIVEpDVWZxSTU1QXpaWjRkUjNhNlJJZHY0WUdp?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95UE8zZXZVRmVndmxub0ZudnFpM2dLRVFqWUNGdkZkRS05VVBIaFlGa0pWZk02dk9lVm9KT2NaN0toR0J4aHFEVWY5VG56c1d6eUtmdWtyeEtRNGRB?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中央批准：杨瑞杰任北京市委常委 - 证券时报",
+          "title": "创研汇丨中再寿险创新研究中心 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T03:10:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-24T05:17:06+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xX2ZpcFVVb3V1ZHR6LWljWXlDQ1RIWjNISU1RdmhuRVdyVlRoXzFWZTk4ZjVvcDFDT1pyYVZ1MjJhdGFMd2tPWFFRLWRraGZoUFBTUFJyaUxQTVhi?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yTURXRkZsRTFFeFpia0FUNDh4RWs3ek82RDFaamhCTGlDcXB0TkhtZzZ2VUZOUUFrYU9yNEJlYmZwTk0zc3kzZXpSMzZ6andvd2dlYzBHTHd5TzQ?oc=5"
             }
           ]
         }
@@ -357,7 +357,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-21 前值 7349.1602，2026-12-22 现值 7318.0698，变化 -31.0903。",
+            "本期实例：标普 500 指数，2026-12-22 前值 7318.0698，2026-12-23 现值 7378.4399，变化 +60.3701。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -383,9 +383,14 @@
   ],
   "sources": [
     {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-23"
+    },
+    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-23"
     },
     {
       "title": "美元兑人民币 · Yahoo Finance",
@@ -395,20 +400,15 @@
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-23"
     },
     {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-22"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-23"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-23"
     },
@@ -418,29 +418,34 @@
       "asOf": "2026-12-22"
     },
     {
+      "title": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
+      "url": "https://www.cnstock.com/commonDetail/846994",
+      "asOf": "2026-12-24T13:40:00+08:00"
+    },
+    {
+      "title": "重庆钢铁：公司董事长提议将回购资金总额上调至5亿至10亿元",
+      "url": "https://www.cnstock.com/commonDetail/846971",
+      "asOf": "2026-12-24T13:30:00+08:00"
+    },
+    {
+      "title": "山东钢铁：拟0.75亿至1.5亿元回购股份用于维护公司价值及股东权益",
+      "url": "https://www.cnstock.com/commonDetail/846972",
+      "asOf": "2026-12-24T13:27:00+08:00"
+    },
+    {
+      "title": "住房城乡建设部：“一项目一策”推动库存处置",
+      "url": "https://www.cnstock.com/commonDetail/846976",
+      "asOf": "2026-12-24T12:45:00+08:00"
+    },
+    {
+      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+      "url": "https://www.cnstock.com/commonDetail/846973",
+      "asOf": "2026-12-24T12:37:00+08:00"
+    },
+    {
       "title": "2026年育儿补贴已发放超2900万人",
       "url": "https://www.cnstock.com/commonDetail/846953",
       "asOf": "2026-12-24T10:53:00+08:00"
-    },
-    {
-      "title": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
-      "url": "https://www.cnstock.com/commonDetail/846864",
-      "asOf": "2026-12-24T08:52:00+08:00"
-    },
-    {
-      "title": "济高发展：主要银行账户被冻结 12月24日停牌、12月25日起实施ST",
-      "url": "https://www.cnstock.com/commonDetail/846847",
-      "asOf": "2026-12-24T08:42:00+08:00"
-    },
-    {
-      "title": "成都先导：与辉瑞签署研究合作与许可协议 单个项目潜在付款超2.5亿美元",
-      "url": "https://www.cnstock.com/commonDetail/846846",
-      "asOf": "2026-12-24T08:41:00+08:00"
-    },
-    {
-      "title": "10.25万亿资金激战龙虎榜：有人隐匿锋芒，有人成为黑马",
-      "url": "https://www.cnstock.com/commonDetail/846904",
-      "asOf": "2026-12-24T08:08:00+08:00"
     },
     {
       "title": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
@@ -448,86 +453,96 @@
       "asOf": "2026-12-24T07:35:00+08:00"
     },
     {
-      "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-      "url": "https://www.cnstock.com/commonDetail/846897",
-      "asOf": "2026-12-24T07:35:00+08:00"
+      "title": "牛股突发！603580，急速拉至涨停！ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uUERUbnE5VElTOFE5SjJZX01hMndLVWlPM2wzbjkxV1dOUktpVVV1REdnTjRPYktVejhRMTcwYTZUWl8xNGhnUmRqa2VUTGlRajJYUWNoSmJFVG1C?oc=5",
+      "asOf": "2026-12-24T05:41:10+00:00"
     },
     {
-      "title": "苏州：1—11月全市实现规模以上工业总产值47848.9亿元，同比增长7.3% - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hczJfUFl6c2REeFFkTlctWVVJdktMTUVrSEJ2N0RuRlAwQ1dIRWotNWhEeVV2VWNhY0ZzdE1oYjIteVRkTmtnTkhGUU41ekdxZmhHNS1TUU1NSUFE?oc=5",
-      "asOf": "2026-12-24T03:48:00+00:00"
+      "title": "钱大妈在东北新增多个源头基地 “辽农优品”“黑土优品”直连全国社区生鲜 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95UE8zZXZVRmVndmxub0ZudnFpM2dLRVFqWUNGdkZkRS05VVBIaFlGa0pWZk02dk9lVm9KT2NaN0toR0J4aHFEVWY5VG56c1d6eUtmdWtyeEtRNGRB?oc=5",
+      "asOf": "2026-12-24T05:39:00+00:00"
     },
     {
-      "title": "荣科科技旗下神州视翰签署“鸿图计划”合作备忘录 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ady1idkhFV0xpOVdKelN4bmNGeHlicGFyVkg4b0xqQ3VQYnM3UldwbnI5d2tvNndaZGRhSXl4N0lIVEpDVWZxSTU1QXpaWjRkUjNhNlJJZHY0WUdp?oc=5",
-      "asOf": "2026-12-24T03:33:00+00:00"
-    },
-    {
-      "title": "中央批准：杨瑞杰任北京市委常委 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xX2ZpcFVVb3V1ZHR6LWljWXlDQ1RIWjNISU1RdmhuRVdyVlRoXzFWZTk4ZjVvcDFDT1pyYVZ1MjJhdGFMd2tPWFFRLWRraGZoUFBTUFJyaUxQTVhi?oc=5",
-      "asOf": "2026-12-24T03:10:00+00:00"
+      "title": "创研汇丨中再寿险创新研究中心 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yTURXRkZsRTFFeFpia0FUNDh4RWs3ek82RDFaamhCTGlDcXB0TkhtZzZ2VUZOUUFrYU9yNEJlYmZwTk0zc3kzZXpSMzZ6andvd2dlYzBHTHd5TzQ?oc=5",
+      "asOf": "2026-12-24T05:17:06+00:00"
     }
   ],
   "events": [
+    {
+      "event": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
+      "originalTitle": "永泰能源：董事长提议公司0.5亿至1亿元回购股份并注销",
+      "published": "2026-12-24T13:40:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846994",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846994",
+        "retrievedAt": "2026-12-24T13:52:53.666136+08:00",
+        "sha256": "a0e5bc216c7739e8ebf90b1dc3b59924891e566ec85baefb33f557408835b11c",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月24日午间，永泰能源发布公告称，公司于2026年12月24日收到董事长窦红平提交的《关于提议永泰能源集团股份有限公司回购公司股份的函》。窦红平提议公司使用自有资金及自筹资金，通过上海证券交易所交易系统以集中竞价交易方式回购公"
+      }
+    },
+    {
+      "event": "重庆钢铁：公司董事长提议将回购资金总额上调至5亿至10亿元",
+      "originalTitle": "重庆钢铁：公司董事长提议将回购资金总额上调至5亿至10亿元",
+      "published": "2026-12-24T13:30:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846971",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846971",
+        "retrievedAt": "2026-12-24T13:52:53.666136+08:00",
+        "sha256": "4eda9ad2c26733e8f16e206ad792f10b36dc85d9d68b64a571c0309d58fc518c",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月24日午间，重庆钢铁发布公告称，公司于2026年12月18日、12月24日分别收到董事长王虎祥提交的《关于提议重庆钢铁股份有限公司回购公司A股股份的函》《关于提议重庆钢铁股份有限公司增加回购公司A股股份总金额的函》，其增加提"
+      }
+    },
+    {
+      "event": "山东钢铁：拟0.75亿至1.5亿元回购股份用于维护公司价值及股东权益",
+      "originalTitle": "山东钢铁：拟0.75亿至1.5亿元回购股份用于维护公司价值及股东权益",
+      "published": "2026-12-24T13:27:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846972",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846972",
+        "retrievedAt": "2026-12-24T13:52:53.666136+08:00",
+        "sha256": "d4912361a2b9fd3b628c6ca74832954837b80e9147b3fbe68c454ea3b3ecf0cc",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月24日午间，山东钢铁发布公告称，公司于2026年12月24日召开第八届董事会第三十五次会议，审议通过《关于以集中竞价交易方式回购公司股份的议案》，表决结果为同意9票、反对0票、弃权0票，本议案无需提交公司股东会审议。"
+      }
+    },
+    {
+      "event": "住房城乡建设部：“一项目一策”推动库存处置",
+      "originalTitle": "住房城乡建设部：“一项目一策”推动库存处置",
+      "published": "2026-12-24T12:45:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846976",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846976",
+        "retrievedAt": "2026-12-24T13:52:53.666136+08:00",
+        "sha256": "cc3fd5d24809687ff8eddf1ecdc62917f0cebdee401d9a5c352ebec412f78400",
+        "paragraphCount": 7,
+        "excerpt": "上证报中国证券网讯（记者 于祥明）12月23日至24日，全国住房城乡建设工作会议在北京召开。住房城乡建设部“圈定”2027年重点抓好的4方面工作，住房和房地产是其中重要一项。包括：努力稳住房地产市场。落实土地供应与房地产库存挂钩机制，“一项"
+      }
+    },
+    {
+      "event": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+      "originalTitle": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+      "published": "2026-12-24T12:37:00+08:00",
+      "publisher": "新华社客户端",
+      "url": "https://www.cnstock.com/commonDetail/846973",
+      "evidenceLevel": "headline-only"
+    },
     {
       "event": "2026年育儿补贴已发放超2900万人",
       "originalTitle": "2026年育儿补贴已发放超2900万人",
       "published": "2026-12-24T10:53:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/846953",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
-      "originalTitle": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
-      "published": "2026-12-24T08:52:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/846864",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/846864",
-        "retrievedAt": "2026-12-24T11:59:33.079602+08:00",
-        "sha256": "faf70a98cfc412c8d3af8c515c869c8a6b454453d850817f304e3dc53a4d1bea",
-        "paragraphCount": 4,
-        "excerpt": "上证智讯 12月23日晚间，剑桥科技发布公告称，公司于12月23日以公开竞拍方式竞得嘉善县中新产业发展投资有限公司（以下简称“中新产发”）所持浙江剑桥通信设备有限公司（以下简称“浙江剑桥”）全部33.33%股权，转让价约1.78亿元。"
-      }
-    },
-    {
-      "event": "济高发展：主要银行账户被冻结 12月24日停牌、12月25日起实施ST",
-      "originalTitle": "济高发展：主要银行账户被冻结 12月24日停牌、12月25日起实施ST",
-      "published": "2026-12-24T08:42:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/846847",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/846847",
-        "retrievedAt": "2026-12-24T11:59:33.079602+08:00",
-        "sha256": "418bbc5f6b89a25f153e390591785ef2ad0bd8b0f95bde26c684a47ec1d23162",
-        "paragraphCount": 2,
-        "excerpt": "上证智讯 12月23日晚间，济高发展发布公告称，因公司及控股股东诉讼相关事项，截至目前公司银行账户累计被冻结约6.71亿元，占公司最近一期经审计货币资金余额的82.41%，触及《上海证券交易所股票上市规则》第9.8.1条第一款第（五）项“主"
-      }
-    },
-    {
-      "event": "成都先导：与辉瑞签署研究合作与许可协议 单个项目潜在付款超2.5亿美元",
-      "originalTitle": "成都先导：与辉瑞签署研究合作与许可协议 单个项目潜在付款超2.5亿美元",
-      "published": "2026-12-24T08:41:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/846846",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/846846",
-        "retrievedAt": "2026-12-24T11:59:33.079602+08:00",
-        "sha256": "23d283bd649632ef3c9a4748f8f0ebb92c56f6b4eb736f26c5e4edf439c73a10",
-        "paragraphCount": 2,
-        "excerpt": "上证智讯 12月23日晚间，成都先导发布公告称，公司于近日与辉瑞公司（Pfizer Inc.，以下简称“辉瑞”）达成一项研究合作与许可协议。根据协议，成都先导将在多个研究项目中利用其专有技术平台，与辉瑞共同发现和优化针对多个靶点的潜在临床前"
-      }
-    },
-    {
-      "event": "10.25万亿资金激战龙虎榜：有人隐匿锋芒，有人成为黑马",
-      "originalTitle": "10.25万亿资金激战龙虎榜：有人隐匿锋芒，有人成为黑马",
-      "published": "2026-12-24T08:08:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/846904",
       "evidenceLevel": "headline-only"
     },
     {
@@ -539,43 +554,28 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-      "originalTitle": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
-      "published": "2026-12-24T07:35:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/846897",
+      "event": "牛股突发！603580，急速拉至涨停！ - 证券时报",
+      "published": "2026-12-24T05:41:10+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uUERUbnE5VElTOFE5SjJZX01hMndLVWlPM2wzbjkxV1dOUktpVVV1REdnTjRPYktVejhRMTcwYTZUWl8xNGhnUmRqa2VUTGlRajJYUWNoSmJFVG1C?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/846897",
-        "retrievedAt": "2026-12-24T11:59:33.079602+08:00",
-        "sha256": "a24516954ccf5a55293e809b07608f17aab54086d2366ad2c3b31057f72a5bd7",
-        "paragraphCount": 17,
-        "excerpt": "受AI算力需求驱动，今年以来高端PCB（印制电路板）景气度持续向好，头部企业纷纷扩产。上海证券报记者近日在江西采访了解到，与高端市场形成反差的是，生产中低端PCB产品的企业正面临“有订单、缺材料”的困境，部分企业开工率回落至五成左右。"
-      }
+      "originalTitle": "牛股突发！603580，急速拉至涨停！ - 证券时报"
     },
     {
-      "event": "苏州：1—11月全市实现规模以上工业总产值47848.9亿元，同比增长7.3% - 证券时报",
-      "published": "2026-12-24T03:48:00+00:00",
+      "event": "钱大妈在东北新增多个源头基地 “辽农优品”“黑土优品”直连全国社区生鲜 - 证券时报",
+      "published": "2026-12-24T05:39:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hczJfUFl6c2REeFFkTlctWVVJdktMTUVrSEJ2N0RuRlAwQ1dIRWotNWhEeVV2VWNhY0ZzdE1oYjIteVRkTmtnTkhGUU41ekdxZmhHNS1TUU1NSUFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95UE8zZXZVRmVndmxub0ZudnFpM2dLRVFqWUNGdkZkRS05VVBIaFlGa0pWZk02dk9lVm9KT2NaN0toR0J4aHFEVWY5VG56c1d6eUtmdWtyeEtRNGRB?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "苏州：1—11月全市实现规模以上工业总产值47848.9亿元，同比增长7.3% - 证券时报"
+      "originalTitle": "钱大妈在东北新增多个源头基地 “辽农优品”“黑土优品”直连全国社区生鲜 - 证券时报"
     },
     {
-      "event": "荣科科技旗下神州视翰签署“鸿图计划”合作备忘录 - 证券时报",
-      "published": "2026-12-24T03:33:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ady1idkhFV0xpOVdKelN4bmNGeHlicGFyVkg4b0xqQ3VQYnM3UldwbnI5d2tvNndaZGRhSXl4N0lIVEpDVWZxSTU1QXpaWjRkUjNhNlJJZHY0WUdp?oc=5",
+      "event": "创研汇丨中再寿险创新研究中心 - 新华网",
+      "published": "2026-12-24T05:17:06+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yTURXRkZsRTFFeFpia0FUNDh4RWs3ek82RDFaamhCTGlDcXB0TkhtZzZ2VUZOUUFrYU9yNEJlYmZwTk0zc3kzZXpSMzZ6andvd2dlYzBHTHd5TzQ?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "荣科科技旗下神州视翰签署“鸿图计划”合作备忘录 - 证券时报"
-    },
-    {
-      "event": "中央批准：杨瑞杰任北京市委常委 - 证券时报",
-      "published": "2026-12-24T03:10:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xX2ZpcFVVb3V1ZHR6LWljWXlDQ1RIWjNISU1RdmhuRVdyVlRoXzFWZTk4ZjVvcDFDT1pyYVZ1MjJhdGFMd2tPWFFRLWRraGZoUFBTUFJyaUxQTVhi?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中央批准：杨瑞杰任北京市委常委 - 证券时报"
+      "originalTitle": "创研汇丨中再寿险创新研究中心 - 新华网"
     }
   ],
   "quality": {
