@@ -1,0 +1,590 @@
+{
+  "edition": "财经晨报 · 2026-12-24",
+  "date": "更新于北京时间 2026-12-24 09:24",
+  "reportDate": "2026-12-24",
+  "updatedAt": "2026-12-24T09:24:24+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-24 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-22：7,318.07 点；较 2026-12-21 变化 -31.09 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-23：5.03 %；较 2026-12-22 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "93.05 美元/桶；变化 +1.04 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-22；前值 92.01（2026-12-21）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.86 %；变化 +0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-23；前值 4.85（2026-12-22）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.03 %；变化 +0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-23；前值 5.02（2026-12-22）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.11 点；变化 -0.05 点",
+          "paragraphs": [
+            "观测日 2026-12-22；前值 106.16（2026-12-21）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,318.07 点；变化 -31.09 点",
+          "paragraphs": [
+            "观测日 2026-12-22；前值 7,349.16（2026-12-21）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,745.98 点；变化 -271.30 点",
+          "paragraphs": [
+            "观测日 2026-12-22；前值 25,017.28（2026-12-21）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-23；前值 6.7052（2026-12-22）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T08:52:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月23日晚间，剑桥科技发布公告称，公司于12月23日以公开竞拍方式竞得嘉善县中新产业发展投资有限公司（以下简称“中新产发”）所持浙江剑桥通信设备有限公司（以下简称“浙江剑桥”）全部33.33%股权，转让价约1.78亿元。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846864"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "济高发展：主要银行账户被冻结 12月24日停牌、12月25日起实施ST",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T08:42:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/846847"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "成都先导：与辉瑞签署研究合作与许可协议 单个项目潜在付款超2.5亿美元",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T08:41:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月23日晚间，成都先导发布公告称，公司于近日与辉瑞公司（Pfizer Inc.，以下简称“辉瑞”）达成一项研究合作与许可协议。根据协议，成都先导将在多个研究项目中利用其专有技术平台，与辉瑞共同发现和优化针对多个靶点的潜在临床前"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846846"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "上证早知道｜002583，获机构净买入5091.52万元；600111，拟获最高12亿元增持；688209，拟6.48亿元“追光”",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T08:28:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：•ST远智12月24日开市起停牌一天，12月25日开市起复牌并撤销其他风险警示，证券简称变更为远大智能。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/846920"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "10.25万亿资金激战龙虎榜：有人隐匿锋芒，有人成为黑马",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T08:08:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/846904"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T07:35:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/846897"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T07:35:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/846899"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "朝鲜发布备忘录揭露日本加速转向战争国家罪行 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T01:14:55+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tTUdYQXQyYmtVN2drZDJhWk9xa2pKb2ZmNVFCTWN1Q2dpa2tzSW9nTlFQX0JnZkhsODVOYTlnNzhpb1cwSEdfbFE3TG5BMU9XRjlLSmc3NVRPSHlhemN0Zm8wcldlR2pwdUV2RGh2aEFjb2VNQkNr?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华社快讯：持刀侵闯中国驻日使馆凶犯被判18个月监禁 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T01:11:20+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13ejQ4RmhGeGxFLVRmQ05KbElrdUlKVldpZ1ViLVJnQWFyRERXeVNzSDIzZVUwZXZBWjJlQzBLNU5nNGxVb1BFZ2pYZkxsbndIVnB2bXFkWnFWaWk1YXRobm1obEZnSDVKblZVV0hWUEJrMnJGSlp3aXRBY2lmbkU?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-24T01:05:19+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkcyU2tMbl8xZVpEalJTd09SR0dzUU9vcWdicXBFV2U0MHNzcWlKZVVUUlhXSUVVQmhJdThNRHN0c0Q1ME1KUnhFV3UwZElGRGRKbVBpUlNoNEVmSVI4SFMycExwUXlfOEdaMlRwRFQtMnVOTVdCVjRZc3BvUmlTU0FBYw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 77 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-21 前值 7349.1602，2026-12-22 现值 7318.0698，变化 -31.0903。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-23"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-23"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-23"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-22"
+    },
+    {
+      "title": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
+      "url": "https://www.cnstock.com/commonDetail/846864",
+      "asOf": "2026-12-24T08:52:00+08:00"
+    },
+    {
+      "title": "济高发展：主要银行账户被冻结 12月24日停牌、12月25日起实施ST",
+      "url": "https://www.cnstock.com/commonDetail/846847",
+      "asOf": "2026-12-24T08:42:00+08:00"
+    },
+    {
+      "title": "成都先导：与辉瑞签署研究合作与许可协议 单个项目潜在付款超2.5亿美元",
+      "url": "https://www.cnstock.com/commonDetail/846846",
+      "asOf": "2026-12-24T08:41:00+08:00"
+    },
+    {
+      "title": "上证早知道｜002583，获机构净买入5091.52万元；600111，拟获最高12亿元增持；688209，拟6.48亿元“追光”",
+      "url": "https://www.cnstock.com/commonDetail/846920",
+      "asOf": "2026-12-24T08:28:00+08:00"
+    },
+    {
+      "title": "10.25万亿资金激战龙虎榜：有人隐匿锋芒，有人成为黑马",
+      "url": "https://www.cnstock.com/commonDetail/846904",
+      "asOf": "2026-12-24T08:08:00+08:00"
+    },
+    {
+      "title": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+      "url": "https://www.cnstock.com/commonDetail/846897",
+      "asOf": "2026-12-24T07:35:00+08:00"
+    },
+    {
+      "title": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
+      "url": "https://www.cnstock.com/commonDetail/846899",
+      "asOf": "2026-12-24T07:35:00+08:00"
+    },
+    {
+      "title": "朝鲜发布备忘录揭露日本加速转向战争国家罪行 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tTUdYQXQyYmtVN2drZDJhWk9xa2pKb2ZmNVFCTWN1Q2dpa2tzSW9nTlFQX0JnZkhsODVOYTlnNzhpb1cwSEdfbFE3TG5BMU9XRjlLSmc3NVRPSHlhemN0Zm8wcldlR2pwdUV2RGh2aEFjb2VNQkNr?oc=5",
+      "asOf": "2026-12-24T01:14:55+00:00"
+    },
+    {
+      "title": "新华社快讯：持刀侵闯中国驻日使馆凶犯被判18个月监禁 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13ejQ4RmhGeGxFLVRmQ05KbElrdUlKVldpZ1ViLVJnQWFyRERXeVNzSDIzZVUwZXZBWjJlQzBLNU5nNGxVb1BFZ2pYZkxsbndIVnB2bXFkWnFWaWk1YXRobm1obEZnSDVKblZVV0hWUEJrMnJGSlp3aXRBY2lmbkU?oc=5",
+      "asOf": "2026-12-24T01:11:20+00:00"
+    },
+    {
+      "title": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkcyU2tMbl8xZVpEalJTd09SR0dzUU9vcWdicXBFV2U0MHNzcWlKZVVUUlhXSUVVQmhJdThNRHN0c0Q1ME1KUnhFV3UwZElGRGRKbVBpUlNoNEVmSVI4SFMycExwUXlfOEdaMlRwRFQtMnVOTVdCVjRZc3BvUmlTU0FBYw?oc=5",
+      "asOf": "2026-12-24T01:05:19+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
+      "originalTitle": "剑桥科技：约1.78亿元竞得浙江剑桥33.33%股权 将成为全资子公司",
+      "published": "2026-12-24T08:52:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846864",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846864",
+        "retrievedAt": "2026-12-24T09:24:24.599469+08:00",
+        "sha256": "faf70a98cfc412c8d3af8c515c869c8a6b454453d850817f304e3dc53a4d1bea",
+        "paragraphCount": 4,
+        "excerpt": "上证智讯 12月23日晚间，剑桥科技发布公告称，公司于12月23日以公开竞拍方式竞得嘉善县中新产业发展投资有限公司（以下简称“中新产发”）所持浙江剑桥通信设备有限公司（以下简称“浙江剑桥”）全部33.33%股权，转让价约1.78亿元。"
+      }
+    },
+    {
+      "event": "济高发展：主要银行账户被冻结 12月24日停牌、12月25日起实施ST",
+      "originalTitle": "济高发展：主要银行账户被冻结 12月24日停牌、12月25日起实施ST",
+      "published": "2026-12-24T08:42:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846847",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "成都先导：与辉瑞签署研究合作与许可协议 单个项目潜在付款超2.5亿美元",
+      "originalTitle": "成都先导：与辉瑞签署研究合作与许可协议 单个项目潜在付款超2.5亿美元",
+      "published": "2026-12-24T08:41:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846846",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846846",
+        "retrievedAt": "2026-12-24T09:24:24.599469+08:00",
+        "sha256": "f3c62b35ea7ee144f56417c573a343d0f079e410a17c387a6ca46ac768a5a8b7",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月23日晚间，成都先导发布公告称，公司于近日与辉瑞公司（Pfizer Inc.，以下简称“辉瑞”）达成一项研究合作与许可协议。根据协议，成都先导将在多个研究项目中利用其专有技术平台，与辉瑞共同发现和优化针对多个靶点的潜在临床前"
+      }
+    },
+    {
+      "event": "上证早知道｜002583，获机构净买入5091.52万元；600111，拟获最高12亿元增持；688209，拟6.48亿元“追光”",
+      "originalTitle": "上证早知道｜002583，获机构净买入5091.52万元；600111，拟获最高12亿元增持；688209，拟6.48亿元“追光”",
+      "published": "2026-12-24T08:28:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/846920",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/846920",
+        "retrievedAt": "2026-12-24T09:24:24.599469+08:00",
+        "sha256": "68e866cb5aecda965080036985a95893c3ad66bcad197e4e4ec1e9ab93e45a67",
+        "paragraphCount": 33,
+        "excerpt": "•ST远智12月24日开市起停牌一天，12月25日开市起复牌并撤销其他风险警示，证券简称变更为远大智能。"
+      }
+    },
+    {
+      "event": "10.25万亿资金激战龙虎榜：有人隐匿锋芒，有人成为黑马",
+      "originalTitle": "10.25万亿资金激战龙虎榜：有人隐匿锋芒，有人成为黑马",
+      "published": "2026-12-24T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846904",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+      "originalTitle": "逾20家A股PCB企业千亿元扩产 行业景气度分化显著",
+      "published": "2026-12-24T07:35:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846897",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
+      "originalTitle": "时来势至 量子技术步入商业化元年——访矩量光启创始人于文龙",
+      "published": "2026-12-24T07:35:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/846899",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "朝鲜发布备忘录揭露日本加速转向战争国家罪行 - 新华网",
+      "published": "2026-12-24T01:14:55+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tTUdYQXQyYmtVN2drZDJhWk9xa2pKb2ZmNVFCTWN1Q2dpa2tzSW9nTlFQX0JnZkhsODVOYTlnNzhpb1cwSEdfbFE3TG5BMU9XRjlLSmc3NVRPSHlhemN0Zm8wcldlR2pwdUV2RGh2aEFjb2VNQkNr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "朝鲜发布备忘录揭露日本加速转向战争国家罪行 - 新华网"
+    },
+    {
+      "event": "新华社快讯：持刀侵闯中国驻日使馆凶犯被判18个月监禁 - 新华网",
+      "published": "2026-12-24T01:11:20+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13ejQ4RmhGeGxFLVRmQ05KbElrdUlKVldpZ1ViLVJnQWFyRERXeVNzSDIzZVUwZXZBWjJlQzBLNU5nNGxVb1BFZ2pYZkxsbndIVnB2bXFkWnFWaWk1YXRobm1obEZnSDVKblZVV0hWUEJrMnJGSlp3aXRBY2lmbkU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华社快讯：持刀侵闯中国驻日使馆凶犯被判18个月监禁 - 新华网"
+    },
+    {
+      "event": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨 - 新华网",
+      "published": "2026-12-24T01:05:19+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkcyU2tMbl8xZVpEalJTd09SR0dzUU9vcWdicXBFV2U0MHNzcWlKZVVUUlhXSUVVQmhJdThNRHN0c0Q1ME1KUnhFV3UwZElGRGRKbVBpUlNoNEVmSVI4SFMycExwUXlfOEdaMlRwRFQtMnVOTVdCVjRZc3BvUmlTU0FBYw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨 - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
+  }
+}
