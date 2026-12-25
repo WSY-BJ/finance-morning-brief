@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-25",
-  "date": "更新于北京时间 2026-12-25 11:18",
+  "date": "更新于北京时间 2026-12-25 11:46",
   "reportDate": "2026-12-25",
-  "updatedAt": "2026-12-25T11:18:03+08:00",
+  "updatedAt": "2026-12-25T11:46:20+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "标普 500 指数",
           "summary": "2026-12-23：7,378.44 点；较 2026-12-22 变化 +60.37 点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -177,64 +177,76 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "N羲禾上市首日高开263% 中一签开盘即赚超11万元",
+          "title": "午评：创业板指跌1.52% 大金融板块走强 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T09:52:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯 12月25日，N羲禾上市首日高开263.02%，报322.00元/股。羲禾科技今日在上海证券交易所科创板上市，公司证券代码为688815，发行价格88.7元/股，发行市盈率为69.31倍。按开盘价计算，投资者中一签（50"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/847433"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-25T09:14:00+08:00；来源：新华社。",
+            "发布时间：2026-12-25T03:36:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847460"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RXE3RGV6YndGMFNidWY2Y1pndE1LN1lxYXVMdWt5OHZfOVBjUTc0aHlTNUQzLWRUNkJhNDFqaGVyUFZkaklQN2djQ3VGZkFVcEp1aGgwNmpzWWwz?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
+          "title": "国投证券：二十年文化积淀 以“实”铸魂 向新而行 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T08:18:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：20年磨一剑。从实验室里做硅光基础研究起步，到成为全球头部独立第三方硅光集成芯片厂商掌门人，武爱民带领团队走出一条从科研到产业化的进阶之路。"
+            "发布时间：2026-12-25T03:32:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/847435"
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yQUhfb3J0LUdtZExEa0FSTlJGYlM1RE5ncHplNjcyQjhqMVQ0Uk00RS1rdV8zbWFmWGltQWdZN2VPMzN4bGh6RmpQc0oxa2k3TGVnbnBpUGVkenR2?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
+          "title": "全国粮食和物资储备工作会议在京召开 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T08:01:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：近期科创50ETF华夏、科创半导体ETF华夏密集举牌多家上市公司，备受市场关注。随着资金大量涌入，ETF规模快速增长，“巨无霸”ETF大象起舞。"
+            "发布时间：2026-12-25T03:28:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/847427"
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZFVIbmlzVzZCMUZiOEV2bmtiVFFYN2gxNEJrMTBfazNwREFzekJ6TUM3Ul9lWWhCc0RZenBWdVQxc0Nja1N2NEZneFk1WnVsNmpGaEs3YVZiVS1Y?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "600392，直线涨停，封单近52万手 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-25T03:19:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTzdZYjRHanhjSDQ4X2pIeHdvNjJwQjBZVkJOc3E2Y3R1cnZrVDZmbEdQV1d1UzFiY1dhaGNXek8yWnVXWW5NZEpwRDIwRjNhXzVYZE9hVUpSLWxS?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "突然拉升！603906，直线涨停 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-25T03:19:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGdoLW5hZThxNHpaeEQtTU04bVNRQ0xIcTVPdGlDX3kzSGk2Smo0UVplcWVqQllraDJRMUxyU0s2S0dWY29Wcng5cFV4TXJpaFlHaFJqQlU2dFVk?oc=5"
             }
           ]
         },
@@ -300,31 +312,16 @@
         },
         {
           "type": "explainer",
-          "title": "国资委划定中央企业2027年六大重点任务 - 新华网",
+          "title": "002104，5天4板！002212，8天4板！ - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T02:21:08+00:00；来源：新华网。",
+            "发布时间：2026-12-25T02:22:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wYmhvYkRKcEhvMWh4SjMxQzROdkRsZ3ZhaUxqLWVYTTcxZUlfSDBCVkx5NWRiUzR4UGt5emVDX1BXV0VDb1lVZElyRFdyNjVSMHpYaEFncXZOd09TVkpMdkVTUmdMdERDS1RPakg5Y3RCYUp0X2c?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "郑州：1—11月全市规模以上工业增加值同比增长15.3% - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-25T02:19:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MV3hXZFNXSUV1eGZRWWFpa1RWME9HVGpTMmZSeF8yWkJvQmlUSjdtNjVXdDA5b3MtZDVPdGdGMUJXMGhBc2JuYW1BVDVOUHJBZGRBR003alpaVVJp?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQ1hOM0JMN1I0MmJlSDVIRHNfZ195aGtnNm8wVnhPZ2x6b0Z3b3ZCMVMtcm13UGN6NlI5V3BLaEljMUpwUzJhMjlOLWVZaERRSlBBNm9hR2hlYTF3?oc=5"
             }
           ]
         }
@@ -382,6 +379,21 @@
   ],
   "sources": [
     {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-23"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-23"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-23"
+    },
+    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-24"
@@ -392,19 +404,9 @@
       "asOf": "2026-12-22"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-23"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-23"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-23"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-24"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
@@ -412,29 +414,29 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-24"
+      "title": "午评：创业板指跌1.52% 大金融板块走强 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RXE3RGV6YndGMFNidWY2Y1pndE1LN1lxYXVMdWt5OHZfOVBjUTc0aHlTNUQzLWRUNkJhNDFqaGVyUFZkaklQN2djQ3VGZkFVcEp1aGgwNmpzWWwz?oc=5",
+      "asOf": "2026-12-25T03:36:00+00:00"
     },
     {
-      "title": "N羲禾上市首日高开263% 中一签开盘即赚超11万元",
-      "url": "https://www.cnstock.com/commonDetail/847433",
-      "asOf": "2026-12-25T09:52:00+08:00"
+      "title": "国投证券：二十年文化积淀 以“实”铸魂 向新而行 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yQUhfb3J0LUdtZExEa0FSTlJGYlM1RE5ncHplNjcyQjhqMVQ0Uk00RS1rdV8zbWFmWGltQWdZN2VPMzN4bGh6RmpQc0oxa2k3TGVnbnBpUGVkenR2?oc=5",
+      "asOf": "2026-12-25T03:32:00+00:00"
     },
     {
-      "title": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
-      "url": "https://www.cnstock.com/commonDetail/847460",
-      "asOf": "2026-12-25T09:14:00+08:00"
+      "title": "全国粮食和物资储备工作会议在京召开 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZFVIbmlzVzZCMUZiOEV2bmtiVFFYN2gxNEJrMTBfazNwREFzekJ6TUM3Ul9lWWhCc0RZenBWdVQxc0Nja1N2NEZneFk1WnVsNmpGaEs3YVZiVS1Y?oc=5",
+      "asOf": "2026-12-25T03:28:00+00:00"
     },
     {
-      "title": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
-      "url": "https://www.cnstock.com/commonDetail/847435",
-      "asOf": "2026-12-25T08:18:00+08:00"
+      "title": "600392，直线涨停，封单近52万手 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTzdZYjRHanhjSDQ4X2pIeHdvNjJwQjBZVkJOc3E2Y3R1cnZrVDZmbEdQV1d1UzFiY1dhaGNXek8yWnVXWW5NZEpwRDIwRjNhXzVYZE9hVUpSLWxS?oc=5",
+      "asOf": "2026-12-25T03:19:00+00:00"
     },
     {
-      "title": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
-      "url": "https://www.cnstock.com/commonDetail/847427",
-      "asOf": "2026-12-25T08:01:00+08:00"
+      "title": "突然拉升！603906，直线涨停 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGdoLW5hZThxNHpaeEQtTU04bVNRQ0xIcTVPdGlDX3kzSGk2Smo0UVplcWVqQllraDJRMUxyU0s2S0dWY29Wcng5cFV4TXJpaFlHaFJqQlU2dFVk?oc=5",
+      "asOf": "2026-12-25T03:19:00+00:00"
     },
     {
       "title": "通讯丨灯火点亮“智利的起点” - 新华网",
@@ -457,69 +459,51 @@
       "asOf": "2026-12-25T02:33:00+00:00"
     },
     {
-      "title": "国资委划定中央企业2027年六大重点任务 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wYmhvYkRKcEhvMWh4SjMxQzROdkRsZ3ZhaUxqLWVYTTcxZUlfSDBCVkx5NWRiUzR4UGt5emVDX1BXV0VDb1lVZElyRFdyNjVSMHpYaEFncXZOd09TVkpMdkVTUmdMdERDS1RPakg5Y3RCYUp0X2c?oc=5",
-      "asOf": "2026-12-25T02:21:08+00:00"
-    },
-    {
-      "title": "郑州：1—11月全市规模以上工业增加值同比增长15.3% - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MV3hXZFNXSUV1eGZRWWFpa1RWME9HVGpTMmZSeF8yWkJvQmlUSjdtNjVXdDA5b3MtZDVPdGdGMUJXMGhBc2JuYW1BVDVOUHJBZGRBR003alpaVVJp?oc=5",
-      "asOf": "2026-12-25T02:19:00+00:00"
+      "title": "002104，5天4板！002212，8天4板！ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQ1hOM0JMN1I0MmJlSDVIRHNfZ195aGtnNm8wVnhPZ2x6b0Z3b3ZCMVMtcm13UGN6NlI5V3BLaEljMUpwUzJhMjlOLWVZaERRSlBBNm9hR2hlYTF3?oc=5",
+      "asOf": "2026-12-25T02:22:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "N羲禾上市首日高开263% 中一签开盘即赚超11万元",
-      "originalTitle": "N羲禾上市首日高开263% 中一签开盘即赚超11万元",
-      "published": "2026-12-25T09:52:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847433",
+      "event": "午评：创业板指跌1.52% 大金融板块走强 - 证券时报",
+      "published": "2026-12-25T03:36:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RXE3RGV6YndGMFNidWY2Y1pndE1LN1lxYXVMdWt5OHZfOVBjUTc0aHlTNUQzLWRUNkJhNDFqaGVyUFZkaklQN2djQ3VGZkFVcEp1aGgwNmpzWWwz?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/847433",
-        "retrievedAt": "2026-12-25T11:18:03.104487+08:00",
-        "sha256": "e3eafe7915c34cb3ad50753ff2297e9ecb303caa2a4e372ebca011a443028efb",
-        "paragraphCount": 3,
-        "excerpt": "上证报中国证券网讯 12月25日，N羲禾上市首日高开263.02%，报322.00元/股。羲禾科技今日在上海证券交易所科创板上市，公司证券代码为688815，发行价格88.7元/股，发行市盈率为69.31倍。按开盘价计算，投资者中一签（50"
-      }
+      "originalTitle": "午评：创业板指跌1.52% 大金融板块走强 - 证券时报"
     },
     {
-      "event": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
-      "originalTitle": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
-      "published": "2026-12-25T09:14:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/847460",
-      "evidenceLevel": "headline-only"
+      "event": "国投证券：二十年文化积淀 以“实”铸魂 向新而行 - 证券时报",
+      "published": "2026-12-25T03:32:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yQUhfb3J0LUdtZExEa0FSTlJGYlM1RE5ncHplNjcyQjhqMVQ0Uk00RS1rdV8zbWFmWGltQWdZN2VPMzN4bGh6RmpQc0oxa2k3TGVnbnBpUGVkenR2?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "国投证券：二十年文化积淀 以“实”铸魂 向新而行 - 证券时报"
     },
     {
-      "event": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
-      "originalTitle": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
-      "published": "2026-12-25T08:18:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/847435",
+      "event": "全国粮食和物资储备工作会议在京召开 - 证券时报",
+      "published": "2026-12-25T03:28:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZFVIbmlzVzZCMUZiOEV2bmtiVFFYN2gxNEJrMTBfazNwREFzekJ6TUM3Ul9lWWhCc0RZenBWdVQxc0Nja1N2NEZneFk1WnVsNmpGaEs3YVZiVS1Y?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/847435",
-        "retrievedAt": "2026-12-25T11:18:03.104487+08:00",
-        "sha256": "98dedfa1b1ff84f18a38593039b976f66d9d155d816419a115ccd224e6c6bf79",
-        "paragraphCount": 18,
-        "excerpt": "20年磨一剑。从实验室里做硅光基础研究起步，到成为全球头部独立第三方硅光集成芯片厂商掌门人，武爱民带领团队走出一条从科研到产业化的进阶之路。"
-      }
+      "originalTitle": "全国粮食和物资储备工作会议在京召开 - 证券时报"
     },
     {
-      "event": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
-      "originalTitle": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
-      "published": "2026-12-25T08:01:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/847427",
+      "event": "600392，直线涨停，封单近52万手 - 证券时报",
+      "published": "2026-12-25T03:19:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTzdZYjRHanhjSDQ4X2pIeHdvNjJwQjBZVkJOc3E2Y3R1cnZrVDZmbEdQV1d1UzFiY1dhaGNXek8yWnVXWW5NZEpwRDIwRjNhXzVYZE9hVUpSLWxS?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/847427",
-        "retrievedAt": "2026-12-25T11:18:03.104487+08:00",
-        "sha256": "e7a918c377f94db4157c9f44e0e14dd6ff37f79729a688bebb33609ebbd184a9",
-        "paragraphCount": 15,
-        "excerpt": "近期科创50ETF华夏、科创半导体ETF华夏密集举牌多家上市公司，备受市场关注。随着资金大量涌入，ETF规模快速增长，“巨无霸”ETF大象起舞。"
-      }
+      "originalTitle": "600392，直线涨停，封单近52万手 - 证券时报"
+    },
+    {
+      "event": "突然拉升！603906，直线涨停 - 证券时报",
+      "published": "2026-12-25T03:19:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGdoLW5hZThxNHpaeEQtTU04bVNRQ0xIcTVPdGlDX3kzSGk2Smo0UVplcWVqQllraDJRMUxyU0s2S0dWY29Wcng5cFV4TXJpaFlHaFJqQlU2dFVk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "突然拉升！603906，直线涨停 - 证券时报"
     },
     {
       "event": "通讯丨灯火点亮“智利的起点” - 新华网",
@@ -554,20 +538,12 @@
       "originalTitle": "四秩风华守初心 变革奋进启新程 中国行业报协会成立40周年座谈会在京举行 - 证券时报"
     },
     {
-      "event": "国资委划定中央企业2027年六大重点任务 - 新华网",
-      "published": "2026-12-25T02:21:08+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wYmhvYkRKcEhvMWh4SjMxQzROdkRsZ3ZhaUxqLWVYTTcxZUlfSDBCVkx5NWRiUzR4UGt5emVDX1BXV0VDb1lVZElyRFdyNjVSMHpYaEFncXZOd09TVkpMdkVTUmdMdERDS1RPakg5Y3RCYUp0X2c?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "国资委划定中央企业2027年六大重点任务 - 新华网"
-    },
-    {
-      "event": "郑州：1—11月全市规模以上工业增加值同比增长15.3% - 证券时报",
-      "published": "2026-12-25T02:19:00+00:00",
+      "event": "002104，5天4板！002212，8天4板！ - 证券时报",
+      "published": "2026-12-25T02:22:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MV3hXZFNXSUV1eGZRWWFpa1RWME9HVGpTMmZSeF8yWkJvQmlUSjdtNjVXdDA5b3MtZDVPdGdGMUJXMGhBc2JuYW1BVDVOUHJBZGRBR003alpaVVJp?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQ1hOM0JMN1I0MmJlSDVIRHNfZ195aGtnNm8wVnhPZ2x6b0Z3b3ZCMVMtcm13UGN6NlI5V3BLaEljMUpwUzJhMjlOLWVZaERRSlBBNm9hR2hlYTF3?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "郑州：1—11月全市规模以上工业增加值同比增长15.3% - 证券时报"
+      "originalTitle": "002104，5天4板！002212，8天4板！ - 证券时报"
     }
   ],
   "quality": {
@@ -581,7 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError"
+      "中国证券网原文: URLError"
     ]
   }
 }
