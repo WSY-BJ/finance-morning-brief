@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-24",
-  "date": "更新于北京时间 2026-12-24 19:29",
-  "reportDate": "2026-12-24",
-  "updatedAt": "2026-12-24T19:29:23+08:00",
+  "edition": "财经晨报 · 2026-12-25",
+  "date": "更新于北京时间 2026-12-25 09:17",
+  "reportDate": "2026-12-25",
+  "updatedAt": "2026-12-25T09:17:11+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-24 财经资料（待核验）",
+    "title": "2026-12-25 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -46,7 +46,7 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-23：5.03 %；较 2026-12-22 变化 +0.01 个百分点。",
+          "summary": "2026-12-24：5.04 %；较 2026-12-23 变化 +0.01 个百分点。",
           "paragraphs": [],
           "links": [
             {
@@ -80,9 +80,9 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.86 %；变化 +0.01 个百分点",
+          "summary": "4.85 %；变化 -0.01 个百分点",
           "paragraphs": [
-            "观测日 2026-12-23；前值 4.85（2026-12-22）；来源：美国财政部。"
+            "观测日 2026-12-24；前值 4.86（2026-12-23）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -94,9 +94,9 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "5.03 %；变化 +0.01 个百分点",
+          "summary": "5.04 %；变化 +0.01 个百分点",
           "paragraphs": [
-            "观测日 2026-12-23；前值 5.02（2026-12-22）；来源：美国财政部。"
+            "观测日 2026-12-24；前值 5.03（2026-12-23）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -152,7 +152,7 @@
           "title": "美元兑人民币",
           "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-23；前值 6.7052（2026-12-22）；来源：Yahoo Finance。"
+            "观测日 2026-12-24；前值 6.7052（2026-12-23）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,154 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "乐歌股份：控股股东解押800.00万股，占其所持11.00%",
+          "title": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T18:40:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-25T08:18:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：20年磨一剑。从实验室里做硅光基础研究起步，到成为全球头部独立第三方硅光集成芯片厂商掌门人，武爱民带领团队走出一条从科研到产业化的进阶之路。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847092"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/847435"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "恩威医药：控股股东恩威集团解押70万股",
+          "title": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T18:40:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-25T08:01:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：近期科创50ETF华夏、科创半导体ETF华夏密集举牌多家上市公司，备受市场关注。随着资金大量涌入，ETF规模快速增长，“巨无霸”ETF大象起舞。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847096"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/847427"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "楚天龙：控股股东温州翔虹湾解押426.00万股，占其所持2.14%",
+          "title": "上证早知道｜000932，险资股东拟增持3426.31万股；301550，机构席位净买入5602.52万元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T18:40:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-25T07:49:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：•2026中国中药产业高质量发展大会暨第七届中国中药品牌建设大会将于12月25日至26日在北京举行。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847102"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/847425"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "事关百万亿央企资产，国务院国资委圈定2027年六大任务",
+          "title": "曹操出行取得天津市智能网联汽车道路测试牌照 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T18:07:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-25T01:09:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847077"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sRTlqaXdldGdMLXRIbVZ3YU9mTmtuQ2Nvb2ZOcFkzc1FEM1dKdTMxYXo5NnJfU3Z4OFMyZWJsQTRRQ0N2aXAtZVRfaUhfSDZtQWlBalBEUDJHQnhO?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+          "title": "强制考试！香港收紧虚拟资产从业资质要求 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T18:06:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-25T00:20:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847114"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qZlVJT0czWkhOdmxmZnp6SXBNcXNIUFc1VEkwMjd6UjZSbElhUDNwYmc2RlRCUUdoRllzdU5qblc4YUdvbGxaOUQ1YXJaRVRaWk9rbkpkRk5QVTJU?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "努力塑造对外开放新格局——学习领会中央经济工作会议精神述评之四",
+          "title": "​中信证券：绿氨、绿色甲醇CCER方法学发布 绿氢下游应用经济性有望改善 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T15:35:00+08:00；来源：新华社。",
+            "发布时间：2026-12-25T00:19:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847028"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsZXNxT1dLdkxhcUNrVVVFbUI3VUhYZFVBV3p6UUtQdnZzNDVtdFJrM2NwcC0zRTgxZVByaDdSc1BNYW9ZY2NfMkZHVXFVYWVxZ21XRkJVUTlXVEtl?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
+          "title": "中信建投炼化行业2027年展望：核心标的配置性价比凸显 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T14:03:00+08:00；来源：新华社。",
+            "发布时间：2026-12-25T00:17:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847005"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LMWI0cWl0Q3NCYWVkUnJ0Y0JSRElQdXIyUWxHYnFrczkySUxITWE3c1ZqYkVhNHNyNTdDci1ERVhqUjhrdVVVWUVZaFNZT0pqQVM1bzJBaWhrdE9q?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "住房城乡建设部：“一项目一策”推动库存处置",
+          "title": "华泰证券：关注油气开采和具备产业链完整性的高分红龙头企业 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T12:45:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-25T00:14:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846976"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ySENMOVNpenJkTm9zNnVYYS1HbWZGYWFlVkxSNmU0QjlRT0ZHOFk4Z3hmLTZ3UGpsNlV3cVk1ZkEyRU54a1RYa1pVSFlOUzc0RFNrTGEwQVRETlJn?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+          "title": "连续高分红且年内股价大跌的低估值个股出炉 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T12:37:00+08:00；来源：新华社客户端。",
+            "发布时间：2026-12-25T00:09:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/846973"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0WGVady1PSUZiZHVlVjhHZUIyWENuemxHUWQ3dVd4VFh0ZVl4ZmtMdVczc1JrZ2xwZk8taXNTdEc4RUU1NE5YUWRDV3o3d19yVVo3X3ZFaFRxc1p4?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "江苏省养老企业和金融机构对接会在南京举行 - 新华网江苏频道",
+          "title": "粤商·省长面对面协商座谈会召开加快新设备新材料新技术新工艺的创新应用推动家具和制鞋产业高质量发展 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-24T11:24:41+00:00；来源：新华网江苏频道。",
+            "发布时间：2026-12-25T00:05:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mVXdONG90bzE1R0h4ZjdFakd2SElSNHJEZlN2RU52Y24wM1BVVTNiQjlhaFVEd3dkcTNJYVY0M2E2d0FZR2pDcVQ3MHZ0dEdQVGo2dVFNSFpVd2l4LWxyTlFKRXBLNlBNX2tqTXI4QWZsTnlqTWc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ha0Ffc2NYMzlfNi1GQXZfNVNSbUxYNGxqXzZWa1ZWNUpiQ0NUdGNDb3k4Q2xOR0RTb2FUa01kWnc5YzF5ZVgxQUxRQzh3RE5MUW8ydFd2dGEtdXRD?oc=5"
             }
           ]
         }
@@ -345,7 +348,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 77 课：情景分析",
+      "title": "第 78 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -384,9 +387,9 @@
       "asOf": "2026-12-23"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-23"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-24"
     },
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
@@ -394,8 +397,8 @@
       "asOf": "2026-12-23"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-23"
     },
     {
@@ -406,144 +409,165 @@
     {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-23"
+      "asOf": "2026-12-24"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-23"
+      "asOf": "2026-12-24"
     },
     {
-      "title": "乐歌股份：控股股东解押800.00万股，占其所持11.00%",
-      "url": "https://www.cnstock.com/commonDetail/847092",
-      "asOf": "2026-12-24T18:40:00+08:00"
+      "title": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
+      "url": "https://www.cnstock.com/commonDetail/847435",
+      "asOf": "2026-12-25T08:18:00+08:00"
     },
     {
-      "title": "恩威医药：控股股东恩威集团解押70万股",
-      "url": "https://www.cnstock.com/commonDetail/847096",
-      "asOf": "2026-12-24T18:40:00+08:00"
+      "title": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
+      "url": "https://www.cnstock.com/commonDetail/847427",
+      "asOf": "2026-12-25T08:01:00+08:00"
     },
     {
-      "title": "楚天龙：控股股东温州翔虹湾解押426.00万股，占其所持2.14%",
-      "url": "https://www.cnstock.com/commonDetail/847102",
-      "asOf": "2026-12-24T18:40:00+08:00"
+      "title": "上证早知道｜000932，险资股东拟增持3426.31万股；301550，机构席位净买入5602.52万元",
+      "url": "https://www.cnstock.com/commonDetail/847425",
+      "asOf": "2026-12-25T07:49:00+08:00"
     },
     {
-      "title": "事关百万亿央企资产，国务院国资委圈定2027年六大任务",
-      "url": "https://www.cnstock.com/commonDetail/847077",
-      "asOf": "2026-12-24T18:07:00+08:00"
+      "title": "曹操出行取得天津市智能网联汽车道路测试牌照 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sRTlqaXdldGdMLXRIbVZ3YU9mTmtuQ2Nvb2ZOcFkzc1FEM1dKdTMxYXo5NnJfU3Z4OFMyZWJsQTRRQ0N2aXAtZVRfaUhfSDZtQWlBalBEUDJHQnhO?oc=5",
+      "asOf": "2026-12-25T01:09:00+00:00"
     },
     {
-      "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
-      "url": "https://www.cnstock.com/commonDetail/847114",
-      "asOf": "2026-12-24T18:06:00+08:00"
+      "title": "强制考试！香港收紧虚拟资产从业资质要求 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qZlVJT0czWkhOdmxmZnp6SXBNcXNIUFc1VEkwMjd6UjZSbElhUDNwYmc2RlRCUUdoRllzdU5qblc4YUdvbGxaOUQ1YXJaRVRaWk9rbkpkRk5QVTJU?oc=5",
+      "asOf": "2026-12-25T00:20:00+00:00"
     },
     {
-      "title": "努力塑造对外开放新格局——学习领会中央经济工作会议精神述评之四",
-      "url": "https://www.cnstock.com/commonDetail/847028",
-      "asOf": "2026-12-24T15:35:00+08:00"
+      "title": "​中信证券：绿氨、绿色甲醇CCER方法学发布 绿氢下游应用经济性有望改善 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsZXNxT1dLdkxhcUNrVVVFbUI3VUhYZFVBV3p6UUtQdnZzNDVtdFJrM2NwcC0zRTgxZVByaDdSc1BNYW9ZY2NfMkZHVXFVYWVxZ21XRkJVUTlXVEtl?oc=5",
+      "asOf": "2026-12-25T00:19:00+00:00"
     },
     {
-      "title": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
-      "url": "https://www.cnstock.com/commonDetail/847005",
-      "asOf": "2026-12-24T14:03:00+08:00"
+      "title": "中信建投炼化行业2027年展望：核心标的配置性价比凸显 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LMWI0cWl0Q3NCYWVkUnJ0Y0JSRElQdXIyUWxHYnFrczkySUxITWE3c1ZqYkVhNHNyNTdDci1ERVhqUjhrdVVVWUVZaFNZT0pqQVM1bzJBaWhrdE9q?oc=5",
+      "asOf": "2026-12-25T00:17:00+00:00"
     },
     {
-      "title": "住房城乡建设部：“一项目一策”推动库存处置",
-      "url": "https://www.cnstock.com/commonDetail/846976",
-      "asOf": "2026-12-24T12:45:00+08:00"
+      "title": "华泰证券：关注油气开采和具备产业链完整性的高分红龙头企业 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ySENMOVNpenJkTm9zNnVYYS1HbWZGYWFlVkxSNmU0QjlRT0ZHOFk4Z3hmLTZ3UGpsNlV3cVk1ZkEyRU54a1RYa1pVSFlOUzc0RFNrTGEwQVRETlJn?oc=5",
+      "asOf": "2026-12-25T00:14:00+00:00"
     },
     {
-      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "url": "https://www.cnstock.com/commonDetail/846973",
-      "asOf": "2026-12-24T12:37:00+08:00"
+      "title": "连续高分红且年内股价大跌的低估值个股出炉 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0WGVady1PSUZiZHVlVjhHZUIyWENuemxHUWQ3dVd4VFh0ZVl4ZmtMdVczc1JrZ2xwZk8taXNTdEc4RUU1NE5YUWRDV3o3d19yVVo3X3ZFaFRxc1p4?oc=5",
+      "asOf": "2026-12-25T00:09:00+00:00"
     },
     {
-      "title": "江苏省养老企业和金融机构对接会在南京举行 - 新华网江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mVXdONG90bzE1R0h4ZjdFakd2SElSNHJEZlN2RU52Y24wM1BVVTNiQjlhaFVEd3dkcTNJYVY0M2E2d0FZR2pDcVQ3MHZ0dEdQVGo2dVFNSFpVd2l4LWxyTlFKRXBLNlBNX2tqTXI4QWZsTnlqTWc?oc=5",
-      "asOf": "2026-12-24T11:24:41+00:00"
+      "title": "粤商·省长面对面协商座谈会召开加快新设备新材料新技术新工艺的创新应用推动家具和制鞋产业高质量发展 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ha0Ffc2NYMzlfNi1GQXZfNVNSbUxYNGxqXzZWa1ZWNUpiQ0NUdGNDb3k4Q2xOR0RTb2FUa01kWnc5YzF5ZVgxQUxRQzh3RE5MUW8ydFd2dGEtdXRD?oc=5",
+      "asOf": "2026-12-25T00:05:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "乐歌股份：控股股东解押800.00万股，占其所持11.00%",
-      "originalTitle": "乐歌股份：控股股东解押800.00万股，占其所持11.00%",
-      "published": "2026-12-24T18:40:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847092",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "恩威医药：控股股东恩威集团解押70万股",
-      "originalTitle": "恩威医药：控股股东恩威集团解押70万股",
-      "published": "2026-12-24T18:40:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847096",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "楚天龙：控股股东温州翔虹湾解押426.00万股，占其所持2.14%",
-      "originalTitle": "楚天龙：控股股东温州翔虹湾解押426.00万股，占其所持2.14%",
-      "published": "2026-12-24T18:40:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847102",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "事关百万亿央企资产，国务院国资委圈定2027年六大任务",
-      "originalTitle": "事关百万亿央企资产，国务院国资委圈定2027年六大任务",
-      "published": "2026-12-24T18:07:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847077",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
-      "originalTitle": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
-      "published": "2026-12-24T18:06:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847114",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "努力塑造对外开放新格局——学习领会中央经济工作会议精神述评之四",
-      "originalTitle": "努力塑造对外开放新格局——学习领会中央经济工作会议精神述评之四",
-      "published": "2026-12-24T15:35:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/847028",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
-      "originalTitle": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
-      "published": "2026-12-24T14:03:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/847005",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "住房城乡建设部：“一项目一策”推动库存处置",
-      "originalTitle": "住房城乡建设部：“一项目一策”推动库存处置",
-      "published": "2026-12-24T12:45:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/846976",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "originalTitle": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "published": "2026-12-24T12:37:00+08:00",
-      "publisher": "新华社客户端",
-      "url": "https://www.cnstock.com/commonDetail/846973",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "江苏省养老企业和金融机构对接会在南京举行 - 新华网江苏频道",
-      "published": "2026-12-24T11:24:41+00:00",
-      "publisher": "新华网江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mVXdONG90bzE1R0h4ZjdFakd2SElSNHJEZlN2RU52Y24wM1BVVTNiQjlhaFVEd3dkcTNJYVY0M2E2d0FZR2pDcVQ3MHZ0dEdQVGo2dVFNSFpVd2l4LWxyTlFKRXBLNlBNX2tqTXI4QWZsTnlqTWc?oc=5",
+      "event": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
+      "originalTitle": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
+      "published": "2026-12-25T08:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847435",
       "evidenceLevel": "headline-only",
-      "originalTitle": "江苏省养老企业和金融机构对接会在南京举行 - 新华网江苏频道"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/847435",
+        "retrievedAt": "2026-12-25T09:17:11.691581+08:00",
+        "sha256": "31d1b8fb5d6a3ac5fe176a8a00f2c69f2657f719ec94b3791deb2371f4e7ee0d",
+        "paragraphCount": 18,
+        "excerpt": "20年磨一剑。从实验室里做硅光基础研究起步，到成为全球头部独立第三方硅光集成芯片厂商掌门人，武爱民带领团队走出一条从科研到产业化的进阶之路。"
+      }
+    },
+    {
+      "event": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
+      "originalTitle": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
+      "published": "2026-12-25T08:01:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847427",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/847427",
+        "retrievedAt": "2026-12-25T09:17:11.691581+08:00",
+        "sha256": "362357f7fafbb0b57aa08027f24a7f6cb4b2a7dbf5094dffa9068992258e7c59",
+        "paragraphCount": 15,
+        "excerpt": "近期科创50ETF华夏、科创半导体ETF华夏密集举牌多家上市公司，备受市场关注。随着资金大量涌入，ETF规模快速增长，“巨无霸”ETF大象起舞。"
+      }
+    },
+    {
+      "event": "上证早知道｜000932，险资股东拟增持3426.31万股；301550，机构席位净买入5602.52万元",
+      "originalTitle": "上证早知道｜000932，险资股东拟增持3426.31万股；301550，机构席位净买入5602.52万元",
+      "published": "2026-12-25T07:49:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/847425",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/847425",
+        "retrievedAt": "2026-12-25T09:17:11.691581+08:00",
+        "sha256": "8a82e220c7c231a14acbb606ff91ec146abcc7f3935ed7839a630ed9820177b5",
+        "paragraphCount": 33,
+        "excerpt": "•2026中国中药产业高质量发展大会暨第七届中国中药品牌建设大会将于12月25日至26日在北京举行。"
+      }
+    },
+    {
+      "event": "曹操出行取得天津市智能网联汽车道路测试牌照 - 证券时报",
+      "published": "2026-12-25T01:09:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sRTlqaXdldGdMLXRIbVZ3YU9mTmtuQ2Nvb2ZOcFkzc1FEM1dKdTMxYXo5NnJfU3Z4OFMyZWJsQTRRQ0N2aXAtZVRfaUhfSDZtQWlBalBEUDJHQnhO?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "曹操出行取得天津市智能网联汽车道路测试牌照 - 证券时报"
+    },
+    {
+      "event": "强制考试！香港收紧虚拟资产从业资质要求 - 证券时报",
+      "published": "2026-12-25T00:20:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qZlVJT0czWkhOdmxmZnp6SXBNcXNIUFc1VEkwMjd6UjZSbElhUDNwYmc2RlRCUUdoRllzdU5qblc4YUdvbGxaOUQ1YXJaRVRaWk9rbkpkRk5QVTJU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "强制考试！香港收紧虚拟资产从业资质要求 - 证券时报"
+    },
+    {
+      "event": "​中信证券：绿氨、绿色甲醇CCER方法学发布 绿氢下游应用经济性有望改善 - 证券时报",
+      "published": "2026-12-25T00:19:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsZXNxT1dLdkxhcUNrVVVFbUI3VUhYZFVBV3p6UUtQdnZzNDVtdFJrM2NwcC0zRTgxZVByaDdSc1BNYW9ZY2NfMkZHVXFVYWVxZ21XRkJVUTlXVEtl?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "​中信证券：绿氨、绿色甲醇CCER方法学发布 绿氢下游应用经济性有望改善 - 证券时报"
+    },
+    {
+      "event": "中信建投炼化行业2027年展望：核心标的配置性价比凸显 - 证券时报",
+      "published": "2026-12-25T00:17:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LMWI0cWl0Q3NCYWVkUnJ0Y0JSRElQdXIyUWxHYnFrczkySUxITWE3c1ZqYkVhNHNyNTdDci1ERVhqUjhrdVVVWUVZaFNZT0pqQVM1bzJBaWhrdE9q?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中信建投炼化行业2027年展望：核心标的配置性价比凸显 - 证券时报"
+    },
+    {
+      "event": "华泰证券：关注油气开采和具备产业链完整性的高分红龙头企业 - 证券时报",
+      "published": "2026-12-25T00:14:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ySENMOVNpenJkTm9zNnVYYS1HbWZGYWFlVkxSNmU0QjlRT0ZHOFk4Z3hmLTZ3UGpsNlV3cVk1ZkEyRU54a1RYa1pVSFlOUzc0RFNrTGEwQVRETlJn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "华泰证券：关注油气开采和具备产业链完整性的高分红龙头企业 - 证券时报"
+    },
+    {
+      "event": "连续高分红且年内股价大跌的低估值个股出炉 - 证券时报",
+      "published": "2026-12-25T00:09:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0WGVady1PSUZiZHVlVjhHZUIyWENuemxHUWQ3dVd4VFh0ZVl4ZmtMdVczc1JrZ2xwZk8taXNTdEc4RUU1NE5YUWRDV3o3d19yVVo3X3ZFaFRxc1p4?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "连续高分红且年内股价大跌的低估值个股出炉 - 证券时报"
+    },
+    {
+      "event": "粤商·省长面对面协商座谈会召开加快新设备新材料新技术新工艺的创新应用推动家具和制鞋产业高质量发展 - 证券时报",
+      "published": "2026-12-25T00:05:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ha0Ffc2NYMzlfNi1GQXZfNVNSbUxYNGxqXzZWa1ZWNUpiQ0NUdGNDb3k4Q2xOR0RTb2FUa01kWnc5YzF5ZVgxQUxRQzh3RE5MUW8ydFd2dGEtdXRD?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "粤商·省长面对面协商座谈会召开加快新设备新材料新技术新工艺的创新应用推动家具和制鞋产业高质量发展 - 证券时报"
     }
   ],
   "quality": {
@@ -556,16 +580,6 @@
     "unavailableIndicators": [
       "gold"
     ],
-    "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
-    ]
+    "unavailableNewsSources": []
   }
 }
