@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-25",
-  "date": "更新于北京时间 2026-12-25 11:46",
+  "date": "更新于北京时间 2026-12-25 13:44",
   "reportDate": "2026-12-25",
-  "updatedAt": "2026-12-25T11:46:20+08:00",
+  "updatedAt": "2026-12-25T13:44:40+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -22,24 +22,12 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "2026-12-23：7,378.44 点；较 2026-12-22 变化 +60.37 点。",
+          "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         }
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "106.37 点；变化 +0.26 点",
+          "summary": "106.06 点；变化 -0.31 点",
           "paragraphs": [
-            "观测日 2026-12-23；前值 106.11（2026-12-22）；来源：Yahoo Finance。"
+            "观测日 2026-12-24；前值 106.37（2026-12-23）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,378.44 点；变化 +60.37 点",
+          "summary": "7,430.93 点；变化 +52.49 点",
           "paragraphs": [
-            "观测日 2026-12-23；前值 7,318.07（2026-12-22）；来源：Yahoo Finance。"
+            "观测日 2026-12-24；前值 7,378.44（2026-12-23）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "25,028.96 点；变化 +282.98 点",
+          "summary": "25,187.15 点；变化 +158.19 点",
           "paragraphs": [
-            "观测日 2026-12-23；前值 24,745.98（2026-12-22）；来源：Yahoo Finance。"
+            "观测日 2026-12-24；前值 25,028.96（2026-12-23）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,156 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "午评：创业板指跌1.52% 大金融板块走强 - 证券时报",
+          "title": "华康洁净：中标约1.06亿元洁净室及综合动力系统项目",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T03:36:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-25T13:21:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月25日午间，华康洁净发布公告称，公司近日收到招标人信息产业电子第十一设计研究院科技工程股份有限公司发出的《中标通知书》，确认公司为“晶背减薄及金属化制造项目EPC总承包M03洁净室&综合动力系统包”项目中标人，中标金额约1."
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RXE3RGV6YndGMFNidWY2Y1pndE1LN1lxYXVMdWt5OHZfOVBjUTc0aHlTNUQzLWRUNkJhNDFqaGVyUFZkaklQN2djQ3VGZkFVcEp1aGgwNmpzWWwz?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/847488"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国投证券：二十年文化积淀 以“实”铸魂 向新而行 - 证券时报",
+          "title": "N羲禾上市首日高开263% 中一签开盘即赚超11万元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T03:32:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-25T09:52:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯 12月25日，N羲禾上市首日高开263.02%，报322.00元/股。羲禾科技今日在上海证券交易所科创板上市，公司证券代码为688815，发行价格88.7元/股，发行市盈率为69.31倍。按开盘价计算，投资者中一签（50"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yQUhfb3J0LUdtZExEa0FSTlJGYlM1RE5ncHplNjcyQjhqMVQ0Uk00RS1rdV8zbWFmWGltQWdZN2VPMzN4bGh6RmpQc0oxa2k3TGVnbnBpUGVkenR2?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/847433"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "全国粮食和物资储备工作会议在京召开 - 证券时报",
+          "title": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T03:28:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-25T09:14:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：新华社北京12月24日电 题：聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZFVIbmlzVzZCMUZiOEV2bmtiVFFYN2gxNEJrMTBfazNwREFzekJ6TUM3Ul9lWWhCc0RZenBWdVQxc0Nja1N2NEZneFk1WnVsNmpGaEs3YVZiVS1Y?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/847460"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "600392，直线涨停，封单近52万手 - 证券时报",
+          "title": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T03:19:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-25T08:18:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：20年磨一剑。从实验室里做硅光基础研究起步，到成为全球头部独立第三方硅光集成芯片厂商掌门人，武爱民带领团队走出一条从科研到产业化的进阶之路。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTzdZYjRHanhjSDQ4X2pIeHdvNjJwQjBZVkJOc3E2Y3R1cnZrVDZmbEdQV1d1UzFiY1dhaGNXek8yWnVXWW5NZEpwRDIwRjNhXzVYZE9hVUpSLWxS?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/847435"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "突然拉升！603906，直线涨停 - 证券时报",
+          "title": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T03:19:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-25T08:01:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：近期科创50ETF华夏、科创半导体ETF华夏密集举牌多家上市公司，备受市场关注。随着资金大量涌入，ETF规模快速增长，“巨无霸”ETF大象起舞。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGdoLW5hZThxNHpaeEQtTU04bVNRQ0xIcTVPdGlDX3kzSGk2Smo0UVplcWVqQllraDJRMUxyU0s2S0dWY29Wcng5cFV4TXJpaFlHaFJqQlU2dFVk?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/847427"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "通讯丨灯火点亮“智利的起点” - 新华网",
+          "title": "综述丨欧洲圣诞消费承压 经济复苏挑战重重 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T02:47:56+00:00；来源：新华网。",
+            "发布时间：2026-12-25T05:04:22+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VaHBMeDRROUx3QU9Hd0FEWlBiLTJNVkdNc2tvWms3aXpvb0pERXlYSjNVbG13bnp4UnJkZXJqUkdweU5fQUFQMm1lejgtOE5wOW1ZdUF5OFdIbXE5UzV2MmpDQlRLLTNxdzF2TUZId1RFaFVveUJFek5tb3RySXM?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BYmlhcG9WbFpFc3p1MDI5RVQ0NTcwVGd1ZE1oeklJRVRQSjhlZHZSUUVVVjluYlgtSVRSenBxMDFjQlg1dFRFNmpab0RDY1pCMlY2d1ZLS1ZKT0pvVG1NaVRQWWRSQzUzaWRFSENQd0hvRm9qOTBV?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "古巴国家主席说必须继续加强战备应对帝国主义威胁 - 新华网",
+          "title": "锻造产融复合型人才队伍 激活军工券商发展新动能——中航证券特色人才队伍建设实践 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T02:33:24+00:00；来源：新华网。",
+            "发布时间：2026-12-25T04:53:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WXpCa2lxVmtFNXJoTl9sbFBFbVlTTkxBTy1pSGdDR2RLSEtPSjNxSmJIcVI5Y1QxTUIxTkdLQzQxUW9ndlpob2E0MmFXekdmaE9IeDdYekN4OXdWckNUM3ZtTGVVeHpJWmNMWjZMVDJKS3ZzOFpYdmhaUFJ4MFk?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45MzNfbVJWWGpkeHpwRHRvWm1vd1lqUHdGUkd6VlRjem0zaXFlY0RGckhPa1lxcS1ydE50VjZyMnVPd1I5cWZKNV9id0twWTl2c0QxdFp5WFhJYjNi?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "2026年中国行业报协会第二次常务理事会在京举行 - 证券时报",
+          "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式” - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T02:33:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-25T04:09:49+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5obnNleEVvRGVQQmN4SFFHWElZUXR2WjZITTNFcVdOcEJKd3V3MFcwNC1XTUVkUG9odk9GM0xVQndyNVBUUWFBTjk4T0hfclNPdVlxelpDZjEtTUFU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UVkVuZ0R5bXFDZW1LN3FVbFZYZ2dnSHg0UlZCVlJKWXVBbUtobDc4U1V2WEZyNHphOFM5UjFDQ0EzVWMwNXdZUGZQdE92ZE5pbWp2UUlYN2I4MTNldzd0eVBBMWRhUWQ5bk5zX2Y1R0ZiYXlYSmxvb2owRW9qMFk?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "四秩风华守初心 变革奋进启新程 中国行业报协会成立40周年座谈会在京举行 - 证券时报",
+          "title": "全国财政工作会议：2027年财政政策更加积极有效 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T02:33:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-25T03:42:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NZ09ieU9VdjJRaUx4eU04aF9BMlZWU0FOODdPQTVPY1oyMnBNdllUSHBFRk9RNHRxdGpoOGtfTmg0Vjh5SGplXzRUMk00UnJVZXROelFUNGUycTJv?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vU2FXNTJacGZ5bk5sa3RvakYwZWtraFRSSmdnendkMU9wSS1nMkw5WGc3REtOWThITkhfRTVWeFd4UUEtOHBlRFVMVlk4R1NMTHlqanJoQjQ1d1Zi?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "002104，5天4板！002212，8天4板！ - 证券时报",
+          "title": "财政部：明年财政既要持续用力更要突出提效 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T02:22:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-25T03:38:59+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQ1hOM0JMN1I0MmJlSDVIRHNfZ195aGtnNm8wVnhPZ2x6b0Z3b3ZCMVMtcm13UGN6NlI5V3BLaEljMUpwUzJhMjlOLWVZaERRSlBBNm9hR2hlYTF3?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VQlVKT0VWR0VBdEhnV2hidUJ4NVFMZnBBMUI4c1B4bDRYT19LakpBbFVrMk1xSzMyaVhjN3JtU3VtTVZPZTlicWJ2VUdXWDF0T3ZuZ2NhVkRvQm44Y1BQTlY5UzdmSEFPTEEzeEVobkdjajVOOXlV?oc=5"
             }
           ]
         }
@@ -353,7 +358,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-22 前值 7318.0698，2026-12-23 现值 7378.4399，变化 +60.3701。",
+            "本期实例：标普 500 指数，2026-12-23 前值 7378.4399，2026-12-24 现值 7430.9302，变化 +52.4902。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -379,33 +384,13 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-23"
-    },
-    {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-23"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-23"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-24"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-22"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-24"
     },
     {
@@ -414,136 +399,191 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "午评：创业板指跌1.52% 大金融板块走强 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RXE3RGV6YndGMFNidWY2Y1pndE1LN1lxYXVMdWt5OHZfOVBjUTc0aHlTNUQzLWRUNkJhNDFqaGVyUFZkaklQN2djQ3VGZkFVcEp1aGgwNmpzWWwz?oc=5",
-      "asOf": "2026-12-25T03:36:00+00:00"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-24"
     },
     {
-      "title": "国投证券：二十年文化积淀 以“实”铸魂 向新而行 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yQUhfb3J0LUdtZExEa0FSTlJGYlM1RE5ncHplNjcyQjhqMVQ0Uk00RS1rdV8zbWFmWGltQWdZN2VPMzN4bGh6RmpQc0oxa2k3TGVnbnBpUGVkenR2?oc=5",
-      "asOf": "2026-12-25T03:32:00+00:00"
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-24"
     },
     {
-      "title": "全国粮食和物资储备工作会议在京召开 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZFVIbmlzVzZCMUZiOEV2bmtiVFFYN2gxNEJrMTBfazNwREFzekJ6TUM3Ul9lWWhCc0RZenBWdVQxc0Nja1N2NEZneFk1WnVsNmpGaEs3YVZiVS1Y?oc=5",
-      "asOf": "2026-12-25T03:28:00+00:00"
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-24"
     },
     {
-      "title": "600392，直线涨停，封单近52万手 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTzdZYjRHanhjSDQ4X2pIeHdvNjJwQjBZVkJOc3E2Y3R1cnZrVDZmbEdQV1d1UzFiY1dhaGNXek8yWnVXWW5NZEpwRDIwRjNhXzVYZE9hVUpSLWxS?oc=5",
-      "asOf": "2026-12-25T03:19:00+00:00"
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-22"
     },
     {
-      "title": "突然拉升！603906，直线涨停 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGdoLW5hZThxNHpaeEQtTU04bVNRQ0xIcTVPdGlDX3kzSGk2Smo0UVplcWVqQllraDJRMUxyU0s2S0dWY29Wcng5cFV4TXJpaFlHaFJqQlU2dFVk?oc=5",
-      "asOf": "2026-12-25T03:19:00+00:00"
+      "title": "华康洁净：中标约1.06亿元洁净室及综合动力系统项目",
+      "url": "https://www.cnstock.com/commonDetail/847488",
+      "asOf": "2026-12-25T13:21:00+08:00"
     },
     {
-      "title": "通讯丨灯火点亮“智利的起点” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VaHBMeDRROUx3QU9Hd0FEWlBiLTJNVkdNc2tvWms3aXpvb0pERXlYSjNVbG13bnp4UnJkZXJqUkdweU5fQUFQMm1lejgtOE5wOW1ZdUF5OFdIbXE5UzV2MmpDQlRLLTNxdzF2TUZId1RFaFVveUJFek5tb3RySXM?oc=5",
-      "asOf": "2026-12-25T02:47:56+00:00"
+      "title": "N羲禾上市首日高开263% 中一签开盘即赚超11万元",
+      "url": "https://www.cnstock.com/commonDetail/847433",
+      "asOf": "2026-12-25T09:52:00+08:00"
     },
     {
-      "title": "古巴国家主席说必须继续加强战备应对帝国主义威胁 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WXpCa2lxVmtFNXJoTl9sbFBFbVlTTkxBTy1pSGdDR2RLSEtPSjNxSmJIcVI5Y1QxTUIxTkdLQzQxUW9ndlpob2E0MmFXekdmaE9IeDdYekN4OXdWckNUM3ZtTGVVeHpJWmNMWjZMVDJKS3ZzOFpYdmhaUFJ4MFk?oc=5",
-      "asOf": "2026-12-25T02:33:24+00:00"
+      "title": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
+      "url": "https://www.cnstock.com/commonDetail/847460",
+      "asOf": "2026-12-25T09:14:00+08:00"
     },
     {
-      "title": "2026年中国行业报协会第二次常务理事会在京举行 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5obnNleEVvRGVQQmN4SFFHWElZUXR2WjZITTNFcVdOcEJKd3V3MFcwNC1XTUVkUG9odk9GM0xVQndyNVBUUWFBTjk4T0hfclNPdVlxelpDZjEtTUFU?oc=5",
-      "asOf": "2026-12-25T02:33:00+00:00"
+      "title": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
+      "url": "https://www.cnstock.com/commonDetail/847435",
+      "asOf": "2026-12-25T08:18:00+08:00"
     },
     {
-      "title": "四秩风华守初心 变革奋进启新程 中国行业报协会成立40周年座谈会在京举行 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NZ09ieU9VdjJRaUx4eU04aF9BMlZWU0FOODdPQTVPY1oyMnBNdllUSHBFRk9RNHRxdGpoOGtfTmg0Vjh5SGplXzRUMk00UnJVZXROelFUNGUycTJv?oc=5",
-      "asOf": "2026-12-25T02:33:00+00:00"
+      "title": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
+      "url": "https://www.cnstock.com/commonDetail/847427",
+      "asOf": "2026-12-25T08:01:00+08:00"
     },
     {
-      "title": "002104，5天4板！002212，8天4板！ - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQ1hOM0JMN1I0MmJlSDVIRHNfZ195aGtnNm8wVnhPZ2x6b0Z3b3ZCMVMtcm13UGN6NlI5V3BLaEljMUpwUzJhMjlOLWVZaERRSlBBNm9hR2hlYTF3?oc=5",
-      "asOf": "2026-12-25T02:22:00+00:00"
+      "title": "综述丨欧洲圣诞消费承压 经济复苏挑战重重 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BYmlhcG9WbFpFc3p1MDI5RVQ0NTcwVGd1ZE1oeklJRVRQSjhlZHZSUUVVVjluYlgtSVRSenBxMDFjQlg1dFRFNmpab0RDY1pCMlY2d1ZLS1ZKT0pvVG1NaVRQWWRSQzUzaWRFSENQd0hvRm9qOTBV?oc=5",
+      "asOf": "2026-12-25T05:04:22+00:00"
+    },
+    {
+      "title": "锻造产融复合型人才队伍 激活军工券商发展新动能——中航证券特色人才队伍建设实践 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45MzNfbVJWWGpkeHpwRHRvWm1vd1lqUHdGUkd6VlRjem0zaXFlY0RGckhPa1lxcS1ydE50VjZyMnVPd1I5cWZKNV9id0twWTl2c0QxdFp5WFhJYjNi?oc=5",
+      "asOf": "2026-12-25T04:53:00+00:00"
+    },
+    {
+      "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UVkVuZ0R5bXFDZW1LN3FVbFZYZ2dnSHg0UlZCVlJKWXVBbUtobDc4U1V2WEZyNHphOFM5UjFDQ0EzVWMwNXdZUGZQdE92ZE5pbWp2UUlYN2I4MTNldzd0eVBBMWRhUWQ5bk5zX2Y1R0ZiYXlYSmxvb2owRW9qMFk?oc=5",
+      "asOf": "2026-12-25T04:09:49+00:00"
+    },
+    {
+      "title": "全国财政工作会议：2027年财政政策更加积极有效 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vU2FXNTJacGZ5bk5sa3RvakYwZWtraFRSSmdnendkMU9wSS1nMkw5WGc3REtOWThITkhfRTVWeFd4UUEtOHBlRFVMVlk4R1NMTHlqanJoQjQ1d1Zi?oc=5",
+      "asOf": "2026-12-25T03:42:00+00:00"
+    },
+    {
+      "title": "财政部：明年财政既要持续用力更要突出提效 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VQlVKT0VWR0VBdEhnV2hidUJ4NVFMZnBBMUI4c1B4bDRYT19LakpBbFVrMk1xSzMyaVhjN3JtU3VtTVZPZTlicWJ2VUdXWDF0T3ZuZ2NhVkRvQm44Y1BQTlY5UzdmSEFPTEEzeEVobkdjajVOOXlV?oc=5",
+      "asOf": "2026-12-25T03:38:59+00:00"
     }
   ],
   "events": [
     {
-      "event": "午评：创业板指跌1.52% 大金融板块走强 - 证券时报",
-      "published": "2026-12-25T03:36:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RXE3RGV6YndGMFNidWY2Y1pndE1LN1lxYXVMdWt5OHZfOVBjUTc0aHlTNUQzLWRUNkJhNDFqaGVyUFZkaklQN2djQ3VGZkFVcEp1aGgwNmpzWWwz?oc=5",
+      "event": "华康洁净：中标约1.06亿元洁净室及综合动力系统项目",
+      "originalTitle": "华康洁净：中标约1.06亿元洁净室及综合动力系统项目",
+      "published": "2026-12-25T13:21:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/847488",
       "evidenceLevel": "headline-only",
-      "originalTitle": "午评：创业板指跌1.52% 大金融板块走强 - 证券时报"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/847488",
+        "retrievedAt": "2026-12-25T13:44:40.031540+08:00",
+        "sha256": "a98f78143ac23222b5f8ee3b84ff85509942d2eacb91153f0257bff85f66c60e",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月25日午间，华康洁净发布公告称，公司近日收到招标人信息产业电子第十一设计研究院科技工程股份有限公司发出的《中标通知书》，确认公司为“晶背减薄及金属化制造项目EPC总承包M03洁净室&综合动力系统包”项目中标人，中标金额约1."
+      }
     },
     {
-      "event": "国投证券：二十年文化积淀 以“实”铸魂 向新而行 - 证券时报",
-      "published": "2026-12-25T03:32:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yQUhfb3J0LUdtZExEa0FSTlJGYlM1RE5ncHplNjcyQjhqMVQ0Uk00RS1rdV8zbWFmWGltQWdZN2VPMzN4bGh6RmpQc0oxa2k3TGVnbnBpUGVkenR2?oc=5",
+      "event": "N羲禾上市首日高开263% 中一签开盘即赚超11万元",
+      "originalTitle": "N羲禾上市首日高开263% 中一签开盘即赚超11万元",
+      "published": "2026-12-25T09:52:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/847433",
       "evidenceLevel": "headline-only",
-      "originalTitle": "国投证券：二十年文化积淀 以“实”铸魂 向新而行 - 证券时报"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/847433",
+        "retrievedAt": "2026-12-25T13:44:40.031540+08:00",
+        "sha256": "2eab8ef9a14451e0da71eeacd7ba38e1c88ec1a36434051b67ee6aec34a332f6",
+        "paragraphCount": 3,
+        "excerpt": "上证报中国证券网讯 12月25日，N羲禾上市首日高开263.02%，报322.00元/股。羲禾科技今日在上海证券交易所科创板上市，公司证券代码为688815，发行价格88.7元/股，发行市盈率为69.31倍。按开盘价计算，投资者中一签（50"
+      }
     },
     {
-      "event": "全国粮食和物资储备工作会议在京召开 - 证券时报",
-      "published": "2026-12-25T03:28:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZZFVIbmlzVzZCMUZiOEV2bmtiVFFYN2gxNEJrMTBfazNwREFzekJ6TUM3Ul9lWWhCc0RZenBWdVQxc0Nja1N2NEZneFk1WnVsNmpGaEs3YVZiVS1Y?oc=5",
+      "event": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
+      "originalTitle": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五",
+      "published": "2026-12-25T09:14:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/847460",
       "evidenceLevel": "headline-only",
-      "originalTitle": "全国粮食和物资储备工作会议在京召开 - 证券时报"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/847460",
+        "retrievedAt": "2026-12-25T13:44:40.031540+08:00",
+        "sha256": "abe60297ff54f84564e369f32107a2eb70baaf9baa4ddf5be3102ef7b51e63a7",
+        "paragraphCount": 19,
+        "excerpt": "新华社北京12月24日电 题：聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五"
+      }
     },
     {
-      "event": "600392，直线涨停，封单近52万手 - 证券时报",
-      "published": "2026-12-25T03:19:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTzdZYjRHanhjSDQ4X2pIeHdvNjJwQjBZVkJOc3E2Y3R1cnZrVDZmbEdQV1d1UzFiY1dhaGNXek8yWnVXWW5NZEpwRDIwRjNhXzVYZE9hVUpSLWxS?oc=5",
+      "event": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
+      "originalTitle": "羲禾科技武爱民：砺芯二十载 铸硅光之擎",
+      "published": "2026-12-25T08:18:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847435",
       "evidenceLevel": "headline-only",
-      "originalTitle": "600392，直线涨停，封单近52万手 - 证券时报"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/847435",
+        "retrievedAt": "2026-12-25T13:44:40.031540+08:00",
+        "sha256": "b2f007e315c36bda0a70729fbfedb4b2b1a2630355d51f1d70d3ffa184215d56",
+        "paragraphCount": 18,
+        "excerpt": "20年磨一剑。从实验室里做硅光基础研究起步，到成为全球头部独立第三方硅光集成芯片厂商掌门人，武爱民带领团队走出一条从科研到产业化的进阶之路。"
+      }
     },
     {
-      "event": "突然拉升！603906，直线涨停 - 证券时报",
-      "published": "2026-12-25T03:19:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGdoLW5hZThxNHpaeEQtTU04bVNRQ0xIcTVPdGlDX3kzSGk2Smo0UVplcWVqQllraDJRMUxyU0s2S0dWY29Wcng5cFV4TXJpaFlHaFJqQlU2dFVk?oc=5",
+      "event": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
+      "originalTitle": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
+      "published": "2026-12-25T08:01:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847427",
       "evidenceLevel": "headline-only",
-      "originalTitle": "突然拉升！603906，直线涨停 - 证券时报"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/847427",
+        "retrievedAt": "2026-12-25T13:44:40.031540+08:00",
+        "sha256": "444acf55159a47f7af1fee4fe99fcd0391caf12fb3461d6843e6562f7b98974f",
+        "paragraphCount": 15,
+        "excerpt": "近期科创50ETF华夏、科创半导体ETF华夏密集举牌多家上市公司，备受市场关注。随着资金大量涌入，ETF规模快速增长，“巨无霸”ETF大象起舞。"
+      }
     },
     {
-      "event": "通讯丨灯火点亮“智利的起点” - 新华网",
-      "published": "2026-12-25T02:47:56+00:00",
+      "event": "综述丨欧洲圣诞消费承压 经济复苏挑战重重 - 新华网",
+      "published": "2026-12-25T05:04:22+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VaHBMeDRROUx3QU9Hd0FEWlBiLTJNVkdNc2tvWms3aXpvb0pERXlYSjNVbG13bnp4UnJkZXJqUkdweU5fQUFQMm1lejgtOE5wOW1ZdUF5OFdIbXE5UzV2MmpDQlRLLTNxdzF2TUZId1RFaFVveUJFek5tb3RySXM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BYmlhcG9WbFpFc3p1MDI5RVQ0NTcwVGd1ZE1oeklJRVRQSjhlZHZSUUVVVjluYlgtSVRSenBxMDFjQlg1dFRFNmpab0RDY1pCMlY2d1ZLS1ZKT0pvVG1NaVRQWWRSQzUzaWRFSENQd0hvRm9qOTBV?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "通讯丨灯火点亮“智利的起点” - 新华网"
+      "originalTitle": "综述丨欧洲圣诞消费承压 经济复苏挑战重重 - 新华网"
     },
     {
-      "event": "古巴国家主席说必须继续加强战备应对帝国主义威胁 - 新华网",
-      "published": "2026-12-25T02:33:24+00:00",
+      "event": "锻造产融复合型人才队伍 激活军工券商发展新动能——中航证券特色人才队伍建设实践 - 证券时报",
+      "published": "2026-12-25T04:53:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45MzNfbVJWWGpkeHpwRHRvWm1vd1lqUHdGUkd6VlRjem0zaXFlY0RGckhPa1lxcS1ydE50VjZyMnVPd1I5cWZKNV9id0twWTl2c0QxdFp5WFhJYjNi?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "锻造产融复合型人才队伍 激活军工券商发展新动能——中航证券特色人才队伍建设实践 - 证券时报"
+    },
+    {
+      "event": "日本防卫预算连续15年创新高 鼓吹“新型作战方式” - 新华网",
+      "published": "2026-12-25T04:09:49+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WXpCa2lxVmtFNXJoTl9sbFBFbVlTTkxBTy1pSGdDR2RLSEtPSjNxSmJIcVI5Y1QxTUIxTkdLQzQxUW9ndlpob2E0MmFXekdmaE9IeDdYekN4OXdWckNUM3ZtTGVVeHpJWmNMWjZMVDJKS3ZzOFpYdmhaUFJ4MFk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UVkVuZ0R5bXFDZW1LN3FVbFZYZ2dnSHg0UlZCVlJKWXVBbUtobDc4U1V2WEZyNHphOFM5UjFDQ0EzVWMwNXdZUGZQdE92ZE5pbWp2UUlYN2I4MTNldzd0eVBBMWRhUWQ5bk5zX2Y1R0ZiYXlYSmxvb2owRW9qMFk?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "古巴国家主席说必须继续加强战备应对帝国主义威胁 - 新华网"
+      "originalTitle": "日本防卫预算连续15年创新高 鼓吹“新型作战方式” - 新华网"
     },
     {
-      "event": "2026年中国行业报协会第二次常务理事会在京举行 - 证券时报",
-      "published": "2026-12-25T02:33:00+00:00",
+      "event": "全国财政工作会议：2027年财政政策更加积极有效 - 证券时报",
+      "published": "2026-12-25T03:42:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5obnNleEVvRGVQQmN4SFFHWElZUXR2WjZITTNFcVdOcEJKd3V3MFcwNC1XTUVkUG9odk9GM0xVQndyNVBUUWFBTjk4T0hfclNPdVlxelpDZjEtTUFU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vU2FXNTJacGZ5bk5sa3RvakYwZWtraFRSSmdnendkMU9wSS1nMkw5WGc3REtOWThITkhfRTVWeFd4UUEtOHBlRFVMVlk4R1NMTHlqanJoQjQ1d1Zi?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "2026年中国行业报协会第二次常务理事会在京举行 - 证券时报"
+      "originalTitle": "全国财政工作会议：2027年财政政策更加积极有效 - 证券时报"
     },
     {
-      "event": "四秩风华守初心 变革奋进启新程 中国行业报协会成立40周年座谈会在京举行 - 证券时报",
-      "published": "2026-12-25T02:33:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NZ09ieU9VdjJRaUx4eU04aF9BMlZWU0FOODdPQTVPY1oyMnBNdllUSHBFRk9RNHRxdGpoOGtfTmg0Vjh5SGplXzRUMk00UnJVZXROelFUNGUycTJv?oc=5",
+      "event": "财政部：明年财政既要持续用力更要突出提效 - 新华网",
+      "published": "2026-12-25T03:38:59+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VQlVKT0VWR0VBdEhnV2hidUJ4NVFMZnBBMUI4c1B4bDRYT19LakpBbFVrMk1xSzMyaVhjN3JtU3VtTVZPZTlicWJ2VUdXWDF0T3ZuZ2NhVkRvQm44Y1BQTlY5UzdmSEFPTEEzeEVobkdjajVOOXlV?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "四秩风华守初心 变革奋进启新程 中国行业报协会成立40周年座谈会在京举行 - 证券时报"
-    },
-    {
-      "event": "002104，5天4板！002212，8天4板！ - 证券时报",
-      "published": "2026-12-25T02:22:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQ1hOM0JMN1I0MmJlSDVIRHNfZ195aGtnNm8wVnhPZ2x6b0Z3b3ZCMVMtcm13UGN6NlI5V3BLaEljMUpwUzJhMjlOLWVZaERRSlBBNm9hR2hlYTF3?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "002104，5天4板！002212，8天4板！ - 证券时报"
+      "originalTitle": "财政部：明年财政既要持续用力更要突出提效 - 新华网"
     }
   ],
   "quality": {
@@ -556,8 +596,6 @@
     "unavailableIndicators": [
       "gold"
     ],
-    "unavailableNewsSources": [
-      "中国证券网原文: URLError"
-    ]
+    "unavailableNewsSources": []
   }
 }
