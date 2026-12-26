@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-26",
-  "date": "更新于北京时间 2026-12-26 13:39",
+  "date": "更新于北京时间 2026-12-26 13:54",
   "reportDate": "2026-12-26",
-  "updatedAt": "2026-12-26T13:39:14+08:00",
+  "updatedAt": "2026-12-26T13:54:41+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,13 +21,13 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
+          "title": "标普 500 指数",
+          "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         }
@@ -192,6 +192,21 @@
         },
         {
           "type": "explainer",
+          "title": "消费主题基金逆势反弹 谁在买入消费股",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-26T08:08:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/847994"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
           "summary": "",
           "paragraphs": [
@@ -202,6 +217,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/847992"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-26T08:07:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/847988"
             }
           ]
         },
@@ -232,21 +262,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/847987"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-26T08:07:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847988"
             }
           ]
         },
@@ -309,21 +324,6 @@
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEVnpQWENnNmhEYmFyOElOdlFnLWU0TWxrempCQl8xUmVPalJTcHJVLVd2RFBfbml0NVRhSWtzT0VzekJtVE81aDVNWFJ2Z3FqVGVTOXB0b1lXVldVRW9IeC1qbEQyRzJvWXFRRGp1WExVNXJsUXMxRGFNRDFXTzg?oc=5"
             }
           ]
-        },
-        {
-          "type": "explainer",
-          "title": "向新向智 外企在华投建创新型基础设施 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-26T03:53:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rcmo0MFBzZzV0UGFaVzNmVWdJcHdhQlRTajBTZmlXcWU5Y2ZJOUtTQ2gwUFFrMExnUjA0QlVjV1V4TkktOWExR05ySUxnR1pSbWRhVWZXTFRyOXRF?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -379,28 +379,8 @@
   ],
   "sources": [
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-22"
-    },
-    {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-24"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-24"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-24"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-24"
     },
     {
@@ -409,9 +389,29 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-24"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-22"
     },
     {
       "title": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口",
@@ -419,9 +419,19 @@
       "asOf": "2026-12-26T08:08:00+08:00"
     },
     {
+      "title": "消费主题基金逆势反弹 谁在买入消费股",
+      "url": "https://www.cnstock.com/commonDetail/847994",
+      "asOf": "2026-12-26T08:08:00+08:00"
+    },
+    {
       "title": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
       "url": "https://www.cnstock.com/commonDetail/847992",
       "asOf": "2026-12-26T08:08:00+08:00"
+    },
+    {
+      "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+      "url": "https://www.cnstock.com/commonDetail/847988",
+      "asOf": "2026-12-26T08:07:00+08:00"
     },
     {
       "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
@@ -431,11 +441,6 @@
     {
       "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流 加强工作协同 谋划出台更多增量政策",
       "url": "https://www.cnstock.com/commonDetail/847987",
-      "asOf": "2026-12-26T08:07:00+08:00"
-    },
-    {
-      "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
-      "url": "https://www.cnstock.com/commonDetail/847988",
       "asOf": "2026-12-26T08:07:00+08:00"
     },
     {
@@ -457,11 +462,6 @@
       "title": "专访丨“为建设高效、普惠国际能源供给体系提供重要指引”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（二） - 新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEVnpQWENnNmhEYmFyOElOdlFnLWU0TWxrempCQl8xUmVPalJTcHJVLVd2RFBfbml0NVRhSWtzT0VzekJtVE81aDVNWFJ2Z3FqVGVTOXB0b1lXVldVRW9IeC1qbEQyRzJvWXFRRGp1WExVNXJsUXMxRGFNRDFXTzg?oc=5",
       "asOf": "2026-12-26T04:03:50+00:00"
-    },
-    {
-      "title": "向新向智 外企在华投建创新型基础设施 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rcmo0MFBzZzV0UGFaVzNmVWdJcHdhQlRTajBTZmlXcWU5Y2ZJOUtTQ2gwUFFrMExnUjA0QlVjV1V4TkktOWExR05ySUxnR1pSbWRhVWZXTFRyOXRF?oc=5",
-      "asOf": "2026-12-26T03:53:00+00:00"
     }
   ],
   "events": [
@@ -474,11 +474,27 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "消费主题基金逆势反弹 谁在买入消费股",
+      "originalTitle": "消费主题基金逆势反弹 谁在买入消费股",
+      "published": "2026-12-26T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847994",
+      "evidenceLevel": "headline-only"
+    },
+    {
       "event": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
       "originalTitle": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
       "published": "2026-12-26T08:08:00+08:00",
       "publisher": "上海证券报",
       "url": "https://www.cnstock.com/commonDetail/847992",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+      "originalTitle": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+      "published": "2026-12-26T08:07:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847988",
       "evidenceLevel": "headline-only"
     },
     {
@@ -495,14 +511,6 @@
       "published": "2026-12-26T08:07:00+08:00",
       "publisher": "上海证券报",
       "url": "https://www.cnstock.com/commonDetail/847987",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
-      "originalTitle": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
-      "published": "2026-12-26T08:07:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/847988",
       "evidenceLevel": "headline-only"
     },
     {
@@ -536,14 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEVnpQWENnNmhEYmFyOElOdlFnLWU0TWxrempCQl8xUmVPalJTcHJVLVd2RFBfbml0NVRhSWtzT0VzekJtVE81aDVNWFJ2Z3FqVGVTOXB0b1lXVldVRW9IeC1qbEQyRzJvWXFRRGp1WExVNXJsUXMxRGFNRDFXTzg?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "专访丨“为建设高效、普惠国际能源供给体系提供重要指引”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（二） - 新华网"
-    },
-    {
-      "event": "向新向智 外企在华投建创新型基础设施 - 证券时报",
-      "published": "2026-12-26T03:53:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rcmo0MFBzZzV0UGFaVzNmVWdJcHdhQlRTajBTZmlXcWU5Y2ZJOUtTQ2gwUFFrMExnUjA0QlVjV1V4TkktOWExR05ySUxnR1pSbWRhVWZXTFRyOXRF?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "向新向智 外企在华投建创新型基础设施 - 证券时报"
     }
   ],
   "quality": {
@@ -557,6 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError",
