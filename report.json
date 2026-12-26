@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-25",
-  "date": "更新于北京时间 2026-12-25 19:32",
-  "reportDate": "2026-12-25",
-  "updatedAt": "2026-12-25T19:32:25+08:00",
+  "edition": "财经晨报 · 2026-12-26",
+  "date": "更新于北京时间 2026-12-26 09:07",
+  "reportDate": "2026-12-26",
+  "updatedAt": "2026-12-26T09:07:15+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-25 财经资料（待核验）",
+    "title": "2026-12-26 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-22：93.05 美元/桶；较 2026-12-21 变化 +1.04 美元/桶。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -177,154 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "中国人民银行：完善资本市场稳市机制，提供充足流动性保障",
+          "title": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T18:25:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯 据中国人民银行12月25日消息，中国人民银行货币政策委员会2026年第四季度（总第115次）例会于12月19日召开。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/847583"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "从“一次上市”到“持续注入” 年末REITs扩募频现新进展",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-25T15:42:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯（记者 朱妍）临近年末，多只公募REITs出现扩募新进展。业内人士认为，公募REITs市场正在从“一次性上市”向“首发+扩募”双驱动的可持续资产运营模式转变。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/847531"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "招商银行辟谣",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-25T15:31:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-26T08:08:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847525"
+              "url": "https://www.cnstock.com/commonDetail/847995"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "华康洁净：中标约1.06亿元洁净室及综合动力系统项目",
+          "title": "消费主题基金逆势反弹 谁在买入消费股",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T13:21:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月25日午间，华康洁净发布公告称，公司近日收到招标人信息产业电子第十一设计研究院科技工程股份有限公司发出的《中标通知书》，确认公司为“晶背减薄及金属化制造项目EPC总承包M03洁净室&综合动力系统包”项目中标人，中标金额约1."
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/847488"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "全国财政工作会议部署2027年十方面重点工作",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-25T12:07:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-26T08:08:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/847485"
+              "url": "https://www.cnstock.com/commonDetail/847994"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "工商银行成功落地离岸人民币对印尼卢比首批直接交易 - 证券时报",
+          "title": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T11:04:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-26T08:08:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43Qm5uQ01seVdpdVNLU0FfSTZtZUpNdGdTNXhXLXVjbFZ2Z210czZfQnpuZWtOVEtOaHJtUjg1UlpiZ0xkblBtVzhCYWNBbHBpN3hJTl9CMlhVYkM1?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/847992"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话 - 新华网",
+          "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流 加强工作协同 谋划出台更多增量政策",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T11:01:44+00:00；来源：新华网。",
+            "发布时间：2026-12-26T08:07:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVU3NmVsb1pQZlFUeFZOeGJaeHNUNlVaTEF3c2Z0OWZMckZNXzJlX2xrQ2cwMmdzWS1xeVM0T0ZzOG1SRGJJOUZLUXZTbXpDc3puM3hCMzJIbHhxVllDd245TUc5NTMwbnBBRlRtVG1PVk5ZR2NfSFFNa20zWVZxMlEydlB1UnhjX0VQc0VB?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/847987"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中国人民银行开展2000亿元MLF操作 - 新华网",
+          "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T10:54:15+00:00；来源：新华网。",
+            "发布时间：2026-12-26T08:07:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZ2RfREZrZDlYSnRkbGR1LUZrQlpqcGxJQl9pOGYwSE9nTGZDbnk3dk1OSDZJUHNlUzFwbW1aak1Wdm43Slo3SEl2S0FuekhISU9rd0E5bVRoNFZ4N0wtbFlUMmxLUENJTVlnR3NwUGdzMk5rM2I0bGJQR3dlUGs?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/847990"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国家邮政局对中通快递开展行政约谈 - 证券时报",
+          "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T10:52:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-26T08:07:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UamE2Q3dDRXhacTNCbEpMM3l4NHNwNGZuanFrMjFueU1iRjczVXZ2eU5pTnJvQjhJeURFRlpZT3V5N1YzS0xSWmY3UFhOdEROay1heEZYeDFaemRu?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/847988"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "002101，四连涨停！这一板块，逾140亿元资金流入 - 证券时报",
+          "title": "伊拉克武装组织称袭击美军驻科威特基地",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-25T10:47:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-26T07:54:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ia3FpOE82UmgzOU9neUxfUkU0YzdqY01TM1lLZmp2NzI1NGdpeFY1ZDBGY0RzY3VjQmJRWS13akpBOHh4SGo1Znd4cnQ4Z1l2UnhmTHZZQ0tOMVhR?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/847985"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-26T00:47:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41RWctNnFjd1h0X1FIVktXNDJKbHR2bHpSU0Y2SnNWRm5iUHR1TWlWeWxqN2FkR0JfbVhwUFV5b3VSazdCV05YVWtHM2Fuc0FvU0RZUGJ1d1RSOUxv?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中国人民银行货币政策委员会召开2026年第四季度例会完善资本市场稳市机制提供充足流动性保障 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-26T00:46:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14akNXRG9SYTdKSlI0YUhJZGJBWVZONDRtTEhOelZuSmRZMUJlQ1VSVHlwYXAwYzBLY29TenpVZjRGVm1GUWZULS1CcnpxaHlNWGR6Uk5na1dEaTV5?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "财政部：优化实施财政金融协同促内需政策 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-26T00:44:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3TGtJbzJ3TFJ6THNVTWs2cDZOWmd2LXlXWDRadWdxblZSQkpCY0hWTHFPMU8yUkVXZ05CUnZFay1XUEpTVFlJOXI2OURiM0lCVEdtQ3lDWjVNYXVw?oc=5"
             }
           ]
         }
@@ -348,7 +345,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 78 课：情景分析",
+      "title": "第 79 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -382,14 +379,9 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-24"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-24"
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-22"
     },
     {
       "title": "标普 500 指数 · Yahoo Finance",
@@ -402,9 +394,14 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-22"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-24"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
@@ -417,157 +414,136 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "中国人民银行：完善资本市场稳市机制，提供充足流动性保障",
-      "url": "https://www.cnstock.com/commonDetail/847583",
-      "asOf": "2026-12-25T18:25:00+08:00"
+      "title": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口",
+      "url": "https://www.cnstock.com/commonDetail/847995",
+      "asOf": "2026-12-26T08:08:00+08:00"
     },
     {
-      "title": "从“一次上市”到“持续注入” 年末REITs扩募频现新进展",
-      "url": "https://www.cnstock.com/commonDetail/847531",
-      "asOf": "2026-12-25T15:42:00+08:00"
+      "title": "消费主题基金逆势反弹 谁在买入消费股",
+      "url": "https://www.cnstock.com/commonDetail/847994",
+      "asOf": "2026-12-26T08:08:00+08:00"
     },
     {
-      "title": "招商银行辟谣",
-      "url": "https://www.cnstock.com/commonDetail/847525",
-      "asOf": "2026-12-25T15:31:00+08:00"
+      "title": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
+      "url": "https://www.cnstock.com/commonDetail/847992",
+      "asOf": "2026-12-26T08:08:00+08:00"
     },
     {
-      "title": "华康洁净：中标约1.06亿元洁净室及综合动力系统项目",
-      "url": "https://www.cnstock.com/commonDetail/847488",
-      "asOf": "2026-12-25T13:21:00+08:00"
+      "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流 加强工作协同 谋划出台更多增量政策",
+      "url": "https://www.cnstock.com/commonDetail/847987",
+      "asOf": "2026-12-26T08:07:00+08:00"
     },
     {
-      "title": "全国财政工作会议部署2027年十方面重点工作",
-      "url": "https://www.cnstock.com/commonDetail/847485",
-      "asOf": "2026-12-25T12:07:00+08:00"
+      "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
+      "url": "https://www.cnstock.com/commonDetail/847990",
+      "asOf": "2026-12-26T08:07:00+08:00"
     },
     {
-      "title": "工商银行成功落地离岸人民币对印尼卢比首批直接交易 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43Qm5uQ01seVdpdVNLU0FfSTZtZUpNdGdTNXhXLXVjbFZ2Z210czZfQnpuZWtOVEtOaHJtUjg1UlpiZ0xkblBtVzhCYWNBbHBpN3hJTl9CMlhVYkM1?oc=5",
-      "asOf": "2026-12-25T11:04:00+00:00"
+      "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+      "url": "https://www.cnstock.com/commonDetail/847988",
+      "asOf": "2026-12-26T08:07:00+08:00"
     },
     {
-      "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVU3NmVsb1pQZlFUeFZOeGJaeHNUNlVaTEF3c2Z0OWZMckZNXzJlX2xrQ2cwMmdzWS1xeVM0T0ZzOG1SRGJJOUZLUXZTbXpDc3puM3hCMzJIbHhxVllDd245TUc5NTMwbnBBRlRtVG1PVk5ZR2NfSFFNa20zWVZxMlEydlB1UnhjX0VQc0VB?oc=5",
-      "asOf": "2026-12-25T11:01:44+00:00"
+      "title": "伊拉克武装组织称袭击美军驻科威特基地",
+      "url": "https://www.cnstock.com/commonDetail/847985",
+      "asOf": "2026-12-26T07:54:00+08:00"
     },
     {
-      "title": "中国人民银行开展2000亿元MLF操作 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZ2RfREZrZDlYSnRkbGR1LUZrQlpqcGxJQl9pOGYwSE9nTGZDbnk3dk1OSDZJUHNlUzFwbW1aak1Wdm43Slo3SEl2S0FuekhISU9rd0E5bVRoNFZ4N0wtbFlUMmxLUENJTVlnR3NwUGdzMk5rM2I0bGJQR3dlUGs?oc=5",
-      "asOf": "2026-12-25T10:54:15+00:00"
+      "title": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41RWctNnFjd1h0X1FIVktXNDJKbHR2bHpSU0Y2SnNWRm5iUHR1TWlWeWxqN2FkR0JfbVhwUFV5b3VSazdCV05YVWtHM2Fuc0FvU0RZUGJ1d1RSOUxv?oc=5",
+      "asOf": "2026-12-26T00:47:00+00:00"
     },
     {
-      "title": "国家邮政局对中通快递开展行政约谈 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UamE2Q3dDRXhacTNCbEpMM3l4NHNwNGZuanFrMjFueU1iRjczVXZ2eU5pTnJvQjhJeURFRlpZT3V5N1YzS0xSWmY3UFhOdEROay1heEZYeDFaemRu?oc=5",
-      "asOf": "2026-12-25T10:52:00+00:00"
+      "title": "中国人民银行货币政策委员会召开2026年第四季度例会完善资本市场稳市机制提供充足流动性保障 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14akNXRG9SYTdKSlI0YUhJZGJBWVZONDRtTEhOelZuSmRZMUJlQ1VSVHlwYXAwYzBLY29TenpVZjRGVm1GUWZULS1CcnpxaHlNWGR6Uk5na1dEaTV5?oc=5",
+      "asOf": "2026-12-26T00:46:00+00:00"
     },
     {
-      "title": "002101，四连涨停！这一板块，逾140亿元资金流入 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ia3FpOE82UmgzOU9neUxfUkU0YzdqY01TM1lLZmp2NzI1NGdpeFY1ZDBGY0RzY3VjQmJRWS13akpBOHh4SGo1Znd4cnQ4Z1l2UnhmTHZZQ0tOMVhR?oc=5",
-      "asOf": "2026-12-25T10:47:00+00:00"
+      "title": "财政部：优化实施财政金融协同促内需政策 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3TGtJbzJ3TFJ6THNVTWs2cDZOWmd2LXlXWDRadWdxblZSQkpCY0hWTHFPMU8yUkVXZ05CUnZFay1XUEpTVFlJOXI2OURiM0lCVEdtQ3lDWjVNYXVw?oc=5",
+      "asOf": "2026-12-26T00:44:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "中国人民银行：完善资本市场稳市机制，提供充足流动性保障",
-      "originalTitle": "中国人民银行：完善资本市场稳市机制，提供充足流动性保障",
-      "published": "2026-12-25T18:25:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847583",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/847583",
-        "retrievedAt": "2026-12-25T19:32:25.580325+08:00",
-        "sha256": "aa4529fbd29f98a5265fee5b44b69efab08de9bbe901ff81ee76e04796251ad2",
-        "paragraphCount": 7,
-        "excerpt": "上证报中国证券网讯 据中国人民银行12月25日消息，中国人民银行货币政策委员会2026年第四季度（总第115次）例会于12月19日召开。"
-      }
-    },
-    {
-      "event": "从“一次上市”到“持续注入” 年末REITs扩募频现新进展",
-      "originalTitle": "从“一次上市”到“持续注入” 年末REITs扩募频现新进展",
-      "published": "2026-12-25T15:42:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847531",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/847531",
-        "retrievedAt": "2026-12-25T19:32:25.580325+08:00",
-        "sha256": "51bd2927119dd73076a65e5370a4757fdeea80108164372f7a779ef23a9111dd",
-        "paragraphCount": 12,
-        "excerpt": "上证报中国证券网讯（记者 朱妍）临近年末，多只公募REITs出现扩募新进展。业内人士认为，公募REITs市场正在从“一次性上市”向“首发+扩募”双驱动的可持续资产运营模式转变。"
-      }
-    },
-    {
-      "event": "招商银行辟谣",
-      "originalTitle": "招商银行辟谣",
-      "published": "2026-12-25T15:31:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847525",
+      "event": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口",
+      "originalTitle": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口",
+      "published": "2026-12-26T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847995",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "华康洁净：中标约1.06亿元洁净室及综合动力系统项目",
-      "originalTitle": "华康洁净：中标约1.06亿元洁净室及综合动力系统项目",
-      "published": "2026-12-25T13:21:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847488",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/847488",
-        "retrievedAt": "2026-12-25T19:32:25.580325+08:00",
-        "sha256": "311dcee208df0d6d1306e04ae325dad6b939dc6e8adf5392374f63176c1c7f8a",
-        "paragraphCount": 2,
-        "excerpt": "上证智讯 12月25日午间，华康洁净发布公告称，公司近日收到招标人信息产业电子第十一设计研究院科技工程股份有限公司发出的《中标通知书》，确认公司为“晶背减薄及金属化制造项目EPC总承包M03洁净室&综合动力系统包”项目中标人，中标金额约1."
-      }
-    },
-    {
-      "event": "全国财政工作会议部署2027年十方面重点工作",
-      "originalTitle": "全国财政工作会议部署2027年十方面重点工作",
-      "published": "2026-12-25T12:07:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/847485",
+      "event": "消费主题基金逆势反弹 谁在买入消费股",
+      "originalTitle": "消费主题基金逆势反弹 谁在买入消费股",
+      "published": "2026-12-26T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847994",
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "工商银行成功落地离岸人民币对印尼卢比首批直接交易 - 证券时报",
-      "published": "2026-12-25T11:04:00+00:00",
+      "event": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
+      "originalTitle": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
+      "published": "2026-12-26T08:08:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847992",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流 加强工作协同 谋划出台更多增量政策",
+      "originalTitle": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流 加强工作协同 谋划出台更多增量政策",
+      "published": "2026-12-26T08:07:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847987",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "央行：完善资本市场稳市机制 提供充足流动性保障",
+      "originalTitle": "央行：完善资本市场稳市机制 提供充足流动性保障",
+      "published": "2026-12-26T08:07:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847990",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+      "originalTitle": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+      "published": "2026-12-26T08:07:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/847988",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "伊拉克武装组织称袭击美军驻科威特基地",
+      "originalTitle": "伊拉克武装组织称袭击美军驻科威特基地",
+      "published": "2026-12-26T07:54:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/847985",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效 - 证券时报",
+      "published": "2026-12-26T00:47:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43Qm5uQ01seVdpdVNLU0FfSTZtZUpNdGdTNXhXLXVjbFZ2Z210czZfQnpuZWtOVEtOaHJtUjg1UlpiZ0xkblBtVzhCYWNBbHBpN3hJTl9CMlhVYkM1?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41RWctNnFjd1h0X1FIVktXNDJKbHR2bHpSU0Y2SnNWRm5iUHR1TWlWeWxqN2FkR0JfbVhwUFV5b3VSazdCV05YVWtHM2Fuc0FvU0RZUGJ1d1RSOUxv?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "工商银行成功落地离岸人民币对印尼卢比首批直接交易 - 证券时报"
+      "originalTitle": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效 - 证券时报"
     },
     {
-      "event": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话 - 新华网",
-      "published": "2026-12-25T11:01:44+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVU3NmVsb1pQZlFUeFZOeGJaeHNUNlVaTEF3c2Z0OWZMckZNXzJlX2xrQ2cwMmdzWS1xeVM0T0ZzOG1SRGJJOUZLUXZTbXpDc3puM3hCMzJIbHhxVllDd245TUc5NTMwbnBBRlRtVG1PVk5ZR2NfSFFNa20zWVZxMlEydlB1UnhjX0VQc0VB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话 - 新华网"
-    },
-    {
-      "event": "中国人民银行开展2000亿元MLF操作 - 新华网",
-      "published": "2026-12-25T10:54:15+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZ2RfREZrZDlYSnRkbGR1LUZrQlpqcGxJQl9pOGYwSE9nTGZDbnk3dk1OSDZJUHNlUzFwbW1aak1Wdm43Slo3SEl2S0FuekhISU9rd0E5bVRoNFZ4N0wtbFlUMmxLUENJTVlnR3NwUGdzMk5rM2I0bGJQR3dlUGs?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "中国人民银行开展2000亿元MLF操作 - 新华网"
-    },
-    {
-      "event": "国家邮政局对中通快递开展行政约谈 - 证券时报",
-      "published": "2026-12-25T10:52:00+00:00",
+      "event": "中国人民银行货币政策委员会召开2026年第四季度例会完善资本市场稳市机制提供充足流动性保障 - 证券时报",
+      "published": "2026-12-26T00:46:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UamE2Q3dDRXhacTNCbEpMM3l4NHNwNGZuanFrMjFueU1iRjczVXZ2eU5pTnJvQjhJeURFRlpZT3V5N1YzS0xSWmY3UFhOdEROay1heEZYeDFaemRu?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14akNXRG9SYTdKSlI0YUhJZGJBWVZONDRtTEhOelZuSmRZMUJlQ1VSVHlwYXAwYzBLY29TenpVZjRGVm1GUWZULS1CcnpxaHlNWGR6Uk5na1dEaTV5?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "国家邮政局对中通快递开展行政约谈 - 证券时报"
+      "originalTitle": "中国人民银行货币政策委员会召开2026年第四季度例会完善资本市场稳市机制提供充足流动性保障 - 证券时报"
     },
     {
-      "event": "002101，四连涨停！这一板块，逾140亿元资金流入 - 证券时报",
-      "published": "2026-12-25T10:47:00+00:00",
+      "event": "财政部：优化实施财政金融协同促内需政策 - 证券时报",
+      "published": "2026-12-26T00:44:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ia3FpOE82UmgzOU9neUxfUkU0YzdqY01TM1lLZmp2NzI1NGdpeFY1ZDBGY0RzY3VjQmJRWS13akpBOHh4SGo1Znd4cnQ4Z1l2UnhmTHZZQ0tOMVhR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3TGtJbzJ3TFJ6THNVTWs2cDZOWmd2LXlXWDRadWdxblZSQkpCY0hWTHFPMU8yUkVXZ05CUnZFay1XUEpTVFlJOXI2OURiM0lCVEdtQ3lDWjVNYXVw?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "002101，四连涨停！这一板块，逾140亿元资金流入 - 证券时报"
+      "originalTitle": "财政部：优化实施财政金融协同促内需政策 - 证券时报"
     }
   ],
   "quality": {
@@ -581,6 +557,11 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError"
     ]
