@@ -1,16 +1,16 @@
 {
   "edition": "财经晨报 · 2026-12-27",
-  "date": "更新于北京时间 2026-12-27 11:17",
+  "date": "更新于北京时间 2026-12-27 13:29",
   "reportDate": "2026-12-27",
-  "updatedAt": "2026-12-27T11:17:51+08:00",
+  "updatedAt": "2026-12-27T13:29:21+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
-  "intro": "7 项市场数据 · 0 条正文审核事件 · 2 条待核验线索",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
     "title": "2026-12-27 财经资料（待核验）",
-    "summary": "7 项市场数据 · 0 条正文审核事件 · 2 条待核验线索"
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
     {
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-24：90.80 美元/桶；较 2026-12-23 变化 +0.15 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-24：5.04 %；较 2026-12-23 变化 +0.01 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-24：87.94 美元/桶；较 2026-12-23 变化 -2.71 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -66,7 +66,7 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "90.80 美元/桶；变化 +0.15 美元/桶",
+          "summary": "87.94 美元/桶；变化 -2.71 美元/桶",
           "paragraphs": [
             "观测日 2026-12-24；前值 90.65（2026-12-23）；来源：Yahoo Finance。"
           ],
@@ -192,16 +192,136 @@
         },
         {
           "type": "explainer",
-          "title": "新华全媒头条｜以心相交 成其久远——习近平主席促进中外人民友好事业谱新篇",
+          "title": "年内A股上市公司现金分红突破2.5万亿元 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-26T18:44:00+08:00；来源：新华社。",
+            "发布时间：2026-12-27T05:20:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/848023"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBURmQ5bVBVaXhpSjJTWFBaZ0F5LUxDSldFUHNfUGZxbFJlbU9OdVZRaDJpbUNBNWRxQ2JQOFVhTUJseWtOVi0wVmpCOG9MSXRpYjQ3cEh6MktRTTky?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "经济热点问答丨中东战事如何影响全球航空业 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-27T05:17:01+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXJ0QVdrcGZDVE1CRDdmQ05KRXVMcXh2ZTlzNXowWVJDMldDVUxWc1NIWk1WVmJyXzRqbmVYM3NiOFYxZ2FzMy1uQjkwQ2RWMzRNcEt2TWhmZVhWSjMwTTg5OUpmTnhZUl83Y09EMXdaRWxBNFBWUVlEd0syVXRfWFZ3?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-27T05:11:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aQnJ6V1o3NHo2RmdVRURaVXBhOGgyTWJybnB5Q1FEOFhOSDNqa2FYekNVN2g0d21IMXVRSE8xcVBnOGZGbV9kbmpMVlYwb2FUZUFQRFIyN1BIN19N?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-27T05:11:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UZ1BkcHJQUHM5bXpLbVhfb2I2RUNBaDhEajRZNW16blR3SVphTFFleTVKSzRGT2drRDNXOHdnN3dSaGkzT3lMUnRWX3BmbWFzM25ONFktYVMyTTIx?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "002414，签订大单！ - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-27T05:07:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oczJVRmtNWGt2U1JPUHFXMkhQdDl4TlVQTDZVWjBoYXZwWkYzOEpJeVR6cFBkWXBuRE8xTXd6YUpzTTRfMHplMExqM0lqU25hV1BKQThYM3V3Ykhm?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "全球最大盐穴压缩空气储能项目首台机组启动成功 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-27T04:34:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9landfa19ieHlkc0xtT2xKYWRZY21zOHZRN0dXU0sxUG1zMFNEem8yWi1MbDZwT2Y0WHNiTDQyeHBXb2UxWUlhQzBOYmwydmZiblZNVEd5UDFNUUk0?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "黎巴嫩真主党证实其武装参谋长遭袭身亡 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-27T04:34:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZDVhejBGdTBZWHpwX2pFYmt3OHB0VFRYbnl1NXdJRjNUS0x2YmxKSm9DQkVmYVpLUnZGaGNuQnZXRkFDTExONEdlc3lBUXh5aS1YeVh3YzNQUjd4?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "雅培宣布召回部分治疗用营养品 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-27T04:32:01+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jMFRMVjFHNGtueHRCZW5maW5fRXd6M3o2bnE1QTlGMEp3dTVwMW5sYWpHVHJ0anhBcE1vcVZlaXZVekRoRWQ1bURXQVZhQ2pKTjhIaFV5RTE4dTlmQlk1ZUNhNW15ZHNmX0VUenlUN3loVmFMTEkw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "健康“企航”，数智引领：招商信诺升级发布企业健康福利方案 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-27T04:29:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53dWVMajBJdE4yc0ZvTm9IZkpXTjdQWVMzeGktS1M1VWQ3VFBHUF9FbWgwMTZVeXE5Z2F1Y043YUhnNFo1TTBTaHkwejBaUzV3RVNrZV9zTThDMkFh?oc=5"
             }
           ]
         }
@@ -259,11 +379,6 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-24"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-24"
@@ -274,13 +389,13 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-24"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-24"
     },
     {
@@ -294,14 +409,59 @@
       "asOf": "2026-12-24"
     },
     {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-24"
+    },
+    {
       "title": "1—11月份全国规模以上工业企业利润增长14.8%",
       "url": "https://www.cnstock.com/commonDetail/848042",
       "asOf": "2026-12-27T09:41:00+08:00"
     },
     {
-      "title": "新华全媒头条｜以心相交 成其久远——习近平主席促进中外人民友好事业谱新篇",
-      "url": "https://www.cnstock.com/commonDetail/848023",
-      "asOf": "2026-12-26T18:44:00+08:00"
+      "title": "年内A股上市公司现金分红突破2.5万亿元 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBURmQ5bVBVaXhpSjJTWFBaZ0F5LUxDSldFUHNfUGZxbFJlbU9OdVZRaDJpbUNBNWRxQ2JQOFVhTUJseWtOVi0wVmpCOG9MSXRpYjQ3cEh6MktRTTky?oc=5",
+      "asOf": "2026-12-27T05:20:00+00:00"
+    },
+    {
+      "title": "经济热点问答丨中东战事如何影响全球航空业 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXJ0QVdrcGZDVE1CRDdmQ05KRXVMcXh2ZTlzNXowWVJDMldDVUxWc1NIWk1WVmJyXzRqbmVYM3NiOFYxZ2FzMy1uQjkwQ2RWMzRNcEt2TWhmZVhWSjMwTTg5OUpmTnhZUl83Y09EMXdaRWxBNFBWUVlEd0syVXRfWFZ3?oc=5",
+      "asOf": "2026-12-27T05:17:01+00:00"
+    },
+    {
+      "title": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aQnJ6V1o3NHo2RmdVRURaVXBhOGgyTWJybnB5Q1FEOFhOSDNqa2FYekNVN2g0d21IMXVRSE8xcVBnOGZGbV9kbmpMVlYwb2FUZUFQRFIyN1BIN19N?oc=5",
+      "asOf": "2026-12-27T05:11:00+00:00"
+    },
+    {
+      "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UZ1BkcHJQUHM5bXpLbVhfb2I2RUNBaDhEajRZNW16blR3SVphTFFleTVKSzRGT2drRDNXOHdnN3dSaGkzT3lMUnRWX3BmbWFzM25ONFktYVMyTTIx?oc=5",
+      "asOf": "2026-12-27T05:11:00+00:00"
+    },
+    {
+      "title": "002414，签订大单！ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oczJVRmtNWGt2U1JPUHFXMkhQdDl4TlVQTDZVWjBoYXZwWkYzOEpJeVR6cFBkWXBuRE8xTXd6YUpzTTRfMHplMExqM0lqU25hV1BKQThYM3V3Ykhm?oc=5",
+      "asOf": "2026-12-27T05:07:00+00:00"
+    },
+    {
+      "title": "全球最大盐穴压缩空气储能项目首台机组启动成功 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9landfa19ieHlkc0xtT2xKYWRZY21zOHZRN0dXU0sxUG1zMFNEem8yWi1MbDZwT2Y0WHNiTDQyeHBXb2UxWUlhQzBOYmwydmZiblZNVEd5UDFNUUk0?oc=5",
+      "asOf": "2026-12-27T04:34:00+00:00"
+    },
+    {
+      "title": "黎巴嫩真主党证实其武装参谋长遭袭身亡 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZDVhejBGdTBZWHpwX2pFYmt3OHB0VFRYbnl1NXdJRjNUS0x2YmxKSm9DQkVmYVpLUnZGaGNuQnZXRkFDTExONEdlc3lBUXh5aS1YeVh3YzNQUjd4?oc=5",
+      "asOf": "2026-12-27T04:34:00+00:00"
+    },
+    {
+      "title": "雅培宣布召回部分治疗用营养品 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jMFRMVjFHNGtueHRCZW5maW5fRXd6M3o2bnE1QTlGMEp3dTVwMW5sYWpHVHJ0anhBcE1vcVZlaXZVekRoRWQ1bURXQVZhQ2pKTjhIaFV5RTE4dTlmQlk1ZUNhNW15ZHNmX0VUenlUN3loVmFMTEkw?oc=5",
+      "asOf": "2026-12-27T04:32:01+00:00"
+    },
+    {
+      "title": "健康“企航”，数智引领：招商信诺升级发布企业健康福利方案 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53dWVMajBJdE4yc0ZvTm9IZkpXTjdQWVMzeGktS1M1VWQ3VFBHUF9FbWgwMTZVeXE5Z2F1Y043YUhnNFo1TTBTaHkwejBaUzV3RVNrZV9zTThDMkFh?oc=5",
+      "asOf": "2026-12-27T04:29:00+00:00"
     }
   ],
   "events": [
@@ -314,18 +474,82 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "新华全媒头条｜以心相交 成其久远——习近平主席促进中外人民友好事业谱新篇",
-      "originalTitle": "新华全媒头条｜以心相交 成其久远——习近平主席促进中外人民友好事业谱新篇",
-      "published": "2026-12-26T18:44:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/848023",
-      "evidenceLevel": "headline-only"
+      "event": "年内A股上市公司现金分红突破2.5万亿元 - 证券时报",
+      "published": "2026-12-27T05:20:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBURmQ5bVBVaXhpSjJTWFBaZ0F5LUxDSldFUHNfUGZxbFJlbU9OdVZRaDJpbUNBNWRxQ2JQOFVhTUJseWtOVi0wVmpCOG9MSXRpYjQ3cEh6MktRTTky?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "年内A股上市公司现金分红突破2.5万亿元 - 证券时报"
+    },
+    {
+      "event": "经济热点问答丨中东战事如何影响全球航空业 - 新华网",
+      "published": "2026-12-27T05:17:01+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXJ0QVdrcGZDVE1CRDdmQ05KRXVMcXh2ZTlzNXowWVJDMldDVUxWc1NIWk1WVmJyXzRqbmVYM3NiOFYxZ2FzMy1uQjkwQ2RWMzRNcEt2TWhmZVhWSjMwTTg5OUpmTnhZUl83Y09EMXdaRWxBNFBWUVlEd0syVXRfWFZ3?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "经济热点问答丨中东战事如何影响全球航空业 - 新华网"
+    },
+    {
+      "event": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略 - 证券时报",
+      "published": "2026-12-27T05:11:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aQnJ6V1o3NHo2RmdVRURaVXBhOGgyTWJybnB5Q1FEOFhOSDNqa2FYekNVN2g0d21IMXVRSE8xcVBnOGZGbV9kbmpMVlYwb2FUZUFQRFIyN1BIN19N?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "银河证券：A股跨年“躁动”概率提升 持续关注“杠铃”策略 - 证券时报"
+    },
+    {
+      "event": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等 - 证券时报",
+      "published": "2026-12-27T05:11:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UZ1BkcHJQUHM5bXpLbVhfb2I2RUNBaDhEajRZNW16blR3SVphTFFleTVKSzRGT2drRDNXOHdnN3dSaGkzT3lMUnRWX3BmbWFzM25ONFktYVMyTTIx?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等 - 证券时报"
+    },
+    {
+      "event": "002414，签订大单！ - 证券时报",
+      "published": "2026-12-27T05:07:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oczJVRmtNWGt2U1JPUHFXMkhQdDl4TlVQTDZVWjBoYXZwWkYzOEpJeVR6cFBkWXBuRE8xTXd6YUpzTTRfMHplMExqM0lqU25hV1BKQThYM3V3Ykhm?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "002414，签订大单！ - 证券时报"
+    },
+    {
+      "event": "全球最大盐穴压缩空气储能项目首台机组启动成功 - 证券时报",
+      "published": "2026-12-27T04:34:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9landfa19ieHlkc0xtT2xKYWRZY21zOHZRN0dXU0sxUG1zMFNEem8yWi1MbDZwT2Y0WHNiTDQyeHBXb2UxWUlhQzBOYmwydmZiblZNVEd5UDFNUUk0?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "全球最大盐穴压缩空气储能项目首台机组启动成功 - 证券时报"
+    },
+    {
+      "event": "黎巴嫩真主党证实其武装参谋长遭袭身亡 - 证券时报",
+      "published": "2026-12-27T04:34:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZDVhejBGdTBZWHpwX2pFYmt3OHB0VFRYbnl1NXdJRjNUS0x2YmxKSm9DQkVmYVpLUnZGaGNuQnZXRkFDTExONEdlc3lBUXh5aS1YeVh3YzNQUjd4?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "黎巴嫩真主党证实其武装参谋长遭袭身亡 - 证券时报"
+    },
+    {
+      "event": "雅培宣布召回部分治疗用营养品 - 新华网",
+      "published": "2026-12-27T04:32:01+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jMFRMVjFHNGtueHRCZW5maW5fRXd6M3o2bnE1QTlGMEp3dTVwMW5sYWpHVHJ0anhBcE1vcVZlaXZVekRoRWQ1bURXQVZhQ2pKTjhIaFV5RTE4dTlmQlk1ZUNhNW15ZHNmX0VUenlUN3loVmFMTEkw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "雅培宣布召回部分治疗用营养品 - 新华网"
+    },
+    {
+      "event": "健康“企航”，数智引领：招商信诺升级发布企业健康福利方案 - 证券时报",
+      "published": "2026-12-27T04:29:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53dWVMajBJdE4yc0ZvTm9IZkpXTjdQWVMzeGktS1M1VWQ3VFBHUF9FbWgwMTZVeXE5Z2F1Y043YUhnNFo1TTBTaHkwejBaUzV3RVNrZV9zTThDMkFh?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "健康“企航”，数智引领：招商信诺升级发布企业健康福利方案 - 证券时报"
     }
   ],
   "quality": {
     "mode": "limited",
     "indicatorCount": 7,
-    "news24hCount": 2,
+    "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
     "staleIndicators": [],
@@ -333,11 +557,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "中文新闻索引: HTTPError",
-      "article: ValueError",
       "article: ValueError"
     ]
   }
