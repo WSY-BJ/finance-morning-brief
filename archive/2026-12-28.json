@@ -1,0 +1,588 @@
+{
+  "edition": "财经晨报 · 2026-12-28",
+  "date": "更新于北京时间 2026-12-28 09:01",
+  "reportDate": "2026-12-28",
+  "updatedAt": "2026-12-28T09:01:17+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-28 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-24：5.04 %；较 2026-12-23 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-24：90.80 美元/桶；较 2026-12-23 变化 +0.15 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "90.80 美元/桶；变化 +0.15 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 90.65（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.85 %；变化 -0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 4.86（2026-12-23）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.04 %；变化 +0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 5.03（2026-12-23）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.06 点；变化 -0.31 点",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 106.37（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,430.93 点；变化 +52.49 点",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 7,378.44（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "25,187.15 点；变化 +158.19 点",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 25,028.96（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 6.7052（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "从被查封资产到原告主动撤诉 *ST顾地债务“和解”背后疑点多多",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T08:20:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：日前，*ST顾地披露涉及已剥离子公司债务诉讼的民事裁定书显示，原告申请撤诉并已获法院准许。此前，公司已就该诉讼案计提2.91亿元预计负债。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/848232"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "机构展望 | A股市场蓄势筑底 机构：跨年行情仍值得期待",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T08:20:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：过去一周，A股整体延续震荡态势。与此同时，政策端持续释放积极信号，中国证监会近日就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流。部分券商最新策略展望报告认为，当前A股处于“政策托底，情绪磨底”的阶段，叠加ET"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/848230"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "复盘公募这一年：净值起落之后如何守住收益",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T07:34:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：从公募基金2026年的表现看：上半年突如其来的上涨，净值翻倍基金批量涌现；下半年突如其来的回调，又让前期收益得而复失。起落之间，投资者在复盘，公募基金行业也在反思：如何提升持有人真实回报，推动公募基金长赢致远。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/848227"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "黎巴嫩首都贝鲁特南郊发生爆炸 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T00:53:15+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53TU92ajVDWDYzckdib1ROTmp0QS1SOHBBbm94M3JQaE4ySFBfRm8zSnBLUllOZnk0Qmo3SXUyUGp4UklqdktIZzhJT2RNUkpBMkxVdjlvcXowam5RLXpFWElGQ1M2cjlhdUZkWFhOakdoRGM4YkpwODUtNTV2TG8?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中信建投：关注特高压等电网设备，逢低布局物理AI及创新药等 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T00:39:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yYzNOc2x2RTZnUFpycnJ4Y1VnZVBjSFczbDNXRFJkRXYxVWNSMTRmdzdoU3ZPemp3YjhlNTdwTU5iS0JxaU8wUzltYTlYUExIdUpxdXlnclNvSXNQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "日本文部科学大臣关芳弘递交辞呈 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T00:36:45+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mc3lpTzRzT1dnZTRQRzR3Q1owY3ljdlhoTWdrc05GNmtXVlFBbk9JMWRRTVRSdVdmaENPcWxTTUhXV3hsUEMzT3hWNmVfLW8ybmk5ZmJoMzVTNUdIc1ppM1RmclVpc0VkV3JyUWItcHBZdmVXaFFHSHVBYzNGcEk?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "首批5年期养老理财到期 4只产品年化收益率均超2% - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T00:28:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxNHN2UGVBam03U1JfdzBxdlVJN0VHcXNMMzd0ZUhZbUR5VUR2RnlvUU4wam80STVGMEcxNnBITVdZMGJCNkhRaUxQdzJQUVZKNkJfZVhNN0xDRjdj?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "铁路运输为锂电“出海”开辟新通道 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T00:27:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KeXVJQ29BZFBPNVJaM2l4cXYzTjZrbllnQncwQzRGc1RteW9zWk5qWElEZE5hRkZ0MnhzX2JQWHB3QlBTYWdobzQtYXhOLWpMZmxpWWpWcWlUSlR1?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中欧基金钟鸣：人形机器人2027年迎兑现观察期 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T00:24:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KNWpPWnJHamVFZDdvejQtcV9xMWZkaGk4X2hZTWZyOS1KWnhrMVZERTNpY1ppSXlUa0RXUkhPSzRYeXNEX05VU0JVWkEtNEVRTG5UdDRqMXBtdlQz?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "信托业2026：正本、强基、拓新 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T00:23:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlSU8yMjZlcXFoOXFXMW80QUJhY2Uyb2lNamVJcmNFdGpEUW90MFU1NVNQM3k5dWlBakJXOHNhV3lZM3JXMmVGZ2Q1dHY3WEI3Yy1ZVUZORTl0cnMy?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 81 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-23 前值 7378.4399，2026-12-24 现值 7430.9302，变化 +52.4902。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "从被查封资产到原告主动撤诉 *ST顾地债务“和解”背后疑点多多",
+      "url": "https://www.cnstock.com/commonDetail/848232",
+      "asOf": "2026-12-28T08:20:00+08:00"
+    },
+    {
+      "title": "机构展望 | A股市场蓄势筑底 机构：跨年行情仍值得期待",
+      "url": "https://www.cnstock.com/commonDetail/848230",
+      "asOf": "2026-12-28T08:20:00+08:00"
+    },
+    {
+      "title": "复盘公募这一年：净值起落之后如何守住收益",
+      "url": "https://www.cnstock.com/commonDetail/848227",
+      "asOf": "2026-12-28T07:34:00+08:00"
+    },
+    {
+      "title": "黎巴嫩首都贝鲁特南郊发生爆炸 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53TU92ajVDWDYzckdib1ROTmp0QS1SOHBBbm94M3JQaE4ySFBfRm8zSnBLUllOZnk0Qmo3SXUyUGp4UklqdktIZzhJT2RNUkpBMkxVdjlvcXowam5RLXpFWElGQ1M2cjlhdUZkWFhOakdoRGM4YkpwODUtNTV2TG8?oc=5",
+      "asOf": "2026-12-28T00:53:15+00:00"
+    },
+    {
+      "title": "中信建投：关注特高压等电网设备，逢低布局物理AI及创新药等 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yYzNOc2x2RTZnUFpycnJ4Y1VnZVBjSFczbDNXRFJkRXYxVWNSMTRmdzdoU3ZPemp3YjhlNTdwTU5iS0JxaU8wUzltYTlYUExIdUpxdXlnclNvSXNQ?oc=5",
+      "asOf": "2026-12-28T00:39:00+00:00"
+    },
+    {
+      "title": "日本文部科学大臣关芳弘递交辞呈 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mc3lpTzRzT1dnZTRQRzR3Q1owY3ljdlhoTWdrc05GNmtXVlFBbk9JMWRRTVRSdVdmaENPcWxTTUhXV3hsUEMzT3hWNmVfLW8ybmk5ZmJoMzVTNUdIc1ppM1RmclVpc0VkV3JyUWItcHBZdmVXaFFHSHVBYzNGcEk?oc=5",
+      "asOf": "2026-12-28T00:36:45+00:00"
+    },
+    {
+      "title": "首批5年期养老理财到期 4只产品年化收益率均超2% - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxNHN2UGVBam03U1JfdzBxdlVJN0VHcXNMMzd0ZUhZbUR5VUR2RnlvUU4wam80STVGMEcxNnBITVdZMGJCNkhRaUxQdzJQUVZKNkJfZVhNN0xDRjdj?oc=5",
+      "asOf": "2026-12-28T00:28:00+00:00"
+    },
+    {
+      "title": "铁路运输为锂电“出海”开辟新通道 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KeXVJQ29BZFBPNVJaM2l4cXYzTjZrbllnQncwQzRGc1RteW9zWk5qWElEZE5hRkZ0MnhzX2JQWHB3QlBTYWdobzQtYXhOLWpMZmxpWWpWcWlUSlR1?oc=5",
+      "asOf": "2026-12-28T00:27:00+00:00"
+    },
+    {
+      "title": "中欧基金钟鸣：人形机器人2027年迎兑现观察期 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KNWpPWnJHamVFZDdvejQtcV9xMWZkaGk4X2hZTWZyOS1KWnhrMVZERTNpY1ppSXlUa0RXUkhPSzRYeXNEX05VU0JVWkEtNEVRTG5UdDRqMXBtdlQz?oc=5",
+      "asOf": "2026-12-28T00:24:00+00:00"
+    },
+    {
+      "title": "信托业2026：正本、强基、拓新 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlSU8yMjZlcXFoOXFXMW80QUJhY2Uyb2lNamVJcmNFdGpEUW90MFU1NVNQM3k5dWlBakJXOHNhV3lZM3JXMmVGZ2Q1dHY3WEI3Yy1ZVUZORTl0cnMy?oc=5",
+      "asOf": "2026-12-28T00:23:00+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "从被查封资产到原告主动撤诉 *ST顾地债务“和解”背后疑点多多",
+      "originalTitle": "从被查封资产到原告主动撤诉 *ST顾地债务“和解”背后疑点多多",
+      "published": "2026-12-28T08:20:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/848232",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/848232",
+        "retrievedAt": "2026-12-28T09:01:17.950633+08:00",
+        "sha256": "afae025252a1c2e0f83848922704bcf8a26b8ada6ef5e985d3f116981b745ec5",
+        "paragraphCount": 25,
+        "excerpt": "日前，*ST顾地披露涉及已剥离子公司债务诉讼的民事裁定书显示，原告申请撤诉并已获法院准许。此前，公司已就该诉讼案计提2.91亿元预计负债。"
+      }
+    },
+    {
+      "event": "机构展望 | A股市场蓄势筑底 机构：跨年行情仍值得期待",
+      "originalTitle": "机构展望 | A股市场蓄势筑底 机构：跨年行情仍值得期待",
+      "published": "2026-12-28T08:20:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/848230",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/848230",
+        "retrievedAt": "2026-12-28T09:01:17.950633+08:00",
+        "sha256": "be04c346050ba9b45ad1e68c5d8495274b980b2f3b50400e1f79e9ec92bd2383",
+        "paragraphCount": 9,
+        "excerpt": "过去一周，A股整体延续震荡态势。与此同时，政策端持续释放积极信号，中国证监会近日就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流。部分券商最新策略展望报告认为，当前A股处于“政策托底，情绪磨底”的阶段，叠加ET"
+      }
+    },
+    {
+      "event": "复盘公募这一年：净值起落之后如何守住收益",
+      "originalTitle": "复盘公募这一年：净值起落之后如何守住收益",
+      "published": "2026-12-28T07:34:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/848227",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/848227",
+        "retrievedAt": "2026-12-28T09:01:17.950633+08:00",
+        "sha256": "7637a3ff7da6a0af5cd841adb650c59e930fb33a311c21827d80068117bcfbc9",
+        "paragraphCount": 24,
+        "excerpt": "从公募基金2026年的表现看：上半年突如其来的上涨，净值翻倍基金批量涌现；下半年突如其来的回调，又让前期收益得而复失。起落之间，投资者在复盘，公募基金行业也在反思：如何提升持有人真实回报，推动公募基金长赢致远。"
+      }
+    },
+    {
+      "event": "黎巴嫩首都贝鲁特南郊发生爆炸 - 新华网",
+      "published": "2026-12-28T00:53:15+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53TU92ajVDWDYzckdib1ROTmp0QS1SOHBBbm94M3JQaE4ySFBfRm8zSnBLUllOZnk0Qmo3SXUyUGp4UklqdktIZzhJT2RNUkpBMkxVdjlvcXowam5RLXpFWElGQ1M2cjlhdUZkWFhOakdoRGM4YkpwODUtNTV2TG8?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "黎巴嫩首都贝鲁特南郊发生爆炸 - 新华网"
+    },
+    {
+      "event": "中信建投：关注特高压等电网设备，逢低布局物理AI及创新药等 - 证券时报",
+      "published": "2026-12-28T00:39:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yYzNOc2x2RTZnUFpycnJ4Y1VnZVBjSFczbDNXRFJkRXYxVWNSMTRmdzdoU3ZPemp3YjhlNTdwTU5iS0JxaU8wUzltYTlYUExIdUpxdXlnclNvSXNQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中信建投：关注特高压等电网设备，逢低布局物理AI及创新药等 - 证券时报"
+    },
+    {
+      "event": "日本文部科学大臣关芳弘递交辞呈 - 新华网",
+      "published": "2026-12-28T00:36:45+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Mc3lpTzRzT1dnZTRQRzR3Q1owY3ljdlhoTWdrc05GNmtXVlFBbk9JMWRRTVRSdVdmaENPcWxTTUhXV3hsUEMzT3hWNmVfLW8ybmk5ZmJoMzVTNUdIc1ppM1RmclVpc0VkV3JyUWItcHBZdmVXaFFHSHVBYzNGcEk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "日本文部科学大臣关芳弘递交辞呈 - 新华网"
+    },
+    {
+      "event": "首批5年期养老理财到期 4只产品年化收益率均超2% - 证券时报",
+      "published": "2026-12-28T00:28:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxNHN2UGVBam03U1JfdzBxdlVJN0VHcXNMMzd0ZUhZbUR5VUR2RnlvUU4wam80STVGMEcxNnBITVdZMGJCNkhRaUxQdzJQUVZKNkJfZVhNN0xDRjdj?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "首批5年期养老理财到期 4只产品年化收益率均超2% - 证券时报"
+    },
+    {
+      "event": "铁路运输为锂电“出海”开辟新通道 - 证券时报",
+      "published": "2026-12-28T00:27:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KeXVJQ29BZFBPNVJaM2l4cXYzTjZrbllnQncwQzRGc1RteW9zWk5qWElEZE5hRkZ0MnhzX2JQWHB3QlBTYWdobzQtYXhOLWpMZmxpWWpWcWlUSlR1?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "铁路运输为锂电“出海”开辟新通道 - 证券时报"
+    },
+    {
+      "event": "中欧基金钟鸣：人形机器人2027年迎兑现观察期 - 证券时报",
+      "published": "2026-12-28T00:24:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KNWpPWnJHamVFZDdvejQtcV9xMWZkaGk4X2hZTWZyOS1KWnhrMVZERTNpY1ppSXlUa0RXUkhPSzRYeXNEX05VU0JVWkEtNEVRTG5UdDRqMXBtdlQz?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中欧基金钟鸣：人形机器人2027年迎兑现观察期 - 证券时报"
+    },
+    {
+      "event": "信托业2026：正本、强基、拓新 - 证券时报",
+      "published": "2026-12-28T00:23:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlSU8yMjZlcXFoOXFXMW80QUJhY2Uyb2lNamVJcmNFdGpEUW90MFU1NVNQM3k5dWlBakJXOHNhV3lZM3JXMmVGZ2Q1dHY3WEI3Yy1ZVUZORTl0cnMy?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "信托业2026：正本、强基、拓新 - 证券时报"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: HTTPError",
+      "article: HTTPError"
+    ]
+  }
+}
