@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-28",
-  "date": "更新于北京时间 2026-12-28 14:37",
+  "date": "更新于北京时间 2026-12-28 15:21",
   "reportDate": "2026-12-28",
-  "updatedAt": "2026-12-28T14:37:36+08:00",
+  "updatedAt": "2026-12-28T15:21:17+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-24：5.04 %；较 2026-12-23 变化 +0.01 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "标普 500 指数",
           "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-24：5.04 %；较 2026-12-23 变化 +0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -177,6 +177,22 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "人大常委会｜中国人民银行法修改拟明确宏观审慎管理目标",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-28T14:59:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：新华社北京12月28日电（记者吴雨）记者12月28日从十四届全国人大常委会第二十六次会议获悉，中国人民银行法修改拟增加宏观审慎管理目标的内容、完善中国人民银行的职责等。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/848340"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "东方铁塔：公司及子公司合计约2.51亿元中标国家电网采购项目",
           "summary": "",
           "paragraphs": [
@@ -229,12 +245,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-28T11:17:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：新华社北京12月28日电（记者 张千千）银行业监督管理法修订草案12月28日提请全国人大常委会会议三次审议。草案三审稿加强数字化监管，增加规定运用信息技术、数字技术、人工智能技术等开展银行业监督管理，应当遵守网络安全、数据安全、个人信息保护"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/848282"
             }
           ]
@@ -245,12 +260,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-28T10:42:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：新华社北京12月28日电（记者 李延霞、张千千）金融法草案12月28日提请十四届全国人大常委会第二十六次会议三次审议，草案三审稿进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/848279"
             }
           ]
@@ -291,43 +305,27 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-28T09:24:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：这一年，大事、喜事、要事纷来迭至，内政、外交、国防谋篇致远。在家国宏图铺展的征程中，在世界激荡变幻的风云里，习近平总书记运筹帷幄，步履不停。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/848259"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "高阶惠美子接替关芳弘出任日本文部科学大臣 - 新华网",
+          "title": "最高人民法院发布维护金融安全专题指导性案例 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T06:16:23+00:00；来源：新华网。",
+            "发布时间：2026-12-28T07:15:27+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EY1cyRWlHX3lYRUlUcVo1RlJmVmhuUXNrdktBS1Z4eHRJSFN1WUJYMmI5d0h6NzVFVlZjUlJsWjlCQlI0Z1VTTFhUVFR4NGlvbFZ0a0EyYUF1MjNweEhuMEQwalc3R2VkNzNFV2g2b0FTVzVya3RMSDVvTkxUdw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "更多美国两党国会议员警告勿对古巴动武 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-28T06:12:09+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fS1hCN3NKSkx2STJaV3RUTWYtalRYS3RMZlkyNE1BT2VJc1dLLVJVV2VqcWhxWWxHXzlkbk1qNFhoV2gwUDNxVzBDMEZTdlFuS2xaRGJqQlVWcUZPc0FVMGpMRnF3R3lIOUE1cHFadEpyVWlqOUlBOHlWRW8zeEU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IdjRWcEVFTjBQSHdwYmM1U0wyNVV6M0l6cWlSMnFUSnZUS3g1UlVvQ3RSajgzaTZwUDBETGtJVlV4Q0kyVDludC1fTHpreXRrRmk0TUJrSmE0Vk4t?oc=5"
             }
           ]
         }
@@ -385,6 +383,26 @@
   ],
   "sources": [
     {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-24"
+    },
+    {
       "title": "美国 10 年期国债收益率 · 美国财政部",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-24"
@@ -395,29 +413,14 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-24"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-24"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-24"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-24"
-    },
-    {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
       "asOf": "2026-12-24"
+    },
+    {
+      "title": "人大常委会｜中国人民银行法修改拟明确宏观审慎管理目标",
+      "url": "https://www.cnstock.com/commonDetail/848340",
+      "asOf": "2026-12-28T14:59:00+08:00"
     },
     {
       "title": "东方铁塔：公司及子公司合计约2.51亿元中标国家电网采购项目",
@@ -460,17 +463,27 @@
       "asOf": "2026-12-28T09:24:00+08:00"
     },
     {
-      "title": "高阶惠美子接替关芳弘出任日本文部科学大臣 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EY1cyRWlHX3lYRUlUcVo1RlJmVmhuUXNrdktBS1Z4eHRJSFN1WUJYMmI5d0h6NzVFVlZjUlJsWjlCQlI0Z1VTTFhUVFR4NGlvbFZ0a0EyYUF1MjNweEhuMEQwalc3R2VkNzNFV2g2b0FTVzVya3RMSDVvTkxUdw?oc=5",
-      "asOf": "2026-12-28T06:16:23+00:00"
-    },
-    {
-      "title": "更多美国两党国会议员警告勿对古巴动武 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fS1hCN3NKSkx2STJaV3RUTWYtalRYS3RMZlkyNE1BT2VJc1dLLVJVV2VqcWhxWWxHXzlkbk1qNFhoV2gwUDNxVzBDMEZTdlFuS2xaRGJqQlVWcUZPc0FVMGpMRnF3R3lIOUE1cHFadEpyVWlqOUlBOHlWRW8zeEU?oc=5",
-      "asOf": "2026-12-28T06:12:09+00:00"
+      "title": "最高人民法院发布维护金融安全专题指导性案例 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IdjRWcEVFTjBQSHdwYmM1U0wyNVV6M0l6cWlSMnFUSnZUS3g1UlVvQ3RSajgzaTZwUDBETGtJVlV4Q0kyVDludC1fTHpreXRrRmk0TUJrSmE0Vk4t?oc=5",
+      "asOf": "2026-12-28T07:15:27+00:00"
     }
   ],
   "events": [
+    {
+      "event": "人大常委会｜中国人民银行法修改拟明确宏观审慎管理目标",
+      "originalTitle": "人大常委会｜中国人民银行法修改拟明确宏观审慎管理目标",
+      "published": "2026-12-28T14:59:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/848340",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/848340",
+        "retrievedAt": "2026-12-28T15:21:17.440510+08:00",
+        "sha256": "8c67e2851fb810613edf0879c882398a925906cbcbacd0770a8570d36ff0c18e",
+        "paragraphCount": 5,
+        "excerpt": "新华社北京12月28日电（记者吴雨）记者12月28日从十四届全国人大常委会第二十六次会议获悉，中国人民银行法修改拟增加宏观审慎管理目标的内容、完善中国人民银行的职责等。"
+      }
+    },
     {
       "event": "东方铁塔：公司及子公司合计约2.51亿元中标国家电网采购项目",
       "originalTitle": "东方铁塔：公司及子公司合计约2.51亿元中标国家电网采购项目",
@@ -480,7 +493,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/848309",
-        "retrievedAt": "2026-12-28T14:37:36.702883+08:00",
+        "retrievedAt": "2026-12-28T15:21:17.440510+08:00",
         "sha256": "b3cf257b48da461bb3755cf35483e7a8c0e96540ed9a31ecbb537275be8863e6",
         "paragraphCount": 4,
         "excerpt": "上证智讯 12月28日午间，东方铁塔发布公告称，近日，国家电网公司电子商务平台公布了2026年特高压项目第六次材料、2026年输变电项目第二次装置性材料框架协议（协议库存）、2026年输变电项目第六次装置性材料公开招标采购的中标公告，公司及"
@@ -495,7 +508,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/848308",
-        "retrievedAt": "2026-12-28T14:37:36.702883+08:00",
+        "retrievedAt": "2026-12-28T15:21:17.440510+08:00",
         "sha256": "6e58448fd5f59f53b9ac0cfc60faf0fd867d7c40837dd27f689b330f5f1b5628",
         "paragraphCount": 4,
         "excerpt": "上证智讯 12月28日午间，迦南智能发布公告称，中国南方电网有限责任公司于2026年12月25日在中国南方电网供应链统一服务平台公告了“南方电网公司2026年计量设备第一批框架招标项目中标候选人公示（招标编号：CG2700022002301"
@@ -510,7 +523,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/848302",
-        "retrievedAt": "2026-12-28T14:37:36.702883+08:00",
+        "retrievedAt": "2026-12-28T15:21:17.440510+08:00",
         "sha256": "378083fca3514131aa3a769bd34dce258c387740fd951a24ffdf04d3c9ec4d59",
         "paragraphCount": 5,
         "excerpt": "新华社北京12月28日电（记者 魏弘毅、魏玉坤）价格法修正草案12月28日提请十四届全国人大常委会第二十六次会议初次审议。修正草案共11条，健全价格治理机制，完善政府定价程序，规范市场价格秩序。"
@@ -522,14 +535,7 @@
       "published": "2026-12-28T11:17:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/848282",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/848282",
-        "retrievedAt": "2026-12-28T14:37:36.702883+08:00",
-        "sha256": "49f8616a3967b5b2cd2a94124df0d9398d85f3e50a5ad048984a24140b760768",
-        "paragraphCount": 4,
-        "excerpt": "新华社北京12月28日电（记者 张千千）银行业监督管理法修订草案12月28日提请全国人大常委会会议三次审议。草案三审稿加强数字化监管，增加规定运用信息技术、数字技术、人工智能技术等开展银行业监督管理，应当遵守网络安全、数据安全、个人信息保护"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为",
@@ -537,14 +543,7 @@
       "published": "2026-12-28T10:42:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/848279",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/848279",
-        "retrievedAt": "2026-12-28T14:37:36.702883+08:00",
-        "sha256": "ba1686643ea2912af4fa34e2529b5722b0ff32ad597c13f58bbf299a59918745",
-        "paragraphCount": 5,
-        "excerpt": "新华社北京12月28日电（记者 李延霞、张千千）金融法草案12月28日提请十四届全国人大常委会第二十六次会议三次审议，草案三审稿进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "人大常委会｜人工智能法草案提请全国人大常委会会议初次审议",
@@ -568,30 +567,15 @@
       "published": "2026-12-28T09:24:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/848259",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/848259",
-        "retrievedAt": "2026-12-28T14:37:36.702883+08:00",
-        "sha256": "c9fd98d6554b67e3f488fe14b5a3fd6d0b8076508f25d20981d1ed5b1d126e27",
-        "paragraphCount": 25,
-        "excerpt": "这一年，大事、喜事、要事纷来迭至，内政、外交、国防谋篇致远。在家国宏图铺展的征程中，在世界激荡变幻的风云里，习近平总书记运筹帷幄，步履不停。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "高阶惠美子接替关芳弘出任日本文部科学大臣 - 新华网",
-      "published": "2026-12-28T06:16:23+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EY1cyRWlHX3lYRUlUcVo1RlJmVmhuUXNrdktBS1Z4eHRJSFN1WUJYMmI5d0h6NzVFVlZjUlJsWjlCQlI0Z1VTTFhUVFR4NGlvbFZ0a0EyYUF1MjNweEhuMEQwalc3R2VkNzNFV2g2b0FTVzVya3RMSDVvTkxUdw?oc=5",
+      "event": "最高人民法院发布维护金融安全专题指导性案例 - 证券时报",
+      "published": "2026-12-28T07:15:27+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IdjRWcEVFTjBQSHdwYmM1U0wyNVV6M0l6cWlSMnFUSnZUS3g1UlVvQ3RSajgzaTZwUDBETGtJVlV4Q0kyVDludC1fTHpreXRrRmk0TUJrSmE0Vk4t?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "高阶惠美子接替关芳弘出任日本文部科学大臣 - 新华网"
-    },
-    {
-      "event": "更多美国两党国会议员警告勿对古巴动武 - 新华网",
-      "published": "2026-12-28T06:12:09+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fS1hCN3NKSkx2STJaV3RUTWYtalRYS3RMZlkyNE1BT2VJc1dLLVJVV2VqcWhxWWxHXzlkbk1qNFhoV2gwUDNxVzBDMEZTdlFuS2xaRGJqQlVWcUZPc0FVMGpMRnF3R3lIOUE1cHFadEpyVWlqOUlBOHlWRW8zeEU?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "更多美国两党国会议员警告勿对古巴动武 - 新华网"
+      "originalTitle": "最高人民法院发布维护金融安全专题指导性案例 - 证券时报"
     }
   ],
   "quality": {
@@ -605,6 +589,9 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError"
     ]
