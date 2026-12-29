@@ -1,0 +1,569 @@
+{
+  "edition": "财经晨报 · 2026-12-29",
+  "date": "更新于北京时间 2026-12-29 11:40",
+  "reportDate": "2026-12-29",
+  "updatedAt": "2026-12-29T11:40:59+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-29 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-28：5.04 %；较 2026-12-24 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-24：90.80 美元/桶；较 2026-12-23 变化 +0.15 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "90.80 美元/桶；变化 +0.15 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 90.65（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.85 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-28；前值 4.85（2026-12-24）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.04 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-28；前值 5.04（2026-12-24）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.06 点；变化 -0.31 点",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 106.37（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,430.93 点；变化 +52.49 点",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 7,378.44（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "25,187.15 点；变化 +158.19 点",
+          "paragraphs": [
+            "观测日 2026-12-24；前值 25,028.96（2026-12-23）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-28；前值 6.7052（2026-12-24）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：dxy、sp500、nasdaq、brent；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T03:31:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T03:25:07+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T03:16:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T03:15:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "12月翻倍牛股，8连阳！ - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T02:50:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T02:49:11+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T02:48:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T02:48:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "热点问答丨美国对古巴下一步是什么 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T02:46:37+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T02:29:09+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 82 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-23 前值 7378.4399，2026-12-24 现值 7430.9302，变化 +52.4902。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-24"
+    },
+    {
+      "title": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5",
+      "asOf": "2026-12-29T03:31:00+00:00"
+    },
+    {
+      "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
+      "asOf": "2026-12-29T03:25:07+00:00"
+    },
+    {
+      "title": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5",
+      "asOf": "2026-12-29T03:16:00+00:00"
+    },
+    {
+      "title": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5",
+      "asOf": "2026-12-29T03:15:00+00:00"
+    },
+    {
+      "title": "12月翻倍牛股，8连阳！ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5",
+      "asOf": "2026-12-29T02:50:00+00:00"
+    },
+    {
+      "title": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5",
+      "asOf": "2026-12-29T02:49:11+00:00"
+    },
+    {
+      "title": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5",
+      "asOf": "2026-12-29T02:48:00+00:00"
+    },
+    {
+      "title": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5",
+      "asOf": "2026-12-29T02:48:00+00:00"
+    },
+    {
+      "title": "热点问答丨美国对古巴下一步是什么 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5",
+      "asOf": "2026-12-29T02:46:37+00:00"
+    },
+    {
+      "title": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5",
+      "asOf": "2026-12-29T02:29:09+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
+      "published": "2026-12-29T03:31:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报"
+    },
+    {
+      "event": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+      "published": "2026-12-29T03:25:07+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报"
+    },
+    {
+      "event": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
+      "published": "2026-12-29T03:16:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报"
+    },
+    {
+      "event": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
+      "published": "2026-12-29T03:15:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "《山东省省级政府投资基金管理办法》出台 - 证券时报"
+    },
+    {
+      "event": "12月翻倍牛股，8连阳！ - 证券时报",
+      "published": "2026-12-29T02:50:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "12月翻倍牛股，8连阳！ - 证券时报"
+    },
+    {
+      "event": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
+      "published": "2026-12-29T02:49:11+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网"
+    },
+    {
+      "event": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
+      "published": "2026-12-29T02:48:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报"
+    },
+    {
+      "event": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
+      "published": "2026-12-29T02:48:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "单月增超500亿！健康险逼近万亿关口 - 证券时报"
+    },
+    {
+      "event": "热点问答丨美国对古巴下一步是什么 - 新华网",
+      "published": "2026-12-29T02:46:37+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "热点问答丨美国对古巴下一步是什么 - 新华网"
+    },
+    {
+      "event": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
+      "published": "2026-12-29T02:29:09+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [
+      "dxy",
+      "sp500",
+      "nasdaq",
+      "brent"
+    ],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "中国证券网原文: URLError",
+      "article: HTTPError"
+    ]
+  }
+}

@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-28",
-  "date": "更新于北京时间 2026-12-28 21:08",
-  "reportDate": "2026-12-28",
-  "updatedAt": "2026-12-28T21:08:12+08:00",
+  "edition": "财经晨报 · 2026-12-29",
+  "date": "更新于北京时间 2026-12-29 11:40",
+  "reportDate": "2026-12-29",
+  "updatedAt": "2026-12-29T11:40:59+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-28 财经资料（待核验）",
+    "title": "2026-12-29 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-24：5.04 %；较 2026-12-23 变化 +0.01 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "标普 500 指数",
           "summary": "2026-12-24：7,430.93 点；较 2026-12-23 变化 +52.49 点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-28：5.04 %；较 2026-12-24 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         },
@@ -80,9 +80,9 @@
         {
           "type": "explainer",
           "title": "美国 2 年期国债收益率",
-          "summary": "4.85 %；变化 -0.01 个百分点",
+          "summary": "4.85 %；变化 +0.00 个百分点",
           "paragraphs": [
-            "观测日 2026-12-24；前值 4.86（2026-12-23）；来源：美国财政部。"
+            "观测日 2026-12-28；前值 4.85（2026-12-24）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -94,9 +94,9 @@
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
-          "summary": "5.04 %；变化 +0.01 个百分点",
+          "summary": "5.04 %；变化 +0.00 个百分点",
           "paragraphs": [
-            "观测日 2026-12-24；前值 5.03（2026-12-23）；来源：美国财政部。"
+            "观测日 2026-12-28；前值 5.04（2026-12-24）；来源：美国财政部。"
           ],
           "links": [
             {
@@ -152,7 +152,7 @@
           "title": "美元兑人民币",
           "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-24；前值 6.7052（2026-12-23）；来源：Yahoo Finance。"
+            "观测日 2026-12-28；前值 6.7052（2026-12-24）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -165,7 +165,7 @@
           "type": "notice",
           "tone": "warning",
           "title": "数据缺口",
-          "text": "滞后：；缺失：gold"
+          "text": "滞后：dxy、sp500、nasdaq、brent；缺失：gold"
         }
       ]
     },
@@ -177,151 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "马克龙批评美国对古巴军事行动违反国际法 - 新华网",
+          "title": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:50:28+00:00；来源：新华网。",
+            "发布时间：2026-12-29T03:31:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fZ29nSGM1ZFdMNTNLbDZtOUJ6dk54Skt4WmhiWkFBZDJoRzJmbm1hLUtRU1lWR3BVMl9XVG5LejFZcmZlN2ZFWUQzQjdVam5DazI2LTkyRlZvZWZLaU9HaFFXN2dpV1c4cWlXWlpSRlFfWDZmNVZjWDRMTDIwQkU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "两公司出手产业基金：露笑科技拟出资1.5亿元，威孚高科拟认缴4000万元 - 证券时报",
+          "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:49:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-29T03:25:07+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VTnR1TDhSNk9ZVXI1cTJuelNXejZFNVA5X0NLaGh2UUxucURSZUpicWlDeTFUM21PRzlkVHRCU1VYaEFRTDhKRjNHV2IxYmpIVXRaaENTeEd4bXNH?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华解码丨促发展、惠民生，解读2027年关税调整方案 - 新华网",
+          "title": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:33:24+00:00；来源：新华网。",
+            "发布时间：2026-12-29T03:16:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX25yZjlZUmM3ZTBGQ0Fvd1A2WWRoVVA3NWlSQzc3Z0pzMlBsaExZcXVsdHcxWTFIc1Vtc2hndTBZSjBwdjliWXJtNzExNHNTbHJKSVhnMERraHpycEFVV2g1cWVwUjMyUmJ4a2tRb0lQY1ZDcG0tV242cHZreHVBYUln?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "巴西强烈谴责美国军事打击古巴 - 新华网",
+          "title": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:31:00+00:00；来源：新华网。",
+            "发布时间：2026-12-29T03:15:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUERmZFFuOGg2d0JPbFc2Vk56eUlJd0dQMWMyS3VMME0zZWVyUWswRkpzQUJUVmhMVHJkNTQ2SV92dHVkQlZmdnVJSGNKSG9MRmZMMml2M0R5cUpOYmowdUl3cXI1ZlFtNllQWktHcWxMQTl2aVE2MHh2aFEyZw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "李强会见老挝总理沙伦赛 - 新华网",
+          "title": "12月翻倍牛股，8连阳！ - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:26:20+00:00；来源：新华网。",
+            "发布时间：2026-12-29T02:50:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vQlZWVmNtQWp3cFdsY1cxcWhuUmdhSS1OLU53RDh1djBESGxCTEstTmFwWEd6dUlLMEdzclN6ZjhtczlwMkpSbmptMGZaTXo2MTNaejlKVkhWa1NSVURpc2JBdlBhS3dxTGZjZWpjb29VTXJQeEk2dGpYdWdkUQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "四川省巴中市人大常委会原党组副书记、副主任李本勇被开除党籍和公职 - 新华网",
+          "title": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:19:31+00:00；来源：新华网。",
+            "发布时间：2026-12-29T02:49:11+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NWZiMkFfeU1wM1Q2UjNuWHpVYVJnUXBOT0V1YTlYVDQtNmxQYldEcENFdjF5dVR4RW1SNWc3RHVNWjhtWFJQZVBRM2xpNVBVUGlKY2ZpTmhYTjZJc05vR2QzZGFsYVFBTUtzMEFZZmpQeVE3UFkyUmhId2NsQQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "2025年中国版权产业增加值占GDP的7.48% - 证券时报",
+          "title": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:19:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-29T02:48:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81SHU3bHV3LXRqYWF0NGtjaEJnTmx4bmtBRUZKMEcyYlFzT1d6bmhNT0tnOGJEU25lcGZsOUlfYlRsM2F6VW93RTI5NlVWcDJNb0tia3NBT2NQdjJf?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "墨外交部：反对对古巴动武 立即停止军事行动 - 新华网",
+          "title": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:18:43+00:00；来源：新华网。",
+            "发布时间：2026-12-29T02:48:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ySndBbzU4XzF1M0UyY2doNTdvZnlNZGlSSUpXSV9seUxOdFhhQlRoOWc5ZGlEUUJKNTBOY2lERUE0SGpHMUhhVEs3S28zR0FsT0l3dVh5SjdCaE5mcDBkNFdiUTd1eGdqVlVkc1VZVFgzZF9SQ3B1VENZdG1Sdw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "市场监管总局：充分发挥市场监管部门职能作用 有效支撑内需潜力释放 - 证券时报",
+          "title": "热点问答丨美国对古巴下一步是什么 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:08:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-29T02:46:37+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSVFVMzVmLS1DTXU4Uko5cWk2QUFsX0h1Zm1mZmpCOThmQklJS20yanMzU2JWajZWZHdUaFRuTWMwNlJsaVRCeFVIYjBjNFc4ZjJPVGtXaFl1UVYz?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "古巴国家主席：古巴处于全面战备状态 - 新华网",
+          "title": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-28T12:04:06+00:00；来源：新华网。",
+            "发布时间：2026-12-29T02:29:09+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TV3Y5cTZWa3ZqUUptQlRaR1NxU0t0eDJERUR1cDVBbk9nbDZPVnZkUC1DMnlvMm5rRUU0SEN0b1hNNnhrRGhVOVNkZnhxZ0wwOW8wNXd5U2tJb0hqRnRwdjYxWEVHb3lZcXhYZ0IwR3R3YmJVQU81ZkY5ZXlETUU?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5"
             }
           ]
         }
@@ -345,7 +345,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 81 课：情景分析",
+      "title": "第 82 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -379,14 +379,9 @@
   ],
   "sources": [
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-24"
-    },
-    {
       "title": "美元兑人民币 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-24"
+      "asOf": "2026-12-28"
     },
     {
       "title": "美元指数 DXY · Yahoo Finance",
@@ -399,14 +394,19 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-24"
-    },
-    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-24"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-28"
     },
     {
       "title": "Brent 原油期货 · Yahoo Finance",
@@ -414,136 +414,136 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "马克龙批评美国对古巴军事行动违反国际法 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fZ29nSGM1ZFdMNTNLbDZtOUJ6dk54Skt4WmhiWkFBZDJoRzJmbm1hLUtRU1lWR3BVMl9XVG5LejFZcmZlN2ZFWUQzQjdVam5DazI2LTkyRlZvZWZLaU9HaFFXN2dpV1c4cWlXWlpSRlFfWDZmNVZjWDRMTDIwQkU?oc=5",
-      "asOf": "2026-12-28T12:50:28+00:00"
+      "title": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5",
+      "asOf": "2026-12-29T03:31:00+00:00"
     },
     {
-      "title": "两公司出手产业基金：露笑科技拟出资1.5亿元，威孚高科拟认缴4000万元 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VTnR1TDhSNk9ZVXI1cTJuelNXejZFNVA5X0NLaGh2UUxucURSZUpicWlDeTFUM21PRzlkVHRCU1VYaEFRTDhKRjNHV2IxYmpIVXRaaENTeEd4bXNH?oc=5",
-      "asOf": "2026-12-28T12:49:00+00:00"
+      "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
+      "asOf": "2026-12-29T03:25:07+00:00"
     },
     {
-      "title": "新华解码丨促发展、惠民生，解读2027年关税调整方案 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX25yZjlZUmM3ZTBGQ0Fvd1A2WWRoVVA3NWlSQzc3Z0pzMlBsaExZcXVsdHcxWTFIc1Vtc2hndTBZSjBwdjliWXJtNzExNHNTbHJKSVhnMERraHpycEFVV2g1cWVwUjMyUmJ4a2tRb0lQY1ZDcG0tV242cHZreHVBYUln?oc=5",
-      "asOf": "2026-12-28T12:33:24+00:00"
+      "title": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5",
+      "asOf": "2026-12-29T03:16:00+00:00"
     },
     {
-      "title": "巴西强烈谴责美国军事打击古巴 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUERmZFFuOGg2d0JPbFc2Vk56eUlJd0dQMWMyS3VMME0zZWVyUWswRkpzQUJUVmhMVHJkNTQ2SV92dHVkQlZmdnVJSGNKSG9MRmZMMml2M0R5cUpOYmowdUl3cXI1ZlFtNllQWktHcWxMQTl2aVE2MHh2aFEyZw?oc=5",
-      "asOf": "2026-12-28T12:31:00+00:00"
+      "title": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5",
+      "asOf": "2026-12-29T03:15:00+00:00"
     },
     {
-      "title": "李强会见老挝总理沙伦赛 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vQlZWVmNtQWp3cFdsY1cxcWhuUmdhSS1OLU53RDh1djBESGxCTEstTmFwWEd6dUlLMEdzclN6ZjhtczlwMkpSbmptMGZaTXo2MTNaejlKVkhWa1NSVURpc2JBdlBhS3dxTGZjZWpjb29VTXJQeEk2dGpYdWdkUQ?oc=5",
-      "asOf": "2026-12-28T12:26:20+00:00"
+      "title": "12月翻倍牛股，8连阳！ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5",
+      "asOf": "2026-12-29T02:50:00+00:00"
     },
     {
-      "title": "四川省巴中市人大常委会原党组副书记、副主任李本勇被开除党籍和公职 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NWZiMkFfeU1wM1Q2UjNuWHpVYVJnUXBOT0V1YTlYVDQtNmxQYldEcENFdjF5dVR4RW1SNWc3RHVNWjhtWFJQZVBRM2xpNVBVUGlKY2ZpTmhYTjZJc05vR2QzZGFsYVFBTUtzMEFZZmpQeVE3UFkyUmhId2NsQQ?oc=5",
-      "asOf": "2026-12-28T12:19:31+00:00"
+      "title": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5",
+      "asOf": "2026-12-29T02:49:11+00:00"
     },
     {
-      "title": "2025年中国版权产业增加值占GDP的7.48% - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81SHU3bHV3LXRqYWF0NGtjaEJnTmx4bmtBRUZKMEcyYlFzT1d6bmhNT0tnOGJEU25lcGZsOUlfYlRsM2F6VW93RTI5NlVWcDJNb0tia3NBT2NQdjJf?oc=5",
-      "asOf": "2026-12-28T12:19:00+00:00"
+      "title": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5",
+      "asOf": "2026-12-29T02:48:00+00:00"
     },
     {
-      "title": "墨外交部：反对对古巴动武 立即停止军事行动 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ySndBbzU4XzF1M0UyY2doNTdvZnlNZGlSSUpXSV9seUxOdFhhQlRoOWc5ZGlEUUJKNTBOY2lERUE0SGpHMUhhVEs3S28zR0FsT0l3dVh5SjdCaE5mcDBkNFdiUTd1eGdqVlVkc1VZVFgzZF9SQ3B1VENZdG1Sdw?oc=5",
-      "asOf": "2026-12-28T12:18:43+00:00"
+      "title": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5",
+      "asOf": "2026-12-29T02:48:00+00:00"
     },
     {
-      "title": "市场监管总局：充分发挥市场监管部门职能作用 有效支撑内需潜力释放 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSVFVMzVmLS1DTXU4Uko5cWk2QUFsX0h1Zm1mZmpCOThmQklJS20yanMzU2JWajZWZHdUaFRuTWMwNlJsaVRCeFVIYjBjNFc4ZjJPVGtXaFl1UVYz?oc=5",
-      "asOf": "2026-12-28T12:08:00+00:00"
+      "title": "热点问答丨美国对古巴下一步是什么 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5",
+      "asOf": "2026-12-29T02:46:37+00:00"
     },
     {
-      "title": "古巴国家主席：古巴处于全面战备状态 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TV3Y5cTZWa3ZqUUptQlRaR1NxU0t0eDJERUR1cDVBbk9nbDZPVnZkUC1DMnlvMm5rRUU0SEN0b1hNNnhrRGhVOVNkZnhxZ0wwOW8wNXd5U2tJb0hqRnRwdjYxWEVHb3lZcXhYZ0IwR3R3YmJVQU81ZkY5ZXlETUU?oc=5",
-      "asOf": "2026-12-28T12:04:06+00:00"
+      "title": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5",
+      "asOf": "2026-12-29T02:29:09+00:00"
     }
   ],
   "events": [
     {
-      "event": "马克龙批评美国对古巴军事行动违反国际法 - 新华网",
-      "published": "2026-12-28T12:50:28+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fZ29nSGM1ZFdMNTNLbDZtOUJ6dk54Skt4WmhiWkFBZDJoRzJmbm1hLUtRU1lWR3BVMl9XVG5LejFZcmZlN2ZFWUQzQjdVam5DazI2LTkyRlZvZWZLaU9HaFFXN2dpV1c4cWlXWlpSRlFfWDZmNVZjWDRMTDIwQkU?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "马克龙批评美国对古巴军事行动违反国际法 - 新华网"
-    },
-    {
-      "event": "两公司出手产业基金：露笑科技拟出资1.5亿元，威孚高科拟认缴4000万元 - 证券时报",
-      "published": "2026-12-28T12:49:00+00:00",
+      "event": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
+      "published": "2026-12-29T03:31:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VTnR1TDhSNk9ZVXI1cTJuelNXejZFNVA5X0NLaGh2UUxucURSZUpicWlDeTFUM21PRzlkVHRCU1VYaEFRTDhKRjNHV2IxYmpIVXRaaENTeEd4bXNH?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "两公司出手产业基金：露笑科技拟出资1.5亿元，威孚高科拟认缴4000万元 - 证券时报"
+      "originalTitle": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报"
     },
     {
-      "event": "新华解码丨促发展、惠民生，解读2027年关税调整方案 - 新华网",
-      "published": "2026-12-28T12:33:24+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX25yZjlZUmM3ZTBGQ0Fvd1A2WWRoVVA3NWlSQzc3Z0pzMlBsaExZcXVsdHcxWTFIc1Vtc2hndTBZSjBwdjliWXJtNzExNHNTbHJKSVhnMERraHpycEFVV2g1cWVwUjMyUmJ4a2tRb0lQY1ZDcG0tV242cHZreHVBYUln?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华解码丨促发展、惠民生，解读2027年关税调整方案 - 新华网"
-    },
-    {
-      "event": "巴西强烈谴责美国军事打击古巴 - 新华网",
-      "published": "2026-12-28T12:31:00+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUERmZFFuOGg2d0JPbFc2Vk56eUlJd0dQMWMyS3VMME0zZWVyUWswRkpzQUJUVmhMVHJkNTQ2SV92dHVkQlZmdnVJSGNKSG9MRmZMMml2M0R5cUpOYmowdUl3cXI1ZlFtNllQWktHcWxMQTl2aVE2MHh2aFEyZw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "巴西强烈谴责美国军事打击古巴 - 新华网"
-    },
-    {
-      "event": "李强会见老挝总理沙伦赛 - 新华网",
-      "published": "2026-12-28T12:26:20+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vQlZWVmNtQWp3cFdsY1cxcWhuUmdhSS1OLU53RDh1djBESGxCTEstTmFwWEd6dUlLMEdzclN6ZjhtczlwMkpSbmptMGZaTXo2MTNaejlKVkhWa1NSVURpc2JBdlBhS3dxTGZjZWpjb29VTXJQeEk2dGpYdWdkUQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "李强会见老挝总理沙伦赛 - 新华网"
-    },
-    {
-      "event": "四川省巴中市人大常委会原党组副书记、副主任李本勇被开除党籍和公职 - 新华网",
-      "published": "2026-12-28T12:19:31+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NWZiMkFfeU1wM1Q2UjNuWHpVYVJnUXBOT0V1YTlYVDQtNmxQYldEcENFdjF5dVR4RW1SNWc3RHVNWjhtWFJQZVBRM2xpNVBVUGlKY2ZpTmhYTjZJc05vR2QzZGFsYVFBTUtzMEFZZmpQeVE3UFkyUmhId2NsQQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "四川省巴中市人大常委会原党组副书记、副主任李本勇被开除党籍和公职 - 新华网"
-    },
-    {
-      "event": "2025年中国版权产业增加值占GDP的7.48% - 证券时报",
-      "published": "2026-12-28T12:19:00+00:00",
+      "event": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+      "published": "2026-12-29T03:25:07+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81SHU3bHV3LXRqYWF0NGtjaEJnTmx4bmtBRUZKMEcyYlFzT1d6bmhNT0tnOGJEU25lcGZsOUlfYlRsM2F6VW93RTI5NlVWcDJNb0tia3NBT2NQdjJf?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "2025年中国版权产业增加值占GDP的7.48% - 证券时报"
+      "originalTitle": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报"
     },
     {
-      "event": "墨外交部：反对对古巴动武 立即停止军事行动 - 新华网",
-      "published": "2026-12-28T12:18:43+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ySndBbzU4XzF1M0UyY2doNTdvZnlNZGlSSUpXSV9seUxOdFhhQlRoOWc5ZGlEUUJKNTBOY2lERUE0SGpHMUhhVEs3S28zR0FsT0l3dVh5SjdCaE5mcDBkNFdiUTd1eGdqVlVkc1VZVFgzZF9SQ3B1VENZdG1Sdw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "墨外交部：反对对古巴动武 立即停止军事行动 - 新华网"
-    },
-    {
-      "event": "市场监管总局：充分发挥市场监管部门职能作用 有效支撑内需潜力释放 - 证券时报",
-      "published": "2026-12-28T12:08:00+00:00",
+      "event": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
+      "published": "2026-12-29T03:16:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSVFVMzVmLS1DTXU4Uko5cWk2QUFsX0h1Zm1mZmpCOThmQklJS20yanMzU2JWajZWZHdUaFRuTWMwNlJsaVRCeFVIYjBjNFc4ZjJPVGtXaFl1UVYz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "市场监管总局：充分发挥市场监管部门职能作用 有效支撑内需潜力释放 - 证券时报"
+      "originalTitle": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报"
     },
     {
-      "event": "古巴国家主席：古巴处于全面战备状态 - 新华网",
-      "published": "2026-12-28T12:04:06+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TV3Y5cTZWa3ZqUUptQlRaR1NxU0t0eDJERUR1cDVBbk9nbDZPVnZkUC1DMnlvMm5rRUU0SEN0b1hNNnhrRGhVOVNkZnhxZ0wwOW8wNXd5U2tJb0hqRnRwdjYxWEVHb3lZcXhYZ0IwR3R3YmJVQU81ZkY5ZXlETUU?oc=5",
+      "event": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
+      "published": "2026-12-29T03:15:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "古巴国家主席：古巴处于全面战备状态 - 新华网"
+      "originalTitle": "《山东省省级政府投资基金管理办法》出台 - 证券时报"
+    },
+    {
+      "event": "12月翻倍牛股，8连阳！ - 证券时报",
+      "published": "2026-12-29T02:50:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "12月翻倍牛股，8连阳！ - 证券时报"
+    },
+    {
+      "event": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
+      "published": "2026-12-29T02:49:11+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网"
+    },
+    {
+      "event": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
+      "published": "2026-12-29T02:48:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报"
+    },
+    {
+      "event": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
+      "published": "2026-12-29T02:48:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "单月增超500亿！健康险逼近万亿关口 - 证券时报"
+    },
+    {
+      "event": "热点问答丨美国对古巴下一步是什么 - 新华网",
+      "published": "2026-12-29T02:46:37+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "热点问答丨美国对古巴下一步是什么 - 新华网"
+    },
+    {
+      "event": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
+      "published": "2026-12-29T02:29:09+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网"
     }
   ],
   "quality": {
@@ -552,13 +552,18 @@
     "news24hCount": 10,
     "reviewedNewsCount": 0,
     "radarCount": 0,
-    "staleIndicators": [],
+    "staleIndicators": [
+      "dxy",
+      "sp500",
+      "nasdaq",
+      "brent"
+    ],
     "unavailableIndicators": [
       "gold"
     ],
     "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "中国证券网原文: URLError"
+      "中国证券网原文: URLError",
+      "article: HTTPError"
     ]
   }
 }
