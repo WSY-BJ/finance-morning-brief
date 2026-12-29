@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-29",
-  "date": "更新于北京时间 2026-12-29 11:40",
+  "date": "更新于北京时间 2026-12-29 12:24",
   "reportDate": "2026-12-29",
-  "updatedAt": "2026-12-29T11:40:59+08:00",
+  "updatedAt": "2026-12-29T12:24:47+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-28：5.04 %；较 2026-12-24 变化 +0.00 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
           "summary": "2026-12-24：90.80 美元/桶；较 2026-12-23 变化 +0.15 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-28：5.04 %；较 2026-12-24 变化 +0.00 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
             }
           ]
         }
@@ -177,151 +177,154 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
+          "title": "目标8500亿元！上海发力智能经济",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T03:31:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-29T12:05:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月29日召开的上海市政府新闻通气会上，《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》（下称《实施方案》）正式发布。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/848953"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+          "title": "“光”不全是光，六张网是哪六张？2026的这些词，你知道几个？",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T03:25:07+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-29T10:18:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：2026这一年，AI走完了从PPT到产线的最后一公里。光把算力从一块芯片连成一张网，超节点把成千上万张卡拧成一台机器，算力美元让算力第一次有了硬通货般的定价权；词元从后台的计费单位变成前台的生产资料，智能体接过模型递来的手替人做事，物理AI"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/848919"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
+          "title": "临近年末，A股公司加快回购增持",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T03:16:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-29T10:03:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯 12月28日晚间，A股上市公司密集披露回购增持计划或进展公告。南山铝业、兆新股份等公司推出回购方案，华侨城A等公司控股股东及董监高披露增持计划，兴森科技、昂瑞微、普洛药业等多家公司发布回购或增持实施进展或完成公告。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/848910"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
+          "title": "创业慧康：拟1元向关联方出售合美物业100%股权",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T03:15:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-29T09:12:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/848804"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "12月翻倍牛股，8连阳！ - 证券时报",
+          "title": "*ST利源：股价连续15个交易日低于1元 第七次提示终止上市风险",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T02:50:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-29T09:12:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/848898"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
+          "title": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T02:49:11+00:00；来源：新华网。",
+            "发布时间：2026-12-29T09:12:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/848803"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
+          "title": "一条研发管线的“突围考”——“十五五”开局之年创新药产业一线观察",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T02:48:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-29T08:19:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/848889"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
+          "title": "李强会见缅甸总统敏昂莱 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T02:48:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-29T03:59:55+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVHN2SUJkcXpCMi1KY3MtY0t3MmwwZmxzU09udUs5aktFeHJZMkxZa0lNTHdIOGhrQ0QwbGE4YjV5SzlldlU0bnVRODN6R29TQllfMFBKV3FqaVBydmpJbTFoai1QWS1YZ3VrVnBob0FOWWJZUnNr?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "热点问答丨美国对古巴下一步是什么 - 新华网",
+          "title": "韩国散户，“杀向”机器人板块！ - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T02:46:37+00:00；来源：新华网。",
+            "发布时间：2026-12-29T03:46:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IVUhSRmJuODJ2ZmJkSlExRXpLSi00RUdHZi1KNTM2cW1jZTB0N0dLX19rRS05VjVXalJzNk4xaHlFX1hnaVZ6Ti14aWJ1OUhqTFBpSU5FSm1yeHh6?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
+          "title": "邮储银行发布“U链智融”数智化供应链金融服务体系 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-29T02:29:09+00:00；来源：新华网。",
+            "发布时间：2026-12-29T03:35:59+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Idm5vSl8xdUpJbnJ0ZldqaHRsS1lkY0RvWWJfdjIzMXppRk9pX015TWN4Ty1oUVAxWERXTUk0U3BuUDNnZ1NMXzdVU0w5TFBZVi1EaXk1dXQ1ZGZQSXFGaGxPMVI0T3RUcXZKQUFHOU5GdUl1ZHFxQ0Y4RzBZeWs?oc=5"
             }
           ]
         }
@@ -399,9 +402,9 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-28"
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-24"
     },
     {
       "title": "美国 10 年期国债收益率 · 美国财政部",
@@ -409,141 +412,162 @@
       "asOf": "2026-12-28"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-24"
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-28"
     },
     {
-      "title": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5",
-      "asOf": "2026-12-29T03:31:00+00:00"
+      "title": "目标8500亿元！上海发力智能经济",
+      "url": "https://www.cnstock.com/commonDetail/848953",
+      "asOf": "2026-12-29T12:05:00+08:00"
     },
     {
-      "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
-      "asOf": "2026-12-29T03:25:07+00:00"
+      "title": "“光”不全是光，六张网是哪六张？2026的这些词，你知道几个？",
+      "url": "https://www.cnstock.com/commonDetail/848919",
+      "asOf": "2026-12-29T10:18:00+08:00"
     },
     {
-      "title": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5",
-      "asOf": "2026-12-29T03:16:00+00:00"
+      "title": "临近年末，A股公司加快回购增持",
+      "url": "https://www.cnstock.com/commonDetail/848910",
+      "asOf": "2026-12-29T10:03:00+08:00"
     },
     {
-      "title": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5",
-      "asOf": "2026-12-29T03:15:00+00:00"
+      "title": "创业慧康：拟1元向关联方出售合美物业100%股权",
+      "url": "https://www.cnstock.com/commonDetail/848804",
+      "asOf": "2026-12-29T09:12:00+08:00"
     },
     {
-      "title": "12月翻倍牛股，8连阳！ - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5",
-      "asOf": "2026-12-29T02:50:00+00:00"
+      "title": "*ST利源：股价连续15个交易日低于1元 第七次提示终止上市风险",
+      "url": "https://www.cnstock.com/commonDetail/848898",
+      "asOf": "2026-12-29T09:12:00+08:00"
     },
     {
-      "title": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5",
-      "asOf": "2026-12-29T02:49:11+00:00"
+      "title": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
+      "url": "https://www.cnstock.com/commonDetail/848803",
+      "asOf": "2026-12-29T09:12:00+08:00"
     },
     {
-      "title": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5",
-      "asOf": "2026-12-29T02:48:00+00:00"
+      "title": "一条研发管线的“突围考”——“十五五”开局之年创新药产业一线观察",
+      "url": "https://www.cnstock.com/commonDetail/848889",
+      "asOf": "2026-12-29T08:19:00+08:00"
     },
     {
-      "title": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5",
-      "asOf": "2026-12-29T02:48:00+00:00"
+      "title": "李强会见缅甸总统敏昂莱 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVHN2SUJkcXpCMi1KY3MtY0t3MmwwZmxzU09udUs5aktFeHJZMkxZa0lNTHdIOGhrQ0QwbGE4YjV5SzlldlU0bnVRODN6R29TQllfMFBKV3FqaVBydmpJbTFoai1QWS1YZ3VrVnBob0FOWWJZUnNr?oc=5",
+      "asOf": "2026-12-29T03:59:55+00:00"
     },
     {
-      "title": "热点问答丨美国对古巴下一步是什么 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5",
-      "asOf": "2026-12-29T02:46:37+00:00"
+      "title": "韩国散户，“杀向”机器人板块！ - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IVUhSRmJuODJ2ZmJkSlExRXpLSi00RUdHZi1KNTM2cW1jZTB0N0dLX19rRS05VjVXalJzNk4xaHlFX1hnaVZ6Ti14aWJ1OUhqTFBpSU5FSm1yeHh6?oc=5",
+      "asOf": "2026-12-29T03:46:00+00:00"
     },
     {
-      "title": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5",
-      "asOf": "2026-12-29T02:29:09+00:00"
+      "title": "邮储银行发布“U链智融”数智化供应链金融服务体系 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Idm5vSl8xdUpJbnJ0ZldqaHRsS1lkY0RvWWJfdjIzMXppRk9pX015TWN4Ty1oUVAxWERXTUk0U3BuUDNnZ1NMXzdVU0w5TFBZVi1EaXk1dXQ1ZGZQSXFGaGxPMVI0T3RUcXZKQUFHOU5GdUl1ZHFxQ0Y4RzBZeWs?oc=5",
+      "asOf": "2026-12-29T03:35:59+00:00"
     }
   ],
   "events": [
     {
-      "event": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报",
-      "published": "2026-12-29T03:31:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQktkMm1zUFhOS19sT0VSTDhYOE9reTBSWUZvaU9qSW5hOFl1Um93dlFQbGw4UWFwVVVfckpZQXZHZ0p2d1RiY0w1WHJsRUZjb3ZWR0o0QkdzYldF?oc=5",
+      "event": "目标8500亿元！上海发力智能经济",
+      "originalTitle": "目标8500亿元！上海发力智能经济",
+      "published": "2026-12-29T12:05:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/848953",
       "evidenceLevel": "headline-only",
-      "originalTitle": "抖音公告：治理账号买卖引流等黑灰产 - 证券时报"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/848953",
+        "retrievedAt": "2026-12-29T12:24:47.422494+08:00",
+        "sha256": "68e1c3e77877991a455ee5e7ea4503717c262f416ab50e610663813e0fa85e12",
+        "paragraphCount": 14,
+        "excerpt": "12月29日召开的上海市政府新闻通气会上，《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》（下称《实施方案》）正式发布。"
+      }
     },
     {
-      "event": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
-      "published": "2026-12-29T03:25:07+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
+      "event": "“光”不全是光，六张网是哪六张？2026的这些词，你知道几个？",
+      "originalTitle": "“光”不全是光，六张网是哪六张？2026的这些词，你知道几个？",
+      "published": "2026-12-29T10:18:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/848919",
       "evidenceLevel": "headline-only",
-      "originalTitle": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/848919",
+        "retrievedAt": "2026-12-29T12:24:47.422494+08:00",
+        "sha256": "d207455ea8e1f9621e7093ba111b0d509ad33807d077fd48610f5c14bc4fc7a2",
+        "paragraphCount": 3,
+        "excerpt": "2026这一年，AI走完了从PPT到产线的最后一公里。光把算力从一块芯片连成一张网，超节点把成千上万张卡拧成一台机器，算力美元让算力第一次有了硬通货般的定价权；词元从后台的计费单位变成前台的生产资料，智能体接过模型递来的手替人做事，物理AI"
+      }
     },
     {
-      "event": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报",
-      "published": "2026-12-29T03:16:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DeEN2T3ItQ2RsMzl0Zk1qZXBXVzVyTVNRYmdlU0MyQ0NjbjYxWUxZcFFWLThJdXdxamx3M3hWQTlxZGR6MTZVX19vcnB6OTlzZjRsMkUyVV9FdjM3?oc=5",
+      "event": "临近年末，A股公司加快回购增持",
+      "originalTitle": "临近年末，A股公司加快回购增持",
+      "published": "2026-12-29T10:03:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/848910",
       "evidenceLevel": "headline-only",
-      "originalTitle": "从天使轮一路陪跑，中科创星又收获一个芯片IPO - 证券时报"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/848910",
+        "retrievedAt": "2026-12-29T12:24:47.422494+08:00",
+        "sha256": "e13a73a091f0aa38aea33f27c33d80b562cf12e6a92ba4cf7584310b3fbe5f19",
+        "paragraphCount": 10,
+        "excerpt": "上证报中国证券网讯 12月28日晚间，A股上市公司密集披露回购增持计划或进展公告。南山铝业、兆新股份等公司推出回购方案，华侨城A等公司控股股东及董监高披露增持计划，兴森科技、昂瑞微、普洛药业等多家公司发布回购或增持实施进展或完成公告。"
+      }
     },
     {
-      "event": "《山东省省级政府投资基金管理办法》出台 - 证券时报",
-      "published": "2026-12-29T03:15:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zYm1ONzEzdkNaV3BCM3ZseXJUSnppSk1oQUFseTd0eldVWHh4Z0p0UTRyTXFoVnpaeG0tY2F6R0tZYm12Rmp1bWlPWWt3ZFNmWnN1RVY5QW5iZG9B?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "《山东省省级政府投资基金管理办法》出台 - 证券时报"
+      "event": "创业慧康：拟1元向关联方出售合美物业100%股权",
+      "originalTitle": "创业慧康：拟1元向关联方出售合美物业100%股权",
+      "published": "2026-12-29T09:12:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/848804",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "12月翻倍牛股，8连阳！ - 证券时报",
-      "published": "2026-12-29T02:50:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TN1FqYmdLNnpsSGlXMDZPSGRJOWtna2Z0djdYeEtKNDNMQ1VTeW14amVvRHBlZG96WkRPZ004Z0xNaTlNeDNMS0MyOTdzeXFvRkd4WThocGxxWW1K?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "12月翻倍牛股，8连阳！ - 证券时报"
+      "event": "*ST利源：股价连续15个交易日低于1元 第七次提示终止上市风险",
+      "originalTitle": "*ST利源：股价连续15个交易日低于1元 第七次提示终止上市风险",
+      "published": "2026-12-29T09:12:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/848898",
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网",
-      "published": "2026-12-29T02:49:11+00:00",
+      "event": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
+      "originalTitle": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
+      "published": "2026-12-29T09:12:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/848803",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "一条研发管线的“突围考”——“十五五”开局之年创新药产业一线观察",
+      "originalTitle": "一条研发管线的“突围考”——“十五五”开局之年创新药产业一线观察",
+      "published": "2026-12-29T08:19:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/848889",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "李强会见缅甸总统敏昂莱 - 新华网",
+      "published": "2026-12-29T03:59:55+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2lJVl9XWkdWZFJnWG5DOHR5bDFsLUc0SDctTVZhVmVSZGZmOU8zTzVYZ214S1diNDZPSXVoMXZkMXotM2F0NjFTSV9MOGJqUTNWd1JxeXpPeUw1b3VfMkFxYXJXMGtPRFk4aW96N2ZzbElxYXV6RUhWck56bnAyX2RB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQVHN2SUJkcXpCMi1KY3MtY0t3MmwwZmxzU09udUs5aktFeHJZMkxZa0lNTHdIOGhrQ0QwbGE4YjV5SzlldlU0bnVRODN6R29TQllfMFBKV3FqaVBydmpJbTFoai1QWS1YZ3VrVnBob0FOWWJZUnNr?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "方正浩：不只是把计算机卖出去 要进入到真实的产业工作流 - 新华网"
+      "originalTitle": "李强会见缅甸总统敏昂莱 - 新华网"
     },
     {
-      "event": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报",
-      "published": "2026-12-29T02:48:00+00:00",
+      "event": "韩国散户，“杀向”机器人板块！ - 证券时报",
+      "published": "2026-12-29T03:46:00+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfY2JlbExOWGFJLWdENm0tSGF1eE5xLVpwT0JReGdsOUNSUkNMdkplVm1hNWI4MkZIWGZqQXlaLUtJbGF1LThzbFBXVTRnZ0hhajRNY0lBSWwwYjdp?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IVUhSRmJuODJ2ZmJkSlExRXpLSi00RUdHZi1KNTM2cW1jZTB0N0dLX19rRS05VjVXalJzNk4xaHlFX1hnaVZ6Ti14aWJ1OUhqTFBpSU5FSm1yeHh6?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "场内外协同 中粮期货助力纸浆贸易企业穿越市场周期 - 证券时报"
+      "originalTitle": "韩国散户，“杀向”机器人板块！ - 证券时报"
     },
     {
-      "event": "单月增超500亿！健康险逼近万亿关口 - 证券时报",
-      "published": "2026-12-29T02:48:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcG4wT2Y5R3lHMkNVajVrdURXUGdtZHRqX1lvcnZEd1JMRE96Ni1MVUpPRnI2WmQyZzNsbTk0UWlhWC1GcHViMjlPbHVTRnFSNWJvQ2RSdkdSWUgy?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "单月增超500亿！健康险逼近万亿关口 - 证券时报"
-    },
-    {
-      "event": "热点问答丨美国对古巴下一步是什么 - 新华网",
-      "published": "2026-12-29T02:46:37+00:00",
+      "event": "邮储银行发布“U链智融”数智化供应链金融服务体系 - 新华网",
+      "published": "2026-12-29T03:35:59+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibmVvT0RRYnp3c3BXTTRqakJPRV9CVTk3enk2WWJxd2lobEFoSmtfZ19hZHRSLURJUVE4UHQ4MlRwcC00V0NuNUZOdE8tUy1xckRacm05WlhVdFM2MTg0N3gwU3loRDNLSmtGSC1DdVNpZDNIbWxnRFVqT3VXV0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Idm5vSl8xdUpJbnJ0ZldqaHRsS1lkY0RvWWJfdjIzMXppRk9pX015TWN4Ty1oUVAxWERXTUk0U3BuUDNnZ1NMXzdVU0w5TFBZVi1EaXk1dXQ1ZGZQSXFGaGxPMVI0T3RUcXZKQUFHOU5GdUl1ZHFxQ0Y4RzBZeWs?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "热点问答丨美国对古巴下一步是什么 - 新华网"
-    },
-    {
-      "event": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网",
-      "published": "2026-12-29T02:29:09+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEgtUjcyUHk3MkJVZmRSaEkzSU9JNFVzUkZncDVGaGl1NktKNnNxYVMyUG4xYXlTRGlMMDV4RXlNOVN6OERKamQ3d3Z0M3dJRFhhMUFaMzRqeENPcXplNU5pck45blJndkMybWlYOUpxMEltVy1QNmhQM0RUMGdKX1NB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新闻分析丨高债务叠加高利率，全球金融面临新考题 - 新华网"
+      "originalTitle": "邮储银行发布“U链智融”数智化供应链金融服务体系 - 新华网"
     }
   ],
   "quality": {
@@ -562,8 +586,10 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中国证券网原文: URLError",
-      "article: HTTPError"
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
     ]
   }
 }
