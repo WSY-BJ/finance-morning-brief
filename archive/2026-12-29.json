@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-29",
-  "date": "更新于北京时间 2026-12-29 12:24",
+  "date": "更新于北京时间 2026-12-29 12:47",
   "reportDate": "2026-12-29",
-  "updatedAt": "2026-12-29T12:24:47+08:00",
+  "updatedAt": "2026-12-29T12:47:58+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油期货",
-          "summary": "2026-12-24：90.80 美元/桶；较 2026-12-23 变化 +0.15 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-28：5.04 %；较 2026-12-24 变化 +0.00 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-24：90.80 美元/桶；较 2026-12-23 变化 +0.15 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
             }
           ]
         }
@@ -225,7 +225,7 @@
         },
         {
           "type": "explainer",
-          "title": "创业慧康：拟1元向关联方出售合美物业100%股权",
+          "title": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-29T09:12:00+08:00；来源：上海证券报·中国证券网。",
@@ -234,7 +234,7 @@
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/848804"
+              "url": "https://www.cnstock.com/commonDetail/848803"
             }
           ]
         },
@@ -255,16 +255,17 @@
         },
         {
           "type": "explainer",
-          "title": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
+          "title": "创业慧康：拟1元向关联方出售合美物业100%股权",
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-29T09:12:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月28日晚间，创业慧康发布公告称，公司拟与杭州合岳企业管理合伙企业（有限合伙）（以下简称“杭州合岳”）签订《关于杭州合美物业管理有限公司股权转让协议》，向杭州合岳出售全资子公司杭州合美物业管理有限公司（以下简称“合美物业”）1"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/848803"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/848804"
             }
           ]
         },
@@ -300,21 +301,6 @@
         },
         {
           "type": "explainer",
-          "title": "韩国散户，“杀向”机器人板块！ - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-29T03:46:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IVUhSRmJuODJ2ZmJkSlExRXpLSi00RUdHZi1KNTM2cW1jZTB0N0dLX19rRS05VjVXalJzNk4xaHlFX1hnaVZ6Ti14aWJ1OUhqTFBpSU5FSm1yeHh6?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "邮储银行发布“U链智融”数智化供应链金融服务体系 - 新华网",
           "summary": "",
           "paragraphs": [
@@ -325,6 +311,21 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Idm5vSl8xdUpJbnJ0ZldqaHRsS1lkY0RvWWJfdjIzMXppRk9pX015TWN4Ty1oUVAxWERXTUk0U3BuUDNnZ1NMXzdVU0w5TFBZVi1EaXk1dXQ1ZGZQSXFGaGxPMVI0T3RUcXZKQUFHOU5GdUl1ZHFxQ0Y4RzBZeWs?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "立足一城 赋能全国：广发信用卡打造汽车消费金融新模式 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-29T03:35:57+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zOTlYWkx5NldkVGttSURlOW9KRnpVZzlEVmFFQ0R5enJtOTJkMFFtY0ZmU2xKNUQ0UVFuVlNzRHBmcDU1cXVFYmFvN0FWTElvQzB6Q0J6cmI4U1lOYWgtTDQxWU1zSW5oVGFzcjdrRDhUS2ttMUJhZk9HTHUwM1U?oc=5"
             }
           ]
         }
@@ -382,11 +383,6 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-28"
-    },
-    {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-24"
@@ -402,9 +398,14 @@
       "asOf": "2026-12-24"
     },
     {
-      "title": "Brent 原油期货 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-24"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-28"
     },
     {
       "title": "美国 10 年期国债收益率 · 美国财政部",
@@ -412,9 +413,9 @@
       "asOf": "2026-12-28"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-28"
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-24"
     },
     {
       "title": "目标8500亿元！上海发力智能经济",
@@ -432,8 +433,8 @@
       "asOf": "2026-12-29T10:03:00+08:00"
     },
     {
-      "title": "创业慧康：拟1元向关联方出售合美物业100%股权",
-      "url": "https://www.cnstock.com/commonDetail/848804",
+      "title": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
+      "url": "https://www.cnstock.com/commonDetail/848803",
       "asOf": "2026-12-29T09:12:00+08:00"
     },
     {
@@ -442,8 +443,8 @@
       "asOf": "2026-12-29T09:12:00+08:00"
     },
     {
-      "title": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
-      "url": "https://www.cnstock.com/commonDetail/848803",
+      "title": "创业慧康：拟1元向关联方出售合美物业100%股权",
+      "url": "https://www.cnstock.com/commonDetail/848804",
       "asOf": "2026-12-29T09:12:00+08:00"
     },
     {
@@ -457,14 +458,14 @@
       "asOf": "2026-12-29T03:59:55+00:00"
     },
     {
-      "title": "韩国散户，“杀向”机器人板块！ - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IVUhSRmJuODJ2ZmJkSlExRXpLSi00RUdHZi1KNTM2cW1jZTB0N0dLX19rRS05VjVXalJzNk4xaHlFX1hnaVZ6Ti14aWJ1OUhqTFBpSU5FSm1yeHh6?oc=5",
-      "asOf": "2026-12-29T03:46:00+00:00"
-    },
-    {
       "title": "邮储银行发布“U链智融”数智化供应链金融服务体系 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Idm5vSl8xdUpJbnJ0ZldqaHRsS1lkY0RvWWJfdjIzMXppRk9pX015TWN4Ty1oUVAxWERXTUk0U3BuUDNnZ1NMXzdVU0w5TFBZVi1EaXk1dXQ1ZGZQSXFGaGxPMVI0T3RUcXZKQUFHOU5GdUl1ZHFxQ0Y4RzBZeWs?oc=5",
       "asOf": "2026-12-29T03:35:59+00:00"
+    },
+    {
+      "title": "立足一城 赋能全国：广发信用卡打造汽车消费金融新模式 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zOTlYWkx5NldkVGttSURlOW9KRnpVZzlEVmFFQ0R5enJtOTJkMFFtY0ZmU2xKNUQ0UVFuVlNzRHBmcDU1cXVFYmFvN0FWTElvQzB6Q0J6cmI4U1lOYWgtTDQxWU1zSW5oVGFzcjdrRDhUS2ttMUJhZk9HTHUwM1U?oc=5",
+      "asOf": "2026-12-29T03:35:57+00:00"
     }
   ],
   "events": [
@@ -477,7 +478,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/848953",
-        "retrievedAt": "2026-12-29T12:24:47.422494+08:00",
+        "retrievedAt": "2026-12-29T12:47:58.840714+08:00",
         "sha256": "68e1c3e77877991a455ee5e7ea4503717c262f416ab50e610663813e0fa85e12",
         "paragraphCount": 14,
         "excerpt": "12月29日召开的上海市政府新闻通气会上，《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》（下称《实施方案》）正式发布。"
@@ -492,7 +493,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/848919",
-        "retrievedAt": "2026-12-29T12:24:47.422494+08:00",
+        "retrievedAt": "2026-12-29T12:47:58.840714+08:00",
         "sha256": "d207455ea8e1f9621e7093ba111b0d509ad33807d077fd48610f5c14bc4fc7a2",
         "paragraphCount": 3,
         "excerpt": "2026这一年，AI走完了从PPT到产线的最后一公里。光把算力从一块芯片连成一张网，超节点把成千上万张卡拧成一台机器，算力美元让算力第一次有了硬通货般的定价权；词元从后台的计费单位变成前台的生产资料，智能体接过模型递来的手替人做事，物理AI"
@@ -507,18 +508,18 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/848910",
-        "retrievedAt": "2026-12-29T12:24:47.422494+08:00",
+        "retrievedAt": "2026-12-29T12:47:58.840714+08:00",
         "sha256": "e13a73a091f0aa38aea33f27c33d80b562cf12e6a92ba4cf7584310b3fbe5f19",
         "paragraphCount": 10,
         "excerpt": "上证报中国证券网讯 12月28日晚间，A股上市公司密集披露回购增持计划或进展公告。南山铝业、兆新股份等公司推出回购方案，华侨城A等公司控股股东及董监高披露增持计划，兴森科技、昂瑞微、普洛药业等多家公司发布回购或增持实施进展或完成公告。"
       }
     },
     {
-      "event": "创业慧康：拟1元向关联方出售合美物业100%股权",
-      "originalTitle": "创业慧康：拟1元向关联方出售合美物业100%股权",
+      "event": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
+      "originalTitle": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
       "published": "2026-12-29T09:12:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/848804",
+      "url": "https://www.cnstock.com/commonDetail/848803",
       "evidenceLevel": "headline-only"
     },
     {
@@ -530,12 +531,19 @@
       "evidenceLevel": "headline-only"
     },
     {
-      "event": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
-      "originalTitle": "ST合力泰：控股股东完成增持计划 累计约8941.91万元增持1.21%股份",
+      "event": "创业慧康：拟1元向关联方出售合美物业100%股权",
+      "originalTitle": "创业慧康：拟1元向关联方出售合美物业100%股权",
       "published": "2026-12-29T09:12:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/848803",
-      "evidenceLevel": "headline-only"
+      "url": "https://www.cnstock.com/commonDetail/848804",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/848804",
+        "retrievedAt": "2026-12-29T12:47:58.840714+08:00",
+        "sha256": "9b794d18ce0283651ba5c4c5b4e820fd29f6ebb108292d02bb2ba5c0bc5dac16",
+        "paragraphCount": 4,
+        "excerpt": "上证智讯 12月28日晚间，创业慧康发布公告称，公司拟与杭州合岳企业管理合伙企业（有限合伙）（以下简称“杭州合岳”）签订《关于杭州合美物业管理有限公司股权转让协议》，向杭州合岳出售全资子公司杭州合美物业管理有限公司（以下简称“合美物业”）1"
+      }
     },
     {
       "event": "一条研发管线的“突围考”——“十五五”开局之年创新药产业一线观察",
@@ -554,20 +562,20 @@
       "originalTitle": "李强会见缅甸总统敏昂莱 - 新华网"
     },
     {
-      "event": "韩国散户，“杀向”机器人板块！ - 证券时报",
-      "published": "2026-12-29T03:46:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IVUhSRmJuODJ2ZmJkSlExRXpLSi00RUdHZi1KNTM2cW1jZTB0N0dLX19rRS05VjVXalJzNk4xaHlFX1hnaVZ6Ti14aWJ1OUhqTFBpSU5FSm1yeHh6?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "韩国散户，“杀向”机器人板块！ - 证券时报"
-    },
-    {
       "event": "邮储银行发布“U链智融”数智化供应链金融服务体系 - 新华网",
       "published": "2026-12-29T03:35:59+00:00",
       "publisher": "新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Idm5vSl8xdUpJbnJ0ZldqaHRsS1lkY0RvWWJfdjIzMXppRk9pX015TWN4Ty1oUVAxWERXTUk0U3BuUDNnZ1NMXzdVU0w5TFBZVi1EaXk1dXQ1ZGZQSXFGaGxPMVI0T3RUcXZKQUFHOU5GdUl1ZHFxQ0Y4RzBZeWs?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "邮储银行发布“U链智融”数智化供应链金融服务体系 - 新华网"
+    },
+    {
+      "event": "立足一城 赋能全国：广发信用卡打造汽车消费金融新模式 - 新华网",
+      "published": "2026-12-29T03:35:57+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zOTlYWkx5NldkVGttSURlOW9KRnpVZzlEVmFFQ0R5enJtOTJkMFFtY0ZmU2xKNUQ0UVFuVlNzRHBmcDU1cXVFYmFvN0FWTElvQzB6Q0J6cmI4U1lOYWgtTDQxWU1zSW5oVGFzcjdrRDhUS2ttMUJhZk9HTHUwM1U?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "立足一城 赋能全国：广发信用卡打造汽车消费金融新模式 - 新华网"
     }
   ],
   "quality": {
@@ -586,7 +594,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError",
       "article: ValueError"
