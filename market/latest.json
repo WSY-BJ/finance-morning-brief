@@ -1,13 +1,13 @@
 {
   "schema": "market_quotes_v1",
-  "collected_at_bjt": "2026-12-30T15:36:42+08:00",
+  "collected_at_bjt": "2026-12-30T23:32:25+08:00",
   "market_phase_by_clock": "outside_session",
   "quality": "ok",
   "total_symbols": 13,
   "quotes": [
     {
       "symbol": "sz159562",
-      "name": "黄金股ETF华夏",
+      "name": "黄金股",
       "price": 1.688,
       "previous_close": 1.683,
       "open": 1.656,
@@ -15,11 +15,15 @@
       "low": 1.652,
       "change_percent": 0.2971,
       "volume_lots": 761651.0,
-      "turnover_cny": 127750000.0,
-      "quote_time": "2026-12-30T15:36:00+08:00",
-      "source": "tencent",
-      "age_seconds_at_collection": 42,
-      "quality": "cross_checked"
+      "turnover_cny": 127749372.5,
+      "quote_time": "2026-12-30T16:29:00+08:00",
+      "source": "sina",
+      "age_seconds_at_collection": 25405,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "tencent"
+      }
     },
     {
       "symbol": "sh518880",
@@ -32,41 +36,45 @@
       "change_percent": -1.4758,
       "volume_lots": 3896174.0,
       "turnover_cny": 2827910000.0,
-      "quote_time": "2026-12-30T15:36:35+08:00",
+      "quote_time": "2026-12-30T16:14:52+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 7,
-      "quality": "cross_checked"
+      "age_seconds_at_collection": 26253,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "sina"
+      }
     },
     {
       "symbol": "sh000001",
       "name": "上证指数",
-      "price": 3583.57,
-      "previous_close": 3562.5,
-      "open": 3553.1,
-      "high": 3591.59,
-      "low": 3552.05,
-      "change_percent": 0.5914,
-      "volume_lots": 441883803.0,
-      "turnover_cny": 571047230000.0,
-      "quote_time": "2026-12-30T15:36:27+08:00",
-      "source": "tencent",
-      "age_seconds_at_collection": 15,
+      "price": 3583.5685,
+      "previous_close": 3562.5017,
+      "open": 3553.1034,
+      "high": 3591.587,
+      "low": 3552.0491,
+      "change_percent": 0.5913,
+      "volume_lots": 4418838.03,
+      "turnover_cny": 571047234441.0,
+      "quote_time": "2026-12-30T16:19:58+08:00",
+      "source": "sina",
+      "age_seconds_at_collection": 25947,
       "quality": "cross_checked"
     },
     {
       "symbol": "sh000300",
       "name": "沪深300",
-      "price": 3950.52,
-      "previous_close": 3912.01,
-      "open": 3902.05,
-      "high": 3959.45,
-      "low": 3901.5,
-      "change_percent": 0.9844,
-      "volume_lots": 176418384.0,
-      "turnover_cny": 360094700000.0,
-      "quote_time": "2026-12-30T15:36:09+08:00",
-      "source": "tencent",
-      "age_seconds_at_collection": 33,
+      "price": 3950.5201,
+      "previous_close": 3912.0072,
+      "open": 3902.053,
+      "high": 3959.4528,
+      "low": 3901.4965,
+      "change_percent": 0.9845,
+      "volume_lots": 1764183.84,
+      "turnover_cny": 360094702906.0,
+      "quote_time": "2026-12-30T16:19:40+08:00",
+      "source": "sina",
+      "age_seconds_at_collection": 25965,
       "quality": "cross_checked"
     },
     {
@@ -80,9 +88,9 @@
       "change_percent": 0.0617,
       "volume_lots": 542339691.0,
       "turnover_cny": 679158680000.0,
-      "quote_time": "2026-12-30T15:36:09+08:00",
+      "quote_time": "2026-12-30T16:14:09+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 33,
+      "age_seconds_at_collection": 26296,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -100,9 +108,9 @@
       "change_percent": -0.1882,
       "volume_lots": 140684297.0,
       "turnover_cny": 288524740000.0,
-      "quote_time": "2026-12-30T15:36:24+08:00",
+      "quote_time": "2026-12-30T16:14:24+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 18,
+      "age_seconds_at_collection": 26281,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -120,10 +128,14 @@
       "change_percent": 1.1033,
       "volume_lots": 11867367.0,
       "turnover_cny": 4767890000.0,
-      "quote_time": "2026-12-30T15:36:37+08:00",
+      "quote_time": "2026-12-30T16:14:37+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 5,
-      "quality": "cross_checked"
+      "age_seconds_at_collection": 26268,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "sina"
+      }
     },
     {
       "symbol": "sh512800",
@@ -136,10 +148,14 @@
       "change_percent": 1.7316,
       "volume_lots": 15086879.0,
       "turnover_cny": 1408720000.0,
-      "quote_time": "2026-12-30T15:36:38+08:00",
+      "quote_time": "2026-12-30T16:14:56+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 4,
-      "quality": "cross_checked"
+      "age_seconds_at_collection": 26249,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "sina"
+      }
     },
     {
       "symbol": "sh515080",
@@ -152,10 +168,14 @@
       "change_percent": 1.1487,
       "volume_lots": 2999893.0,
       "turnover_cny": 473880000.0,
-      "quote_time": "2026-12-30T15:36:16+08:00",
+      "quote_time": "2026-12-30T16:14:46+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 26,
-      "quality": "cross_checked"
+      "age_seconds_at_collection": 26259,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "sina"
+      }
     },
     {
       "symbol": "sh512480",
@@ -168,10 +188,14 @@
       "change_percent": 0.0,
       "volume_lots": 9914840.0,
       "turnover_cny": 713560000.0,
-      "quote_time": "2026-12-30T15:36:34+08:00",
+      "quote_time": "2026-12-30T16:14:56+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 8,
-      "quality": "cross_checked"
+      "age_seconds_at_collection": 26249,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "sina"
+      }
     },
     {
       "symbol": "sh588000",
@@ -184,10 +208,14 @@
       "change_percent": 0.0776,
       "volume_lots": 51296805.0,
       "turnover_cny": 6588300000.0,
-      "quote_time": "2026-12-30T15:36:17+08:00",
+      "quote_time": "2026-12-30T16:14:47+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 25,
-      "quality": "cross_checked"
+      "age_seconds_at_collection": 26258,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "sina"
+      }
     },
     {
       "symbol": "sh561980",
@@ -200,10 +228,14 @@
       "change_percent": 1.4,
       "volume_lots": 4415287.0,
       "turnover_cny": 221840000.0,
-      "quote_time": "2026-12-30T15:36:26+08:00",
+      "quote_time": "2026-12-30T16:14:56+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 16,
-      "quality": "cross_checked"
+      "age_seconds_at_collection": 26249,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "sina"
+      }
     },
     {
       "symbol": "sh563300",
@@ -216,10 +248,14 @@
       "change_percent": -2.1815,
       "volume_lots": 5030501.0,
       "turnover_cny": 566570000.0,
-      "quote_time": "2026-12-30T15:36:30+08:00",
+      "quote_time": "2026-12-30T16:15:00+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 12,
-      "quality": "cross_checked"
+      "age_seconds_at_collection": 26245,
+      "quality": "single_source",
+      "comparison": {
+        "status": "secondary_too_old",
+        "source": "sina"
+      }
     }
   ],
   "source_urls": [
