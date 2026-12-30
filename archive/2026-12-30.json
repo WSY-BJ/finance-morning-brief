@@ -1,0 +1,574 @@
+{
+  "edition": "财经晨报 · 2026-12-30",
+  "date": "更新于北京时间 2026-12-30 09:51",
+  "reportDate": "2026-12-30",
+  "updatedAt": "2026-12-30T09:51:29+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2026-12-30 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-28：7,418.97 点；较 2026-12-24 变化 -11.96 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-29：5.07 %；较 2026-12-28 变化 +0.03 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "2026-12-28：90.15 美元/桶；较 2026-12-24 变化 -0.65 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油期货",
+          "summary": "90.15 美元/桶；变化 -0.65 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-28；前值 90.80（2026-12-24）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.85 %；变化 +0.00 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-29；前值 4.85（2026-12-28）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.07 %；变化 +0.03 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-29；前值 5.04（2026-12-28）；来源：美国财政部。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "106.40 点；变化 +0.34 点",
+          "paragraphs": [
+            "观测日 2026-12-28；前值 106.06（2026-12-24）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,418.97 点；变化 -11.96 点",
+          "paragraphs": [
+            "观测日 2026-12-28；前值 7,430.93（2026-12-24）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "25,090.63 点；变化 -96.52 点",
+          "paragraphs": [
+            "观测日 2026-12-28；前值 25,187.15（2026-12-24）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-29；前值 6.7052（2026-12-28）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "辽港股份：拟0.5亿至1亿元回购公司股份用于注销",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T08:45:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/849485"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "*ST华幸：控股股东拟变更为杭州骋风而今 实控人拟变更为陈源",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T08:45:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/849502"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "创业板做市商制度落地 稳市力量进一步壮大 科创板优化做市商管理",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T08:09:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：12月29日，《深圳证券交易所创业板股票做市交易业务细则》（以下简称《做市业务细则》）和《深圳证券交易所创业板股票做市交易业务指南》（以下简称《做市业务指南》）正式发布实施，创业板做市商制度正式落地。同日，上交所也修订科创板股票做市业务指南"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/849577"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "近镜头｜2026，总书记治国理政的难忘瞬间",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T07:54:00+08:00；来源：新华社。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/849548"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "2027年“两新”政策出炉",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T07:54:00+08:00；来源：上海证券报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/849551"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "赛事贯四季 活力满京城——北京体育这一年 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T01:26:56+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVI1VG5sZ1pyN3dHMG9oaG1IZUhyLUlmM3RPZkhxejY2SWp1dDYyb3l5WWwzRF9VZEtTZVU0QVpad1dZQXlPZ01VaE5uS1ZDNG5tNlhDT3hheEltUS0zWnRqaHhIWlAwMmZmOWFKNGhQODR2YWt3bU5fUzI0M2pDZw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "看懂垂域大模型：AI不是只有聊天这一种打开方式 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T01:12:00+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTUlLYU5TTnFxOUU5aHdEV0Z1TFB6MzFmd0VyYXVITDBnR3oxNUV6UERvRXk5dWhOZHQ3bjJSdHI1Zl9IS1JNaFZ0ZzRvbHJvNFg4TWxRLWl4TzYtT004SjBsZHVOOVFLdlE0bmRFLU9kV3hfN3JuZlNCTmE?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "科学与健康｜2026中国科技从追赶突围向引领争先 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T01:09:39+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MLUhkYWxXLUVRRFRta2pPNkc1RE00Vi1RLXBBaDlLOWFvX0xwYUY2ZnF3MDBTdWxIX1JaMEVjN1FyaUxZdW1pRDZMTk5kZl8wYS1hb1pKekFTTXVlcjBxTW00Q0N6cS1IaU9IeWx2Y1hhMTNySTNTbkNCVmQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "AI产业强劲拉动全球投资贸易 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T01:06:43+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNEhMQzVjbnh6OFNscGtBUTlLTDlxc3lQdUxqRGwtOExEazNXTDdWYXczQmpOb1k4T0dTZnJCMnYyejZOdFdwaE9abFo2enp1ajRhUWtLYTF2WUdMLVlrQzZDTUZhTjlHdVRnZWRSTmdJMmROLWVpR0dWTGc?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "流行语记录人工智能时代 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-30T01:04:54+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BR3VOQndlMzY5cnZoVmVGRU1KajVObGQzN2RKNnZ1aVRSX1Q3QzBnNVU1VF9qeENaSGtIeW4xZzVGNG5Bdnd1RGFCZGhROC1fYjRJaGl1N3VDUmU4clJkM2YtaEYxZldiaGJkNkJFMzdtREJ2a1oyLWNaZWc?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 83 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-24 前值 7430.9302，2026-12-28 现值 7418.9702，变化 -11.9600。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "Brent 原油期货 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BZ%3DF/",
+      "asOf": "2026-12-28"
+    },
+    {
+      "title": "辽港股份：拟0.5亿至1亿元回购公司股份用于注销",
+      "url": "https://www.cnstock.com/commonDetail/849485",
+      "asOf": "2026-12-30T08:45:00+08:00"
+    },
+    {
+      "title": "*ST华幸：控股股东拟变更为杭州骋风而今 实控人拟变更为陈源",
+      "url": "https://www.cnstock.com/commonDetail/849502",
+      "asOf": "2026-12-30T08:45:00+08:00"
+    },
+    {
+      "title": "创业板做市商制度落地 稳市力量进一步壮大 科创板优化做市商管理",
+      "url": "https://www.cnstock.com/commonDetail/849577",
+      "asOf": "2026-12-30T08:09:00+08:00"
+    },
+    {
+      "title": "近镜头｜2026，总书记治国理政的难忘瞬间",
+      "url": "https://www.cnstock.com/commonDetail/849548",
+      "asOf": "2026-12-30T07:54:00+08:00"
+    },
+    {
+      "title": "2027年“两新”政策出炉",
+      "url": "https://www.cnstock.com/commonDetail/849551",
+      "asOf": "2026-12-30T07:54:00+08:00"
+    },
+    {
+      "title": "赛事贯四季 活力满京城——北京体育这一年 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVI1VG5sZ1pyN3dHMG9oaG1IZUhyLUlmM3RPZkhxejY2SWp1dDYyb3l5WWwzRF9VZEtTZVU0QVpad1dZQXlPZ01VaE5uS1ZDNG5tNlhDT3hheEltUS0zWnRqaHhIWlAwMmZmOWFKNGhQODR2YWt3bU5fUzI0M2pDZw?oc=5",
+      "asOf": "2026-12-30T01:26:56+00:00"
+    },
+    {
+      "title": "看懂垂域大模型：AI不是只有聊天这一种打开方式 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTUlLYU5TTnFxOUU5aHdEV0Z1TFB6MzFmd0VyYXVITDBnR3oxNUV6UERvRXk5dWhOZHQ3bjJSdHI1Zl9IS1JNaFZ0ZzRvbHJvNFg4TWxRLWl4TzYtT004SjBsZHVOOVFLdlE0bmRFLU9kV3hfN3JuZlNCTmE?oc=5",
+      "asOf": "2026-12-30T01:12:00+00:00"
+    },
+    {
+      "title": "科学与健康｜2026中国科技从追赶突围向引领争先 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MLUhkYWxXLUVRRFRta2pPNkc1RE00Vi1RLXBBaDlLOWFvX0xwYUY2ZnF3MDBTdWxIX1JaMEVjN1FyaUxZdW1pRDZMTk5kZl8wYS1hb1pKekFTTXVlcjBxTW00Q0N6cS1IaU9IeWx2Y1hhMTNySTNTbkNCVmQ?oc=5",
+      "asOf": "2026-12-30T01:09:39+00:00"
+    },
+    {
+      "title": "AI产业强劲拉动全球投资贸易 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNEhMQzVjbnh6OFNscGtBUTlLTDlxc3lQdUxqRGwtOExEazNXTDdWYXczQmpOb1k4T0dTZnJCMnYyejZOdFdwaE9abFo2enp1ajRhUWtLYTF2WUdMLVlrQzZDTUZhTjlHdVRnZWRSTmdJMmROLWVpR0dWTGc?oc=5",
+      "asOf": "2026-12-30T01:06:43+00:00"
+    },
+    {
+      "title": "流行语记录人工智能时代 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BR3VOQndlMzY5cnZoVmVGRU1KajVObGQzN2RKNnZ1aVRSX1Q3QzBnNVU1VF9qeENaSGtIeW4xZzVGNG5Bdnd1RGFCZGhROC1fYjRJaGl1N3VDUmU4clJkM2YtaEYxZldiaGJkNkJFMzdtREJ2a1oyLWNaZWc?oc=5",
+      "asOf": "2026-12-30T01:04:54+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "辽港股份：拟0.5亿至1亿元回购公司股份用于注销",
+      "originalTitle": "辽港股份：拟0.5亿至1亿元回购公司股份用于注销",
+      "published": "2026-12-30T08:45:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/849485",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "*ST华幸：控股股东拟变更为杭州骋风而今 实控人拟变更为陈源",
+      "originalTitle": "*ST华幸：控股股东拟变更为杭州骋风而今 实控人拟变更为陈源",
+      "published": "2026-12-30T08:45:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/849502",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "创业板做市商制度落地 稳市力量进一步壮大 科创板优化做市商管理",
+      "originalTitle": "创业板做市商制度落地 稳市力量进一步壮大 科创板优化做市商管理",
+      "published": "2026-12-30T08:09:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/849577",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/849577",
+        "retrievedAt": "2026-12-30T09:51:29.842751+08:00",
+        "sha256": "28bd1249c8c45473b5160710a99140e63e347a9a29fe294fdcd1a28a9332ee79",
+        "paragraphCount": 13,
+        "excerpt": "12月29日，《深圳证券交易所创业板股票做市交易业务细则》（以下简称《做市业务细则》）和《深圳证券交易所创业板股票做市交易业务指南》（以下简称《做市业务指南》）正式发布实施，创业板做市商制度正式落地。同日，上交所也修订科创板股票做市业务指南"
+      }
+    },
+    {
+      "event": "近镜头｜2026，总书记治国理政的难忘瞬间",
+      "originalTitle": "近镜头｜2026，总书记治国理政的难忘瞬间",
+      "published": "2026-12-30T07:54:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/849548",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "2027年“两新”政策出炉",
+      "originalTitle": "2027年“两新”政策出炉",
+      "published": "2026-12-30T07:54:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/849551",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "赛事贯四季 活力满京城——北京体育这一年 - 新华网",
+      "published": "2026-12-30T01:26:56+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVI1VG5sZ1pyN3dHMG9oaG1IZUhyLUlmM3RPZkhxejY2SWp1dDYyb3l5WWwzRF9VZEtTZVU0QVpad1dZQXlPZ01VaE5uS1ZDNG5tNlhDT3hheEltUS0zWnRqaHhIWlAwMmZmOWFKNGhQODR2YWt3bU5fUzI0M2pDZw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "赛事贯四季 活力满京城——北京体育这一年 - 新华网"
+    },
+    {
+      "event": "看懂垂域大模型：AI不是只有聊天这一种打开方式 - 新华网",
+      "published": "2026-12-30T01:12:00+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTUlLYU5TTnFxOUU5aHdEV0Z1TFB6MzFmd0VyYXVITDBnR3oxNUV6UERvRXk5dWhOZHQ3bjJSdHI1Zl9IS1JNaFZ0ZzRvbHJvNFg4TWxRLWl4TzYtT004SjBsZHVOOVFLdlE0bmRFLU9kV3hfN3JuZlNCTmE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "看懂垂域大模型：AI不是只有聊天这一种打开方式 - 新华网"
+    },
+    {
+      "event": "科学与健康｜2026中国科技从追赶突围向引领争先 - 新华网",
+      "published": "2026-12-30T01:09:39+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MLUhkYWxXLUVRRFRta2pPNkc1RE00Vi1RLXBBaDlLOWFvX0xwYUY2ZnF3MDBTdWxIX1JaMEVjN1FyaUxZdW1pRDZMTk5kZl8wYS1hb1pKekFTTXVlcjBxTW00Q0N6cS1IaU9IeWx2Y1hhMTNySTNTbkNCVmQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "科学与健康｜2026中国科技从追赶突围向引领争先 - 新华网"
+    },
+    {
+      "event": "AI产业强劲拉动全球投资贸易 - 新华网",
+      "published": "2026-12-30T01:06:43+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNEhMQzVjbnh6OFNscGtBUTlLTDlxc3lQdUxqRGwtOExEazNXTDdWYXczQmpOb1k4T0dTZnJCMnYyejZOdFdwaE9abFo2enp1ajRhUWtLYTF2WUdMLVlrQzZDTUZhTjlHdVRnZWRSTmdJMmROLWVpR0dWTGc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "AI产业强劲拉动全球投资贸易 - 新华网"
+    },
+    {
+      "event": "流行语记录人工智能时代 - 新华网",
+      "published": "2026-12-30T01:04:54+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BR3VOQndlMzY5cnZoVmVGRU1KajVObGQzN2RKNnZ1aVRSX1Q3QzBnNVU1VF9qeENaSGtIeW4xZzVGNG5Bdnd1RGFCZGhROC1fYjRJaGl1N3VDUmU4clJkM2YtaEYxZldiaGJkNkJFMzdtREJ2a1oyLWNaZWc?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "流行语记录人工智能时代 - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: URLError",
+      "article: URLError"
+    ]
+  }
+}
