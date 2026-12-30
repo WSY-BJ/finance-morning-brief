@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-30",
-  "date": "更新于北京时间 2026-12-30 12:01",
+  "date": "更新于北京时间 2026-12-30 13:59",
   "reportDate": "2026-12-30",
-  "updatedAt": "2026-12-30T12:01:35+08:00",
+  "updatedAt": "2026-12-30T13:59:33+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,6 +21,18 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-29：7,393.40 点；较 2026-12-28 变化 -25.57 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-29：5.07 %；较 2026-12-28 变化 +0.03 个百分点。",
           "paragraphs": [],
@@ -33,20 +45,8 @@
         },
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-28：7,418.97 点；较 2026-12-24 变化 -11.96 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "2026-12-28：90.15 美元/桶；较 2026-12-24 变化 -0.65 美元/桶。",
+          "summary": "2026-12-29：89.37 美元/桶；较 2026-12-28 变化 -0.78 美元/桶。",
           "paragraphs": [],
           "links": [
             {
@@ -66,9 +66,9 @@
         {
           "type": "explainer",
           "title": "Brent 原油期货",
-          "summary": "90.15 美元/桶；变化 -0.65 美元/桶",
+          "summary": "89.37 美元/桶；变化 -0.78 美元/桶",
           "paragraphs": [
-            "观测日 2026-12-28；前值 90.80（2026-12-24）；来源：Yahoo Finance。"
+            "观测日 2026-12-29；前值 90.15（2026-12-28）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "106.40 点；变化 +0.34 点",
+          "summary": "106.81 点；变化 +0.41 点",
           "paragraphs": [
-            "观测日 2026-12-28；前值 106.06（2026-12-24）；来源：Yahoo Finance。"
+            "观测日 2026-12-29；前值 106.40（2026-12-28）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,418.97 点；变化 -11.96 点",
+          "summary": "7,393.40 点；变化 -25.57 点",
           "paragraphs": [
-            "观测日 2026-12-28；前值 7,430.93（2026-12-24）；来源：Yahoo Finance。"
+            "观测日 2026-12-29；前值 7,418.97（2026-12-28）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "25,090.63 点；变化 -96.52 点",
+          "summary": "24,936.33 点；变化 -154.30 点",
           "paragraphs": [
-            "观测日 2026-12-28；前值 25,187.15（2026-12-24）；来源：Yahoo Finance。"
+            "观测日 2026-12-29；前值 25,090.63（2026-12-28）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "“股王”，新高！",
+          "title": "法国数千万房产所有者税务数据因网络攻击失窃 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T11:38:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-30T05:16:31+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849636"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZG5wOXhieEx6X0ZXWk01ZGQ2Q1dpaXRxTTVHNFNXT2w4YW42emkxT0M0MWRDTDFuRVM5cnFRSjRNTld0NzlfeG5SZ2ZiaUlQbmVVZk1nREVTbGtBd0duVERFQTJwV1JndXRjNUxFTW80TUdRTmx2alY5RGFfWEU?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国家发展改革委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
+          "title": "年终报道丨新华社评出2026年国际十大新闻 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T11:33:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-30T04:56:25+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849631"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40aFdHUXFvU0JaX1pjWVVwTWZsTG8zXzZDa0Rab253dXc4U2xoNnloc1d4QTdlQlZQSmlxWW14NmNTUFhmY0NDLWRtMnFNbHFVQWJRTkNpeUdyTjZnai05eWlFNUt5M2lRUi1QSmh1bE0xR2tJU3ZHR2x0Ny1vdw?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "我国平台经济领域首个强制性国家标准发布",
+          "title": "通讯丨从基础设施改善到产业集聚——尼日利亚莱基自贸区发展观察 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T11:26:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-30T04:12:53+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849626"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UcmpIX2hWdS0wV0JaTDRxWDhOVGVJSXNiS0VCZmRiTmMxVHNSem1pakxXcXdMZEVGQ1RjQ3paVUdPMUVYVHhqck9hYnI3WDJRd205YmZtNnhZaGVPSUpIcGN0TkxFR0RLa0pnREJ5X3hKNWxZM3hB?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "华为2026年销售收入预计超过1万亿元",
+          "title": "年终报道丨战事·民生·党争——美国霸权扰乱世界反噬自身 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T11:01:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-30T04:12:11+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849625"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83NlJkeGRhLXBqMlBQU1FMVGM3ZzJwRnplejlFVEVZbTlmUEVEczFnbzBjNjdFTWo3ZG44LXF1S19Zc0s1M2RwQzgyNzQzOFFjdW1pMzRaQ3BRbTExSThlODJqdWZNdkp0SXp3UFBKXzJrMXdPNG1DRm93SE43UQ?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社评出2026年国际十大新闻",
+          "title": "国家能源局：支持政策性金融工具参与抽水蓄能电站建设 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T10:04:00+08:00；来源：新华社。",
+            "发布时间：2026-12-30T04:02:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849616"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8za3RYbXg4NDVmcnVBTGRJOHlpVUVIZGJkLUdDcm10R3lWVWdxaVk1SWJqSm54dlNjaFcxYmh1T2VmaDlGMVB0VVVkR05uUFpiaW4wVHBtamh0ZkRt?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社评出2026年国内十大新闻",
+          "title": "ST华谊：确定部分财务投资人并签署《财务投资人重整投资协议》 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T10:03:00+08:00；来源：新华社。",
+            "发布时间：2026-12-30T03:12:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849614"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IME5hdWkyeENFeW1JSGhDbWlaUmJaMTJYQ1NLZ0gtcHRTQXFUVDNnTXdiWFN3Ynd0VGlKd2ItVFpGOXlYTmNUVGlsMmxBTzU4V3Q0SDhjbHk3STBB?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国家主席习近平将发表二〇二七年新年贺词",
+          "title": "源头防范“幽灵店铺” 平台经济首个强制性国标发布 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T10:03:00+08:00；来源：新华社。",
+            "发布时间：2026-12-30T03:11:44+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849613"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Neko3VlVwNFhabVdyZFBIbTIwTk5LNXVnYnJyZkkxVXMwN1pYSzJOaDY0cWR4cEpoaTBKS29iUFdLSlJsazdNVWxZMzV2QVoyYVU1bmIyTWVmNGJvQzBSc1hOM3d4bGhldzE2S3V2cmY0M1k0U3Y4?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社权威快报｜2027年1月新规来了",
+          "title": "全球瞭望丨葡萄牙媒体：美国对外军事干预的手段如出一辙 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T09:51:00+08:00；来源：新华社。",
+            "发布时间：2026-12-30T03:02:29+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849611"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWNFNfS3IyMDVMdkJ2Umt6X0VRVUV3THBobHRjQkpGSFozNzhnNy1fRk5IUUMyNkFDUDZoaURLbURoR1hEaVdKNkwxS0FXZXhQNU1FbDBmenRTbmR4aXh3enV5Y0o1N185c25nZ1d1bWVUSzd5RkFlcG9wMlNTQ0E?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "特朗普称鲁比奥正与古巴代表谈判",
+          "title": "从“看抵押”到“看场景” 金融多元化服务千行百业 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T08:52:00+08:00；来源：新华社。",
+            "发布时间：2026-12-30T03:02:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849596"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ualhnMUhaekRDa0JMOG1rcHlpQlplUjUybzhVT0NXX1pJQlBRX2M0T1JwNDAtcXJ6RUxZV1RDWV9odmhxTTYzcnVaRWRoY3VVQXB4cENYNDZxMlA3?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "*ST华幸：控股股东拟变更为杭州骋风而今 实控人拟变更为陈源",
+          "title": "中兴通讯董事长方榕：奋力推动盈利实质性提升 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-30T08:45:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-30T02:59:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/849502"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vMHBUUEFBMVlOelNjUURvSk5fREYyQmN2MmN1RzZyY3dPb25HWk56Rkh1NFB5cldCNllSUWZrWFlQOFVWNkxHWkV5aTQwbmlOWHZDdzRINW1EQ3ha?oc=5"
             }
           ]
         }
@@ -353,7 +353,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-24 前值 7430.9302，2026-12-28 现值 7418.9702，变化 -11.9600。",
+            "本期实例：标普 500 指数，2026-12-28 前值 7418.9702，2026-12-29 现值 7393.3999，变化 -25.5703。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -379,8 +379,23 @@
   ],
   "sources": [
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-29"
     },
     {
@@ -389,161 +404,146 @@
       "asOf": "2026-12-29"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-28"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-28"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-28"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-29"
     },
     {
       "title": "Brent 原油期货 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BZ%3DF/",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "title": "“股王”，新高！",
-      "url": "https://www.cnstock.com/commonDetail/849636",
-      "asOf": "2026-12-30T11:38:00+08:00"
+      "title": "法国数千万房产所有者税务数据因网络攻击失窃 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZG5wOXhieEx6X0ZXWk01ZGQ2Q1dpaXRxTTVHNFNXT2w4YW42emkxT0M0MWRDTDFuRVM5cnFRSjRNTld0NzlfeG5SZ2ZiaUlQbmVVZk1nREVTbGtBd0duVERFQTJwV1JndXRjNUxFTW80TUdRTmx2alY5RGFfWEU?oc=5",
+      "asOf": "2026-12-30T05:16:31+00:00"
     },
     {
-      "title": "国家发展改革委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
-      "url": "https://www.cnstock.com/commonDetail/849631",
-      "asOf": "2026-12-30T11:33:00+08:00"
+      "title": "年终报道丨新华社评出2026年国际十大新闻 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40aFdHUXFvU0JaX1pjWVVwTWZsTG8zXzZDa0Rab253dXc4U2xoNnloc1d4QTdlQlZQSmlxWW14NmNTUFhmY0NDLWRtMnFNbHFVQWJRTkNpeUdyTjZnai05eWlFNUt5M2lRUi1QSmh1bE0xR2tJU3ZHR2x0Ny1vdw?oc=5",
+      "asOf": "2026-12-30T04:56:25+00:00"
     },
     {
-      "title": "我国平台经济领域首个强制性国家标准发布",
-      "url": "https://www.cnstock.com/commonDetail/849626",
-      "asOf": "2026-12-30T11:26:00+08:00"
+      "title": "通讯丨从基础设施改善到产业集聚——尼日利亚莱基自贸区发展观察 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UcmpIX2hWdS0wV0JaTDRxWDhOVGVJSXNiS0VCZmRiTmMxVHNSem1pakxXcXdMZEVGQ1RjQ3paVUdPMUVYVHhqck9hYnI3WDJRd205YmZtNnhZaGVPSUpIcGN0TkxFR0RLa0pnREJ5X3hKNWxZM3hB?oc=5",
+      "asOf": "2026-12-30T04:12:53+00:00"
     },
     {
-      "title": "华为2026年销售收入预计超过1万亿元",
-      "url": "https://www.cnstock.com/commonDetail/849625",
-      "asOf": "2026-12-30T11:01:00+08:00"
+      "title": "年终报道丨战事·民生·党争——美国霸权扰乱世界反噬自身 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83NlJkeGRhLXBqMlBQU1FMVGM3ZzJwRnplejlFVEVZbTlmUEVEczFnbzBjNjdFTWo3ZG44LXF1S19Zc0s1M2RwQzgyNzQzOFFjdW1pMzRaQ3BRbTExSThlODJqdWZNdkp0SXp3UFBKXzJrMXdPNG1DRm93SE43UQ?oc=5",
+      "asOf": "2026-12-30T04:12:11+00:00"
     },
     {
-      "title": "新华社评出2026年国际十大新闻",
-      "url": "https://www.cnstock.com/commonDetail/849616",
-      "asOf": "2026-12-30T10:04:00+08:00"
+      "title": "国家能源局：支持政策性金融工具参与抽水蓄能电站建设 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8za3RYbXg4NDVmcnVBTGRJOHlpVUVIZGJkLUdDcm10R3lWVWdxaVk1SWJqSm54dlNjaFcxYmh1T2VmaDlGMVB0VVVkR05uUFpiaW4wVHBtamh0ZkRt?oc=5",
+      "asOf": "2026-12-30T04:02:00+00:00"
     },
     {
-      "title": "新华社评出2026年国内十大新闻",
-      "url": "https://www.cnstock.com/commonDetail/849614",
-      "asOf": "2026-12-30T10:03:00+08:00"
+      "title": "ST华谊：确定部分财务投资人并签署《财务投资人重整投资协议》 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IME5hdWkyeENFeW1JSGhDbWlaUmJaMTJYQ1NLZ0gtcHRTQXFUVDNnTXdiWFN3Ynd0VGlKd2ItVFpGOXlYTmNUVGlsMmxBTzU4V3Q0SDhjbHk3STBB?oc=5",
+      "asOf": "2026-12-30T03:12:00+00:00"
     },
     {
-      "title": "国家主席习近平将发表二〇二七年新年贺词",
-      "url": "https://www.cnstock.com/commonDetail/849613",
-      "asOf": "2026-12-30T10:03:00+08:00"
+      "title": "源头防范“幽灵店铺” 平台经济首个强制性国标发布 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Neko3VlVwNFhabVdyZFBIbTIwTk5LNXVnYnJyZkkxVXMwN1pYSzJOaDY0cWR4cEpoaTBKS29iUFdLSlJsazdNVWxZMzV2QVoyYVU1bmIyTWVmNGJvQzBSc1hOM3d4bGhldzE2S3V2cmY0M1k0U3Y4?oc=5",
+      "asOf": "2026-12-30T03:11:44+00:00"
     },
     {
-      "title": "新华社权威快报｜2027年1月新规来了",
-      "url": "https://www.cnstock.com/commonDetail/849611",
-      "asOf": "2026-12-30T09:51:00+08:00"
+      "title": "全球瞭望丨葡萄牙媒体：美国对外军事干预的手段如出一辙 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWNFNfS3IyMDVMdkJ2Umt6X0VRVUV3THBobHRjQkpGSFozNzhnNy1fRk5IUUMyNkFDUDZoaURLbURoR1hEaVdKNkwxS0FXZXhQNU1FbDBmenRTbmR4aXh3enV5Y0o1N185c25nZ1d1bWVUSzd5RkFlcG9wMlNTQ0E?oc=5",
+      "asOf": "2026-12-30T03:02:29+00:00"
     },
     {
-      "title": "特朗普称鲁比奥正与古巴代表谈判",
-      "url": "https://www.cnstock.com/commonDetail/849596",
-      "asOf": "2026-12-30T08:52:00+08:00"
+      "title": "从“看抵押”到“看场景” 金融多元化服务千行百业 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ualhnMUhaekRDa0JMOG1rcHlpQlplUjUybzhVT0NXX1pJQlBRX2M0T1JwNDAtcXJ6RUxZV1RDWV9odmhxTTYzcnVaRWRoY3VVQXB4cENYNDZxMlA3?oc=5",
+      "asOf": "2026-12-30T03:02:00+00:00"
     },
     {
-      "title": "*ST华幸：控股股东拟变更为杭州骋风而今 实控人拟变更为陈源",
-      "url": "https://www.cnstock.com/commonDetail/849502",
-      "asOf": "2026-12-30T08:45:00+08:00"
+      "title": "中兴通讯董事长方榕：奋力推动盈利实质性提升 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vMHBUUEFBMVlOelNjUURvSk5fREYyQmN2MmN1RzZyY3dPb25HWk56Rkh1NFB5cldCNllSUWZrWFlQOFVWNkxHWkV5aTQwbmlOWHZDdzRINW1EQ3ha?oc=5",
+      "asOf": "2026-12-30T02:59:00+00:00"
     }
   ],
   "events": [
     {
-      "event": "“股王”，新高！",
-      "originalTitle": "“股王”，新高！",
-      "published": "2026-12-30T11:38:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/849636",
-      "evidenceLevel": "headline-only"
+      "event": "法国数千万房产所有者税务数据因网络攻击失窃 - 新华网",
+      "published": "2026-12-30T05:16:31+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZG5wOXhieEx6X0ZXWk01ZGQ2Q1dpaXRxTTVHNFNXT2w4YW42emkxT0M0MWRDTDFuRVM5cnFRSjRNTld0NzlfeG5SZ2ZiaUlQbmVVZk1nREVTbGtBd0duVERFQTJwV1JndXRjNUxFTW80TUdRTmx2alY5RGFfWEU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "法国数千万房产所有者税务数据因网络攻击失窃 - 新华网"
     },
     {
-      "event": "国家发展改革委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
-      "originalTitle": "国家发展改革委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
-      "published": "2026-12-30T11:33:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/849631",
-      "evidenceLevel": "headline-only"
+      "event": "年终报道丨新华社评出2026年国际十大新闻 - 新华网",
+      "published": "2026-12-30T04:56:25+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40aFdHUXFvU0JaX1pjWVVwTWZsTG8zXzZDa0Rab253dXc4U2xoNnloc1d4QTdlQlZQSmlxWW14NmNTUFhmY0NDLWRtMnFNbHFVQWJRTkNpeUdyTjZnai05eWlFNUt5M2lRUi1QSmh1bE0xR2tJU3ZHR2x0Ny1vdw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "年终报道丨新华社评出2026年国际十大新闻 - 新华网"
     },
     {
-      "event": "我国平台经济领域首个强制性国家标准发布",
-      "originalTitle": "我国平台经济领域首个强制性国家标准发布",
-      "published": "2026-12-30T11:26:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/849626",
-      "evidenceLevel": "headline-only"
+      "event": "通讯丨从基础设施改善到产业集聚——尼日利亚莱基自贸区发展观察 - 新华网",
+      "published": "2026-12-30T04:12:53+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UcmpIX2hWdS0wV0JaTDRxWDhOVGVJSXNiS0VCZmRiTmMxVHNSem1pakxXcXdMZEVGQ1RjQ3paVUdPMUVYVHhqck9hYnI3WDJRd205YmZtNnhZaGVPSUpIcGN0TkxFR0RLa0pnREJ5X3hKNWxZM3hB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "通讯丨从基础设施改善到产业集聚——尼日利亚莱基自贸区发展观察 - 新华网"
     },
     {
-      "event": "华为2026年销售收入预计超过1万亿元",
-      "originalTitle": "华为2026年销售收入预计超过1万亿元",
-      "published": "2026-12-30T11:01:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/849625",
-      "evidenceLevel": "headline-only"
+      "event": "年终报道丨战事·民生·党争——美国霸权扰乱世界反噬自身 - 新华网",
+      "published": "2026-12-30T04:12:11+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83NlJkeGRhLXBqMlBQU1FMVGM3ZzJwRnplejlFVEVZbTlmUEVEczFnbzBjNjdFTWo3ZG44LXF1S19Zc0s1M2RwQzgyNzQzOFFjdW1pMzRaQ3BRbTExSThlODJqdWZNdkp0SXp3UFBKXzJrMXdPNG1DRm93SE43UQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "年终报道丨战事·民生·党争——美国霸权扰乱世界反噬自身 - 新华网"
     },
     {
-      "event": "新华社评出2026年国际十大新闻",
-      "originalTitle": "新华社评出2026年国际十大新闻",
-      "published": "2026-12-30T10:04:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/849616",
-      "evidenceLevel": "headline-only"
+      "event": "国家能源局：支持政策性金融工具参与抽水蓄能电站建设 - 证券时报",
+      "published": "2026-12-30T04:02:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8za3RYbXg4NDVmcnVBTGRJOHlpVUVIZGJkLUdDcm10R3lWVWdxaVk1SWJqSm54dlNjaFcxYmh1T2VmaDlGMVB0VVVkR05uUFpiaW4wVHBtamh0ZkRt?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "国家能源局：支持政策性金融工具参与抽水蓄能电站建设 - 证券时报"
     },
     {
-      "event": "新华社评出2026年国内十大新闻",
-      "originalTitle": "新华社评出2026年国内十大新闻",
-      "published": "2026-12-30T10:03:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/849614",
-      "evidenceLevel": "headline-only"
+      "event": "ST华谊：确定部分财务投资人并签署《财务投资人重整投资协议》 - 证券时报",
+      "published": "2026-12-30T03:12:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IME5hdWkyeENFeW1JSGhDbWlaUmJaMTJYQ1NLZ0gtcHRTQXFUVDNnTXdiWFN3Ynd0VGlKd2ItVFpGOXlYTmNUVGlsMmxBTzU4V3Q0SDhjbHk3STBB?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "ST华谊：确定部分财务投资人并签署《财务投资人重整投资协议》 - 证券时报"
     },
     {
-      "event": "国家主席习近平将发表二〇二七年新年贺词",
-      "originalTitle": "国家主席习近平将发表二〇二七年新年贺词",
-      "published": "2026-12-30T10:03:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/849613",
-      "evidenceLevel": "headline-only"
+      "event": "源头防范“幽灵店铺” 平台经济首个强制性国标发布 - 新华网",
+      "published": "2026-12-30T03:11:44+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Neko3VlVwNFhabVdyZFBIbTIwTk5LNXVnYnJyZkkxVXMwN1pYSzJOaDY0cWR4cEpoaTBKS29iUFdLSlJsazdNVWxZMzV2QVoyYVU1bmIyTWVmNGJvQzBSc1hOM3d4bGhldzE2S3V2cmY0M1k0U3Y4?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "源头防范“幽灵店铺” 平台经济首个强制性国标发布 - 新华网"
     },
     {
-      "event": "新华社权威快报｜2027年1月新规来了",
-      "originalTitle": "新华社权威快报｜2027年1月新规来了",
-      "published": "2026-12-30T09:51:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/849611",
-      "evidenceLevel": "headline-only"
+      "event": "全球瞭望丨葡萄牙媒体：美国对外军事干预的手段如出一辙 - 新华网",
+      "published": "2026-12-30T03:02:29+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWNFNfS3IyMDVMdkJ2Umt6X0VRVUV3THBobHRjQkpGSFozNzhnNy1fRk5IUUMyNkFDUDZoaURLbURoR1hEaVdKNkwxS0FXZXhQNU1FbDBmenRTbmR4aXh3enV5Y0o1N185c25nZ1d1bWVUSzd5RkFlcG9wMlNTQ0E?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "全球瞭望丨葡萄牙媒体：美国对外军事干预的手段如出一辙 - 新华网"
     },
     {
-      "event": "特朗普称鲁比奥正与古巴代表谈判",
-      "originalTitle": "特朗普称鲁比奥正与古巴代表谈判",
-      "published": "2026-12-30T08:52:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/849596",
-      "evidenceLevel": "headline-only"
+      "event": "从“看抵押”到“看场景” 金融多元化服务千行百业 - 证券时报",
+      "published": "2026-12-30T03:02:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ualhnMUhaekRDa0JMOG1rcHlpQlplUjUybzhVT0NXX1pJQlBRX2M0T1JwNDAtcXJ6RUxZV1RDWV9odmhxTTYzcnVaRWRoY3VVQXB4cENYNDZxMlA3?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "从“看抵押”到“看场景” 金融多元化服务千行百业 - 证券时报"
     },
     {
-      "event": "*ST华幸：控股股东拟变更为杭州骋风而今 实控人拟变更为陈源",
-      "originalTitle": "*ST华幸：控股股东拟变更为杭州骋风而今 实控人拟变更为陈源",
-      "published": "2026-12-30T08:45:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/849502",
-      "evidenceLevel": "headline-only"
+      "event": "中兴通讯董事长方榕：奋力推动盈利实质性提升 - 证券时报",
+      "published": "2026-12-30T02:59:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vMHBUUEFBMVlOelNjUURvSk5fREYyQmN2MmN1RzZyY3dPb25HWk56Rkh1NFB5cldCNllSUWZrWFlQOFVWNkxHWkV5aTQwbmlOWHZDdzRINW1EQ3ha?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中兴通讯董事长方榕：奋力推动盈利实质性提升 - 证券时报"
     }
   ],
   "quality": {
@@ -557,17 +557,7 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中文新闻索引: HTTPError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError"
+      "中国证券网原文: URLError"
     ]
   }
 }
