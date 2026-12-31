@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-31",
-  "date": "更新于北京时间 2026-12-31 11:03",
+  "date": "更新于北京时间 2026-12-31 11:47",
   "reportDate": "2026-12-31",
-  "updatedAt": "2026-12-31T11:03:45+08:00",
+  "updatedAt": "2026-12-31T11:47:49+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -19,18 +19,6 @@
       "title": "今天最重要的市场主线",
       "lead": "",
       "blocks": [
-        {
-          "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-29：7,393.40 点；较 2026-12-28 变化 -25.57 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
         {
           "type": "explainer",
           "title": "美国 10 年期国债收益率",
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-29：7,393.40 点；较 2026-12-28 变化 -25.57 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         }
@@ -177,151 +177,155 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "特朗普称已就军事打击古巴致函美国会 - 新华网",
+          "title": "商务部公布调整对加拿大反歧视措施",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:58:34+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-31T11:34:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯 据商务部12月31日消息，2025年3月8日，商务部（以下称调查机关）发布2025年第11号公告，公布就加拿大对华相关限制措施进行反歧视调查的裁定并采取反歧视措施。鉴于目前情况发生变化，调查机关决定对反歧视措施进行调整。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZSDdTN0FTME1tZmtqUGJaVWY1bDdzZkxaODRzd3pQdTBOZFQ0a2t6ZVNlRmlMWDV2OWRjWkJ6ZEx3MUNpY3BPWWVMQVc3UC1DcDVlanBFZ21Sem9KczhqNC1zcUtiZHJTaDB3cmhaNkpaQU40ZHpz?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850395"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "陈小江主持召开自治区党委财经委员会会议 - 新华网",
+          "title": "国家统计局：12月份中国采购经理指数有所回升",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:56:51+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-31T09:47:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证报中国证券网讯 据国家统计局12月31日消息，2026年12月31日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0V1ZaQjdlRGpoaUtXaU0tOHpXdl9rSVhScS1EclpGWjRxU1d3bE5oUDZmSmRER2NEcW43NjJyb1dHdS1JUGprRDd6bXZ3a3FKVkxhaXhYQjZ0MjFYN3oybEpsTXo5eFZTWkVkbE1rdW5IdHRWT0E?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850359"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "《建材行业标准体系建设指南（2026—2030年）》（征求意见稿）公开征求意见 - 证券时报",
+          "title": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:54:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-31T09:00:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月30日晚间，云煤能源发布关于拟转让全资子公司师宗煤焦化工有限公司100%股权及相关债权的公告称，为及时回笼资金、优化主业布局，公司拟打包转让公司持有的师宗煤焦化工有限公司（以下简称“师宗焦化”）100%股权及公司对师宗焦化截"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oejBtMVlYQ09rRlNLNUJweUg3MHl1Z1hUbFcxYVZGbEU5ejVPT2FiTEZrbEFOcGszV2h6YzN5WVRUTXdid0RHaHBIbGlqXzNaaDVBWlFCVi01eTEz?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850176"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "辰卓科技创业板IPO获受理 - 证券时报",
+          "title": "中金公司：东兴证券对美尚生态债务承担1%连带责任 对应约1369.72万元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:44:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+            "发布时间：2026-12-31T09:00:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月31日，中金公司发布公告称，东兴证券股份有限公司（以下简称“东兴证券”）前期披露了美尚生态景观股份有限公司（以下简称“美尚生态”）证券虚假陈述责任纠纷案的相关情况。2026年12月30日，东兴证券收到广东省深圳市中级人民法院"
           ],
           "links": [
             {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14MXFjMjF0WmlMZFhpTGFINVpCOC1qdXBUSHh3NHVyNFJ2aDZGV19OdFF6R2NaY0hUT1ZYYjVDQ3dWbW9GSk5rOFFJRWVibS1nd1ZqTkt2cU5aemZM?oc=5"
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850335"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "河北承德：晨光落古垣 冬雪映长城 - 新华网",
+          "title": "云煤能源：拟公开挂牌转让大西洋焊接45%股权 底价7290万元",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:25:10+00:00；来源：新华网。",
+            "发布时间：2026-12-31T09:00:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IMFNSUDF4MVZpWDZpQkVKZGRXd2tpTGVFZ2RHQ0s2eTV3eE1kTmdfODl2RTVTQzZjR0NOeF9nX3VQcllUM1gwbkpTWDkwa242b0ZrdEtCVGUxRzlFM2pMaDNtSnVNY0o5WTU1SUJ0Ulloc2E0UEMxd0NNOFRySW8?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/850189"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "用年度新词语回望2026年 - 新华网",
+          "title": "中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:24:53+00:00；来源：新华网。",
+            "发布时间：2026-12-31T08:24:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVJUQmNtQmhsaFNHdEx3SkcxbGZwRVRSb1BtYjkzMFRteGlHci03SEkycmdmSmdqRDE5NmRZbm04elNXaWFXcDMzOUFkTU13SE9zN3dHRmJqX0RQRDVLcTNwU0VGVHg3WWtFbFkwVFBrcDczV3FmT1VSOFJ3bHFQcmtLOA?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/850331"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "经参年终特稿丨看中国经济三本账：读懂韧性与活力 - 新华网",
+          "title": "钟华论：共绘中国式现代化新气象——2027年新年献词",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:23:41+00:00；来源：新华网。",
+            "发布时间：2026-12-31T07:59:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN1ROSlRqT3pnY1N5enk0azRFeUZZMjQ3cWhldlZaSHZSWkpZcUJMdFgwc1FuYlFsT3JhRlIzQm1BcENTeWNMX0VxbzlYdGNXN1JrMjBsOUJIVGxwdkVHeGxwR1NoTjNJT2RSTzUyYWp5RjZKeUFCQ0ZBUEZ3ZEp1VjZR?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/850306"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "突然直线拉升！永泰能源，紧急宣布大额回购 - 证券时报",
+          "title": "A股2026 | 告别极致分化 结构归于均衡",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:15:00+00:00；来源：证券时报。",
+            "发布时间：2026-12-31T07:55:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WUUtLOFdmSUNwdWZZSlFzcVlzcXZVNm94c0JBdDcyRU9WbWJjaUNYT3B1dmJTcTBiVjUwSk5YXzVMclM0ZTJxRF9URGtHOUU5VW16TExFS3UzNGJB?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/850322"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "会议纪要显示美联储官员倾向继续加息 - 新华网",
+          "title": "出海2026：新质生产力领跑 外贸动能焕新",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T02:09:08+00:00；来源：新华网。",
+            "发布时间：2026-12-31T07:54:00+08:00；来源：上海证券报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCVGpjdFdUZk9sWjd3SEtSNEFwNlJuTmpoeWVIekZfSFREeEZPb2JGamdTeGxkV0NDV0M5RkhJRGpaa2F2M2tSYjRaX0lhdUpVbzYyNVBWS0pmOW51bzhsVWdNMGhrYjV4TnpQMUVkT2lVNnR2RkFn?oc=5"
+              "url": "https://www.cnstock.com/commonDetail/850309"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "听见2026 - 新华网",
+          "title": "《石化化工行业标准体系建设指南（2026—2030年）》（征求意见稿）公开征求意见 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T01:58:31+00:00；来源：新华网。",
+            "发布时间：2026-12-31T03:17:13+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tX2dXRkNVaFN6ZUY3cHhKMjdmMmE2SkFSQzRKVlNjOWdFREJKenBUQS05aDhiRjVHSjZSVFBQbVVWQ3BJRlVSdW9wck5vazdxTkM0MVkzZDI0S3gxendhVnF6bHN5cG1Ebkl6cEs0M2JQaGFBRWpkZjlGMllJV0k?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kQkFhSnRLSm5ob1g5UjBrUXZkN2pUbWJlSklwTWhXak1lb2Q0RmpSS3lDVG5LSDFjb1Y5RFpLRTczWmxXeXEzd1B3cEdYdHNyUlp0SUxxeEphLWRR?oc=5"
             }
           ]
         }
@@ -379,24 +383,9 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "美国 10 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
       "asOf": "2026-12-30"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-29"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-29"
-    },
-    {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-29"
     },
     {
       "title": "美国 2 年期国债收益率 · 美国财政部",
@@ -404,8 +393,13 @@
       "asOf": "2026-12-30"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
       "asOf": "2026-12-30"
     },
     {
@@ -414,136 +408,174 @@
       "asOf": "2026-12-29"
     },
     {
-      "title": "特朗普称已就军事打击古巴致函美国会 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZSDdTN0FTME1tZmtqUGJaVWY1bDdzZkxaODRzd3pQdTBOZFQ0a2t6ZVNlRmlMWDV2OWRjWkJ6ZEx3MUNpY3BPWWVMQVc3UC1DcDVlanBFZ21Sem9KczhqNC1zcUtiZHJTaDB3cmhaNkpaQU40ZHpz?oc=5",
-      "asOf": "2026-12-31T02:58:34+00:00"
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-29"
     },
     {
-      "title": "陈小江主持召开自治区党委财经委员会会议 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0V1ZaQjdlRGpoaUtXaU0tOHpXdl9rSVhScS1EclpGWjRxU1d3bE5oUDZmSmRER2NEcW43NjJyb1dHdS1JUGprRDd6bXZ3a3FKVkxhaXhYQjZ0MjFYN3oybEpsTXo5eFZTWkVkbE1rdW5IdHRWT0E?oc=5",
-      "asOf": "2026-12-31T02:56:51+00:00"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-29"
     },
     {
-      "title": "《建材行业标准体系建设指南（2026—2030年）》（征求意见稿）公开征求意见 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oejBtMVlYQ09rRlNLNUJweUg3MHl1Z1hUbFcxYVZGbEU5ejVPT2FiTEZrbEFOcGszV2h6YzN5WVRUTXdid0RHaHBIbGlqXzNaaDVBWlFCVi01eTEz?oc=5",
-      "asOf": "2026-12-31T02:54:00+00:00"
+      "title": "商务部公布调整对加拿大反歧视措施",
+      "url": "https://www.cnstock.com/commonDetail/850395",
+      "asOf": "2026-12-31T11:34:00+08:00"
     },
     {
-      "title": "辰卓科技创业板IPO获受理 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14MXFjMjF0WmlMZFhpTGFINVpCOC1qdXBUSHh3NHVyNFJ2aDZGV19OdFF6R2NaY0hUT1ZYYjVDQ3dWbW9GSk5rOFFJRWVibS1nd1ZqTkt2cU5aemZM?oc=5",
-      "asOf": "2026-12-31T02:44:00+00:00"
+      "title": "国家统计局：12月份中国采购经理指数有所回升",
+      "url": "https://www.cnstock.com/commonDetail/850359",
+      "asOf": "2026-12-31T09:47:00+08:00"
     },
     {
-      "title": "河北承德：晨光落古垣 冬雪映长城 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IMFNSUDF4MVZpWDZpQkVKZGRXd2tpTGVFZ2RHQ0s2eTV3eE1kTmdfODl2RTVTQzZjR0NOeF9nX3VQcllUM1gwbkpTWDkwa242b0ZrdEtCVGUxRzlFM2pMaDNtSnVNY0o5WTU1SUJ0Ulloc2E0UEMxd0NNOFRySW8?oc=5",
-      "asOf": "2026-12-31T02:25:10+00:00"
+      "title": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
+      "url": "https://www.cnstock.com/commonDetail/850176",
+      "asOf": "2026-12-31T09:00:00+08:00"
     },
     {
-      "title": "用年度新词语回望2026年 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVJUQmNtQmhsaFNHdEx3SkcxbGZwRVRSb1BtYjkzMFRteGlHci03SEkycmdmSmdqRDE5NmRZbm04elNXaWFXcDMzOUFkTU13SE9zN3dHRmJqX0RQRDVLcTNwU0VGVHg3WWtFbFkwVFBrcDczV3FmT1VSOFJ3bHFQcmtLOA?oc=5",
-      "asOf": "2026-12-31T02:24:53+00:00"
+      "title": "中金公司：东兴证券对美尚生态债务承担1%连带责任 对应约1369.72万元",
+      "url": "https://www.cnstock.com/commonDetail/850335",
+      "asOf": "2026-12-31T09:00:00+08:00"
     },
     {
-      "title": "经参年终特稿丨看中国经济三本账：读懂韧性与活力 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN1ROSlRqT3pnY1N5enk0azRFeUZZMjQ3cWhldlZaSHZSWkpZcUJMdFgwc1FuYlFsT3JhRlIzQm1BcENTeWNMX0VxbzlYdGNXN1JrMjBsOUJIVGxwdkVHeGxwR1NoTjNJT2RSTzUyYWp5RjZKeUFCQ0ZBUEZ3ZEp1VjZR?oc=5",
-      "asOf": "2026-12-31T02:23:41+00:00"
+      "title": "云煤能源：拟公开挂牌转让大西洋焊接45%股权 底价7290万元",
+      "url": "https://www.cnstock.com/commonDetail/850189",
+      "asOf": "2026-12-31T09:00:00+08:00"
     },
     {
-      "title": "突然直线拉升！永泰能源，紧急宣布大额回购 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WUUtLOFdmSUNwdWZZSlFzcVlzcXZVNm94c0JBdDcyRU9WbWJjaUNYT3B1dmJTcTBiVjUwSk5YXzVMclM0ZTJxRF9URGtHOUU5VW16TExFS3UzNGJB?oc=5",
-      "asOf": "2026-12-31T02:15:00+00:00"
+      "title": "中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用",
+      "url": "https://www.cnstock.com/commonDetail/850331",
+      "asOf": "2026-12-31T08:24:00+08:00"
     },
     {
-      "title": "会议纪要显示美联储官员倾向继续加息 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCVGpjdFdUZk9sWjd3SEtSNEFwNlJuTmpoeWVIekZfSFREeEZPb2JGamdTeGxkV0NDV0M5RkhJRGpaa2F2M2tSYjRaX0lhdUpVbzYyNVBWS0pmOW51bzhsVWdNMGhrYjV4TnpQMUVkT2lVNnR2RkFn?oc=5",
-      "asOf": "2026-12-31T02:09:08+00:00"
+      "title": "钟华论：共绘中国式现代化新气象——2027年新年献词",
+      "url": "https://www.cnstock.com/commonDetail/850306",
+      "asOf": "2026-12-31T07:59:00+08:00"
     },
     {
-      "title": "听见2026 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tX2dXRkNVaFN6ZUY3cHhKMjdmMmE2SkFSQzRKVlNjOWdFREJKenBUQS05aDhiRjVHSjZSVFBQbVVWQ3BJRlVSdW9wck5vazdxTkM0MVkzZDI0S3gxendhVnF6bHN5cG1Ebkl6cEs0M2JQaGFBRWpkZjlGMllJV0k?oc=5",
-      "asOf": "2026-12-31T01:58:31+00:00"
+      "title": "A股2026 | 告别极致分化 结构归于均衡",
+      "url": "https://www.cnstock.com/commonDetail/850322",
+      "asOf": "2026-12-31T07:55:00+08:00"
+    },
+    {
+      "title": "出海2026：新质生产力领跑 外贸动能焕新",
+      "url": "https://www.cnstock.com/commonDetail/850309",
+      "asOf": "2026-12-31T07:54:00+08:00"
+    },
+    {
+      "title": "《石化化工行业标准体系建设指南（2026—2030年）》（征求意见稿）公开征求意见 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kQkFhSnRLSm5ob1g5UjBrUXZkN2pUbWJlSklwTWhXak1lb2Q0RmpSS3lDVG5LSDFjb1Y5RFpLRTczWmxXeXEzd1B3cEdYdHNyUlp0SUxxeEphLWRR?oc=5",
+      "asOf": "2026-12-31T03:17:13+00:00"
     }
   ],
   "events": [
     {
-      "event": "特朗普称已就军事打击古巴致函美国会 - 新华网",
-      "published": "2026-12-31T02:58:34+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZSDdTN0FTME1tZmtqUGJaVWY1bDdzZkxaODRzd3pQdTBOZFQ0a2t6ZVNlRmlMWDV2OWRjWkJ6ZEx3MUNpY3BPWWVMQVc3UC1DcDVlanBFZ21Sem9KczhqNC1zcUtiZHJTaDB3cmhaNkpaQU40ZHpz?oc=5",
+      "event": "商务部公布调整对加拿大反歧视措施",
+      "originalTitle": "商务部公布调整对加拿大反歧视措施",
+      "published": "2026-12-31T11:34:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850395",
       "evidenceLevel": "headline-only",
-      "originalTitle": "特朗普称已就军事打击古巴致函美国会 - 新华网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850395",
+        "retrievedAt": "2026-12-31T11:47:49.689944+08:00",
+        "sha256": "2d1d4432a0af3a7613e949425f7a0618dce607f315be4370a037e1506acb8ea4",
+        "paragraphCount": 6,
+        "excerpt": "上证报中国证券网讯 据商务部12月31日消息，2025年3月8日，商务部（以下称调查机关）发布2025年第11号公告，公布就加拿大对华相关限制措施进行反歧视调查的裁定并采取反歧视措施。鉴于目前情况发生变化，调查机关决定对反歧视措施进行调整。"
+      }
     },
     {
-      "event": "陈小江主持召开自治区党委财经委员会会议 - 新华网",
-      "published": "2026-12-31T02:56:51+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0V1ZaQjdlRGpoaUtXaU0tOHpXdl9rSVhScS1EclpGWjRxU1d3bE5oUDZmSmRER2NEcW43NjJyb1dHdS1JUGprRDd6bXZ3a3FKVkxhaXhYQjZ0MjFYN3oybEpsTXo5eFZTWkVkbE1rdW5IdHRWT0E?oc=5",
+      "event": "国家统计局：12月份中国采购经理指数有所回升",
+      "originalTitle": "国家统计局：12月份中国采购经理指数有所回升",
+      "published": "2026-12-31T09:47:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850359",
       "evidenceLevel": "headline-only",
-      "originalTitle": "陈小江主持召开自治区党委财经委员会会议 - 新华网"
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850359",
+        "retrievedAt": "2026-12-31T11:47:49.689944+08:00",
+        "sha256": "252a354afd33026f6e7ec65229fccc90a607b1a88b35e1d4e977a62deb87b732",
+        "paragraphCount": 9,
+        "excerpt": "上证报中国证券网讯 据国家统计局12月31日消息，2026年12月31日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。"
+      }
     },
     {
-      "event": "《建材行业标准体系建设指南（2026—2030年）》（征求意见稿）公开征求意见 - 证券时报",
-      "published": "2026-12-31T02:54:00+00:00",
+      "event": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
+      "originalTitle": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
+      "published": "2026-12-31T09:00:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850176",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850176",
+        "retrievedAt": "2026-12-31T11:47:49.689944+08:00",
+        "sha256": "80cb1af74416b4f49622012d0fd90124484550c2bcdbe9a8080a41e11c3f1d12",
+        "paragraphCount": 2,
+        "excerpt": "上证智讯 12月30日晚间，云煤能源发布关于拟转让全资子公司师宗煤焦化工有限公司100%股权及相关债权的公告称，为及时回笼资金、优化主业布局，公司拟打包转让公司持有的师宗煤焦化工有限公司（以下简称“师宗焦化”）100%股权及公司对师宗焦化截"
+      }
+    },
+    {
+      "event": "中金公司：东兴证券对美尚生态债务承担1%连带责任 对应约1369.72万元",
+      "originalTitle": "中金公司：东兴证券对美尚生态债务承担1%连带责任 对应约1369.72万元",
+      "published": "2026-12-31T09:00:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850335",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850335",
+        "retrievedAt": "2026-12-31T11:47:49.689944+08:00",
+        "sha256": "55f5cc56f97694c1069842ee3917249cfb11e758f0ba4117871512d928024e55",
+        "paragraphCount": 4,
+        "excerpt": "上证智讯 12月31日，中金公司发布公告称，东兴证券股份有限公司（以下简称“东兴证券”）前期披露了美尚生态景观股份有限公司（以下简称“美尚生态”）证券虚假陈述责任纠纷案的相关情况。2026年12月30日，东兴证券收到广东省深圳市中级人民法院"
+      }
+    },
+    {
+      "event": "云煤能源：拟公开挂牌转让大西洋焊接45%股权 底价7290万元",
+      "originalTitle": "云煤能源：拟公开挂牌转让大西洋焊接45%股权 底价7290万元",
+      "published": "2026-12-31T09:00:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850189",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用",
+      "originalTitle": "中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用",
+      "published": "2026-12-31T08:24:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/850331",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "钟华论：共绘中国式现代化新气象——2027年新年献词",
+      "originalTitle": "钟华论：共绘中国式现代化新气象——2027年新年献词",
+      "published": "2026-12-31T07:59:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/850306",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "A股2026 | 告别极致分化 结构归于均衡",
+      "originalTitle": "A股2026 | 告别极致分化 结构归于均衡",
+      "published": "2026-12-31T07:55:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/850322",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "出海2026：新质生产力领跑 外贸动能焕新",
+      "originalTitle": "出海2026：新质生产力领跑 外贸动能焕新",
+      "published": "2026-12-31T07:54:00+08:00",
+      "publisher": "上海证券报",
+      "url": "https://www.cnstock.com/commonDetail/850309",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "《石化化工行业标准体系建设指南（2026—2030年）》（征求意见稿）公开征求意见 - 证券时报",
+      "published": "2026-12-31T03:17:13+00:00",
       "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oejBtMVlYQ09rRlNLNUJweUg3MHl1Z1hUbFcxYVZGbEU5ejVPT2FiTEZrbEFOcGszV2h6YzN5WVRUTXdid0RHaHBIbGlqXzNaaDVBWlFCVi01eTEz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kQkFhSnRLSm5ob1g5UjBrUXZkN2pUbWJlSklwTWhXak1lb2Q0RmpSS3lDVG5LSDFjb1Y5RFpLRTczWmxXeXEzd1B3cEdYdHNyUlp0SUxxeEphLWRR?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "《建材行业标准体系建设指南（2026—2030年）》（征求意见稿）公开征求意见 - 证券时报"
-    },
-    {
-      "event": "辰卓科技创业板IPO获受理 - 证券时报",
-      "published": "2026-12-31T02:44:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14MXFjMjF0WmlMZFhpTGFINVpCOC1qdXBUSHh3NHVyNFJ2aDZGV19OdFF6R2NaY0hUT1ZYYjVDQ3dWbW9GSk5rOFFJRWVibS1nd1ZqTkt2cU5aemZM?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "辰卓科技创业板IPO获受理 - 证券时报"
-    },
-    {
-      "event": "河北承德：晨光落古垣 冬雪映长城 - 新华网",
-      "published": "2026-12-31T02:25:10+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IMFNSUDF4MVZpWDZpQkVKZGRXd2tpTGVFZ2RHQ0s2eTV3eE1kTmdfODl2RTVTQzZjR0NOeF9nX3VQcllUM1gwbkpTWDkwa242b0ZrdEtCVGUxRzlFM2pMaDNtSnVNY0o5WTU1SUJ0Ulloc2E0UEMxd0NNOFRySW8?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "河北承德：晨光落古垣 冬雪映长城 - 新华网"
-    },
-    {
-      "event": "用年度新词语回望2026年 - 新华网",
-      "published": "2026-12-31T02:24:53+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORVJUQmNtQmhsaFNHdEx3SkcxbGZwRVRSb1BtYjkzMFRteGlHci03SEkycmdmSmdqRDE5NmRZbm04elNXaWFXcDMzOUFkTU13SE9zN3dHRmJqX0RQRDVLcTNwU0VGVHg3WWtFbFkwVFBrcDczV3FmT1VSOFJ3bHFQcmtLOA?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "用年度新词语回望2026年 - 新华网"
-    },
-    {
-      "event": "经参年终特稿丨看中国经济三本账：读懂韧性与活力 - 新华网",
-      "published": "2026-12-31T02:23:41+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN1ROSlRqT3pnY1N5enk0azRFeUZZMjQ3cWhldlZaSHZSWkpZcUJMdFgwc1FuYlFsT3JhRlIzQm1BcENTeWNMX0VxbzlYdGNXN1JrMjBsOUJIVGxwdkVHeGxwR1NoTjNJT2RSTzUyYWp5RjZKeUFCQ0ZBUEZ3ZEp1VjZR?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "经参年终特稿丨看中国经济三本账：读懂韧性与活力 - 新华网"
-    },
-    {
-      "event": "突然直线拉升！永泰能源，紧急宣布大额回购 - 证券时报",
-      "published": "2026-12-31T02:15:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WUUtLOFdmSUNwdWZZSlFzcVlzcXZVNm94c0JBdDcyRU9WbWJjaUNYT3B1dmJTcTBiVjUwSk5YXzVMclM0ZTJxRF9URGtHOUU5VW16TExFS3UzNGJB?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "突然直线拉升！永泰能源，紧急宣布大额回购 - 证券时报"
-    },
-    {
-      "event": "会议纪要显示美联储官员倾向继续加息 - 新华网",
-      "published": "2026-12-31T02:09:08+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCVGpjdFdUZk9sWjd3SEtSNEFwNlJuTmpoeWVIekZfSFREeEZPb2JGamdTeGxkV0NDV0M5RkhJRGpaa2F2M2tSYjRaX0lhdUpVbzYyNVBWS0pmOW51bzhsVWdNMGhrYjV4TnpQMUVkT2lVNnR2RkFn?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "会议纪要显示美联储官员倾向继续加息 - 新华网"
-    },
-    {
-      "event": "听见2026 - 新华网",
-      "published": "2026-12-31T01:58:31+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tX2dXRkNVaFN6ZUY3cHhKMjdmMmE2SkFSQzRKVlNjOWdFREJKenBUQS05aDhiRjVHSjZSVFBQbVVWQ3BJRlVSdW9wck5vazdxTkM0MVkzZDI0S3gxendhVnF6bHN5cG1Ebkl6cEs0M2JQaGFBRWpkZjlGMllJV0k?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "听见2026 - 新华网"
+      "originalTitle": "《石化化工行业标准体系建设指南（2026—2030年）》（征求意见稿）公开征求意见 - 证券时报"
     }
   ],
   "quality": {
@@ -557,7 +589,11 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "中国证券网原文: URLError"
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
     ]
   }
 }
