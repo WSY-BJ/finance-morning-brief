@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2026-12-31",
-  "date": "更新于北京时间 2026-12-31 12:13",
+  "date": "更新于北京时间 2026-12-31 14:00",
   "reportDate": "2026-12-31",
-  "updatedAt": "2026-12-31T12:13:14+08:00",
+  "updatedAt": "2026-12-31T14:00:27+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-29：7,393.40 点；较 2026-12-28 变化 -25.57 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-30：7,331.44 点；较 2026-12-29 变化 -61.96 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "106.81 点；变化 +0.41 点",
+          "summary": "107.00 点；变化 +0.19 点",
           "paragraphs": [
-            "观测日 2026-12-29；前值 106.40（2026-12-28）；来源：Yahoo Finance。"
+            "观测日 2026-12-30；前值 106.81（2026-12-29）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,393.40 点；变化 -25.57 点",
+          "summary": "7,331.44 点；变化 -61.96 点",
           "paragraphs": [
-            "观测日 2026-12-29；前值 7,418.97（2026-12-28）；来源：Yahoo Finance。"
+            "观测日 2026-12-30；前值 7,393.40（2026-12-29）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "24,936.33 点；变化 -154.30 点",
+          "summary": "24,729.82 点；变化 -206.51 点",
           "paragraphs": [
-            "观测日 2026-12-29；前值 25,090.63（2026-12-28）；来源：Yahoo Finance。"
+            "观测日 2026-12-30；前值 24,936.33（2026-12-29）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,6 +177,22 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "万马股份：孙公司3967万元取得杭州临安一宗建设用地使用权",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-31T13:25:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：上证智讯 12月31日午间，万马股份发布公告称，12月29日，公司孙公司杭州万马高分子材料有限公司（以下简称“杭州万马高分子”）与杭州市规划和自然资源局临安分局签署《杭州市临安区建设用地使用权出让合同》，合同价款3967万元。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850408"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "商务部公布调整对加拿大反歧视措施",
           "summary": "",
           "paragraphs": [
@@ -197,29 +213,12 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-31T09:47:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯 据国家统计局12月31日消息，2026年12月31日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/850359"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-31T09:00:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月30日晚间，云煤能源发布关于拟转让全资子公司师宗煤焦化工有限公司100%股权及相关债权的公告称，为及时回笼资金、优化主业布局，公司拟打包转让公司持有的师宗煤焦化工有限公司（以下简称“师宗焦化”）100%股权及公司对师宗焦化截"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/850176"
             }
           ]
         },
@@ -241,33 +240,16 @@
         },
         {
           "type": "explainer",
-          "title": "云煤能源：拟公开挂牌转让大西洋焊接45%股权 底价7290万元",
+          "title": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-31T09:00:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证智讯 12月30日晚间，云煤能源发布公告称，公司拟公开挂牌转让持有的云南大西洋焊接材料有限公司（以下简称“大西洋焊接”）45%股权，以公司持有的45%股权对应的评估值7290.00万元作为挂牌转让底价，最终交易价格及交易对手以公开挂牌交"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/850189"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2026-12-31T08:24:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：中国诚通表示，公司坚定看好中国资本市场发展前景，已累计使用股票回购增持贷款资金增持上市公司股票超过600亿元。"
-          ],
-          "links": [
-            {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/850331"
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/850176"
             }
           ]
         },
@@ -277,12 +259,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-31T07:59:00+08:00；来源：新华社。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：新年的第一缕阳光即将照耀中华大地，奋进的征程正在脚下延伸。我们挥别难忘的2026，满怀期待迎接充满希望的2027。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/850306"
             }
           ]
@@ -293,12 +274,11 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-31T07:55:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：2026年，全球多数股市都在AI资产的裹挟下，经历了从“美好夏天”到“行情艰难”的转换。从亢奋到迷茫，从“怕错过”到“怕失去”，全球股民走过相似的心路历程。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/850322"
             }
           ]
@@ -309,28 +289,42 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2026-12-31T07:54:00+08:00；来源：上海证券报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：2026年，我国人工智能、机器人、创新药相关产品加快走向世界，成为继电动汽车、锂电池、光伏产品之后，中国外贸的新动能。更深刻的变化在于，中国企业出海正从单一产品输出，向技术标准、研发平台、临床运营与全链条服务能力输出跃升。"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/850309"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "纪录片《同心而行丨青春与梦想》 - 新华网",
+          "title": "中坚科技旗下元思无界（金华）具身智能产业化项目启动 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T03:53:58+00:00；来源：新华网。",
+            "发布时间：2026-12-31T05:41:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tdThORzNvN0s2czQ1a2czcDNxcEwxTGVyOUpnQlpVUEhrTVc4cXZWamt5bUNQa0NwZXA1czVIWGt0QUJYMmI2VHlpNU5faDJkRXlXZzBMdUpxTlhCX01DOXU0WVZIMmdhbW4xaTZRalhCSTdEc1ZyaVE5dk5YR28?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBydGVIUVJLOGFEMTRNTFRBWUh6TnlGVG1WcHR2NC1LcFpHbW43SXpkeTJ5aGZYX0xiLUlaclItd0o2Rk5jRG04SFFpVWp0VW9MYnNDdV9uUGNCYl9q?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "网络安全板块强势 多家公司回应业务关联度 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-31T05:35:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95d2wwU3VYcnYyM0ZTY2FPck9vZkM0WW9zaml6bHlKVDFvY2JBUEoteUg3c0k0eFowMnRnaDNCejVqSGtiQnA0c2NpR3JING81UVdlbTBIbDdaRnVH?oc=5"
             }
           ]
         }
@@ -362,7 +356,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-28 前值 7418.9702，2026-12-29 现值 7393.3999，变化 -25.5703。",
+            "本期实例：标普 500 指数，2026-12-29 前值 7393.3999，2026-12-30 现值 7331.4399，变化 -61.9600。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -388,29 +382,34 @@
   ],
   "sources": [
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-30"
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-29"
     },
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-29"
-    },
-    {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-29"
+      "asOf": "2026-12-30"
     },
     {
       "title": "美元指数 DXY · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-29"
+      "asOf": "2026-12-30"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-29"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · 美国财政部",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-30"
     },
     {
       "title": "美国 10 年期国债收益率 · 美国财政部",
@@ -418,9 +417,9 @@
       "asOf": "2026-12-30"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-30"
+      "title": "万马股份：孙公司3967万元取得杭州临安一宗建设用地使用权",
+      "url": "https://www.cnstock.com/commonDetail/850408",
+      "asOf": "2026-12-31T13:25:00+08:00"
     },
     {
       "title": "商务部公布调整对加拿大反歧视措施",
@@ -433,24 +432,14 @@
       "asOf": "2026-12-31T09:47:00+08:00"
     },
     {
-      "title": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
-      "url": "https://www.cnstock.com/commonDetail/850176",
-      "asOf": "2026-12-31T09:00:00+08:00"
-    },
-    {
       "title": "中金公司：东兴证券对美尚生态债务承担1%连带责任 对应约1369.72万元",
       "url": "https://www.cnstock.com/commonDetail/850335",
       "asOf": "2026-12-31T09:00:00+08:00"
     },
     {
-      "title": "云煤能源：拟公开挂牌转让大西洋焊接45%股权 底价7290万元",
-      "url": "https://www.cnstock.com/commonDetail/850189",
+      "title": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
+      "url": "https://www.cnstock.com/commonDetail/850176",
       "asOf": "2026-12-31T09:00:00+08:00"
-    },
-    {
-      "title": "中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用",
-      "url": "https://www.cnstock.com/commonDetail/850331",
-      "asOf": "2026-12-31T08:24:00+08:00"
     },
     {
       "title": "钟华论：共绘中国式现代化新气象——2027年新年献词",
@@ -468,12 +457,32 @@
       "asOf": "2026-12-31T07:54:00+08:00"
     },
     {
-      "title": "纪录片《同心而行丨青春与梦想》 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tdThORzNvN0s2czQ1a2czcDNxcEwxTGVyOUpnQlpVUEhrTVc4cXZWamt5bUNQa0NwZXA1czVIWGt0QUJYMmI2VHlpNU5faDJkRXlXZzBMdUpxTlhCX01DOXU0WVZIMmdhbW4xaTZRalhCSTdEc1ZyaVE5dk5YR28?oc=5",
-      "asOf": "2026-12-31T03:53:58+00:00"
+      "title": "中坚科技旗下元思无界（金华）具身智能产业化项目启动 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBydGVIUVJLOGFEMTRNTFRBWUh6TnlGVG1WcHR2NC1LcFpHbW43SXpkeTJ5aGZYX0xiLUlaclItd0o2Rk5jRG04SFFpVWp0VW9MYnNDdV9uUGNCYl9q?oc=5",
+      "asOf": "2026-12-31T05:41:00+00:00"
+    },
+    {
+      "title": "网络安全板块强势 多家公司回应业务关联度 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95d2wwU3VYcnYyM0ZTY2FPck9vZkM0WW9zaml6bHlKVDFvY2JBUEoteUg3c0k0eFowMnRnaDNCejVqSGtiQnA0c2NpR3JING81UVdlbTBIbDdaRnVH?oc=5",
+      "asOf": "2026-12-31T05:35:00+00:00"
     }
   ],
   "events": [
+    {
+      "event": "万马股份：孙公司3967万元取得杭州临安一宗建设用地使用权",
+      "originalTitle": "万马股份：孙公司3967万元取得杭州临安一宗建设用地使用权",
+      "published": "2026-12-31T13:25:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850408",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850408",
+        "retrievedAt": "2026-12-31T14:00:27.021458+08:00",
+        "sha256": "040d136266d414ab6dc04c58e6603ba416f54561eae215e0210f71f29b724068",
+        "paragraphCount": 3,
+        "excerpt": "上证智讯 12月31日午间，万马股份发布公告称，12月29日，公司孙公司杭州万马高分子材料有限公司（以下简称“杭州万马高分子”）与杭州市规划和自然资源局临安分局签署《杭州市临安区建设用地使用权出让合同》，合同价款3967万元。"
+      }
+    },
     {
       "event": "商务部公布调整对加拿大反歧视措施",
       "originalTitle": "商务部公布调整对加拿大反歧视措施",
@@ -483,7 +492,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/850395",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
+        "retrievedAt": "2026-12-31T14:00:27.021458+08:00",
         "sha256": "2d1d4432a0af3a7613e949425f7a0618dce607f315be4370a037e1506acb8ea4",
         "paragraphCount": 6,
         "excerpt": "上证报中国证券网讯 据商务部12月31日消息，2025年3月8日，商务部（以下称调查机关）发布2025年第11号公告，公布就加拿大对华相关限制措施进行反歧视调查的裁定并采取反歧视措施。鉴于目前情况发生变化，调查机关决定对反歧视措施进行调整。"
@@ -495,29 +504,7 @@
       "published": "2026-12-31T09:47:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/850359",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850359",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
-        "sha256": "252a354afd33026f6e7ec65229fccc90a607b1a88b35e1d4e977a62deb87b732",
-        "paragraphCount": 9,
-        "excerpt": "上证报中国证券网讯 据国家统计局12月31日消息，2026年12月31日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理指数。对此，国家统计局服务业调查中心首席统计师霍丽慧进行了解读。"
-      }
-    },
-    {
-      "event": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
-      "originalTitle": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
-      "published": "2026-12-31T09:00:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/850176",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850176",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
-        "sha256": "80cb1af74416b4f49622012d0fd90124484550c2bcdbe9a8080a41e11c3f1d12",
-        "paragraphCount": 2,
-        "excerpt": "上证智讯 12月30日晚间，云煤能源发布关于拟转让全资子公司师宗煤焦化工有限公司100%股权及相关债权的公告称，为及时回笼资金、优化主业布局，公司拟打包转让公司持有的师宗煤焦化工有限公司（以下简称“师宗焦化”）100%股权及公司对师宗焦化截"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "中金公司：东兴证券对美尚生态债务承担1%连带责任 对应约1369.72万元",
@@ -528,41 +515,19 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/850335",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
-        "sha256": "55f5cc56f97694c1069842ee3917249cfb11e758f0ba4117871512d928024e55",
+        "retrievedAt": "2026-12-31T14:00:27.021458+08:00",
+        "sha256": "bf94264240974285375d60dbff8dee4d626ae4175c50916059d839ed20e2fe79",
         "paragraphCount": 4,
         "excerpt": "上证智讯 12月31日，中金公司发布公告称，东兴证券股份有限公司（以下简称“东兴证券”）前期披露了美尚生态景观股份有限公司（以下简称“美尚生态”）证券虚假陈述责任纠纷案的相关情况。2026年12月30日，东兴证券收到广东省深圳市中级人民法院"
       }
     },
     {
-      "event": "云煤能源：拟公开挂牌转让大西洋焊接45%股权 底价7290万元",
-      "originalTitle": "云煤能源：拟公开挂牌转让大西洋焊接45%股权 底价7290万元",
+      "event": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
+      "originalTitle": "云煤能源：拟挂牌转让师宗焦化100%股权及相关债权",
       "published": "2026-12-31T09:00:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/850189",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850189",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
-        "sha256": "22c1468b8e8a534ab55d21c637a2b1aa9ea635f8359af897781b0e412e8b254b",
-        "paragraphCount": 3,
-        "excerpt": "上证智讯 12月30日晚间，云煤能源发布公告称，公司拟公开挂牌转让持有的云南大西洋焊接材料有限公司（以下简称“大西洋焊接”）45%股权，以公司持有的45%股权对应的评估值7290.00万元作为挂牌转让底价，最终交易价格及交易对手以公开挂牌交"
-      }
-    },
-    {
-      "event": "中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用",
-      "originalTitle": "中国诚通、中国国新同步发声 持续发挥长期资本、耐心资本、战略资本作用",
-      "published": "2026-12-31T08:24:00+08:00",
-      "publisher": "上海证券报",
-      "url": "https://www.cnstock.com/commonDetail/850331",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850331",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
-        "sha256": "c03e3ccc80619a04e27dd266284a8cf413db909ad88bc1d14554f9a555d16c23",
-        "paragraphCount": 5,
-        "excerpt": "中国诚通表示，公司坚定看好中国资本市场发展前景，已累计使用股票回购增持贷款资金增持上市公司股票超过600亿元。"
-      }
+      "url": "https://www.cnstock.com/commonDetail/850176",
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "钟华论：共绘中国式现代化新气象——2027年新年献词",
@@ -570,14 +535,7 @@
       "published": "2026-12-31T07:59:00+08:00",
       "publisher": "新华社",
       "url": "https://www.cnstock.com/commonDetail/850306",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850306",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
-        "sha256": "c51195678c152a7bed5d17f39b6db79d6c56e48b558f01fa2ad31db998cda7e9",
-        "paragraphCount": 27,
-        "excerpt": "新年的第一缕阳光即将照耀中华大地，奋进的征程正在脚下延伸。我们挥别难忘的2026，满怀期待迎接充满希望的2027。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "A股2026 | 告别极致分化 结构归于均衡",
@@ -585,14 +543,7 @@
       "published": "2026-12-31T07:55:00+08:00",
       "publisher": "上海证券报",
       "url": "https://www.cnstock.com/commonDetail/850322",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850322",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
-        "sha256": "9f56e50657b8be5f9504a5dc9905c5232ca33629e10b7ac8c789143a79d3d359",
-        "paragraphCount": 23,
-        "excerpt": "2026年，全球多数股市都在AI资产的裹挟下，经历了从“美好夏天”到“行情艰难”的转换。从亢奋到迷茫，从“怕错过”到“怕失去”，全球股民走过相似的心路历程。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
       "event": "出海2026：新质生产力领跑 外贸动能焕新",
@@ -600,22 +551,23 @@
       "published": "2026-12-31T07:54:00+08:00",
       "publisher": "上海证券报",
       "url": "https://www.cnstock.com/commonDetail/850309",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850309",
-        "retrievedAt": "2026-12-31T12:13:14.403902+08:00",
-        "sha256": "6febb52e8ddbe70ecd2817ab189e05ccb7e0037a54c324b38f8bcd5187997516",
-        "paragraphCount": 19,
-        "excerpt": "2026年，我国人工智能、机器人、创新药相关产品加快走向世界，成为继电动汽车、锂电池、光伏产品之后，中国外贸的新动能。更深刻的变化在于，中国企业出海正从单一产品输出，向技术标准、研发平台、临床运营与全链条服务能力输出跃升。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "纪录片《同心而行丨青春与梦想》 - 新华网",
-      "published": "2026-12-31T03:53:58+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tdThORzNvN0s2czQ1a2czcDNxcEwxTGVyOUpnQlpVUEhrTVc4cXZWamt5bUNQa0NwZXA1czVIWGt0QUJYMmI2VHlpNU5faDJkRXlXZzBMdUpxTlhCX01DOXU0WVZIMmdhbW4xaTZRalhCSTdEc1ZyaVE5dk5YR28?oc=5",
+      "event": "中坚科技旗下元思无界（金华）具身智能产业化项目启动 - 证券时报",
+      "published": "2026-12-31T05:41:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBydGVIUVJLOGFEMTRNTFRBWUh6TnlGVG1WcHR2NC1LcFpHbW43SXpkeTJ5aGZYX0xiLUlaclItd0o2Rk5jRG04SFFpVWp0VW9MYnNDdV9uUGNCYl9q?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "纪录片《同心而行丨青春与梦想》 - 新华网"
+      "originalTitle": "中坚科技旗下元思无界（金华）具身智能产业化项目启动 - 证券时报"
+    },
+    {
+      "event": "网络安全板块强势 多家公司回应业务关联度 - 证券时报",
+      "published": "2026-12-31T05:35:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95d2wwU3VYcnYyM0ZTY2FPck9vZkM0WW9zaml6bHlKVDFvY2JBUEoteUg3c0k0eFowMnRnaDNCejVqSGtiQnA0c2NpR3JING81UVdlbTBIbDdaRnVH?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "网络安全板块强势 多家公司回应业务关联度 - 证券时报"
     }
   ],
   "quality": {
@@ -628,6 +580,12 @@
     "unavailableIndicators": [
       "gold"
     ],
-    "unavailableNewsSources": []
+    "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
   }
 }
