@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2027-01-01",
-  "date": "更新于北京时间 2027-01-01 11:55",
+  "date": "更新于北京时间 2027-01-01 12:31",
   "reportDate": "2027-01-01",
-  "updatedAt": "2027-01-01T11:55:21+08:00",
+  "updatedAt": "2027-01-01T12:31:45+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-30：7,331.44 点；较 2026-12-29 变化 -61.96 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-30：7,331.44 点；较 2026-12-29 变化 -61.96 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -227,12 +227,28 @@
           "summary": "",
           "paragraphs": [
             "发布时间：2027-01-01T10:07:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：当地时间2026年12月31日，美股三大指数全线收跌，盘中一度均跌超1%，连跌四个交易日；美联储2026年12月会议纪要释放鹰派信号，叠加AI安全事件持续发酵等因素影响，英伟达、AMD、美光科技等芯片股普遍承压。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850902"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T04:05:29+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850902"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZnJNdEpyeFItVkE5OXI5MFZHeDZ6Sk1aRi1ObGNNMWo3SGVuYk9RMzdsSFZsaDgtMXBIM2RSdmYtRm12aW5aNk5Velg5X00weWhMRkVxaHB1YTgwRzA5dzJLVkdwMnJHQ05qZ2h5dk9iRkQxWlM0TE52T1pwejQ?oc=5"
             }
           ]
         },
@@ -278,21 +294,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90MEhtZzRybDBjbnpwMC1yM3RGcHJlR2YwRFkwclFHdU9HNkJia0UwQ0JvSmw3UmRIQzhwLV9zM3ZZVjhCY0xrb0M3ZldYRXNmNzRnMlFjeGk5eDAtQTZkMUNUaGp5TWJ6dkpWNE1jd1VKbWY5ejZ2MmpwN1ZFM1U?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "2027，茅台敬未来可期 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-01T02:59:14+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTUswZkpROVhGa2d4cHBRVU1aRDc1LVRnVUtocUZldWN3dUI1NHpyUldpbHhPNG1TaHJFLVZ2NUJCUUkyRnh5akpFQWoxZjBrTjFmejJwVERvalpYQm1maW03U0huSzBxNEQ3d2Q5NFk5MDJ3Nk02N2JqRGZGRFNuakNDME9SZw?oc=5"
             }
           ]
         },
@@ -380,9 +381,14 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-30"
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-31"
     },
     {
       "title": "纳斯达克综合指数 · Yahoo Finance",
@@ -395,14 +401,9 @@
       "asOf": "2026-12-30"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-29"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-31"
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-30"
     },
     {
       "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
@@ -435,6 +436,11 @@
       "asOf": "2027-01-01T10:07:00+08:00"
     },
     {
+      "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZnJNdEpyeFItVkE5OXI5MFZHeDZ6Sk1aRi1ObGNNMWo3SGVuYk9RMzdsSFZsaDgtMXBIM2RSdmYtRm12aW5aNk5Velg5X00weWhMRkVxaHB1YTgwRzA5dzJLVkdwMnJHQ05qZ2h5dk9iRkQxWlM0TE52T1pwejQ?oc=5",
+      "asOf": "2027-01-01T04:05:29+00:00"
+    },
+    {
       "title": "“看五十年的中国就来深圳”看的是什么丨2027开年系列评论① - 新华网",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUtBWGdJYnpOcnU0OEF1eVdMMUJDQlR3WGF1Umlwd0hHbE5UYnBpY01ONjlqS0dpazUwVzdoXzN1Z1FVUllrVloyS2pIYnljZTN5VHEzQUZUeDQybU9jQ1FJcldudmp3cEtKbjAyMnhKb3F2SWhnSzFwNjJ1b2l0Z0tZaw?oc=5",
       "asOf": "2027-01-01T03:16:39+00:00"
@@ -448,11 +454,6 @@
       "title": "我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90MEhtZzRybDBjbnpwMC1yM3RGcHJlR2YwRFkwclFHdU9HNkJia0UwQ0JvSmw3UmRIQzhwLV9zM3ZZVjhCY0xrb0M3ZldYRXNmNzRnMlFjeGk5eDAtQTZkMUNUaGp5TWJ6dkpWNE1jd1VKbWY5ejZ2MmpwN1ZFM1U?oc=5",
       "asOf": "2027-01-01T03:00:00+00:00"
-    },
-    {
-      "title": "2027，茅台敬未来可期 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTUswZkpROVhGa2d4cHBRVU1aRDc1LVRnVUtocUZldWN3dUI1NHpyUldpbHhPNG1TaHJFLVZ2NUJCUUkyRnh5akpFQWoxZjBrTjFmejJwVERvalpYQm1maW03U0huSzBxNEQ3d2Q5NFk5MDJ3Nk02N2JqRGZGRFNuakNDME9SZw?oc=5",
-      "asOf": "2027-01-01T02:59:14+00:00"
     },
     {
       "title": "博道基金莫泰山：以3年维度考量，A股加美债或是不错的组合 - 证券时报",
@@ -491,7 +492,7 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/850901",
-        "retrievedAt": "2027-01-01T11:55:21.591535+08:00",
+        "retrievedAt": "2027-01-01T12:31:45.648577+08:00",
         "sha256": "95e63d42d5e3d226e5e60390f75a051d2ade0149345c7b93549f5002dab069c5",
         "paragraphCount": 13,
         "excerpt": "岁序更替，浦江生辉。迎着2027年的第一缕晨光，上海证券报向每一位读者、向万千市场参与者与建设者，致以诚挚的新年问候！"
@@ -503,7 +504,22 @@
       "published": "2027-01-01T10:07:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/850902",
-      "evidenceLevel": "headline-only"
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850902",
+        "retrievedAt": "2027-01-01T12:31:45.648577+08:00",
+        "sha256": "bc48195af37cacec8d68c695253cd4e34cdbd1ef0d95b74bd458ca8af0096af8",
+        "paragraphCount": 16,
+        "excerpt": "当地时间2026年12月31日，美股三大指数全线收跌，盘中一度均跌超1%，连跌四个交易日；美联储2026年12月会议纪要释放鹰派信号，叠加AI安全事件持续发酵等因素影响，英伟达、AMD、美光科技等芯片股普遍承压。"
+      }
+    },
+    {
+      "event": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问 - 新华网",
+      "published": "2027-01-01T04:05:29+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZnJNdEpyeFItVkE5OXI5MFZHeDZ6Sk1aRi1ObGNNMWo3SGVuYk9RMzdsSFZsaDgtMXBIM2RSdmYtRm12aW5aNk5Velg5X00weWhMRkVxaHB1YTgwRzA5dzJLVkdwMnJHQ05qZ2h5dk9iRkQxWlM0TE52T1pwejQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问 - 新华网"
     },
     {
       "event": "“看五十年的中国就来深圳”看的是什么丨2027开年系列评论① - 新华网",
@@ -528,14 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90MEhtZzRybDBjbnpwMC1yM3RGcHJlR2YwRFkwclFHdU9HNkJia0UwQ0JvSmw3UmRIQzhwLV9zM3ZZVjhCY0xrb0M3ZldYRXNmNzRnMlFjeGk5eDAtQTZkMUNUaGp5TWJ6dkpWNE1jd1VKbWY5ejZ2MmpwN1ZFM1U?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方 - 新华网"
-    },
-    {
-      "event": "2027，茅台敬未来可期 - 新华网",
-      "published": "2027-01-01T02:59:14+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTUswZkpROVhGa2d4cHBRVU1aRDc1LVRnVUtocUZldWN3dUI1NHpyUldpbHhPNG1TaHJFLVZ2NUJCUUkyRnh5akpFQWoxZjBrTjFmejJwVERvalpYQm1maW03U0huSzBxNEQ3d2Q5NFk5MDJ3Nk02N2JqRGZGRFNuakNDME9SZw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "2027，茅台敬未来可期 - 新华网"
     },
     {
       "event": "博道基金莫泰山：以3年维度考量，A股加美债或是不错的组合 - 证券时报",
@@ -565,7 +573,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
       "article: ValueError",
       "article: ValueError"
     ]
