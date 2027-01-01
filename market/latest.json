@@ -1,28 +1,28 @@
 {
   "schema": "market_quotes_v1",
-  "collected_at_bjt": "2026-12-31T23:44:46+08:00",
+  "collected_at_bjt": "2027-01-01T15:51:36+08:00",
   "market_phase_by_clock": "outside_session",
   "quality": "ok",
   "total_symbols": 13,
   "quotes": [
     {
       "symbol": "sz159562",
-      "name": "黄金股ETF华夏",
+      "name": "黄金股",
       "price": 1.739,
       "previous_close": 1.688,
       "open": 1.678,
       "high": 1.751,
       "low": 1.663,
       "change_percent": 3.0213,
-      "volume_lots": 887196.0,
-      "turnover_cny": 151750000.0,
-      "quote_time": "2026-12-31T16:14:30+08:00",
-      "source": "tencent",
-      "age_seconds_at_collection": 27016,
+      "volume_lots": 887195.82,
+      "turnover_cny": 151747147.48,
+      "quote_time": "2026-12-31T16:29:30+08:00",
+      "source": "sina",
+      "age_seconds_at_collection": 84126,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
-        "source": "sina"
+        "source": "tencent"
       }
     },
     {
@@ -38,7 +38,7 @@
       "turnover_cny": 3958380000.0,
       "quote_time": "2026-12-31T16:14:41+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 27005,
+      "age_seconds_at_collection": 85015,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -48,42 +48,34 @@
     {
       "symbol": "sh000001",
       "name": "上证指数",
-      "price": 3610.97,
-      "previous_close": 3583.57,
-      "open": 3578.37,
-      "high": 3616.71,
-      "low": 3577.32,
-      "change_percent": 0.7646,
-      "volume_lots": 449202503.0,
-      "turnover_cny": 604121510000.0,
-      "quote_time": "2026-12-31T16:14:27+08:00",
-      "source": "tencent",
-      "age_seconds_at_collection": 27019,
-      "quality": "single_source",
-      "comparison": {
-        "status": "secondary_too_old",
-        "source": "sina"
-      }
+      "price": 3610.9718,
+      "previous_close": 3583.5685,
+      "open": 3578.366,
+      "high": 3616.709,
+      "low": 3577.3204,
+      "change_percent": 0.7647,
+      "volume_lots": 4492025.03,
+      "turnover_cny": 604121509221.0,
+      "quote_time": "2026-12-31T16:19:58+08:00",
+      "source": "sina",
+      "age_seconds_at_collection": 84698,
+      "quality": "cross_checked"
     },
     {
       "symbol": "sh000300",
       "name": "沪深300",
-      "price": 3985.8,
-      "previous_close": 3950.52,
-      "open": 3944.17,
-      "high": 3991.66,
-      "low": 3943.57,
+      "price": 3985.7973,
+      "previous_close": 3950.5201,
+      "open": 3944.1655,
+      "high": 3991.6645,
+      "low": 3943.5668,
       "change_percent": 0.893,
-      "volume_lots": 186943728.0,
-      "turnover_cny": 384789920000.0,
-      "quote_time": "2026-12-31T16:14:09+08:00",
-      "source": "tencent",
-      "age_seconds_at_collection": 27037,
-      "quality": "single_source",
-      "comparison": {
-        "status": "secondary_too_old",
-        "source": "sina"
-      }
+      "volume_lots": 1869437.28,
+      "turnover_cny": 384789924847.0,
+      "quote_time": "2026-12-31T16:19:40+08:00",
+      "source": "sina",
+      "age_seconds_at_collection": 84716,
+      "quality": "cross_checked"
     },
     {
       "symbol": "sz399001",
@@ -98,7 +90,7 @@
       "turnover_cny": 705260470000.0,
       "quote_time": "2026-12-31T16:14:48+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 26998,
+      "age_seconds_at_collection": 85008,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -118,7 +110,7 @@
       "turnover_cny": 310225270000.0,
       "quote_time": "2026-12-31T16:14:03+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 27043,
+      "age_seconds_at_collection": 85053,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -138,7 +130,7 @@
       "turnover_cny": 20628510000.0,
       "quote_time": "2026-12-31T16:14:44+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 27002,
+      "age_seconds_at_collection": 85012,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -158,7 +150,7 @@
       "turnover_cny": 1331590000.0,
       "quote_time": "2026-12-31T16:14:47+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 26999,
+      "age_seconds_at_collection": 85009,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -178,7 +170,7 @@
       "turnover_cny": 386210000.0,
       "quote_time": "2026-12-31T16:14:53+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 26993,
+      "age_seconds_at_collection": 85003,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -198,7 +190,7 @@
       "turnover_cny": 735110000.0,
       "quote_time": "2026-12-31T16:14:41+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 27005,
+      "age_seconds_at_collection": 85015,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -218,7 +210,7 @@
       "turnover_cny": 6833490000.0,
       "quote_time": "2026-12-31T16:14:58+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 26988,
+      "age_seconds_at_collection": 84998,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -238,7 +230,7 @@
       "turnover_cny": 291200000.0,
       "quote_time": "2026-12-31T16:14:50+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 26996,
+      "age_seconds_at_collection": 85006,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -258,7 +250,7 @@
       "turnover_cny": 570130000.0,
       "quote_time": "2026-12-31T16:14:48+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 26998,
+      "age_seconds_at_collection": 85008,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
