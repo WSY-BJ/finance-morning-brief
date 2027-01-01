@@ -1,7 +1,7 @@
 {
   "schema": "market_quotes_v1",
-  "collected_at_bjt": "2027-01-01T15:51:36+08:00",
-  "market_phase_by_clock": "outside_session",
+  "collected_at_bjt": "2027-01-02T00:08:47+08:00",
+  "market_phase_by_clock": "weekend",
   "quality": "ok",
   "total_symbols": 13,
   "quotes": [
@@ -18,7 +18,7 @@
       "turnover_cny": 151747147.48,
       "quote_time": "2026-12-31T16:29:30+08:00",
       "source": "sina",
-      "age_seconds_at_collection": 84126,
+      "age_seconds_at_collection": 113957,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -38,7 +38,7 @@
       "turnover_cny": 3958380000.0,
       "quote_time": "2026-12-31T16:14:41+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85015,
+      "age_seconds_at_collection": 114846,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -58,7 +58,7 @@
       "turnover_cny": 604121509221.0,
       "quote_time": "2026-12-31T16:19:58+08:00",
       "source": "sina",
-      "age_seconds_at_collection": 84698,
+      "age_seconds_at_collection": 114529,
       "quality": "cross_checked"
     },
     {
@@ -74,7 +74,7 @@
       "turnover_cny": 384789924847.0,
       "quote_time": "2026-12-31T16:19:40+08:00",
       "source": "sina",
-      "age_seconds_at_collection": 84716,
+      "age_seconds_at_collection": 114547,
       "quality": "cross_checked"
     },
     {
@@ -90,7 +90,7 @@
       "turnover_cny": 705260470000.0,
       "quote_time": "2026-12-31T16:14:48+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85008,
+      "age_seconds_at_collection": 114839,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -110,7 +110,7 @@
       "turnover_cny": 310225270000.0,
       "quote_time": "2026-12-31T16:14:03+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85053,
+      "age_seconds_at_collection": 114884,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -130,7 +130,7 @@
       "turnover_cny": 20628510000.0,
       "quote_time": "2026-12-31T16:14:44+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85012,
+      "age_seconds_at_collection": 114843,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -150,7 +150,7 @@
       "turnover_cny": 1331590000.0,
       "quote_time": "2026-12-31T16:14:47+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85009,
+      "age_seconds_at_collection": 114840,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -170,7 +170,7 @@
       "turnover_cny": 386210000.0,
       "quote_time": "2026-12-31T16:14:53+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85003,
+      "age_seconds_at_collection": 114834,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -190,7 +190,7 @@
       "turnover_cny": 735110000.0,
       "quote_time": "2026-12-31T16:14:41+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85015,
+      "age_seconds_at_collection": 114846,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -210,7 +210,7 @@
       "turnover_cny": 6833490000.0,
       "quote_time": "2026-12-31T16:14:58+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 84998,
+      "age_seconds_at_collection": 114829,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -230,7 +230,7 @@
       "turnover_cny": 291200000.0,
       "quote_time": "2026-12-31T16:14:50+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85006,
+      "age_seconds_at_collection": 114837,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
@@ -250,7 +250,7 @@
       "turnover_cny": 570130000.0,
       "quote_time": "2026-12-31T16:14:48+08:00",
       "source": "tencent",
-      "age_seconds_at_collection": 85008,
+      "age_seconds_at_collection": 114839,
       "quality": "single_source",
       "comparison": {
         "status": "secondary_too_old",
