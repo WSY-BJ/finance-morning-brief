@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2027-01-01",
-  "date": "更新于北京时间 2027-01-01 12:31",
+  "date": "更新于北京时间 2027-01-01 14:33",
   "reportDate": "2027-01-01",
-  "updatedAt": "2027-01-01T12:31:45+08:00",
+  "updatedAt": "2027-01-01T14:33:53+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,6 +21,18 @@
       "blocks": [
         {
           "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-31：7,265.61 点；较 2026-12-30 变化 -65.83 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
           "paragraphs": [],
@@ -28,18 +40,6 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "标普 500 指数",
-          "summary": "2026-12-30：7,331.44 点；较 2026-12-29 变化 -61.96 点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
             }
           ]
         },
@@ -108,9 +108,9 @@
         {
           "type": "explainer",
           "title": "美元指数 DXY",
-          "summary": "107.00 点；变化 +0.19 点",
+          "summary": "107.44 点；变化 +0.44 点",
           "paragraphs": [
-            "观测日 2026-12-30；前值 106.81（2026-12-29）；来源：Yahoo Finance。"
+            "观测日 2026-12-31；前值 107.00（2026-12-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -122,9 +122,9 @@
         {
           "type": "explainer",
           "title": "标普 500 指数",
-          "summary": "7,331.44 点；变化 -61.96 点",
+          "summary": "7,265.61 点；变化 -65.83 点",
           "paragraphs": [
-            "观测日 2026-12-30；前值 7,393.40（2026-12-29）；来源：Yahoo Finance。"
+            "观测日 2026-12-31；前值 7,331.44（2026-12-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -136,9 +136,9 @@
         {
           "type": "explainer",
           "title": "纳斯达克综合指数",
-          "summary": "24,729.82 点；变化 -206.51 点",
+          "summary": "24,493.17 点；变化 -236.65 点",
           "paragraphs": [
-            "观测日 2026-12-30；前值 24,936.33（2026-12-29）；来源：Yahoo Finance。"
+            "观测日 2026-12-31；前值 24,729.82（2026-12-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,16 +177,31 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "我国2026年电影总票房超341亿元",
+          "title": "北交所打新规则拟调整：网上申购需1万元市值，中签后再缴款",
           "summary": "",
           "paragraphs": [
-            "发布时间：2027-01-01T10:28:00+08:00；来源：国家电影局。",
+            "发布时间：2027-01-01T12:33:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850906"
+              "url": "https://www.cnstock.com/commonDetail/850913"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T12:32:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/850916"
             }
           ]
         },
@@ -207,33 +222,91 @@
         },
         {
           "type": "explainer",
+          "title": "我国2026年电影总票房超341亿元",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T10:28:00+08:00；来源：国家电影局。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/850906"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "新年献词｜去往算法触及不到的深处",
           "summary": "",
           "paragraphs": [
             "发布时间：2027-01-01T10:07:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：岁序更替，浦江生辉。迎着2027年的第一缕晨光，上海证券报向每一位读者、向万千市场参与者与建设者，致以诚挚的新年问候！"
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/850901"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "美股连跌四日",
+          "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2027-01-01T10:07:00+08:00；来源：上海证券报·中国证券网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：当地时间2026年12月31日，美股三大指数全线收跌，盘中一度均跌超1%，连跌四个交易日；美联储2026年12月会议纪要释放鹰派信号，叠加AI安全事件持续发酵等因素影响，英伟达、AMD、美光科技等芯片股普遍承压。"
+            "发布时间：2027-01-01T05:58:21+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
-              "title": "新闻原文",
-              "url": "https://www.cnstock.com/commonDetail/850902"
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nUzlPTVJrTGNPT2gyc2o5STdGYnRtQjVGaVlDcU9JZ25yMy0yZVh4dm92em96WkFSb0VXaGtPOEVfZm9WSmlmd21vdkRTM3diY3pUZjBDcnU3el96WGdQLWkwaTBrYVZFaUVUS01yZ2xCa3FvVTBJaGZkdVNldw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "三家商业航天企业，恢复IPO审核 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T05:46:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42MEppZ3ZjOUxRYUpSUFBFM3NncWM0RWlPb3JtX0RQM2FXSGg2M2xpM29kY1c0eHFZeHVldDdYNEVRS0taU3ZLRDdKSFR2WnQ3RFZzdFc0eE9rUzV5?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T05:35:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXejlLRWVhdHgtQnpSSmU3OFA1ZzVBc2ZVbnlyazBwUW1Kd01uSjRYTGNma2pUMW40WlBGMEpZY0FkUGx4cUhYb1RCbzVXSF81Wm5uLVFvWk5WNG5t?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "RCEP生效五周年激活区域经济新动能 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T05:12:03+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HUnVzVkpoYTI5TmhNdmF1SWVLTFhtUmVrUE1CbHlYbmUxREhUUUNTUjNlOU0wcWl0UzhYcjE4bW94dDFKYm5IZWVTbEpQZEpfMEZnZ19XOElFSms3U3FKa1JjNERlM1NaOXBkbzFEcURNZDE4N2YyUGdLM1ZKUQ?oc=5"
             }
           ]
         },
@@ -249,81 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZnJNdEpyeFItVkE5OXI5MFZHeDZ6Sk1aRi1ObGNNMWo3SGVuYk9RMzdsSFZsaDgtMXBIM2RSdmYtRm12aW5aNk5Velg5X00weWhMRkVxaHB1YTgwRzA5dzJLVkdwMnJHQ05qZ2h5dk9iRkQxWlM0TE52T1pwejQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "“看五十年的中国就来深圳”看的是什么丨2027开年系列评论① - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-01T03:16:39+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUtBWGdJYnpOcnU0OEF1eVdMMUJDQlR3WGF1Umlwd0hHbE5UYnBpY01ONjlqS0dpazUwVzdoXzN1Z1FVUllrVloyS2pIYnljZTN5VHEzQUZUeDQybU9jQ1FJcldudmp3cEtKbjAyMnhKb3F2SWhnSzFwNjJ1b2l0Z0tZaw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华视点丨一线听心声 启新向未来 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-01T03:10:20+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFQW9CZkg1LW1aYVkwSnpiOEplU3gwU2ZuRnU3RDVNYTNOMGJKcUhwSGN2Q0FVYmNXZ3hOUm9TendCaWZzbGZ2NnlLYkhCUHkyVk16S3RKdi1PZHlOcXUwNHpGV2VFWjg3UWE2WV9WcV9RRzYzYWtR?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-01T03:00:00+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90MEhtZzRybDBjbnpwMC1yM3RGcHJlR2YwRFkwclFHdU9HNkJia0UwQ0JvSmw3UmRIQzhwLV9zM3ZZVjhCY0xrb0M3ZldYRXNmNzRnMlFjeGk5eDAtQTZkMUNUaGp5TWJ6dkpWNE1jd1VKbWY5ejZ2MmpwN1ZFM1U?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "博道基金莫泰山：以3年维度考量，A股加美债或是不错的组合 - 证券时报",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-01T02:59:00+00:00；来源：证券时报。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5YmNXdGRtRzR6ZXVsUF9sTTVQbTM0b1plblk5NU1IZVJITkI3eHJLb0VneEZBS2doaEl1ZXlTTjVQUUtXWG5SZ1hhVGEyTUZSel9ub2IwaUUtR19W?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华鲜报丨告别百万元定价 “抗癌针”医保支付新标准落地实施 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-01T02:57:19+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SMVlpbXhrY3NZZHg1azRKeGpwWWlvYVlCZWdnOTZ1Q2RVLUpMMGVYY2czV19Pc2hvYjNqei1ZZ182ZDYwbGo2SzJsM0NGZWZHVjc3WHBQTXozUnVycTdIeE1NOE1mUEhpV09MNkdKTFN6b1BSTDkw?oc=5"
             }
           ]
         }
@@ -355,7 +353,7 @@
           "title": "情景分析",
           "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
           "paragraphs": [
-            "本期实例：标普 500 指数，2026-12-29 前值 7393.3999，2026-12-30 现值 7331.4399，变化 -61.9600。",
+            "本期实例：标普 500 指数，2026-12-30 前值 7331.4399，2026-12-31 现值 7265.6099，变化 -65.8301。",
             "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
           ],
           "links": []
@@ -381,9 +379,14 @@
   ],
   "sources": [
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-29"
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-31"
     },
     {
       "title": "美元兑人民币 · Yahoo Finance",
@@ -391,19 +394,9 @@
       "asOf": "2026-12-31"
     },
     {
-      "title": "纳斯达克综合指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "asOf": "2026-12-30"
-    },
-    {
       "title": "标普 500 指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-30"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "asOf": "2026-12-30"
+      "asOf": "2026-12-31"
     },
     {
       "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
@@ -411,18 +404,33 @@
       "asOf": "2026-12-30"
     },
     {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-29"
+    },
+    {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "asOf": "2026-12-30"
     },
     {
-      "title": "我国2026年电影总票房超341亿元",
-      "url": "https://www.cnstock.com/commonDetail/850906",
-      "asOf": "2027-01-01T10:28:00+08:00"
+      "title": "北交所打新规则拟调整：网上申购需1万元市值，中签后再缴款",
+      "url": "https://www.cnstock.com/commonDetail/850913",
+      "asOf": "2027-01-01T12:33:00+08:00"
+    },
+    {
+      "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+      "url": "https://www.cnstock.com/commonDetail/850916",
+      "asOf": "2027-01-01T12:32:00+08:00"
     },
     {
       "title": "美国白宫宣布对加拿大乘用车加征关税",
       "url": "https://www.cnstock.com/commonDetail/850905",
+      "asOf": "2027-01-01T10:28:00+08:00"
+    },
+    {
+      "title": "我国2026年电影总票房超341亿元",
+      "url": "https://www.cnstock.com/commonDetail/850906",
       "asOf": "2027-01-01T10:28:00+08:00"
     },
     {
@@ -431,48 +439,46 @@
       "asOf": "2027-01-01T10:07:00+08:00"
     },
     {
-      "title": "美股连跌四日",
-      "url": "https://www.cnstock.com/commonDetail/850902",
-      "asOf": "2027-01-01T10:07:00+08:00"
+      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nUzlPTVJrTGNPT2gyc2o5STdGYnRtQjVGaVlDcU9JZ25yMy0yZVh4dm92em96WkFSb0VXaGtPOEVfZm9WSmlmd21vdkRTM3diY3pUZjBDcnU3el96WGdQLWkwaTBrYVZFaUVUS01yZ2xCa3FvVTBJaGZkdVNldw?oc=5",
+      "asOf": "2027-01-01T05:58:21+00:00"
+    },
+    {
+      "title": "三家商业航天企业，恢复IPO审核 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42MEppZ3ZjOUxRYUpSUFBFM3NncWM0RWlPb3JtX0RQM2FXSGg2M2xpM29kY1c0eHFZeHVldDdYNEVRS0taU3ZLRDdKSFR2WnQ3RFZzdFc0eE9rUzV5?oc=5",
+      "asOf": "2027-01-01T05:46:00+00:00"
+    },
+    {
+      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXejlLRWVhdHgtQnpSSmU3OFA1ZzVBc2ZVbnlyazBwUW1Kd01uSjRYTGNma2pUMW40WlBGMEpZY0FkUGx4cUhYb1RCbzVXSF81Wm5uLVFvWk5WNG5t?oc=5",
+      "asOf": "2027-01-01T05:35:00+00:00"
+    },
+    {
+      "title": "RCEP生效五周年激活区域经济新动能 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HUnVzVkpoYTI5TmhNdmF1SWVLTFhtUmVrUE1CbHlYbmUxREhUUUNTUjNlOU0wcWl0UzhYcjE4bW94dDFKYm5IZWVTbEpQZEpfMEZnZ19XOElFSms3U3FKa1JjNERlM1NaOXBkbzFEcURNZDE4N2YyUGdLM1ZKUQ?oc=5",
+      "asOf": "2027-01-01T05:12:03+00:00"
     },
     {
       "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZnJNdEpyeFItVkE5OXI5MFZHeDZ6Sk1aRi1ObGNNMWo3SGVuYk9RMzdsSFZsaDgtMXBIM2RSdmYtRm12aW5aNk5Velg5X00weWhMRkVxaHB1YTgwRzA5dzJLVkdwMnJHQ05qZ2h5dk9iRkQxWlM0TE52T1pwejQ?oc=5",
       "asOf": "2027-01-01T04:05:29+00:00"
-    },
-    {
-      "title": "“看五十年的中国就来深圳”看的是什么丨2027开年系列评论① - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUtBWGdJYnpOcnU0OEF1eVdMMUJDQlR3WGF1Umlwd0hHbE5UYnBpY01ONjlqS0dpazUwVzdoXzN1Z1FVUllrVloyS2pIYnljZTN5VHEzQUZUeDQybU9jQ1FJcldudmp3cEtKbjAyMnhKb3F2SWhnSzFwNjJ1b2l0Z0tZaw?oc=5",
-      "asOf": "2027-01-01T03:16:39+00:00"
-    },
-    {
-      "title": "新华视点丨一线听心声 启新向未来 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFQW9CZkg1LW1aYVkwSnpiOEplU3gwU2ZuRnU3RDVNYTNOMGJKcUhwSGN2Q0FVYmNXZ3hOUm9TendCaWZzbGZ2NnlLYkhCUHkyVk16S3RKdi1PZHlOcXUwNHpGV2VFWjg3UWE2WV9WcV9RRzYzYWtR?oc=5",
-      "asOf": "2027-01-01T03:10:20+00:00"
-    },
-    {
-      "title": "我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90MEhtZzRybDBjbnpwMC1yM3RGcHJlR2YwRFkwclFHdU9HNkJia0UwQ0JvSmw3UmRIQzhwLV9zM3ZZVjhCY0xrb0M3ZldYRXNmNzRnMlFjeGk5eDAtQTZkMUNUaGp5TWJ6dkpWNE1jd1VKbWY5ejZ2MmpwN1ZFM1U?oc=5",
-      "asOf": "2027-01-01T03:00:00+00:00"
-    },
-    {
-      "title": "博道基金莫泰山：以3年维度考量，A股加美债或是不错的组合 - 证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5YmNXdGRtRzR6ZXVsUF9sTTVQbTM0b1plblk5NU1IZVJITkI3eHJLb0VneEZBS2doaEl1ZXlTTjVQUUtXWG5SZ1hhVGEyTUZSel9ub2IwaUUtR19W?oc=5",
-      "asOf": "2027-01-01T02:59:00+00:00"
-    },
-    {
-      "title": "新华鲜报丨告别百万元定价 “抗癌针”医保支付新标准落地实施 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SMVlpbXhrY3NZZHg1azRKeGpwWWlvYVlCZWdnOTZ1Q2RVLUpMMGVYY2czV19Pc2hvYjNqei1ZZ182ZDYwbGo2SzJsM0NGZWZHVjc3WHBQTXozUnVycTdIeE1NOE1mUEhpV09MNkdKTFN6b1BSTDkw?oc=5",
-      "asOf": "2027-01-01T02:57:19+00:00"
     }
   ],
   "events": [
     {
-      "event": "我国2026年电影总票房超341亿元",
-      "originalTitle": "我国2026年电影总票房超341亿元",
-      "published": "2027-01-01T10:28:00+08:00",
-      "publisher": "国家电影局",
-      "url": "https://www.cnstock.com/commonDetail/850906",
+      "event": "北交所打新规则拟调整：网上申购需1万元市值，中签后再缴款",
+      "originalTitle": "北交所打新规则拟调整：网上申购需1万元市值，中签后再缴款",
+      "published": "2027-01-01T12:33:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850913",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+      "originalTitle": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+      "published": "2027-01-01T12:32:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850916",
       "evidenceLevel": "headline-only"
     },
     {
@@ -484,34 +490,52 @@
       "evidenceLevel": "headline-only"
     },
     {
+      "event": "我国2026年电影总票房超341亿元",
+      "originalTitle": "我国2026年电影总票房超341亿元",
+      "published": "2027-01-01T10:28:00+08:00",
+      "publisher": "国家电影局",
+      "url": "https://www.cnstock.com/commonDetail/850906",
+      "evidenceLevel": "headline-only"
+    },
+    {
       "event": "新年献词｜去往算法触及不到的深处",
       "originalTitle": "新年献词｜去往算法触及不到的深处",
       "published": "2027-01-01T10:07:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/850901",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850901",
-        "retrievedAt": "2027-01-01T12:31:45.648577+08:00",
-        "sha256": "95e63d42d5e3d226e5e60390f75a051d2ade0149345c7b93549f5002dab069c5",
-        "paragraphCount": 13,
-        "excerpt": "岁序更替，浦江生辉。迎着2027年的第一缕晨光，上海证券报向每一位读者、向万千市场参与者与建设者，致以诚挚的新年问候！"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "美股连跌四日",
-      "originalTitle": "美股连跌四日",
-      "published": "2027-01-01T10:07:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/850902",
+      "event": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法 - 新华网",
+      "published": "2027-01-01T05:58:21+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nUzlPTVJrTGNPT2gyc2o5STdGYnRtQjVGaVlDcU9JZ25yMy0yZVh4dm92em96WkFSb0VXaGtPOEVfZm9WSmlmd21vdkRTM3diY3pUZjBDcnU3el96WGdQLWkwaTBrYVZFaUVUS01yZ2xCa3FvVTBJaGZkdVNldw?oc=5",
       "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850902",
-        "retrievedAt": "2027-01-01T12:31:45.648577+08:00",
-        "sha256": "bc48195af37cacec8d68c695253cd4e34cdbd1ef0d95b74bd458ca8af0096af8",
-        "paragraphCount": 16,
-        "excerpt": "当地时间2026年12月31日，美股三大指数全线收跌，盘中一度均跌超1%，连跌四个交易日；美联储2026年12月会议纪要释放鹰派信号，叠加AI安全事件持续发酵等因素影响，英伟达、AMD、美光科技等芯片股普遍承压。"
-      }
+      "originalTitle": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法 - 新华网"
+    },
+    {
+      "event": "三家商业航天企业，恢复IPO审核 - 证券时报",
+      "published": "2027-01-01T05:46:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42MEppZ3ZjOUxRYUpSUFBFM3NncWM0RWlPb3JtX0RQM2FXSGg2M2xpM29kY1c0eHFZeHVldDdYNEVRS0taU3ZLRDdKSFR2WnQ3RFZzdFc0eE9rUzV5?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "三家商业航天企业，恢复IPO审核 - 证券时报"
+    },
+    {
+      "event": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法 - 证券时报",
+      "published": "2027-01-01T05:35:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXejlLRWVhdHgtQnpSSmU3OFA1ZzVBc2ZVbnlyazBwUW1Kd01uSjRYTGNma2pUMW40WlBGMEpZY0FkUGx4cUhYb1RCbzVXSF81Wm5uLVFvWk5WNG5t?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法 - 证券时报"
+    },
+    {
+      "event": "RCEP生效五周年激活区域经济新动能 - 新华网",
+      "published": "2027-01-01T05:12:03+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HUnVzVkpoYTI5TmhNdmF1SWVLTFhtUmVrUE1CbHlYbmUxREhUUUNTUjNlOU0wcWl0UzhYcjE4bW94dDFKYm5IZWVTbEpQZEpfMEZnZ19XOElFSms3U3FKa1JjNERlM1NaOXBkbzFEcURNZDE4N2YyUGdLM1ZKUQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "RCEP生效五周年激活区域经济新动能 - 新华网"
     },
     {
       "event": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问 - 新华网",
@@ -520,46 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZnJNdEpyeFItVkE5OXI5MFZHeDZ6Sk1aRi1ObGNNMWo3SGVuYk9RMzdsSFZsaDgtMXBIM2RSdmYtRm12aW5aNk5Velg5X00weWhMRkVxaHB1YTgwRzA5dzJLVkdwMnJHQ05qZ2h5dk9iRkQxWlM0TE52T1pwejQ?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问 - 新华网"
-    },
-    {
-      "event": "“看五十年的中国就来深圳”看的是什么丨2027开年系列评论① - 新华网",
-      "published": "2027-01-01T03:16:39+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUtBWGdJYnpOcnU0OEF1eVdMMUJDQlR3WGF1Umlwd0hHbE5UYnBpY01ONjlqS0dpazUwVzdoXzN1Z1FVUllrVloyS2pIYnljZTN5VHEzQUZUeDQybU9jQ1FJcldudmp3cEtKbjAyMnhKb3F2SWhnSzFwNjJ1b2l0Z0tZaw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "“看五十年的中国就来深圳”看的是什么丨2027开年系列评论① - 新华网"
-    },
-    {
-      "event": "新华视点丨一线听心声 启新向未来 - 新华网",
-      "published": "2027-01-01T03:10:20+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFQW9CZkg1LW1aYVkwSnpiOEplU3gwU2ZuRnU3RDVNYTNOMGJKcUhwSGN2Q0FVYmNXZ3hOUm9TendCaWZzbGZ2NnlLYkhCUHkyVk16S3RKdi1PZHlOcXUwNHpGV2VFWjg3UWE2WV9WcV9RRzYzYWtR?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华视点丨一线听心声 启新向未来 - 新华网"
-    },
-    {
-      "event": "我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方 - 新华网",
-      "published": "2027-01-01T03:00:00+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90MEhtZzRybDBjbnpwMC1yM3RGcHJlR2YwRFkwclFHdU9HNkJia0UwQ0JvSmw3UmRIQzhwLV9zM3ZZVjhCY0xrb0M3ZldYRXNmNzRnMlFjeGk5eDAtQTZkMUNUaGp5TWJ6dkpWNE1jd1VKbWY5ejZ2MmpwN1ZFM1U?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方 - 新华网"
-    },
-    {
-      "event": "博道基金莫泰山：以3年维度考量，A股加美债或是不错的组合 - 证券时报",
-      "published": "2027-01-01T02:59:00+00:00",
-      "publisher": "证券时报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5YmNXdGRtRzR6ZXVsUF9sTTVQbTM0b1plblk5NU1IZVJITkI3eHJLb0VneEZBS2doaEl1ZXlTTjVQUUtXWG5SZ1hhVGEyTUZSel9ub2IwaUUtR19W?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "博道基金莫泰山：以3年维度考量，A股加美债或是不错的组合 - 证券时报"
-    },
-    {
-      "event": "新华鲜报丨告别百万元定价 “抗癌针”医保支付新标准落地实施 - 新华网",
-      "published": "2027-01-01T02:57:19+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SMVlpbXhrY3NZZHg1azRKeGpwWWlvYVlCZWdnOTZ1Q2RVLUpMMGVYY2czV19Pc2hvYjNqei1ZZ182ZDYwbGo2SzJsM0NGZWZHVjc3WHBQTXozUnVycTdIeE1NOE1mUEhpV09MNkdKTFN6b1BSTDkw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华鲜报丨告别百万元定价 “抗癌针”医保支付新标准落地实施 - 新华网"
     }
   ],
   "quality": {
@@ -573,6 +557,9 @@
       "gold"
     ],
     "unavailableNewsSources": [
+      "article: ValueError",
+      "article: ValueError",
+      "article: ValueError",
       "article: ValueError",
       "article: ValueError"
     ]
