@@ -1,15 +1,15 @@
 {
-  "edition": "财经晨报 · 2026-12-31",
-  "date": "更新于北京时间 2026-12-31 20:20",
-  "reportDate": "2026-12-31",
-  "updatedAt": "2026-12-31T20:20:29+08:00",
+  "edition": "财经晨报 · 2027-01-01",
+  "date": "更新于北京时间 2027-01-01 09:53",
+  "reportDate": "2027-01-01",
+  "updatedAt": "2027-01-01T09:53:50+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
   "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
   "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
   "notification": {
-    "title": "2026-12-31 财经资料（待核验）",
+    "title": "2027-01-01 财经资料（待核验）",
     "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
   },
   "pages": [
@@ -21,13 +21,13 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-30：5.06 %；较 2026-12-29 变化 -0.01 个百分点。",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -45,13 +45,13 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-30：5.06 %；较 2026-12-29 变化 -0.01 个百分点。",
           "paragraphs": [],
           "links": [
             {
               "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+              "url": "https://fred.stlouisfed.org/series/DGS10"
             }
           ]
         }
@@ -82,12 +82,12 @@
           "title": "美国 2 年期国债收益率",
           "summary": "4.83 %；变化 -0.02 个百分点",
           "paragraphs": [
-            "观测日 2026-12-30；前值 4.85（2026-12-29）；来源：美国财政部。"
+            "观测日 2026-12-30；前值 4.85（2026-12-29）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DGS2"
             }
           ]
         },
@@ -96,12 +96,12 @@
           "title": "美国 10 年期国债收益率",
           "summary": "5.06 %；变化 -0.01 个百分点",
           "paragraphs": [
-            "观测日 2026-12-30；前值 5.07（2026-12-29）；来源：美国财政部。"
+            "观测日 2026-12-30；前值 5.07（2026-12-29）；来源：FRED / 原始发布机构。"
           ],
           "links": [
             {
               "title": "原始数据与口径",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+              "url": "https://fred.stlouisfed.org/series/DGS10"
             }
           ]
         },
@@ -152,7 +152,7 @@
           "title": "美元兑人民币",
           "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
           "paragraphs": [
-            "观测日 2026-12-30；前值 6.7052（2026-12-29）；来源：Yahoo Finance。"
+            "观测日 2026-12-31；前值 6.7052（2026-12-30）；来源：Yahoo Finance。"
           ],
           "links": [
             {
@@ -177,151 +177,151 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "国家主席习近平发表二〇二七年新年贺词",
+          "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T19:17:00+08:00；来源：新华社。",
+            "发布时间：2027-01-01T01:03:53+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850689"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVDRmUDdjZlZPTFZ1cjJEYmFhX0o3NkpmLXQtVVpXdnNQOG4tTjZ2aEQtSDMwc2RfTVV0alMyb0g3X0VDa1BMZFRpeDNSNVA4eENvakdScGp6SmVEWlQzSDE2SjlRXzA3NDNFQURadXRBQnBhQUpn?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "航天智造：拟约2.46亿元底价挂牌转让两家子公司股权",
+          "title": "特朗普任命环保署署长兼任美常驻联合国代理代表 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T17:07:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2027-01-01T01:03:38+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850498"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0RFZBY29TR3NhbkF2VkQ2Qm5XelhZVmZTZXhpSDZ2b1I3ODJ3d0x0UV9aOElsT3ZKemNBX2xwbFJzX3gyQ2xkdjZPdnQ2R19zWkpZZkxuVjZLMG53NmVMUVBaNDRfUDlNbkcxekl4TE94Q21xN2dZRUY2cTNhZw?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "ST天山：2024年年报虚增利润 公司及两高管被深交所通报批评",
+          "title": "元旦，他们的“朋友圈”只有两个字：战位 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T17:07:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2027-01-01T01:00:00+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850495"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VR1ZmSEROZ29LcWxMQklIdktCQUVscnRabV84dGJ5WEU3eG8xM3NQbjRrbWRBMkVRT0ZCTTBtNFcyWnVOaW5vOUZ0LU10b3dRN2RRVl9nQ0lhUDJiMTUzUzNELThVal8wQWlEQklCVGJXM3VwVDdwVjJTX0x2SFU?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "易事特：董事及独董因非本公司事项各被中国证监会处罚50万元",
+          "title": "循势2027：调适变量，收获时间的复利丨证券时报新年献词 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T17:07:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2027-01-01T00:18:00+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850497"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xMXNxV19LaF9td0ZENDlMUWRuRzFHeXdsU0xHUmM5V1pOdmFtYmowQk5jRHlUaVdITDVwV1V4cG9sWEVoeFJ6NGY1WHZSNDFsWmtMSnFJU3JqU3hN?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "外交部：中方对美方有关法案强烈不满、坚决反对",
+          "title": "B205 信息披露Disclosure - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T15:25:00+08:00；来源：新华社。",
+            "发布时间：2027-01-01T00:09:18+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850472"
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vX3VCMlF1c2JtekZ2T2x4Z0paMmdaMzhZZmQyMmRuM1FzcEV0RHhGQnRHNnRnQ2xHSmRMUjhWaUdvd3BkVFppanJfaExZbm1EUk1uR2tmOFVkOHlid0gwMDVmeVNwNDZ2VFE?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社权威快报｜2027年全国两会召开时间公布",
+          "title": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T15:14:00+08:00；来源：新华社。",
+            "发布时间：2026-12-31T23:40:54+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850464"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NMkd6N2FhNGxNYmVfQUhjNDUzcm5HanNRWTdLNU0xdnNwNm56dE96Wmg4NmRTay1QeHo0LTdtZVhiMDZMMFlrcUZwaTNwamV4T2EyY3lqcHV2ZkdjRjlpbk90elY4V2NBY0xtamUzbzhVMmhvcC1zRDBzYUZudw?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "新华社权威快报｜三部金融领域重要法律完成制定修改",
+          "title": "刚果（金）政府与反政府联盟同意人道主义停火 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T15:10:00+08:00；来源：新华社。",
+            "发布时间：2026-12-31T23:28:56+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850459"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxdS1VbDl0VnJJOGIzRDQzYm00cjVMYnJvUlowMWRRRjlvRHVETjRUaXNIMnZlWms4T0Y5UVJtNlh4eHFzbWg4cmFCRW0yTVNQSzBQLWpMZVNJYWEtajd2TGUwOWtwejNBM0ltTjNqZFF4TDlVMEZr?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "国际随笔丨一辆老爷车，半部古巴求存史 - 新华网",
+          "title": "伊朗称捣毁一涉摩萨德武器走私网络 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T12:11:28+00:00；来源：新华网。",
+            "发布时间：2026-12-31T22:46:20+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZjhTNG90bW1zR001ZWhiOGZPZVRQWk9Cb3RVQ2c1RTdoYnFfRE1jV1lSZFVuWjhHU2hfRGZtemdvemkwVmZGd3JEdWVfR1hremJUb2ZZYmhmbk9NZk9HQ25tdE90V1JhSGtSbHMzbDQ4Vm42anNEcHN2VWNDTEk?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmcnRVOVpyclVBS3NjaG5jX1N5MHpyU0V5ZFIwem9Ld2ZzcE1VT3RnZ3FMTlVJT2ZwZU9lckV5eTVSWGdxdk9KTF9UR3lqZldEdlpSSFZJMmtWSEZVN0ZEV2JuTEdIUW5SVkdmT1htS3p5ZEJKMjFsb1JYZ3Ezdw?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "中东战地手记丨守护和平近半世纪——写在“蓝盔”离开黎南之际 - 新华网",
+          "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T12:09:04+00:00；来源：新华网。",
+            "发布时间：2026-12-31T22:40:56+00:00；来源：证券时报。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tekxPd01ZZUV1eUxsQ0lPcXBGczk1MVlkRUFwYi1pS09BSjFIcnczUXBJTUJPbWlEcmRsZW1SNFljYWx2V3JuMHIzbHJZQkJ6Vzh0UXhVOE9yMzFxUE9lUUFjRUVmc1RtdFY1bll6V1JmTE9vWWFydDlaVUE2eUk?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "一则消息，铜价飙涨",
+          "title": "深科达：已斥资5099.5440万元回购约116.99万股股份",
           "summary": "",
           "paragraphs": [
-            "发布时间：2026-12-31T11:51:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2026-12-31T22:37:00+08:00；来源：上海证券报·中国证券网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://www.cnstock.com/commonDetail/850404"
+              "url": "https://www.cnstock.com/commonDetail/850704"
             }
           ]
         }
@@ -345,7 +345,7 @@
     {
       "id": "lesson",
       "eyebrow": "05 · 每日一课",
-      "title": "第 84 课：情景分析",
+      "title": "第 85 课：情景分析",
       "lead": "按日期推进；先认识数据，再学习定价和风险。",
       "blocks": [
         {
@@ -379,13 +379,18 @@
   ],
   "sources": [
     {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-30"
     },
     {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-30"
     },
     {
@@ -394,155 +399,150 @@
       "asOf": "2026-12-30"
     },
     {
-      "title": "美国 10 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
       "asOf": "2026-12-30"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
       "asOf": "2026-12-30"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-29"
+      "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVDRmUDdjZlZPTFZ1cjJEYmFhX0o3NkpmLXQtVVpXdnNQOG4tTjZ2aEQtSDMwc2RfTVV0alMyb0g3X0VDa1BMZFRpeDNSNVA4eENvakdScGp6SmVEWlQzSDE2SjlRXzA3NDNFQURadXRBQnBhQUpn?oc=5",
+      "asOf": "2027-01-01T01:03:53+00:00"
     },
     {
-      "title": "美国 2 年期国债收益率 · 美国财政部",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-      "asOf": "2026-12-30"
+      "title": "特朗普任命环保署署长兼任美常驻联合国代理代表 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0RFZBY29TR3NhbkF2VkQ2Qm5XelhZVmZTZXhpSDZ2b1I3ODJ3d0x0UV9aOElsT3ZKemNBX2xwbFJzX3gyQ2xkdjZPdnQ2R19zWkpZZkxuVjZLMG53NmVMUVBaNDRfUDlNbkcxekl4TE94Q21xN2dZRUY2cTNhZw?oc=5",
+      "asOf": "2027-01-01T01:03:38+00:00"
     },
     {
-      "title": "国家主席习近平发表二〇二七年新年贺词",
-      "url": "https://www.cnstock.com/commonDetail/850689",
-      "asOf": "2026-12-31T19:17:00+08:00"
+      "title": "元旦，他们的“朋友圈”只有两个字：战位 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VR1ZmSEROZ29LcWxMQklIdktCQUVscnRabV84dGJ5WEU3eG8xM3NQbjRrbWRBMkVRT0ZCTTBtNFcyWnVOaW5vOUZ0LU10b3dRN2RRVl9nQ0lhUDJiMTUzUzNELThVal8wQWlEQklCVGJXM3VwVDdwVjJTX0x2SFU?oc=5",
+      "asOf": "2027-01-01T01:00:00+00:00"
     },
     {
-      "title": "航天智造：拟约2.46亿元底价挂牌转让两家子公司股权",
-      "url": "https://www.cnstock.com/commonDetail/850498",
-      "asOf": "2026-12-31T17:07:00+08:00"
+      "title": "循势2027：调适变量，收获时间的复利丨证券时报新年献词 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xMXNxV19LaF9td0ZENDlMUWRuRzFHeXdsU0xHUmM5V1pOdmFtYmowQk5jRHlUaVdITDVwV1V4cG9sWEVoeFJ6NGY1WHZSNDFsWmtMSnFJU3JqU3hN?oc=5",
+      "asOf": "2027-01-01T00:18:00+00:00"
     },
     {
-      "title": "ST天山：2024年年报虚增利润 公司及两高管被深交所通报批评",
-      "url": "https://www.cnstock.com/commonDetail/850495",
-      "asOf": "2026-12-31T17:07:00+08:00"
+      "title": "B205 信息披露Disclosure - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vX3VCMlF1c2JtekZ2T2x4Z0paMmdaMzhZZmQyMmRuM1FzcEV0RHhGQnRHNnRnQ2xHSmRMUjhWaUdvd3BkVFppanJfaExZbm1EUk1uR2tmOFVkOHlid0gwMDVmeVNwNDZ2VFE?oc=5",
+      "asOf": "2027-01-01T00:09:18+00:00"
     },
     {
-      "title": "易事特：董事及独董因非本公司事项各被中国证监会处罚50万元",
-      "url": "https://www.cnstock.com/commonDetail/850497",
-      "asOf": "2026-12-31T17:07:00+08:00"
+      "title": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NMkd6N2FhNGxNYmVfQUhjNDUzcm5HanNRWTdLNU0xdnNwNm56dE96Wmg4NmRTay1QeHo0LTdtZVhiMDZMMFlrcUZwaTNwamV4T2EyY3lqcHV2ZkdjRjlpbk90elY4V2NBY0xtamUzbzhVMmhvcC1zRDBzYUZudw?oc=5",
+      "asOf": "2026-12-31T23:40:54+00:00"
     },
     {
-      "title": "外交部：中方对美方有关法案强烈不满、坚决反对",
-      "url": "https://www.cnstock.com/commonDetail/850472",
-      "asOf": "2026-12-31T15:25:00+08:00"
+      "title": "刚果（金）政府与反政府联盟同意人道主义停火 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxdS1VbDl0VnJJOGIzRDQzYm00cjVMYnJvUlowMWRRRjlvRHVETjRUaXNIMnZlWms4T0Y5UVJtNlh4eHFzbWg4cmFCRW0yTVNQSzBQLWpMZVNJYWEtajd2TGUwOWtwejNBM0ltTjNqZFF4TDlVMEZr?oc=5",
+      "asOf": "2026-12-31T23:28:56+00:00"
     },
     {
-      "title": "新华社权威快报｜2027年全国两会召开时间公布",
-      "url": "https://www.cnstock.com/commonDetail/850464",
-      "asOf": "2026-12-31T15:14:00+08:00"
+      "title": "伊朗称捣毁一涉摩萨德武器走私网络 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmcnRVOVpyclVBS3NjaG5jX1N5MHpyU0V5ZFIwem9Ld2ZzcE1VT3RnZ3FMTlVJT2ZwZU9lckV5eTVSWGdxdk9KTF9UR3lqZldEdlpSSFZJMmtWSEZVN0ZEV2JuTEdIUW5SVkdmT1htS3p5ZEJKMjFsb1JYZ3Ezdw?oc=5",
+      "asOf": "2026-12-31T22:46:20+00:00"
     },
     {
-      "title": "新华社权威快报｜三部金融领域重要法律完成制定修改",
-      "url": "https://www.cnstock.com/commonDetail/850459",
-      "asOf": "2026-12-31T15:10:00+08:00"
+      "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
+      "asOf": "2026-12-31T22:40:56+00:00"
     },
     {
-      "title": "国际随笔丨一辆老爷车，半部古巴求存史 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZjhTNG90bW1zR001ZWhiOGZPZVRQWk9Cb3RVQ2c1RTdoYnFfRE1jV1lSZFVuWjhHU2hfRGZtemdvemkwVmZGd3JEdWVfR1hremJUb2ZZYmhmbk9NZk9HQ25tdE90V1JhSGtSbHMzbDQ4Vm42anNEcHN2VWNDTEk?oc=5",
-      "asOf": "2026-12-31T12:11:28+00:00"
-    },
-    {
-      "title": "中东战地手记丨守护和平近半世纪——写在“蓝盔”离开黎南之际 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tekxPd01ZZUV1eUxsQ0lPcXBGczk1MVlkRUFwYi1pS09BSjFIcnczUXBJTUJPbWlEcmRsZW1SNFljYWx2V3JuMHIzbHJZQkJ6Vzh0UXhVOE9yMzFxUE9lUUFjRUVmc1RtdFY1bll6V1JmTE9vWWFydDlaVUE2eUk?oc=5",
-      "asOf": "2026-12-31T12:09:04+00:00"
-    },
-    {
-      "title": "一则消息，铜价飙涨",
-      "url": "https://www.cnstock.com/commonDetail/850404",
-      "asOf": "2026-12-31T11:51:00+08:00"
+      "title": "深科达：已斥资5099.5440万元回购约116.99万股股份",
+      "url": "https://www.cnstock.com/commonDetail/850704",
+      "asOf": "2026-12-31T22:37:00+08:00"
     }
   ],
   "events": [
     {
-      "event": "国家主席习近平发表二〇二七年新年贺词",
-      "originalTitle": "国家主席习近平发表二〇二七年新年贺词",
-      "published": "2026-12-31T19:17:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/850689",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "航天智造：拟约2.46亿元底价挂牌转让两家子公司股权",
-      "originalTitle": "航天智造：拟约2.46亿元底价挂牌转让两家子公司股权",
-      "published": "2026-12-31T17:07:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/850498",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "ST天山：2024年年报虚增利润 公司及两高管被深交所通报批评",
-      "originalTitle": "ST天山：2024年年报虚增利润 公司及两高管被深交所通报批评",
-      "published": "2026-12-31T17:07:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/850495",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "易事特：董事及独董因非本公司事项各被中国证监会处罚50万元",
-      "originalTitle": "易事特：董事及独董因非本公司事项各被中国证监会处罚50万元",
-      "published": "2026-12-31T17:07:00+08:00",
-      "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/850497",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "外交部：中方对美方有关法案强烈不满、坚决反对",
-      "originalTitle": "外交部：中方对美方有关法案强烈不满、坚决反对",
-      "published": "2026-12-31T15:25:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/850472",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "新华社权威快报｜2027年全国两会召开时间公布",
-      "originalTitle": "新华社权威快报｜2027年全国两会召开时间公布",
-      "published": "2026-12-31T15:14:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/850464",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "新华社权威快报｜三部金融领域重要法律完成制定修改",
-      "originalTitle": "新华社权威快报｜三部金融领域重要法律完成制定修改",
-      "published": "2026-12-31T15:10:00+08:00",
-      "publisher": "新华社",
-      "url": "https://www.cnstock.com/commonDetail/850459",
-      "evidenceLevel": "headline-only"
-    },
-    {
-      "event": "国际随笔丨一辆老爷车，半部古巴求存史 - 新华网",
-      "published": "2026-12-31T12:11:28+00:00",
+      "event": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 - 新华网",
+      "published": "2027-01-01T01:03:53+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZjhTNG90bW1zR001ZWhiOGZPZVRQWk9Cb3RVQ2c1RTdoYnFfRE1jV1lSZFVuWjhHU2hfRGZtemdvemkwVmZGd3JEdWVfR1hremJUb2ZZYmhmbk9NZk9HQ25tdE90V1JhSGtSbHMzbDQ4Vm42anNEcHN2VWNDTEk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVDRmUDdjZlZPTFZ1cjJEYmFhX0o3NkpmLXQtVVpXdnNQOG4tTjZ2aEQtSDMwc2RfTVV0alMyb0g3X0VDa1BMZFRpeDNSNVA4eENvakdScGp6SmVEWlQzSDE2SjlRXzA3NDNFQURadXRBQnBhQUpn?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "国际随笔丨一辆老爷车，半部古巴求存史 - 新华网"
+      "originalTitle": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 - 新华网"
     },
     {
-      "event": "中东战地手记丨守护和平近半世纪——写在“蓝盔”离开黎南之际 - 新华网",
-      "published": "2026-12-31T12:09:04+00:00",
+      "event": "特朗普任命环保署署长兼任美常驻联合国代理代表 - 新华网",
+      "published": "2027-01-01T01:03:38+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tekxPd01ZZUV1eUxsQ0lPcXBGczk1MVlkRUFwYi1pS09BSjFIcnczUXBJTUJPbWlEcmRsZW1SNFljYWx2V3JuMHIzbHJZQkJ6Vzh0UXhVOE9yMzFxUE9lUUFjRUVmc1RtdFY1bll6V1JmTE9vWWFydDlaVUE2eUk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0RFZBY29TR3NhbkF2VkQ2Qm5XelhZVmZTZXhpSDZ2b1I3ODJ3d0x0UV9aOElsT3ZKemNBX2xwbFJzX3gyQ2xkdjZPdnQ2R19zWkpZZkxuVjZLMG53NmVMUVBaNDRfUDlNbkcxekl4TE94Q21xN2dZRUY2cTNhZw?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "中东战地手记丨守护和平近半世纪——写在“蓝盔”离开黎南之际 - 新华网"
+      "originalTitle": "特朗普任命环保署署长兼任美常驻联合国代理代表 - 新华网"
     },
     {
-      "event": "一则消息，铜价飙涨",
-      "originalTitle": "一则消息，铜价飙涨",
-      "published": "2026-12-31T11:51:00+08:00",
+      "event": "元旦，他们的“朋友圈”只有两个字：战位 - 新华网",
+      "published": "2027-01-01T01:00:00+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VR1ZmSEROZ29LcWxMQklIdktCQUVscnRabV84dGJ5WEU3eG8xM3NQbjRrbWRBMkVRT0ZCTTBtNFcyWnVOaW5vOUZ0LU10b3dRN2RRVl9nQ0lhUDJiMTUzUzNELThVal8wQWlEQklCVGJXM3VwVDdwVjJTX0x2SFU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "元旦，他们的“朋友圈”只有两个字：战位 - 新华网"
+    },
+    {
+      "event": "循势2027：调适变量，收获时间的复利丨证券时报新年献词 - 证券时报",
+      "published": "2027-01-01T00:18:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xMXNxV19LaF9td0ZENDlMUWRuRzFHeXdsU0xHUmM5V1pOdmFtYmowQk5jRHlUaVdITDVwV1V4cG9sWEVoeFJ6NGY1WHZSNDFsWmtMSnFJU3JqU3hN?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "循势2027：调适变量，收获时间的复利丨证券时报新年献词 - 证券时报"
+    },
+    {
+      "event": "B205 信息披露Disclosure - 证券时报",
+      "published": "2027-01-01T00:09:18+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vX3VCMlF1c2JtekZ2T2x4Z0paMmdaMzhZZmQyMmRuM1FzcEV0RHhGQnRHNnRnQ2xHSmRMUjhWaUdvd3BkVFppanJfaExZbm1EUk1uR2tmOFVkOHlid0gwMDVmeVNwNDZ2VFE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "B205 信息披露Disclosure - 证券时报"
+    },
+    {
+      "event": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡 - 新华网",
+      "published": "2026-12-31T23:40:54+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NMkd6N2FhNGxNYmVfQUhjNDUzcm5HanNRWTdLNU0xdnNwNm56dE96Wmg4NmRTay1QeHo0LTdtZVhiMDZMMFlrcUZwaTNwamV4T2EyY3lqcHV2ZkdjRjlpbk90elY4V2NBY0xtamUzbzhVMmhvcC1zRDBzYUZudw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡 - 新华网"
+    },
+    {
+      "event": "刚果（金）政府与反政府联盟同意人道主义停火 - 新华网",
+      "published": "2026-12-31T23:28:56+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxdS1VbDl0VnJJOGIzRDQzYm00cjVMYnJvUlowMWRRRjlvRHVETjRUaXNIMnZlWms4T0Y5UVJtNlh4eHFzbWg4cmFCRW0yTVNQSzBQLWpMZVNJYWEtajd2TGUwOWtwejNBM0ltTjNqZFF4TDlVMEZr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "刚果（金）政府与反政府联盟同意人道主义停火 - 新华网"
+    },
+    {
+      "event": "伊朗称捣毁一涉摩萨德武器走私网络 - 新华网",
+      "published": "2026-12-31T22:46:20+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmcnRVOVpyclVBS3NjaG5jX1N5MHpyU0V5ZFIwem9Ld2ZzcE1VT3RnZ3FMTlVJT2ZwZU9lckV5eTVSWGdxdk9KTF9UR3lqZldEdlpSSFZJMmtWSEZVN0ZEV2JuTEdIUW5SVkdmT1htS3p5ZEJKMjFsb1JYZ3Ezdw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "伊朗称捣毁一涉摩萨德武器走私网络 - 新华网"
+    },
+    {
+      "event": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+      "published": "2026-12-31T22:40:56+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报"
+    },
+    {
+      "event": "深科达：已斥资5099.5440万元回购约116.99万股股份",
+      "originalTitle": "深科达：已斥资5099.5440万元回购约116.99万股股份",
+      "published": "2026-12-31T22:37:00+08:00",
       "publisher": "上海证券报·中国证券网",
-      "url": "https://www.cnstock.com/commonDetail/850404",
+      "url": "https://www.cnstock.com/commonDetail/850704",
       "evidenceLevel": "headline-only"
     }
   ],
@@ -557,13 +557,6 @@
       "gold"
     ],
     "unavailableNewsSources": [
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
-      "article: ValueError",
       "article: ValueError"
     ]
   }

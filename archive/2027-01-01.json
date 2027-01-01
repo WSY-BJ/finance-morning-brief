@@ -1,0 +1,563 @@
+{
+  "edition": "财经晨报 · 2027-01-01",
+  "date": "更新于北京时间 2027-01-01 09:53",
+  "reportDate": "2027-01-01",
+  "updatedAt": "2027-01-01T09:53:50+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2027-01-01 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-30：7,331.44 点；较 2026-12-29 变化 -61.96 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-30：5.06 %；较 2026-12-29 变化 -0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DGS10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "88.09 美元/桶；变化 -2.02 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-29；前值 90.11（2026-12-24）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.83 %；变化 -0.02 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-30；前值 4.85（2026-12-29）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DGS2"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.06 %；变化 -0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-30；前值 5.07（2026-12-29）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DGS10"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "107.00 点；变化 +0.19 点",
+          "paragraphs": [
+            "观测日 2026-12-30；前值 106.81（2026-12-29）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,331.44 点；变化 -61.96 点",
+          "paragraphs": [
+            "观测日 2026-12-30；前值 7,393.40（2026-12-29）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,729.82 点；变化 -206.51 点",
+          "paragraphs": [
+            "观测日 2026-12-30；前值 24,936.33（2026-12-29）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-31；前值 6.7052（2026-12-30）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T01:03:53+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVDRmUDdjZlZPTFZ1cjJEYmFhX0o3NkpmLXQtVVpXdnNQOG4tTjZ2aEQtSDMwc2RfTVV0alMyb0g3X0VDa1BMZFRpeDNSNVA4eENvakdScGp6SmVEWlQzSDE2SjlRXzA3NDNFQURadXRBQnBhQUpn?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "特朗普任命环保署署长兼任美常驻联合国代理代表 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T01:03:38+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0RFZBY29TR3NhbkF2VkQ2Qm5XelhZVmZTZXhpSDZ2b1I3ODJ3d0x0UV9aOElsT3ZKemNBX2xwbFJzX3gyQ2xkdjZPdnQ2R19zWkpZZkxuVjZLMG53NmVMUVBaNDRfUDlNbkcxekl4TE94Q21xN2dZRUY2cTNhZw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "元旦，他们的“朋友圈”只有两个字：战位 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T01:00:00+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VR1ZmSEROZ29LcWxMQklIdktCQUVscnRabV84dGJ5WEU3eG8xM3NQbjRrbWRBMkVRT0ZCTTBtNFcyWnVOaW5vOUZ0LU10b3dRN2RRVl9nQ0lhUDJiMTUzUzNELThVal8wQWlEQklCVGJXM3VwVDdwVjJTX0x2SFU?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "循势2027：调适变量，收获时间的复利丨证券时报新年献词 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T00:18:00+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xMXNxV19LaF9td0ZENDlMUWRuRzFHeXdsU0xHUmM5V1pOdmFtYmowQk5jRHlUaVdITDVwV1V4cG9sWEVoeFJ6NGY1WHZSNDFsWmtMSnFJU3JqU3hN?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "B205 信息披露Disclosure - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-01T00:09:18+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vX3VCMlF1c2JtekZ2T2x4Z0paMmdaMzhZZmQyMmRuM1FzcEV0RHhGQnRHNnRnQ2xHSmRMUjhWaUdvd3BkVFppanJfaExZbm1EUk1uR2tmOFVkOHlid0gwMDVmeVNwNDZ2VFE?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-31T23:40:54+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NMkd6N2FhNGxNYmVfQUhjNDUzcm5HanNRWTdLNU0xdnNwNm56dE96Wmg4NmRTay1QeHo0LTdtZVhiMDZMMFlrcUZwaTNwamV4T2EyY3lqcHV2ZkdjRjlpbk90elY4V2NBY0xtamUzbzhVMmhvcC1zRDBzYUZudw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "刚果（金）政府与反政府联盟同意人道主义停火 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-31T23:28:56+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxdS1VbDl0VnJJOGIzRDQzYm00cjVMYnJvUlowMWRRRjlvRHVETjRUaXNIMnZlWms4T0Y5UVJtNlh4eHFzbWg4cmFCRW0yTVNQSzBQLWpMZVNJYWEtajd2TGUwOWtwejNBM0ltTjNqZFF4TDlVMEZr?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "伊朗称捣毁一涉摩萨德武器走私网络 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-31T22:46:20+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmcnRVOVpyclVBS3NjaG5jX1N5MHpyU0V5ZFIwem9Ld2ZzcE1VT3RnZ3FMTlVJT2ZwZU9lckV5eTVSWGdxdk9KTF9UR3lqZldEdlpSSFZJMmtWSEZVN0ZEV2JuTEdIUW5SVkdmT1htS3p5ZEJKMjFsb1JYZ3Ezdw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-31T22:40:56+00:00；来源：证券时报。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "深科达：已斥资5099.5440万元回购约116.99万股股份",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2026-12-31T22:37:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/850704"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 85 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-29 前值 7393.3999，2026-12-30 现值 7331.4399，变化 -61.9600。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVDRmUDdjZlZPTFZ1cjJEYmFhX0o3NkpmLXQtVVpXdnNQOG4tTjZ2aEQtSDMwc2RfTVV0alMyb0g3X0VDa1BMZFRpeDNSNVA4eENvakdScGp6SmVEWlQzSDE2SjlRXzA3NDNFQURadXRBQnBhQUpn?oc=5",
+      "asOf": "2027-01-01T01:03:53+00:00"
+    },
+    {
+      "title": "特朗普任命环保署署长兼任美常驻联合国代理代表 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0RFZBY29TR3NhbkF2VkQ2Qm5XelhZVmZTZXhpSDZ2b1I3ODJ3d0x0UV9aOElsT3ZKemNBX2xwbFJzX3gyQ2xkdjZPdnQ2R19zWkpZZkxuVjZLMG53NmVMUVBaNDRfUDlNbkcxekl4TE94Q21xN2dZRUY2cTNhZw?oc=5",
+      "asOf": "2027-01-01T01:03:38+00:00"
+    },
+    {
+      "title": "元旦，他们的“朋友圈”只有两个字：战位 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VR1ZmSEROZ29LcWxMQklIdktCQUVscnRabV84dGJ5WEU3eG8xM3NQbjRrbWRBMkVRT0ZCTTBtNFcyWnVOaW5vOUZ0LU10b3dRN2RRVl9nQ0lhUDJiMTUzUzNELThVal8wQWlEQklCVGJXM3VwVDdwVjJTX0x2SFU?oc=5",
+      "asOf": "2027-01-01T01:00:00+00:00"
+    },
+    {
+      "title": "循势2027：调适变量，收获时间的复利丨证券时报新年献词 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xMXNxV19LaF9td0ZENDlMUWRuRzFHeXdsU0xHUmM5V1pOdmFtYmowQk5jRHlUaVdITDVwV1V4cG9sWEVoeFJ6NGY1WHZSNDFsWmtMSnFJU3JqU3hN?oc=5",
+      "asOf": "2027-01-01T00:18:00+00:00"
+    },
+    {
+      "title": "B205 信息披露Disclosure - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vX3VCMlF1c2JtekZ2T2x4Z0paMmdaMzhZZmQyMmRuM1FzcEV0RHhGQnRHNnRnQ2xHSmRMUjhWaUdvd3BkVFppanJfaExZbm1EUk1uR2tmOFVkOHlid0gwMDVmeVNwNDZ2VFE?oc=5",
+      "asOf": "2027-01-01T00:09:18+00:00"
+    },
+    {
+      "title": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NMkd6N2FhNGxNYmVfQUhjNDUzcm5HanNRWTdLNU0xdnNwNm56dE96Wmg4NmRTay1QeHo0LTdtZVhiMDZMMFlrcUZwaTNwamV4T2EyY3lqcHV2ZkdjRjlpbk90elY4V2NBY0xtamUzbzhVMmhvcC1zRDBzYUZudw?oc=5",
+      "asOf": "2026-12-31T23:40:54+00:00"
+    },
+    {
+      "title": "刚果（金）政府与反政府联盟同意人道主义停火 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxdS1VbDl0VnJJOGIzRDQzYm00cjVMYnJvUlowMWRRRjlvRHVETjRUaXNIMnZlWms4T0Y5UVJtNlh4eHFzbWg4cmFCRW0yTVNQSzBQLWpMZVNJYWEtajd2TGUwOWtwejNBM0ltTjNqZFF4TDlVMEZr?oc=5",
+      "asOf": "2026-12-31T23:28:56+00:00"
+    },
+    {
+      "title": "伊朗称捣毁一涉摩萨德武器走私网络 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmcnRVOVpyclVBS3NjaG5jX1N5MHpyU0V5ZFIwem9Ld2ZzcE1VT3RnZ3FMTlVJT2ZwZU9lckV5eTVSWGdxdk9KTF9UR3lqZldEdlpSSFZJMmtWSEZVN0ZEV2JuTEdIUW5SVkdmT1htS3p5ZEJKMjFsb1JYZ3Ezdw?oc=5",
+      "asOf": "2026-12-31T22:46:20+00:00"
+    },
+    {
+      "title": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
+      "asOf": "2026-12-31T22:40:56+00:00"
+    },
+    {
+      "title": "深科达：已斥资5099.5440万元回购约116.99万股股份",
+      "url": "https://www.cnstock.com/commonDetail/850704",
+      "asOf": "2026-12-31T22:37:00+08:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 - 新华网",
+      "published": "2027-01-01T01:03:53+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVDRmUDdjZlZPTFZ1cjJEYmFhX0o3NkpmLXQtVVpXdnNQOG4tTjZ2aEQtSDMwc2RfTVV0alMyb0g3X0VDa1BMZFRpeDNSNVA4eENvakdScGp6SmVEWlQzSDE2SjlRXzA3NDNFQURadXRBQnBhQUpn?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》 - 新华网"
+    },
+    {
+      "event": "特朗普任命环保署署长兼任美常驻联合国代理代表 - 新华网",
+      "published": "2027-01-01T01:03:38+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0RFZBY29TR3NhbkF2VkQ2Qm5XelhZVmZTZXhpSDZ2b1I3ODJ3d0x0UV9aOElsT3ZKemNBX2xwbFJzX3gyQ2xkdjZPdnQ2R19zWkpZZkxuVjZLMG53NmVMUVBaNDRfUDlNbkcxekl4TE94Q21xN2dZRUY2cTNhZw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "特朗普任命环保署署长兼任美常驻联合国代理代表 - 新华网"
+    },
+    {
+      "event": "元旦，他们的“朋友圈”只有两个字：战位 - 新华网",
+      "published": "2027-01-01T01:00:00+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VR1ZmSEROZ29LcWxMQklIdktCQUVscnRabV84dGJ5WEU3eG8xM3NQbjRrbWRBMkVRT0ZCTTBtNFcyWnVOaW5vOUZ0LU10b3dRN2RRVl9nQ0lhUDJiMTUzUzNELThVal8wQWlEQklCVGJXM3VwVDdwVjJTX0x2SFU?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "元旦，他们的“朋友圈”只有两个字：战位 - 新华网"
+    },
+    {
+      "event": "循势2027：调适变量，收获时间的复利丨证券时报新年献词 - 证券时报",
+      "published": "2027-01-01T00:18:00+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xMXNxV19LaF9td0ZENDlMUWRuRzFHeXdsU0xHUmM5V1pOdmFtYmowQk5jRHlUaVdITDVwV1V4cG9sWEVoeFJ6NGY1WHZSNDFsWmtMSnFJU3JqU3hN?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "循势2027：调适变量，收获时间的复利丨证券时报新年献词 - 证券时报"
+    },
+    {
+      "event": "B205 信息披露Disclosure - 证券时报",
+      "published": "2027-01-01T00:09:18+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vX3VCMlF1c2JtekZ2T2x4Z0paMmdaMzhZZmQyMmRuM1FzcEV0RHhGQnRHNnRnQ2xHSmRMUjhWaUdvd3BkVFppanJfaExZbm1EUk1uR2tmOFVkOHlid0gwMDVmeVNwNDZ2VFE?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "B205 信息披露Disclosure - 证券时报"
+    },
+    {
+      "event": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡 - 新华网",
+      "published": "2026-12-31T23:40:54+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NMkd6N2FhNGxNYmVfQUhjNDUzcm5HanNRWTdLNU0xdnNwNm56dE96Wmg4NmRTay1QeHo0LTdtZVhiMDZMMFlrcUZwaTNwamV4T2EyY3lqcHV2ZkdjRjlpbk90elY4V2NBY0xtamUzbzhVMmhvcC1zRDBzYUZudw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "胡塞武装媒体：沙特空袭也门塞利夫港致4人死亡 - 新华网"
+    },
+    {
+      "event": "刚果（金）政府与反政府联盟同意人道主义停火 - 新华网",
+      "published": "2026-12-31T23:28:56+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxdS1VbDl0VnJJOGIzRDQzYm00cjVMYnJvUlowMWRRRjlvRHVETjRUaXNIMnZlWms4T0Y5UVJtNlh4eHFzbWg4cmFCRW0yTVNQSzBQLWpMZVNJYWEtajd2TGUwOWtwejNBM0ltTjNqZFF4TDlVMEZr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "刚果（金）政府与反政府联盟同意人道主义停火 - 新华网"
+    },
+    {
+      "event": "伊朗称捣毁一涉摩萨德武器走私网络 - 新华网",
+      "published": "2026-12-31T22:46:20+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmcnRVOVpyclVBS3NjaG5jX1N5MHpyU0V5ZFIwem9Ld2ZzcE1VT3RnZ3FMTlVJT2ZwZU9lckV5eTVSWGdxdk9KTF9UR3lqZldEdlpSSFZJMmtWSEZVN0ZEV2JuTEdIUW5SVkdmT1htS3p5ZEJKMjFsb1JYZ3Ezdw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "伊朗称捣毁一涉摩萨德武器走私网络 - 新华网"
+    },
+    {
+      "event": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报",
+      "published": "2026-12-31T22:40:56+00:00",
+      "publisher": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80VWZIbENORVJ4czFiaWw0NTNGM1pUY2NkblhoZWxTZ2JaWExvM2ZyaDdjRklhbUVxeFNFTS1GZlI2OEVXdTBZTGViSk1WZU85Zm1ETDVtVkN2ODlk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国贸促会：10月份全球经贸摩擦指数较上月小幅回升 - 证券时报"
+    },
+    {
+      "event": "深科达：已斥资5099.5440万元回购约116.99万股股份",
+      "originalTitle": "深科达：已斥资5099.5440万元回购约116.99万股股份",
+      "published": "2026-12-31T22:37:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850704",
+      "evidenceLevel": "headline-only"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": [
+      "article: ValueError"
+    ]
+  }
+}
