@@ -1,0 +1,561 @@
+{
+  "edition": "财经晨报 · 2027-01-02",
+  "date": "更新于北京时间 2027-01-02 09:58",
+  "reportDate": "2027-01-02",
+  "updatedAt": "2027-01-02T09:58:17+08:00",
+  "status": "published",
+  "generatorVersion": 3,
+  "title": "财经资料（待核验）",
+  "subtitle": "市场数据 · 中文新闻 · 企业利润 · 每日一课",
+  "intro": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索",
+  "notification": {
+    "title": "2027-01-02 财经资料（待核验）",
+    "summary": "7 项市场数据 · 0 条正文审核事件 · 10 条待核验线索"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "eyebrow": "01 · 市场主线",
+      "title": "今天最重要的市场主线",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "2026-12-31：7,265.61 点；较 2026-12-30 变化 -65.83 点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-30：5.06 %；较 2026-12-29 变化 -0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DGS10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "eyebrow": "02 · 市场数据",
+      "title": "关键市场数据",
+      "lead": "逐项提供日期、前值、变化和来源；期货与现货分开。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "88.09 美元/桶；变化 -2.02 美元/桶",
+          "paragraphs": [
+            "观测日 2026-12-29；前值 90.11（2026-12-24）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 2 年期国债收益率",
+          "summary": "4.83 %；变化 -0.02 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-30；前值 4.85（2026-12-29）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DGS2"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "5.06 %；变化 -0.01 个百分点",
+          "paragraphs": [
+            "观测日 2026-12-30；前值 5.07（2026-12-29）；来源：FRED / 原始发布机构。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://fred.stlouisfed.org/series/DGS10"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元指数 DXY",
+          "summary": "107.44 点；变化 +0.44 点",
+          "paragraphs": [
+            "观测日 2026-12-31；前值 107.00（2026-12-30）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "标普 500 指数",
+          "summary": "7,265.61 点；变化 -65.83 点",
+          "paragraphs": [
+            "观测日 2026-12-31；前值 7,331.44（2026-12-30）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "纳斯达克综合指数",
+          "summary": "24,493.17 点；变化 -236.65 点",
+          "paragraphs": [
+            "观测日 2026-12-31；前值 24,729.82（2026-12-30）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美元兑人民币",
+          "summary": "6.7052 人民币/美元；变化 +0.0000 人民币/美元",
+          "paragraphs": [
+            "观测日 2026-12-31；前值 6.7052（2026-12-30）；来源：Yahoo Finance。"
+          ],
+          "links": [
+            {
+              "title": "原始数据与口径",
+              "url": "https://finance.yahoo.com/quote/CNY%3DX/"
+            }
+          ]
+        },
+        {
+          "type": "notice",
+          "tone": "warning",
+          "title": "数据缺口",
+          "text": "滞后：；缺失：gold"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "eyebrow": "03 · 财经新闻",
+      "title": "过去 24 小时财经线索",
+      "lead": "仅经过正文证据核验的事件才可作为产业研究依据；其余仅供进一步查证。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "新华社记者：伊朗多地民众集会 首都德黑兰整体正常 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T01:50:51+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WLUF3a1g2ck5kaENXaTYybm9TRUswUjQyZ0dEQXZrU1NNMXZrblJkbG9JUnl1OXhqYzFKZTFaN1BJYm1VOVFCenpXQzg1UVhfSHptRlZrME5tclI0dU81QmJDdF9CYjlpdlpUZUtVVEQtZm5MdDg1ZkdjQzJqVjA?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "科威特拉响防空警报 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T01:41:16+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNYjBMNkhJRlk4UTN6TUlXcUdLWjRPSXZlY29za2U1aS1EbHpzbXh6TnpkSWtGdzJQSTRXWGxZOTVsdkpKTDFOQkM0U0Y2aER2QkpuekVmRXJIUlJMaGtjU192TnRVZ3dYM0UtRU9nQ1JGX0F4eFVNeUlHYkdyQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "以军：伊朗已向以色列发射约30枚导弹 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T01:39:14+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xUEZWVlJPLVk5Tkxhbk9Gd2ZITjdudDVqd25GVjFxUENmYUttc1RMLWVGUWRfOXlUWVBHZU4tOUM5bTFRVlVObXF3cEdmZTl4d1hfSzI5bTRzOVVpZ3hvb3g3OFJUVlZRYnItRmJVVEFZMjEyUmVoZlV4SFdDZw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "中国使馆紧急提醒在以中国公民切实加强安全防范 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T01:38:49+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDRlhYc3VRR05wY1Fmdmhkc2J1S1ZtUWtSaDNXTzZ5UzlsbmpfcllsemZkYVVMYzVnLXFrWnQ1THpnbFhIOUo5djZaYjE0RnNrb2dGbHA0LUVzZW1EVm1FVzQ1aXZVTzdHUEluaFBMVkppaXMteFNjamlyN3pZems?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "伊朗革命卫队对美以展开首轮反击行动 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T01:37:42+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhLVgtMXg3dG9GV3I4WFFja0xvVzJkMkZ5bENxYmt3Ry1QeHl0TjdvYUFpdUQzbDBkRFBGUkxSWkY1djY2MkZpTVpLdWQ0SDd3SHc1UnZRVGlkajhGOHZ5WmFwUXNrc1NJX09RQWdWVmtWcEYzM3dVTjZaWE5fRVk?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美媒：伊最高领袖地堡遭袭 美打击目标含核设施 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T01:16:24+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMG9DRjRvNkR6ZEctRHpCajM3V2lTWnJadHZod2R6TTNYOWxNNkFoMDVscHJZWDVnV1AyTG1ieWxxS0RwRnU0U2hmX212N0xSa25QVWhnOE5EcFUxS3VTNlNWYy1naDBCQWNVZExnU291SW8zTDI1ckdGaU1wUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美以袭击目标包括多名伊朗高官住宅 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T00:53:53+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iODBSc2pEQnByTXRDRGxXWVdUY29XM0F6NEVET0E0aGxpV2p6QnNNRHljX2E5bThyclQtSFgySUU2aEs2WVk2eGlKc01FUXdzNGFtWDFrTl9NMEJuRXBxSk5DRDFXMlgzcTRvVkg2WmV4d0VoNEVoN2dWMmMtZw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华社快讯：约旦首都安曼响起爆炸声 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T00:45:52+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KcmVVdWVYWUd6SUdlUE85ZzBvSVFNWmZZd2p5MlYtZGdvX1RRdndfSXJtU1lwek0yelUtNjBqRmJhTFQzYmFySkJGXzRGNVltZUdMZmdNZU5BX2ZERzJQR1J0N3EwYUg4T0lvWmwxbmdYeXFaUThCRFpqWmg3UQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "特朗普宣布对伊朗发动新一轮打击 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T00:44:02+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yTWZLYjJzemc1bGt0bE5yZ1I2OGlMdUdOOVlzVkJWXzc2aG9mMDJQMHhRZHFxNDNFOWRBVWQ2YkdVY0duZjVnNURJZzhjMEtMejJsWHJsVlRZMVF4N0VvSVk4eVBGVW90LTAyQlhXTlRYM1E3V1Jr?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "以总理称与伊朗外交“走到尽头” - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T00:41:01+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xRXlaRVQzOWVlbE9xcERuMHY4b0lleldITDBGUXVJWjVWc3ZTcXgtdXFXOFllUTBjYUdqRmx3X3JsYk5qUHM3ZkREd0xhV3ZNWmJ5UVM2Wk9aTVFJdk5sbnlndDdsN2w1Wk9BZnR4ZTh5Tk5reXZaUHdRVU5mdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "eyebrow": "04 · 产业研究",
+      "title": "产业利润增长雷达",
+      "lead": "",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "今日线索",
+          "summary": "今日暂无新增线索。",
+          "paragraphs": [],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "eyebrow": "05 · 每日一课",
+      "title": "第 86 课：情景分析",
+      "lead": "按日期推进；先认识数据，再学习定价和风险。",
+      "blocks": [
+        {
+          "type": "explainer",
+          "title": "情景分析",
+          "summary": "把销量、价格和成本分别改变，计算利润敏感度，而非给一个无条件预测。",
+          "paragraphs": [
+            "本期实例：标普 500 指数，2026-12-30 前值 7331.4399，2026-12-31 现值 7265.6099，变化 -65.8301。",
+            "利润近似 = 销量 × (售价 − 单位变动成本) − 固定成本。"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "eyebrow": "06 · 下一步",
+      "title": "接下来重点观察什么",
+      "lead": "用数据检验判断。",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "核对同一交易日的 2 年与 10 年美债收益率：区分短期政策预期和长期资金价格。",
+            "核对原油同一合约的前后价格与库存数据：判断价格变化是否有供需证据。",
+            "核对企业公告中的订单金额、交付时间和现金回款，观察收入确认能否转化为经营现金流。"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "title": "纳斯达克综合指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-31"
+    },
+    {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "新华社记者：伊朗多地民众集会 首都德黑兰整体正常 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WLUF3a1g2ck5kaENXaTYybm9TRUswUjQyZ0dEQXZrU1NNMXZrblJkbG9JUnl1OXhqYzFKZTFaN1BJYm1VOVFCenpXQzg1UVhfSHptRlZrME5tclI0dU81QmJDdF9CYjlpdlpUZUtVVEQtZm5MdDg1ZkdjQzJqVjA?oc=5",
+      "asOf": "2027-01-02T01:50:51+00:00"
+    },
+    {
+      "title": "科威特拉响防空警报 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNYjBMNkhJRlk4UTN6TUlXcUdLWjRPSXZlY29za2U1aS1EbHpzbXh6TnpkSWtGdzJQSTRXWGxZOTVsdkpKTDFOQkM0U0Y2aER2QkpuekVmRXJIUlJMaGtjU192TnRVZ3dYM0UtRU9nQ1JGX0F4eFVNeUlHYkdyQQ?oc=5",
+      "asOf": "2027-01-02T01:41:16+00:00"
+    },
+    {
+      "title": "以军：伊朗已向以色列发射约30枚导弹 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xUEZWVlJPLVk5Tkxhbk9Gd2ZITjdudDVqd25GVjFxUENmYUttc1RMLWVGUWRfOXlUWVBHZU4tOUM5bTFRVlVObXF3cEdmZTl4d1hfSzI5bTRzOVVpZ3hvb3g3OFJUVlZRYnItRmJVVEFZMjEyUmVoZlV4SFdDZw?oc=5",
+      "asOf": "2027-01-02T01:39:14+00:00"
+    },
+    {
+      "title": "中国使馆紧急提醒在以中国公民切实加强安全防范 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDRlhYc3VRR05wY1Fmdmhkc2J1S1ZtUWtSaDNXTzZ5UzlsbmpfcllsemZkYVVMYzVnLXFrWnQ1THpnbFhIOUo5djZaYjE0RnNrb2dGbHA0LUVzZW1EVm1FVzQ1aXZVTzdHUEluaFBMVkppaXMteFNjamlyN3pZems?oc=5",
+      "asOf": "2027-01-02T01:38:49+00:00"
+    },
+    {
+      "title": "伊朗革命卫队对美以展开首轮反击行动 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhLVgtMXg3dG9GV3I4WFFja0xvVzJkMkZ5bENxYmt3Ry1QeHl0TjdvYUFpdUQzbDBkRFBGUkxSWkY1djY2MkZpTVpLdWQ0SDd3SHc1UnZRVGlkajhGOHZ5WmFwUXNrc1NJX09RQWdWVmtWcEYzM3dVTjZaWE5fRVk?oc=5",
+      "asOf": "2027-01-02T01:37:42+00:00"
+    },
+    {
+      "title": "美媒：伊最高领袖地堡遭袭 美打击目标含核设施 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMG9DRjRvNkR6ZEctRHpCajM3V2lTWnJadHZod2R6TTNYOWxNNkFoMDVscHJZWDVnV1AyTG1ieWxxS0RwRnU0U2hmX212N0xSa25QVWhnOE5EcFUxS3VTNlNWYy1naDBCQWNVZExnU291SW8zTDI1ckdGaU1wUQ?oc=5",
+      "asOf": "2027-01-02T01:16:24+00:00"
+    },
+    {
+      "title": "美以袭击目标包括多名伊朗高官住宅 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iODBSc2pEQnByTXRDRGxXWVdUY29XM0F6NEVET0E0aGxpV2p6QnNNRHljX2E5bThyclQtSFgySUU2aEs2WVk2eGlKc01FUXdzNGFtWDFrTl9NMEJuRXBxSk5DRDFXMlgzcTRvVkg2WmV4d0VoNEVoN2dWMmMtZw?oc=5",
+      "asOf": "2027-01-02T00:53:53+00:00"
+    },
+    {
+      "title": "新华社快讯：约旦首都安曼响起爆炸声 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KcmVVdWVYWUd6SUdlUE85ZzBvSVFNWmZZd2p5MlYtZGdvX1RRdndfSXJtU1lwek0yelUtNjBqRmJhTFQzYmFySkJGXzRGNVltZUdMZmdNZU5BX2ZERzJQR1J0N3EwYUg4T0lvWmwxbmdYeXFaUThCRFpqWmg3UQ?oc=5",
+      "asOf": "2027-01-02T00:45:52+00:00"
+    },
+    {
+      "title": "特朗普宣布对伊朗发动新一轮打击 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yTWZLYjJzemc1bGt0bE5yZ1I2OGlMdUdOOVlzVkJWXzc2aG9mMDJQMHhRZHFxNDNFOWRBVWQ2YkdVY0duZjVnNURJZzhjMEtMejJsWHJsVlRZMVF4N0VvSVk4eVBGVW90LTAyQlhXTlRYM1E3V1Jr?oc=5",
+      "asOf": "2027-01-02T00:44:02+00:00"
+    },
+    {
+      "title": "以总理称与伊朗外交“走到尽头” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xRXlaRVQzOWVlbE9xcERuMHY4b0lleldITDBGUXVJWjVWc3ZTcXgtdXFXOFllUTBjYUdqRmx3X3JsYk5qUHM3ZkREd0xhV3ZNWmJ5UVM2Wk9aTVFJdk5sbnlndDdsN2w1Wk9BZnR4ZTh5Tk5reXZaUHdRVU5mdw?oc=5",
+      "asOf": "2027-01-02T00:41:01+00:00"
+    }
+  ],
+  "events": [
+    {
+      "event": "新华社记者：伊朗多地民众集会 首都德黑兰整体正常 - 新华网",
+      "published": "2027-01-02T01:50:51+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WLUF3a1g2ck5kaENXaTYybm9TRUswUjQyZ0dEQXZrU1NNMXZrblJkbG9JUnl1OXhqYzFKZTFaN1BJYm1VOVFCenpXQzg1UVhfSHptRlZrME5tclI0dU81QmJDdF9CYjlpdlpUZUtVVEQtZm5MdDg1ZkdjQzJqVjA?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华社记者：伊朗多地民众集会 首都德黑兰整体正常 - 新华网"
+    },
+    {
+      "event": "科威特拉响防空警报 - 新华网",
+      "published": "2027-01-02T01:41:16+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNYjBMNkhJRlk4UTN6TUlXcUdLWjRPSXZlY29za2U1aS1EbHpzbXh6TnpkSWtGdzJQSTRXWGxZOTVsdkpKTDFOQkM0U0Y2aER2QkpuekVmRXJIUlJMaGtjU192TnRVZ3dYM0UtRU9nQ1JGX0F4eFVNeUlHYkdyQQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "科威特拉响防空警报 - 新华网"
+    },
+    {
+      "event": "以军：伊朗已向以色列发射约30枚导弹 - 新华网",
+      "published": "2027-01-02T01:39:14+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xUEZWVlJPLVk5Tkxhbk9Gd2ZITjdudDVqd25GVjFxUENmYUttc1RMLWVGUWRfOXlUWVBHZU4tOUM5bTFRVlVObXF3cEdmZTl4d1hfSzI5bTRzOVVpZ3hvb3g3OFJUVlZRYnItRmJVVEFZMjEyUmVoZlV4SFdDZw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "以军：伊朗已向以色列发射约30枚导弹 - 新华网"
+    },
+    {
+      "event": "中国使馆紧急提醒在以中国公民切实加强安全防范 - 新华网",
+      "published": "2027-01-02T01:38:49+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDRlhYc3VRR05wY1Fmdmhkc2J1S1ZtUWtSaDNXTzZ5UzlsbmpfcllsemZkYVVMYzVnLXFrWnQ1THpnbFhIOUo5djZaYjE0RnNrb2dGbHA0LUVzZW1EVm1FVzQ1aXZVTzdHUEluaFBMVkppaXMteFNjamlyN3pZems?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "中国使馆紧急提醒在以中国公民切实加强安全防范 - 新华网"
+    },
+    {
+      "event": "伊朗革命卫队对美以展开首轮反击行动 - 新华网",
+      "published": "2027-01-02T01:37:42+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhLVgtMXg3dG9GV3I4WFFja0xvVzJkMkZ5bENxYmt3Ry1QeHl0TjdvYUFpdUQzbDBkRFBGUkxSWkY1djY2MkZpTVpLdWQ0SDd3SHc1UnZRVGlkajhGOHZ5WmFwUXNrc1NJX09RQWdWVmtWcEYzM3dVTjZaWE5fRVk?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "伊朗革命卫队对美以展开首轮反击行动 - 新华网"
+    },
+    {
+      "event": "美媒：伊最高领袖地堡遭袭 美打击目标含核设施 - 新华网",
+      "published": "2027-01-02T01:16:24+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMG9DRjRvNkR6ZEctRHpCajM3V2lTWnJadHZod2R6TTNYOWxNNkFoMDVscHJZWDVnV1AyTG1ieWxxS0RwRnU0U2hmX212N0xSa25QVWhnOE5EcFUxS3VTNlNWYy1naDBCQWNVZExnU291SW8zTDI1ckdGaU1wUQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "美媒：伊最高领袖地堡遭袭 美打击目标含核设施 - 新华网"
+    },
+    {
+      "event": "美以袭击目标包括多名伊朗高官住宅 - 新华网",
+      "published": "2027-01-02T00:53:53+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iODBSc2pEQnByTXRDRGxXWVdUY29XM0F6NEVET0E0aGxpV2p6QnNNRHljX2E5bThyclQtSFgySUU2aEs2WVk2eGlKc01FUXdzNGFtWDFrTl9NMEJuRXBxSk5DRDFXMlgzcTRvVkg2WmV4d0VoNEVoN2dWMmMtZw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "美以袭击目标包括多名伊朗高官住宅 - 新华网"
+    },
+    {
+      "event": "新华社快讯：约旦首都安曼响起爆炸声 - 新华网",
+      "published": "2027-01-02T00:45:52+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KcmVVdWVYWUd6SUdlUE85ZzBvSVFNWmZZd2p5MlYtZGdvX1RRdndfSXJtU1lwek0yelUtNjBqRmJhTFQzYmFySkJGXzRGNVltZUdMZmdNZU5BX2ZERzJQR1J0N3EwYUg4T0lvWmwxbmdYeXFaUThCRFpqWmg3UQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华社快讯：约旦首都安曼响起爆炸声 - 新华网"
+    },
+    {
+      "event": "特朗普宣布对伊朗发动新一轮打击 - 新华网",
+      "published": "2027-01-02T00:44:02+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yTWZLYjJzemc1bGt0bE5yZ1I2OGlMdUdOOVlzVkJWXzc2aG9mMDJQMHhRZHFxNDNFOWRBVWQ2YkdVY0duZjVnNURJZzhjMEtMejJsWHJsVlRZMVF4N0VvSVk4eVBGVW90LTAyQlhXTlRYM1E3V1Jr?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "特朗普宣布对伊朗发动新一轮打击 - 新华网"
+    },
+    {
+      "event": "以总理称与伊朗外交“走到尽头” - 新华网",
+      "published": "2027-01-02T00:41:01+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xRXlaRVQzOWVlbE9xcERuMHY4b0lleldITDBGUXVJWjVWc3ZTcXgtdXFXOFllUTBjYUdqRmx3X3JsYk5qUHM3ZkREd0xhV3ZNWmJ5UVM2Wk9aTVFJdk5sbnlndDdsN2w1Wk9BZnR4ZTh5Tk5reXZaUHdRVU5mdw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "以总理称与伊朗外交“走到尽头” - 新华网"
+    }
+  ],
+  "quality": {
+    "mode": "limited",
+    "indicatorCount": 7,
+    "news24hCount": 10,
+    "reviewedNewsCount": 0,
+    "radarCount": 0,
+    "staleIndicators": [],
+    "unavailableIndicators": [
+      "gold"
+    ],
+    "unavailableNewsSources": []
+  }
+}
