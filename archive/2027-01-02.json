@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2027-01-02",
-  "date": "更新于北京时间 2027-01-02 13:52",
+  "date": "更新于北京时间 2027-01-02 14:19",
   "reportDate": "2027-01-02",
-  "updatedAt": "2027-01-02T13:52:25+08:00",
+  "updatedAt": "2027-01-02T14:19:28+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -21,18 +21,6 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "标普 500 指数",
           "summary": "2026-12-31：7,265.61 点；较 2026-12-30 变化 -65.83 点。",
           "paragraphs": [],
@@ -40,6 +28,18 @@
             {
               "title": "数据来源",
               "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         },
@@ -207,6 +207,21 @@
         },
         {
           "type": "explainer",
+          "title": "产业兴观丨外卖补贴“十条”落地 向平台内卷说“不” - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T04:56:40+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBYURDVzBhN1FCelRWSXhIZ1dQN0FrMWFWNll2cTBGLXlzZlVtcHBKM1ZPQUxoY0dfSnhiSkJnV0syQ3QxdzQ2czMwOWdsLUFYb2NXeFlGM3QwT0pIcF85MU5MV283dWZPRUM4alpucmxlODJ1T204?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "美上调中东7国旅行建议 要求外交人员“就地避难” - 新华网",
           "summary": "",
           "paragraphs": [
@@ -267,6 +282,21 @@
         },
         {
           "type": "explainer",
+          "title": "证券时报官方网站-中国资本市场信息披露平台 - 证券时报网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T04:03:41+00:00；来源：证券时报网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NMVFLRDNHOGNGc25wUDR6SU5xN3NRSkpaYjFUX1B1NWVMclJZMFk1Um9RdkhHaVo0NmtQby1Da01rM1ZFSDlpcm5TMzZpWTJpVGJsbEhnR00tVm9PM1UxUERfTFdvam5RUmsyUEtyeWpNdw?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "新华社快讯：伊朗要求联合国安理会召开紧急会议 - 新华网",
           "summary": "",
           "paragraphs": [
@@ -292,36 +322,6 @@
             {
               "title": "新闻索引（原文未核实）",
               "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91bG9GbTBxTE10ak9TVHhOWXI4NGZLSWkzOWxMazV3ZHRaMjJBQXdBcFpsRzF6VGxjMHlxX3Y3TFJxbmVWZUxyeEszaWZNVTJIMllid3FjZ2NxMDNLamJrVDZ5cXFfUzJxa3hiVGZCOUNJOHZlWlpIRkMycVZPZw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "南非民众举行集会抗议美国军事打击古巴 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T03:30:02+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ab0JhM0lpa0g4MHpNYVhuMHlGX2RRaWo2bEtnQkxoRF9uaUFwaklMT2ctTUNVcU5YSl95RGFCVzBBOF82amJNWk5JcVVZU2RjcmdrRWJTSEo1WE8yb0hyTkVlMF9jdnJWdGF2ZjNlVXQ5bDZid2hibnVzUjY5SUU?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "美对伊发动“规模罕见”打击 伊朗已开始强硬反击 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T03:26:52+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90T3o0dUpVX2k3LUJITUFJVEs4UXQ4QUNIMW1xcWJBZ0RKTm93TlJWVEdpUXd3NDlaUkJaT0RmdXpaZ1JFZThvM203Y0FuWmthN1h4MF8xdGpHVlJZMnVIdzRPNV9vZkdlWUVMaElFUGVVaVVWVnhGWGMzM2x2Z2s?oc=5"
             }
           ]
         }
@@ -379,18 +379,8 @@
   ],
   "sources": [
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-29"
-    },
-    {
-      "title": "美元兑人民币 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
-      "asOf": "2026-12-31"
-    },
-    {
-      "title": "美元指数 DXY · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "asOf": "2026-12-31"
     },
     {
@@ -399,18 +389,28 @@
       "asOf": "2026-12-31"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-29"
+    },
+    {
+      "title": "美元指数 DXY · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
       "asOf": "2026-12-31"
     },
     {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-12-30"
+      "title": "美元兑人民币 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNY%3DX/",
+      "asOf": "2026-12-31"
     },
     {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
       "url": "https://fred.stlouisfed.org/series/DGS10",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
       "asOf": "2026-12-30"
     },
     {
@@ -422,6 +422,11 @@
       "title": "伊朗对美以目标发动第四轮打击 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aemRRNHQwbzA5NDdjQ0FJVzA5cGVoTzV4SldQR0FwU05lM3RXLWt3RWxYaloyU2xnZWhzbW1NajhfV0VOcUd2Sm9BTnkwZEFKNkFCOXpwUVYxRFdFOWM0dHA3V1BCbGRubW1zZDNGbks0dlc4VV9DRzBXbkdYdw?oc=5",
       "asOf": "2027-01-02T05:09:32+00:00"
+    },
+    {
+      "title": "产业兴观丨外卖补贴“十条”落地 向平台内卷说“不” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBYURDVzBhN1FCelRWSXhIZ1dQN0FrMWFWNll2cTBGLXlzZlVtcHBKM1ZPQUxoY0dfSnhiSkJnV0syQ3QxdzQ2czMwOWdsLUFYb2NXeFlGM3QwT0pIcF85MU5MV283dWZPRUM4alpucmxlODJ1T204?oc=5",
+      "asOf": "2027-01-02T04:56:40+00:00"
     },
     {
       "title": "美上调中东7国旅行建议 要求外交人员“就地避难” - 新华网",
@@ -444,6 +449,11 @@
       "asOf": "2027-01-02T04:03:48+00:00"
     },
     {
+      "title": "证券时报官方网站-中国资本市场信息披露平台 - 证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NMVFLRDNHOGNGc25wUDR6SU5xN3NRSkpaYjFUX1B1NWVMclJZMFk1Um9RdkhHaVo0NmtQby1Da01rM1ZFSDlpcm5TMzZpWTJpVGJsbEhnR00tVm9PM1UxUERfTFdvam5RUmsyUEtyeWpNdw?oc=5",
+      "asOf": "2027-01-02T04:03:41+00:00"
+    },
+    {
       "title": "新华社快讯：伊朗要求联合国安理会召开紧急会议 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rZUhnY0JZS09kajJZNHNUd0VNVHV4eHlyWnN2VWw2b3ZJNUN5TDF5OEZjRkRMYW0yX0hKQy1fV0RER01USXp3SWltZldHQmJka1NJN2sxdG42aDNEdVp2aWVGU0ExcHRqX2hQUnRaSzNuTl9RVGItQllKOTBYUQ?oc=5",
       "asOf": "2027-01-02T03:53:25+00:00"
@@ -452,16 +462,6 @@
       "title": "美民主党人强烈抨击再次对伊动武 酝酿弹劾特朗普 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91bG9GbTBxTE10ak9TVHhOWXI4NGZLSWkzOWxMazV3ZHRaMjJBQXdBcFpsRzF6VGxjMHlxX3Y3TFJxbmVWZUxyeEszaWZNVTJIMllid3FjZ2NxMDNLamJrVDZ5cXFfUzJxa3hiVGZCOUNJOHZlWlpIRkMycVZPZw?oc=5",
       "asOf": "2027-01-02T03:39:47+00:00"
-    },
-    {
-      "title": "南非民众举行集会抗议美国军事打击古巴 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ab0JhM0lpa0g4MHpNYVhuMHlGX2RRaWo2bEtnQkxoRF9uaUFwaklMT2ctTUNVcU5YSl95RGFCVzBBOF82amJNWk5JcVVZU2RjcmdrRWJTSEo1WE8yb0hyTkVlMF9jdnJWdGF2ZjNlVXQ5bDZid2hibnVzUjY5SUU?oc=5",
-      "asOf": "2027-01-02T03:30:02+00:00"
-    },
-    {
-      "title": "美对伊发动“规模罕见”打击 伊朗已开始强硬反击 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90T3o0dUpVX2k3LUJITUFJVEs4UXQ4QUNIMW1xcWJBZ0RKTm93TlJWVEdpUXd3NDlaUkJaT0RmdXpaZ1JFZThvM203Y0FuWmthN1h4MF8xdGpHVlJZMnVIdzRPNV9vZkdlWUVMaElFUGVVaVVWVnhGWGMzM2x2Z2s?oc=5",
-      "asOf": "2027-01-02T03:26:52+00:00"
     }
   ],
   "events": [
@@ -480,6 +480,14 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aemRRNHQwbzA5NDdjQ0FJVzA5cGVoTzV4SldQR0FwU05lM3RXLWt3RWxYaloyU2xnZWhzbW1NajhfV0VOcUd2Sm9BTnkwZEFKNkFCOXpwUVYxRFdFOWM0dHA3V1BCbGRubW1zZDNGbks0dlc4VV9DRzBXbkdYdw?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "伊朗对美以目标发动第四轮打击 - 新华网"
+    },
+    {
+      "event": "产业兴观丨外卖补贴“十条”落地 向平台内卷说“不” - 新华网",
+      "published": "2027-01-02T04:56:40+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBYURDVzBhN1FCelRWSXhIZ1dQN0FrMWFWNll2cTBGLXlzZlVtcHBKM1ZPQUxoY0dfSnhiSkJnV0syQ3QxdzQ2czMwOWdsLUFYb2NXeFlGM3QwT0pIcF85MU5MV283dWZPRUM4alpucmxlODJ1T204?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "产业兴观丨外卖补贴“十条”落地 向平台内卷说“不” - 新华网"
     },
     {
       "event": "美上调中东7国旅行建议 要求外交人员“就地避难” - 新华网",
@@ -514,6 +522,14 @@
       "originalTitle": "现场直击丨“战争又开始了” - 新华网"
     },
     {
+      "event": "证券时报官方网站-中国资本市场信息披露平台 - 证券时报网",
+      "published": "2027-01-02T04:03:41+00:00",
+      "publisher": "证券时报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NMVFLRDNHOGNGc25wUDR6SU5xN3NRSkpaYjFUX1B1NWVMclJZMFk1Um9RdkhHaVo0NmtQby1Da01rM1ZFSDlpcm5TMzZpWTJpVGJsbEhnR00tVm9PM1UxUERfTFdvam5RUmsyUEtyeWpNdw?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "证券时报官方网站-中国资本市场信息披露平台 - 证券时报网"
+    },
+    {
       "event": "新华社快讯：伊朗要求联合国安理会召开紧急会议 - 新华网",
       "published": "2027-01-02T03:53:25+00:00",
       "publisher": "新华网",
@@ -528,22 +544,6 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91bG9GbTBxTE10ak9TVHhOWXI4NGZLSWkzOWxMazV3ZHRaMjJBQXdBcFpsRzF6VGxjMHlxX3Y3TFJxbmVWZUxyeEszaWZNVTJIMllid3FjZ2NxMDNLamJrVDZ5cXFfUzJxa3hiVGZCOUNJOHZlWlpIRkMycVZPZw?oc=5",
       "evidenceLevel": "headline-only",
       "originalTitle": "美民主党人强烈抨击再次对伊动武 酝酿弹劾特朗普 - 新华网"
-    },
-    {
-      "event": "南非民众举行集会抗议美国军事打击古巴 - 新华网",
-      "published": "2027-01-02T03:30:02+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ab0JhM0lpa0g4MHpNYVhuMHlGX2RRaWo2bEtnQkxoRF9uaUFwaklMT2ctTUNVcU5YSl95RGFCVzBBOF82amJNWk5JcVVZU2RjcmdrRWJTSEo1WE8yb0hyTkVlMF9jdnJWdGF2ZjNlVXQ5bDZid2hibnVzUjY5SUU?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "南非民众举行集会抗议美国军事打击古巴 - 新华网"
-    },
-    {
-      "event": "美对伊发动“规模罕见”打击 伊朗已开始强硬反击 - 新华网",
-      "published": "2027-01-02T03:26:52+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90T3o0dUpVX2k3LUJITUFJVEs4UXQ4QUNIMW1xcWJBZ0RKTm93TlJWVEdpUXd3NDlaUkJaT0RmdXpaZ1JFZThvM203Y0FuWmthN1h4MF8xdGpHVlJZMnVIdzRPNV9vZkdlWUVMaElFUGVVaVVWVnhGWGMzM2x2Z2s?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "美对伊发动“规模罕见”打击 伊朗已开始强硬反击 - 新华网"
     }
   ],
   "quality": {
