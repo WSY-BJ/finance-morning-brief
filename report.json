@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2027-01-02",
-  "date": "更新于北京时间 2027-01-02 15:42",
+  "date": "更新于北京时间 2027-01-02 19:29",
   "reportDate": "2027-01-02",
-  "updatedAt": "2027-01-02T15:42:10+08:00",
+  "updatedAt": "2027-01-02T19:29:59+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "美国 10 年期国债收益率",
-          "summary": "2026-12-30：5.06 %；较 2026-12-29 变化 -0.01 个百分点。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DGS10"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "Brent 原油现货",
           "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "美国 10 年期国债收益率",
+          "summary": "2026-12-30：5.06 %；较 2026-12-29 变化 -0.01 个百分点。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DGS10"
             }
           ]
         }
@@ -177,152 +177,154 @@
       "blocks": [
         {
           "type": "explainer",
-          "title": "市场监管总局等三部门联合印发《网络交易小程序平台合规经营指引》",
+          "title": "新华社评论员：奋发向上，走好新的长征路",
           "summary": "",
           "paragraphs": [
-            "发布时间：2027-01-02T10:49:00+08:00；来源：上海证券报·中国证券网。",
+            "发布时间：2027-01-02T17:52:00+08:00；来源：新华社。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
-            "原文摘要：上证报中国证券网讯 据市场监管总局1月2日消息，日前，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》（以下简称《指引》），为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。"
+            "原文摘要：“新时代的我们要勇担历史重任，不忘来路，坚守正路，走好新的长征路。”新年前夕，习近平总书记发表二〇二七年新年贺词，深情回顾过去一年的奋斗历程和发展成就，发出走好新的长征路的时代号召，激荡起亿万人民奋进中国式现代化新征程的磅礴力量。"
           ],
           "links": [
             {
               "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850980"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "L3自动驾驶：从端到端走向世界模型",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T17:52:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：2026年12月的北京，京台高速大兴段的车流里，偶尔会驶过挂着“京AA0001Z”等专用号牌的极狐阿尔法S。同一时间，重庆内环快速路的拥堵车流中，尾号为“Z”的深蓝SL03正以不超过每小时50公里的速度自动跟车。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850970"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "元旦假期，羊年生肖黄金消费升温",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T17:52:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://www.cnstock.com/commonDetail/850971"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "2026年度票房，出炉",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T17:52:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。",
+            "原文摘要：2026年，城市院线观影人次为8.69亿；国产影片票房为254.16亿元，占比为74.51%；平均票价39.25元，为2021年以来最低票价。"
+          ],
+          "links": [
+            {
+              "title": "新闻原文",
+              "url": "https://www.cnstock.com/commonDetail/850961"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "现场直击丨以色列民众“很无奈” - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T11:00:34+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNTQ3M0Y1a0NXSm8tNUVVX1hEeE1IaXpnUGlCVXlnNXg2ZzY1RGt0d0tjcGxwRE1RNUxxaVdVN3pYSS04WVRjcFVtT2NtQnhpaTI5NlZXTU5XMHIyOXZYczNKY3NlRE9Oa2hQRW5DRzdoZnJBZmR3RmJpOTdNY3M?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "欧洲多家航空公司暂停部分中东航班 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T10:55:47+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtM3BJcHJyQXhXS0thNUFQdXZhRmpUQXpmOUNURkM1SVkyOEp3bTR3dWdMbGd0aFhfVDBhdUh1YzlFUHZZZ0dHamFuSkZ4UlI1YXBkWmFVaW1SeUpOM0tzR0R5emZLSjlveUxKY2J0RWNLZWJUcmpoYXRHdFBkVDg?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "市场监管总局等三部门联合印发《网络交易小程序平台合规经营指引》",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T10:49:00+08:00；来源：上海证券报·中国证券网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
               "url": "https://www.cnstock.com/commonDetail/850953"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "伊朗总统：美以不会实现目标 将予以沉重反击 - 新华网",
+          "title": "元旦假期首日我国交通出行人数超2亿人次 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2027-01-02T07:11:14+00:00；来源：新华网。",
+            "发布时间：2027-01-02T10:48:33+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVTZfUFQ3ZzVkY0ZmbUxQQnBrYnNlRjA1eDUtVFo2eDBnM21raHdwVVI4S2wteTdlN3JNejA1cmE3cW1kLWFZNlpYdlJCRHd4U1cyWTJhQzNDOE9DenlKU3lTdFl1TzdTeGJObFQ0bFRvMmdvaFNpLUN5TEdGc2M?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80SDY3ejJabjV6TEpuNHhQOXZwMktZTWFJM3pDMGJXdFU5eHBtbDlVY3pqUWdhdjZJVGVFMW5hZk5icFFTUWx2N3h1ejdsQnJKcTFLODZIQzBFemNveU0xcVF0cG9XSV9fMEcxMDFjSnJ3ejhVUG40?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "镜头直击丨伊朗遭袭现场 - 新华网",
+          "title": "伊朗总统说“炸弹之母”不会让美以更接近达成目标 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2027-01-02T07:07:03+00:00；来源：新华网。",
+            "发布时间：2027-01-02T10:45:27+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NWFNRX0RacFhNb1Y5VjhZZDFtWkJ2QW1CQXJyUEJCcllxOGF6VzZ2S1ZaM185V0FneDZoLVlQYnRUa0kxUG4xeVhCOVgwaENPemowUTJvRFM3S1FuOWVNUXRhT2ozN3hjbmc2RDhQb0JBanpfWmZZ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1VjFVVzlwa0pBLVZGbTFfdS1GZ2c2anRnLVQ4U05teXNYcUFiZmlCZUlLU1NZb2NUMnhYMGxfNlh0OVNrY0JGWUs0aUV3TUFVOERvd2ZpcGdMcHdZVGF2QXM1WDB6QWpQd21uZW14X3psWEVkeXFyaHZKWmRaazA?oc=5"
             }
           ]
         },
         {
           "type": "explainer",
-          "title": "深读丨专家解读美以为何此时对伊朗动手 - 新华网",
+          "title": "北京近期多北风影响 外出注意防风保暖 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2027-01-02T07:00:28+00:00；来源：新华网。",
+            "发布时间：2027-01-02T10:43:40+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pd3c5cTdkSUllRFc5cVBfbmNkX2ppZEdOa2NwcnBXdmRwa3BydTlCY0NpUnluMkdvbnE5WWs3dEEtZWhBdHg5T2lLUzBkdFZrV05TaUJDa3lUT0x6YmplVW1hYkJLTlMzYkdRaThNNFFsTHctVTZYT1hQUEhSUQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华视点丨元旦假期多地活动精彩纷呈 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T06:47:48+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaDFXa2tXOURWYmlrdENFN21XS2ZPcjJBQXBNeEN4OUU0Qm4wWjlhcVcwRTFRUTY5dmYzaHJlamdjN1kzem53VUhiUEQtbnBUTVhIc2lGTkU4aUZoNkhCbVVjU0JMUElSMmdzSXdsOHA2b0x4SUloYzhlaFJjMXk2MGtQWQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T06:40:45+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COElDWm5SWXlKRHpMOVlROGhzQy1DOXJHcE9lV2VsbHczYVZ2S01ibVk1Q3JBTlc4Uktnc2dOekJqblMzeUs0bzBnajJQd2lNVGp6SHFad1hrVV9EckhyTDBIZm1YbzFISG1SQXE4cWdtWFdEaXgtZ1ZHUVFzc2c?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华社快讯：伊朗总统说伊朗将进行毁灭性回击 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T06:36:58+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52M1dJUDA5MHdCMl9ucGNaUjl6WklvYTRESXljSk9NNEhpNmFxTVdZUGtrSURGWVFha05sM1k0SUl1eGZ3N3ljSXY1ZEsxb1VlSHJHVUxDUGE0dmlPY09mbzVVWVpsMzlVNFFfUzhfdk9pRnhZOWZr?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "3年赚近2倍！2026年主动权益季军如何炼成 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T06:30:00+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KV1czSzBvdXBObkpyYU4xeGg5YkVFMGhrS1pPa1hJcGxoM0tzaHJJSWF3dThvaUhfSVUteXBfcUg1bkIyT19wS1dzS05rYWd6eGVUa2NuRGhsN3Nm?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "我国最大新型组件盐光互补项目在天津投产 - 证券时报网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T06:21:36+00:00；来源：证券时报网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oUXVZeDNrcWdkQUMwZkgyempMOW1Kc1AyWEM3NXR3QjdOaTl2UkhUT0RZYU14ZG82MTdGNi1TSnpNTGEyeFcwdW1EbTdOaS1MTGNteXFWdXQyR3N2?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "美以对伊新一轮打击已致至少14死25伤 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T06:13:51+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KY1ladGQ5bWpVVFZZOFdvTlNoRW5NQkxuR3RnVnIteUJOSXNjUk9aRkozMHAyeUtFeG9vNkZnTHM0Y3ZBUkJFRFRKdFp6SFVFSGg4RFJQeDgzTHd0blU1bnZGUERqcFRvY2NfVGxMdlVvWE1FeTRHNkt5OGR3ek0?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRV1FzT2hsajFGVzdrYm5wVXBFQjBwMlVUMDhLNXBNNkRwbl81RnZNZ2ExNHRGa2t5TC1pMmttLXVqZDlGWk5mSF9Pb3E1TlZ6ZFhtaGg2eU5Gck5HSURMYUNEbWpLVFhMTlFPV2NMTHBpZWlTaVBJSkh2Z2F0cVk?oc=5"
             }
           ]
         }
@@ -385,11 +387,6 @@
       "asOf": "2026-12-31"
     },
     {
-      "title": "标普 500 指数 · Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "asOf": "2026-12-31"
-    },
-    {
       "title": "纳斯达克综合指数 · Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
       "asOf": "2026-12-31"
@@ -400,14 +397,9 @@
       "asOf": "2026-12-31"
     },
     {
-      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS10",
-      "asOf": "2026-12-30"
-    },
-    {
-      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DGS2",
-      "asOf": "2026-12-30"
+      "title": "标普 500 指数 · Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "asOf": "2026-12-31"
     },
     {
       "title": "Brent 原油现货 · FRED / 原始发布机构",
@@ -415,143 +407,167 @@
       "asOf": "2026-12-29"
     },
     {
+      "title": "美国 2 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS2",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "asOf": "2026-12-30"
+    },
+    {
+      "title": "新华社评论员：奋发向上，走好新的长征路",
+      "url": "https://www.cnstock.com/commonDetail/850980",
+      "asOf": "2027-01-02T17:52:00+08:00"
+    },
+    {
+      "title": "L3自动驾驶：从端到端走向世界模型",
+      "url": "https://www.cnstock.com/commonDetail/850970",
+      "asOf": "2027-01-02T17:52:00+08:00"
+    },
+    {
+      "title": "元旦假期，羊年生肖黄金消费升温",
+      "url": "https://www.cnstock.com/commonDetail/850971",
+      "asOf": "2027-01-02T17:52:00+08:00"
+    },
+    {
+      "title": "2026年度票房，出炉",
+      "url": "https://www.cnstock.com/commonDetail/850961",
+      "asOf": "2027-01-02T17:52:00+08:00"
+    },
+    {
+      "title": "现场直击丨以色列民众“很无奈” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNTQ3M0Y1a0NXSm8tNUVVX1hEeE1IaXpnUGlCVXlnNXg2ZzY1RGt0d0tjcGxwRE1RNUxxaVdVN3pYSS04WVRjcFVtT2NtQnhpaTI5NlZXTU5XMHIyOXZYczNKY3NlRE9Oa2hQRW5DRzdoZnJBZmR3RmJpOTdNY3M?oc=5",
+      "asOf": "2027-01-02T11:00:34+00:00"
+    },
+    {
+      "title": "欧洲多家航空公司暂停部分中东航班 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtM3BJcHJyQXhXS0thNUFQdXZhRmpUQXpmOUNURkM1SVkyOEp3bTR3dWdMbGd0aFhfVDBhdUh1YzlFUHZZZ0dHamFuSkZ4UlI1YXBkWmFVaW1SeUpOM0tzR0R5emZLSjlveUxKY2J0RWNLZWJUcmpoYXRHdFBkVDg?oc=5",
+      "asOf": "2027-01-02T10:55:47+00:00"
+    },
+    {
       "title": "市场监管总局等三部门联合印发《网络交易小程序平台合规经营指引》",
       "url": "https://www.cnstock.com/commonDetail/850953",
       "asOf": "2027-01-02T10:49:00+08:00"
     },
     {
-      "title": "伊朗总统：美以不会实现目标 将予以沉重反击 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVTZfUFQ3ZzVkY0ZmbUxQQnBrYnNlRjA1eDUtVFo2eDBnM21raHdwVVI4S2wteTdlN3JNejA1cmE3cW1kLWFZNlpYdlJCRHd4U1cyWTJhQzNDOE9DenlKU3lTdFl1TzdTeGJObFQ0bFRvMmdvaFNpLUN5TEdGc2M?oc=5",
-      "asOf": "2027-01-02T07:11:14+00:00"
+      "title": "元旦假期首日我国交通出行人数超2亿人次 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80SDY3ejJabjV6TEpuNHhQOXZwMktZTWFJM3pDMGJXdFU5eHBtbDlVY3pqUWdhdjZJVGVFMW5hZk5icFFTUWx2N3h1ejdsQnJKcTFLODZIQzBFemNveU0xcVF0cG9XSV9fMEcxMDFjSnJ3ejhVUG40?oc=5",
+      "asOf": "2027-01-02T10:48:33+00:00"
     },
     {
-      "title": "镜头直击丨伊朗遭袭现场 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NWFNRX0RacFhNb1Y5VjhZZDFtWkJ2QW1CQXJyUEJCcllxOGF6VzZ2S1ZaM185V0FneDZoLVlQYnRUa0kxUG4xeVhCOVgwaENPemowUTJvRFM3S1FuOWVNUXRhT2ozN3hjbmc2RDhQb0JBanpfWmZZ?oc=5",
-      "asOf": "2027-01-02T07:07:03+00:00"
+      "title": "伊朗总统说“炸弹之母”不会让美以更接近达成目标 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1VjFVVzlwa0pBLVZGbTFfdS1GZ2c2anRnLVQ4U05teXNYcUFiZmlCZUlLU1NZb2NUMnhYMGxfNlh0OVNrY0JGWUs0aUV3TUFVOERvd2ZpcGdMcHdZVGF2QXM1WDB6QWpQd21uZW14X3psWEVkeXFyaHZKWmRaazA?oc=5",
+      "asOf": "2027-01-02T10:45:27+00:00"
     },
     {
-      "title": "深读丨专家解读美以为何此时对伊朗动手 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pd3c5cTdkSUllRFc5cVBfbmNkX2ppZEdOa2NwcnBXdmRwa3BydTlCY0NpUnluMkdvbnE5WWs3dEEtZWhBdHg5T2lLUzBkdFZrV05TaUJDa3lUT0x6YmplVW1hYkJLTlMzYkdRaThNNFFsTHctVTZYT1hQUEhSUQ?oc=5",
-      "asOf": "2027-01-02T07:00:28+00:00"
-    },
-    {
-      "title": "新华视点丨元旦假期多地活动精彩纷呈 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaDFXa2tXOURWYmlrdENFN21XS2ZPcjJBQXBNeEN4OUU0Qm4wWjlhcVcwRTFRUTY5dmYzaHJlamdjN1kzem53VUhiUEQtbnBUTVhIc2lGTkU4aUZoNkhCbVVjU0JMUElSMmdzSXdsOHA2b0x4SUloYzhlaFJjMXk2MGtQWQ?oc=5",
-      "asOf": "2027-01-02T06:47:48+00:00"
-    },
-    {
-      "title": "黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COElDWm5SWXlKRHpMOVlROGhzQy1DOXJHcE9lV2VsbHczYVZ2S01ibVk1Q3JBTlc4Uktnc2dOekJqblMzeUs0bzBnajJQd2lNVGp6SHFad1hrVV9EckhyTDBIZm1YbzFISG1SQXE4cWdtWFdEaXgtZ1ZHUVFzc2c?oc=5",
-      "asOf": "2027-01-02T06:40:45+00:00"
-    },
-    {
-      "title": "新华社快讯：伊朗总统说伊朗将进行毁灭性回击 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52M1dJUDA5MHdCMl9ucGNaUjl6WklvYTRESXljSk9NNEhpNmFxTVdZUGtrSURGWVFha05sM1k0SUl1eGZ3N3ljSXY1ZEsxb1VlSHJHVUxDUGE0dmlPY09mbzVVWVpsMzlVNFFfUzhfdk9pRnhZOWZr?oc=5",
-      "asOf": "2027-01-02T06:36:58+00:00"
-    },
-    {
-      "title": "3年赚近2倍！2026年主动权益季军如何炼成 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KV1czSzBvdXBObkpyYU4xeGg5YkVFMGhrS1pPa1hJcGxoM0tzaHJJSWF3dThvaUhfSVUteXBfcUg1bkIyT19wS1dzS05rYWd6eGVUa2NuRGhsN3Nm?oc=5",
-      "asOf": "2027-01-02T06:30:00+00:00"
-    },
-    {
-      "title": "我国最大新型组件盐光互补项目在天津投产 - 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oUXVZeDNrcWdkQUMwZkgyempMOW1Kc1AyWEM3NXR3QjdOaTl2UkhUT0RZYU14ZG82MTdGNi1TSnpNTGEyeFcwdW1EbTdOaS1MTGNteXFWdXQyR3N2?oc=5",
-      "asOf": "2027-01-02T06:21:36+00:00"
-    },
-    {
-      "title": "美以对伊新一轮打击已致至少14死25伤 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KY1ladGQ5bWpVVFZZOFdvTlNoRW5NQkxuR3RnVnIteUJOSXNjUk9aRkozMHAyeUtFeG9vNkZnTHM0Y3ZBUkJFRFRKdFp6SFVFSGg4RFJQeDgzTHd0blU1bnZGUERqcFRvY2NfVGxMdlVvWE1FeTRHNkt5OGR3ek0?oc=5",
-      "asOf": "2027-01-02T06:13:51+00:00"
+      "title": "北京近期多北风影响 外出注意防风保暖 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRV1FzT2hsajFGVzdrYm5wVXBFQjBwMlVUMDhLNXBNNkRwbl81RnZNZ2ExNHRGa2t5TC1pMmttLXVqZDlGWk5mSF9Pb3E1TlZ6ZFhtaGg2eU5Gck5HSURMYUNEbWpLVFhMTlFPV2NMTHBpZWlTaVBJSkh2Z2F0cVk?oc=5",
+      "asOf": "2027-01-02T10:43:40+00:00"
     }
   ],
   "events": [
+    {
+      "event": "新华社评论员：奋发向上，走好新的长征路",
+      "originalTitle": "新华社评论员：奋发向上，走好新的长征路",
+      "published": "2027-01-02T17:52:00+08:00",
+      "publisher": "新华社",
+      "url": "https://www.cnstock.com/commonDetail/850980",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850980",
+        "retrievedAt": "2027-01-02T19:29:59.150196+08:00",
+        "sha256": "29cb7e73facf4537ded4953e701bf549c783bafb1eabbc72d34480bdb2242180",
+        "paragraphCount": 8,
+        "excerpt": "“新时代的我们要勇担历史重任，不忘来路，坚守正路，走好新的长征路。”新年前夕，习近平总书记发表二〇二七年新年贺词，深情回顾过去一年的奋斗历程和发展成就，发出走好新的长征路的时代号召，激荡起亿万人民奋进中国式现代化新征程的磅礴力量。"
+      }
+    },
+    {
+      "event": "L3自动驾驶：从端到端走向世界模型",
+      "originalTitle": "L3自动驾驶：从端到端走向世界模型",
+      "published": "2027-01-02T17:52:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850970",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850970",
+        "retrievedAt": "2027-01-02T19:29:59.150196+08:00",
+        "sha256": "af3f00fc3d43efbd66386378b4f08afa61c1de2d91b7199ee3cf84ad958130b1",
+        "paragraphCount": 25,
+        "excerpt": "2026年12月的北京，京台高速大兴段的车流里，偶尔会驶过挂着“京AA0001Z”等专用号牌的极狐阿尔法S。同一时间，重庆内环快速路的拥堵车流中，尾号为“Z”的深蓝SL03正以不超过每小时50公里的速度自动跟车。"
+      }
+    },
+    {
+      "event": "元旦假期，羊年生肖黄金消费升温",
+      "originalTitle": "元旦假期，羊年生肖黄金消费升温",
+      "published": "2027-01-02T17:52:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850971",
+      "evidenceLevel": "headline-only"
+    },
+    {
+      "event": "2026年度票房，出炉",
+      "originalTitle": "2026年度票房，出炉",
+      "published": "2027-01-02T17:52:00+08:00",
+      "publisher": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/850961",
+      "evidenceLevel": "headline-only",
+      "articleEvidence": {
+        "url": "https://www.cnstock.com/commonDetail/850961",
+        "retrievedAt": "2027-01-02T19:29:59.150196+08:00",
+        "sha256": "fd70cad502be887eef6f43b81735360c206dceb50b0acf390c4908723390612e",
+        "paragraphCount": 18,
+        "excerpt": "2026年，城市院线观影人次为8.69亿；国产影片票房为254.16亿元，占比为74.51%；平均票价39.25元，为2021年以来最低票价。"
+      }
+    },
+    {
+      "event": "现场直击丨以色列民众“很无奈” - 新华网",
+      "published": "2027-01-02T11:00:34+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNTQ3M0Y1a0NXSm8tNUVVX1hEeE1IaXpnUGlCVXlnNXg2ZzY1RGt0d0tjcGxwRE1RNUxxaVdVN3pYSS04WVRjcFVtT2NtQnhpaTI5NlZXTU5XMHIyOXZYczNKY3NlRE9Oa2hQRW5DRzdoZnJBZmR3RmJpOTdNY3M?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "现场直击丨以色列民众“很无奈” - 新华网"
+    },
+    {
+      "event": "欧洲多家航空公司暂停部分中东航班 - 新华网",
+      "published": "2027-01-02T10:55:47+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtM3BJcHJyQXhXS0thNUFQdXZhRmpUQXpmOUNURkM1SVkyOEp3bTR3dWdMbGd0aFhfVDBhdUh1YzlFUHZZZ0dHamFuSkZ4UlI1YXBkWmFVaW1SeUpOM0tzR0R5emZLSjlveUxKY2J0RWNLZWJUcmpoYXRHdFBkVDg?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "欧洲多家航空公司暂停部分中东航班 - 新华网"
+    },
     {
       "event": "市场监管总局等三部门联合印发《网络交易小程序平台合规经营指引》",
       "originalTitle": "市场监管总局等三部门联合印发《网络交易小程序平台合规经营指引》",
       "published": "2027-01-02T10:49:00+08:00",
       "publisher": "上海证券报·中国证券网",
       "url": "https://www.cnstock.com/commonDetail/850953",
-      "evidenceLevel": "headline-only",
-      "articleEvidence": {
-        "url": "https://www.cnstock.com/commonDetail/850953",
-        "retrievedAt": "2027-01-02T15:42:10.289777+08:00",
-        "sha256": "c013cbb1a957ae5faa5fb9c20f96ff02b304948f1f47652327f7cbf2424fbea4",
-        "paragraphCount": 3,
-        "excerpt": "上证报中国证券网讯 据市场监管总局1月2日消息，日前，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》（以下简称《指引》），为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。"
-      }
+      "evidenceLevel": "headline-only"
     },
     {
-      "event": "伊朗总统：美以不会实现目标 将予以沉重反击 - 新华网",
-      "published": "2027-01-02T07:11:14+00:00",
+      "event": "元旦假期首日我国交通出行人数超2亿人次 - 新华网",
+      "published": "2027-01-02T10:48:33+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVTZfUFQ3ZzVkY0ZmbUxQQnBrYnNlRjA1eDUtVFo2eDBnM21raHdwVVI4S2wteTdlN3JNejA1cmE3cW1kLWFZNlpYdlJCRHd4U1cyWTJhQzNDOE9DenlKU3lTdFl1TzdTeGJObFQ0bFRvMmdvaFNpLUN5TEdGc2M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80SDY3ejJabjV6TEpuNHhQOXZwMktZTWFJM3pDMGJXdFU5eHBtbDlVY3pqUWdhdjZJVGVFMW5hZk5icFFTUWx2N3h1ejdsQnJKcTFLODZIQzBFemNveU0xcVF0cG9XSV9fMEcxMDFjSnJ3ejhVUG40?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "伊朗总统：美以不会实现目标 将予以沉重反击 - 新华网"
+      "originalTitle": "元旦假期首日我国交通出行人数超2亿人次 - 新华网"
     },
     {
-      "event": "镜头直击丨伊朗遭袭现场 - 新华网",
-      "published": "2027-01-02T07:07:03+00:00",
+      "event": "伊朗总统说“炸弹之母”不会让美以更接近达成目标 - 新华网",
+      "published": "2027-01-02T10:45:27+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NWFNRX0RacFhNb1Y5VjhZZDFtWkJ2QW1CQXJyUEJCcllxOGF6VzZ2S1ZaM185V0FneDZoLVlQYnRUa0kxUG4xeVhCOVgwaENPemowUTJvRFM3S1FuOWVNUXRhT2ozN3hjbmc2RDhQb0JBanpfWmZZ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1VjFVVzlwa0pBLVZGbTFfdS1GZ2c2anRnLVQ4U05teXNYcUFiZmlCZUlLU1NZb2NUMnhYMGxfNlh0OVNrY0JGWUs0aUV3TUFVOERvd2ZpcGdMcHdZVGF2QXM1WDB6QWpQd21uZW14X3psWEVkeXFyaHZKWmRaazA?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "镜头直击丨伊朗遭袭现场 - 新华网"
+      "originalTitle": "伊朗总统说“炸弹之母”不会让美以更接近达成目标 - 新华网"
     },
     {
-      "event": "深读丨专家解读美以为何此时对伊朗动手 - 新华网",
-      "published": "2027-01-02T07:00:28+00:00",
+      "event": "北京近期多北风影响 外出注意防风保暖 - 新华网",
+      "published": "2027-01-02T10:43:40+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pd3c5cTdkSUllRFc5cVBfbmNkX2ppZEdOa2NwcnBXdmRwa3BydTlCY0NpUnluMkdvbnE5WWs3dEEtZWhBdHg5T2lLUzBkdFZrV05TaUJDa3lUT0x6YmplVW1hYkJLTlMzYkdRaThNNFFsTHctVTZYT1hQUEhSUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRV1FzT2hsajFGVzdrYm5wVXBFQjBwMlVUMDhLNXBNNkRwbl81RnZNZ2ExNHRGa2t5TC1pMmttLXVqZDlGWk5mSF9Pb3E1TlZ6ZFhtaGg2eU5Gck5HSURMYUNEbWpLVFhMTlFPV2NMTHBpZWlTaVBJSkh2Z2F0cVk?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "深读丨专家解读美以为何此时对伊朗动手 - 新华网"
-    },
-    {
-      "event": "新华视点丨元旦假期多地活动精彩纷呈 - 新华网",
-      "published": "2027-01-02T06:47:48+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaDFXa2tXOURWYmlrdENFN21XS2ZPcjJBQXBNeEN4OUU0Qm4wWjlhcVcwRTFRUTY5dmYzaHJlamdjN1kzem53VUhiUEQtbnBUTVhIc2lGTkU4aUZoNkhCbVVjU0JMUElSMmdzSXdsOHA2b0x4SUloYzhlaFJjMXk2MGtQWQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华视点丨元旦假期多地活动精彩纷呈 - 新华网"
-    },
-    {
-      "event": "黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突 - 新华网",
-      "published": "2027-01-02T06:40:45+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COElDWm5SWXlKRHpMOVlROGhzQy1DOXJHcE9lV2VsbHczYVZ2S01ibVk1Q3JBTlc4Uktnc2dOekJqblMzeUs0bzBnajJQd2lNVGp6SHFad1hrVV9EckhyTDBIZm1YbzFISG1SQXE4cWdtWFdEaXgtZ1ZHUVFzc2c?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突 - 新华网"
-    },
-    {
-      "event": "新华社快讯：伊朗总统说伊朗将进行毁灭性回击 - 新华网",
-      "published": "2027-01-02T06:36:58+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52M1dJUDA5MHdCMl9ucGNaUjl6WklvYTRESXljSk9NNEhpNmFxTVdZUGtrSURGWVFha05sM1k0SUl1eGZ3N3ljSXY1ZEsxb1VlSHJHVUxDUGE0dmlPY09mbzVVWVpsMzlVNFFfUzhfdk9pRnhZOWZr?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华社快讯：伊朗总统说伊朗将进行毁灭性回击 - 新华网"
-    },
-    {
-      "event": "3年赚近2倍！2026年主动权益季军如何炼成 - 证券时报网",
-      "published": "2027-01-02T06:30:00+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KV1czSzBvdXBObkpyYU4xeGg5YkVFMGhrS1pPa1hJcGxoM0tzaHJJSWF3dThvaUhfSVUteXBfcUg1bkIyT19wS1dzS05rYWd6eGVUa2NuRGhsN3Nm?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "3年赚近2倍！2026年主动权益季军如何炼成 - 证券时报网"
-    },
-    {
-      "event": "我国最大新型组件盐光互补项目在天津投产 - 证券时报网",
-      "published": "2027-01-02T06:21:36+00:00",
-      "publisher": "证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oUXVZeDNrcWdkQUMwZkgyempMOW1Kc1AyWEM3NXR3QjdOaTl2UkhUT0RZYU14ZG82MTdGNi1TSnpNTGEyeFcwdW1EbTdOaS1MTGNteXFWdXQyR3N2?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "我国最大新型组件盐光互补项目在天津投产 - 证券时报网"
-    },
-    {
-      "event": "美以对伊新一轮打击已致至少14死25伤 - 新华网",
-      "published": "2027-01-02T06:13:51+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KY1ladGQ5bWpVVFZZOFdvTlNoRW5NQkxuR3RnVnIteUJOSXNjUk9aRkozMHAyeUtFeG9vNkZnTHM0Y3ZBUkJFRFRKdFp6SFVFSGg4RFJQeDgzTHd0blU1bnZGUERqcFRvY2NfVGxMdlVvWE1FeTRHNkt5OGR3ek0?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "美以对伊新一轮打击已致至少14死25伤 - 新华网"
+      "originalTitle": "北京近期多北风影响 外出注意防风保暖 - 新华网"
     }
   ],
   "quality": {
@@ -564,6 +580,12 @@
     "unavailableIndicators": [
       "gold"
     ],
-    "unavailableNewsSources": []
+    "unavailableNewsSources": [
+      "中文新闻索引: HTTPError",
+      "article: HTTPError",
+      "article: HTTPError",
+      "article: ValueError",
+      "article: ValueError"
+    ]
   }
 }
