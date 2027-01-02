@@ -1,8 +1,8 @@
 {
   "edition": "财经晨报 · 2027-01-02",
-  "date": "更新于北京时间 2027-01-02 15:02",
+  "date": "更新于北京时间 2027-01-02 15:42",
   "reportDate": "2027-01-02",
-  "updatedAt": "2027-01-02T15:02:44+08:00",
+  "updatedAt": "2027-01-02T15:42:10+08:00",
   "status": "published",
   "generatorVersion": 3,
   "title": "财经资料（待核验）",
@@ -33,18 +33,6 @@
         },
         {
           "type": "explainer",
-          "title": "Brent 原油现货",
-          "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
-          "paragraphs": [],
-          "links": [
-            {
-              "title": "数据来源",
-              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
           "title": "美国 10 年期国债收益率",
           "summary": "2026-12-30：5.06 %；较 2026-12-29 变化 -0.01 个百分点。",
           "paragraphs": [],
@@ -52,6 +40,18 @@
             {
               "title": "数据来源",
               "url": "https://fred.stlouisfed.org/series/DGS10"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "Brent 原油现货",
+          "summary": "2026-12-29：88.09 美元/桶；较 2026-12-24 变化 -2.02 美元/桶。",
+          "paragraphs": [],
+          "links": [
+            {
+              "title": "数据来源",
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
             }
           ]
         }
@@ -193,6 +193,66 @@
         },
         {
           "type": "explainer",
+          "title": "伊朗总统：美以不会实现目标 将予以沉重反击 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T07:11:14+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVTZfUFQ3ZzVkY0ZmbUxQQnBrYnNlRjA1eDUtVFo2eDBnM21raHdwVVI4S2wteTdlN3JNejA1cmE3cW1kLWFZNlpYdlJCRHd4U1cyWTJhQzNDOE9DenlKU3lTdFl1TzdTeGJObFQ0bFRvMmdvaFNpLUN5TEdGc2M?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "镜头直击丨伊朗遭袭现场 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T07:07:03+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NWFNRX0RacFhNb1Y5VjhZZDFtWkJ2QW1CQXJyUEJCcllxOGF6VzZ2S1ZaM185V0FneDZoLVlQYnRUa0kxUG4xeVhCOVgwaENPemowUTJvRFM3S1FuOWVNUXRhT2ozN3hjbmc2RDhQb0JBanpfWmZZ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "深读丨专家解读美以为何此时对伊朗动手 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T07:00:28+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pd3c5cTdkSUllRFc5cVBfbmNkX2ppZEdOa2NwcnBXdmRwa3BydTlCY0NpUnluMkdvbnE5WWs3dEEtZWhBdHg5T2lLUzBkdFZrV05TaUJDa3lUT0x6YmplVW1hYkJLTlMzYkdRaThNNFFsTHctVTZYT1hQUEhSUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
+          "title": "新华视点丨元旦假期多地活动精彩纷呈 - 新华网",
+          "summary": "",
+          "paragraphs": [
+            "发布时间：2027-01-02T06:47:48+00:00；来源：新华网。",
+            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
+          ],
+          "links": [
+            {
+              "title": "新闻索引（原文未核实）",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaDFXa2tXOURWYmlrdENFN21XS2ZPcjJBQXBNeEN4OUU0Qm4wWjlhcVcwRTFRUTY5dmYzaHJlamdjN1kzem53VUhiUEQtbnBUTVhIc2lGTkU4aUZoNkhCbVVjU0JMUElSMmdzSXdsOHA2b0x4SUloYzhlaFJjMXk2MGtQWQ?oc=5"
+            }
+          ]
+        },
+        {
+          "type": "explainer",
           "title": "黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突 - 新华网",
           "summary": "",
           "paragraphs": [
@@ -253,76 +313,16 @@
         },
         {
           "type": "explainer",
-          "title": "记者直击：以色列拉响防空警报 拦截弹升空 - 新华网",
+          "title": "美以对伊新一轮打击已致至少14死25伤 - 新华网",
           "summary": "",
           "paragraphs": [
-            "发布时间：2027-01-02T06:01:41+00:00；来源：新华网。",
+            "发布时间：2027-01-02T06:13:51+00:00；来源：新华网。",
             "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
           ],
           "links": [
             {
               "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uLUdXTlBnUFFSd3pJUDhfZWhfbGw3UDhGcVFQZnpfbDEtc2FVNGtxcXF4bC1lUVMtX2k2c1FVNTMyYUQxbDJnQjY5MlBlLXRDWHNwUVhNMTRuVkZqekRhaHJvUzJROG9COFM5aW90TlZteTc4QTdmUDFObHBfZw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "沙特王储曾试图劝阻特朗普再袭伊朗 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T06:00:23+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01NFZpWEZpbm9DV1lwTEZIS3NQQWFsc2M0NGVsYUhLWlhtM1JEZFpZZDdiV3daZlg4bjhrVHpGNnhIb04tSXVZcE1ka3lRLVFyNUswRnBsUTZma3J3ZG5fRjZuU1RVUTZlX201ZW1zdUt6bmZhYVpXYWt1NE9NQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "新华社快讯：伊朗称击落以色列无人机 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T05:28:08+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4bUdGS0l3R19XVFpBZHl6VWZ3bVVYSjFVSnZHWTJrUWhHbk5BS2VMUi1INmRqb1JDZlRuMzBlLVJwdWdxMzdhaDdQZ1Myd0g3bWJiUUhJLXlWUHVscmdJc0cwN29wb0hCbGo2NmdDOS15UlB6TGs1ZXExZWxpQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "伊朗对美以目标发动第四轮打击 - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T05:09:32+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aemRRNHQwbzA5NDdjQ0FJVzA5cGVoTzV4SldQR0FwU05lM3RXLWt3RWxYaloyU2xnZWhzbW1NajhfV0VOcUd2Sm9BTnkwZEFKNkFCOXpwUVYxRFdFOWM0dHA3V1BCbGRubW1zZDNGbks0dlc4VV9DRzBXbkdYdw?oc=5"
-            }
-          ]
-        },
-        {
-          "type": "explainer",
-          "title": "产业兴观丨外卖补贴“十条”落地 向平台内卷说“不” - 新华网",
-          "summary": "",
-          "paragraphs": [
-            "发布时间：2027-01-02T04:56:30+00:00；来源：新华网。",
-            "核验状态：仅新闻标题或自动提取摘要，尚未完成独立事实核验；不据此推导公司收入、利润或估值。"
-          ],
-          "links": [
-            {
-              "title": "新闻索引（原文未核实）",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGd5VkFJNmItQ0xsbmJjZ0RCaTJEdlg0eV9qbDdVZFcxdFNsNTFLdUMtNnNDYm9GaDFmWENEbnBEZDhQVjY1NGwtaTFpYjE3RnFmaUJyWUUzWDB5ekJTdTM2OHVGeEpOM2JhMjRUdHNyckZoZlA1OU1EZkpCd2lneQ?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KY1ladGQ5bWpVVFZZOFdvTlNoRW5NQkxuR3RnVnIteUJOSXNjUk9aRkozMHAyeUtFeG9vNkZnTHM0Y3ZBUkJFRFRKdFp6SFVFSGg4RFJQeDgzTHd0blU1bnZGUERqcFRvY2NfVGxMdlVvWE1FeTRHNkt5OGR3ek0?oc=5"
             }
           ]
         }
@@ -400,11 +400,6 @@
       "asOf": "2026-12-31"
     },
     {
-      "title": "Brent 原油现货 · FRED / 原始发布机构",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "asOf": "2026-12-29"
-    },
-    {
       "title": "美国 10 年期国债收益率 · FRED / 原始发布机构",
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "asOf": "2026-12-30"
@@ -415,9 +410,34 @@
       "asOf": "2026-12-30"
     },
     {
+      "title": "Brent 原油现货 · FRED / 原始发布机构",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "asOf": "2026-12-29"
+    },
+    {
       "title": "市场监管总局等三部门联合印发《网络交易小程序平台合规经营指引》",
       "url": "https://www.cnstock.com/commonDetail/850953",
       "asOf": "2027-01-02T10:49:00+08:00"
+    },
+    {
+      "title": "伊朗总统：美以不会实现目标 将予以沉重反击 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVTZfUFQ3ZzVkY0ZmbUxQQnBrYnNlRjA1eDUtVFo2eDBnM21raHdwVVI4S2wteTdlN3JNejA1cmE3cW1kLWFZNlpYdlJCRHd4U1cyWTJhQzNDOE9DenlKU3lTdFl1TzdTeGJObFQ0bFRvMmdvaFNpLUN5TEdGc2M?oc=5",
+      "asOf": "2027-01-02T07:11:14+00:00"
+    },
+    {
+      "title": "镜头直击丨伊朗遭袭现场 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NWFNRX0RacFhNb1Y5VjhZZDFtWkJ2QW1CQXJyUEJCcllxOGF6VzZ2S1ZaM185V0FneDZoLVlQYnRUa0kxUG4xeVhCOVgwaENPemowUTJvRFM3S1FuOWVNUXRhT2ozN3hjbmc2RDhQb0JBanpfWmZZ?oc=5",
+      "asOf": "2027-01-02T07:07:03+00:00"
+    },
+    {
+      "title": "深读丨专家解读美以为何此时对伊朗动手 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pd3c5cTdkSUllRFc5cVBfbmNkX2ppZEdOa2NwcnBXdmRwa3BydTlCY0NpUnluMkdvbnE5WWs3dEEtZWhBdHg5T2lLUzBkdFZrV05TaUJDa3lUT0x6YmplVW1hYkJLTlMzYkdRaThNNFFsTHctVTZYT1hQUEhSUQ?oc=5",
+      "asOf": "2027-01-02T07:00:28+00:00"
+    },
+    {
+      "title": "新华视点丨元旦假期多地活动精彩纷呈 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaDFXa2tXOURWYmlrdENFN21XS2ZPcjJBQXBNeEN4OUU0Qm4wWjlhcVcwRTFRUTY5dmYzaHJlamdjN1kzem53VUhiUEQtbnBUTVhIc2lGTkU4aUZoNkhCbVVjU0JMUElSMmdzSXdsOHA2b0x4SUloYzhlaFJjMXk2MGtQWQ?oc=5",
+      "asOf": "2027-01-02T06:47:48+00:00"
     },
     {
       "title": "黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突 - 新华网",
@@ -440,29 +460,9 @@
       "asOf": "2027-01-02T06:21:36+00:00"
     },
     {
-      "title": "记者直击：以色列拉响防空警报 拦截弹升空 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uLUdXTlBnUFFSd3pJUDhfZWhfbGw3UDhGcVFQZnpfbDEtc2FVNGtxcXF4bC1lUVMtX2k2c1FVNTMyYUQxbDJnQjY5MlBlLXRDWHNwUVhNMTRuVkZqekRhaHJvUzJROG9COFM5aW90TlZteTc4QTdmUDFObHBfZw?oc=5",
-      "asOf": "2027-01-02T06:01:41+00:00"
-    },
-    {
-      "title": "沙特王储曾试图劝阻特朗普再袭伊朗 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01NFZpWEZpbm9DV1lwTEZIS3NQQWFsc2M0NGVsYUhLWlhtM1JEZFpZZDdiV3daZlg4bjhrVHpGNnhIb04tSXVZcE1ka3lRLVFyNUswRnBsUTZma3J3ZG5fRjZuU1RVUTZlX201ZW1zdUt6bmZhYVpXYWt1NE9NQQ?oc=5",
-      "asOf": "2027-01-02T06:00:23+00:00"
-    },
-    {
-      "title": "新华社快讯：伊朗称击落以色列无人机 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4bUdGS0l3R19XVFpBZHl6VWZ3bVVYSjFVSnZHWTJrUWhHbk5BS2VMUi1INmRqb1JDZlRuMzBlLVJwdWdxMzdhaDdQZ1Myd0g3bWJiUUhJLXlWUHVscmdJc0cwN29wb0hCbGo2NmdDOS15UlB6TGs1ZXExZWxpQQ?oc=5",
-      "asOf": "2027-01-02T05:28:08+00:00"
-    },
-    {
-      "title": "伊朗对美以目标发动第四轮打击 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aemRRNHQwbzA5NDdjQ0FJVzA5cGVoTzV4SldQR0FwU05lM3RXLWt3RWxYaloyU2xnZWhzbW1NajhfV0VOcUd2Sm9BTnkwZEFKNkFCOXpwUVYxRFdFOWM0dHA3V1BCbGRubW1zZDNGbks0dlc4VV9DRzBXbkdYdw?oc=5",
-      "asOf": "2027-01-02T05:09:32+00:00"
-    },
-    {
-      "title": "产业兴观丨外卖补贴“十条”落地 向平台内卷说“不” - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGd5VkFJNmItQ0xsbmJjZ0RCaTJEdlg0eV9qbDdVZFcxdFNsNTFLdUMtNnNDYm9GaDFmWENEbnBEZDhQVjY1NGwtaTFpYjE3RnFmaUJyWUUzWDB5ekJTdTM2OHVGeEpOM2JhMjRUdHNyckZoZlA1OU1EZkpCd2lneQ?oc=5",
-      "asOf": "2027-01-02T04:56:30+00:00"
+      "title": "美以对伊新一轮打击已致至少14死25伤 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KY1ladGQ5bWpVVFZZOFdvTlNoRW5NQkxuR3RnVnIteUJOSXNjUk9aRkozMHAyeUtFeG9vNkZnTHM0Y3ZBUkJFRFRKdFp6SFVFSGg4RFJQeDgzTHd0blU1bnZGUERqcFRvY2NfVGxMdlVvWE1FeTRHNkt5OGR3ek0?oc=5",
+      "asOf": "2027-01-02T06:13:51+00:00"
     }
   ],
   "events": [
@@ -475,11 +475,43 @@
       "evidenceLevel": "headline-only",
       "articleEvidence": {
         "url": "https://www.cnstock.com/commonDetail/850953",
-        "retrievedAt": "2027-01-02T15:02:44.339209+08:00",
+        "retrievedAt": "2027-01-02T15:42:10.289777+08:00",
         "sha256": "c013cbb1a957ae5faa5fb9c20f96ff02b304948f1f47652327f7cbf2424fbea4",
         "paragraphCount": 3,
         "excerpt": "上证报中国证券网讯 据市场监管总局1月2日消息，日前，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》（以下简称《指引》），为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。"
       }
+    },
+    {
+      "event": "伊朗总统：美以不会实现目标 将予以沉重反击 - 新华网",
+      "published": "2027-01-02T07:11:14+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVTZfUFQ3ZzVkY0ZmbUxQQnBrYnNlRjA1eDUtVFo2eDBnM21raHdwVVI4S2wteTdlN3JNejA1cmE3cW1kLWFZNlpYdlJCRHd4U1cyWTJhQzNDOE9DenlKU3lTdFl1TzdTeGJObFQ0bFRvMmdvaFNpLUN5TEdGc2M?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "伊朗总统：美以不会实现目标 将予以沉重反击 - 新华网"
+    },
+    {
+      "event": "镜头直击丨伊朗遭袭现场 - 新华网",
+      "published": "2027-01-02T07:07:03+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NWFNRX0RacFhNb1Y5VjhZZDFtWkJ2QW1CQXJyUEJCcllxOGF6VzZ2S1ZaM185V0FneDZoLVlQYnRUa0kxUG4xeVhCOVgwaENPemowUTJvRFM3S1FuOWVNUXRhT2ozN3hjbmc2RDhQb0JBanpfWmZZ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "镜头直击丨伊朗遭袭现场 - 新华网"
+    },
+    {
+      "event": "深读丨专家解读美以为何此时对伊朗动手 - 新华网",
+      "published": "2027-01-02T07:00:28+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Pd3c5cTdkSUllRFc5cVBfbmNkX2ppZEdOa2NwcnBXdmRwa3BydTlCY0NpUnluMkdvbnE5WWs3dEEtZWhBdHg5T2lLUzBkdFZrV05TaUJDa3lUT0x6YmplVW1hYkJLTlMzYkdRaThNNFFsTHctVTZYT1hQUEhSUQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "深读丨专家解读美以为何此时对伊朗动手 - 新华网"
+    },
+    {
+      "event": "新华视点丨元旦假期多地活动精彩纷呈 - 新华网",
+      "published": "2027-01-02T06:47:48+00:00",
+      "publisher": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaDFXa2tXOURWYmlrdENFN21XS2ZPcjJBQXBNeEN4OUU0Qm4wWjlhcVcwRTFRUTY5dmYzaHJlamdjN1kzem53VUhiUEQtbnBUTVhIc2lGTkU4aUZoNkhCbVVjU0JMUElSMmdzSXdsOHA2b0x4SUloYzhlaFJjMXk2MGtQWQ?oc=5",
+      "evidenceLevel": "headline-only",
+      "originalTitle": "新华视点丨元旦假期多地活动精彩纷呈 - 新华网"
     },
     {
       "event": "黎巴嫩总理呼吁黎各方保持冷静 避免卷入地区冲突 - 新华网",
@@ -514,44 +546,12 @@
       "originalTitle": "我国最大新型组件盐光互补项目在天津投产 - 证券时报网"
     },
     {
-      "event": "记者直击：以色列拉响防空警报 拦截弹升空 - 新华网",
-      "published": "2027-01-02T06:01:41+00:00",
+      "event": "美以对伊新一轮打击已致至少14死25伤 - 新华网",
+      "published": "2027-01-02T06:13:51+00:00",
       "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uLUdXTlBnUFFSd3pJUDhfZWhfbGw3UDhGcVFQZnpfbDEtc2FVNGtxcXF4bC1lUVMtX2k2c1FVNTMyYUQxbDJnQjY5MlBlLXRDWHNwUVhNMTRuVkZqekRhaHJvUzJROG9COFM5aW90TlZteTc4QTdmUDFObHBfZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KY1ladGQ5bWpVVFZZOFdvTlNoRW5NQkxuR3RnVnIteUJOSXNjUk9aRkozMHAyeUtFeG9vNkZnTHM0Y3ZBUkJFRFRKdFp6SFVFSGg4RFJQeDgzTHd0blU1bnZGUERqcFRvY2NfVGxMdlVvWE1FeTRHNkt5OGR3ek0?oc=5",
       "evidenceLevel": "headline-only",
-      "originalTitle": "记者直击：以色列拉响防空警报 拦截弹升空 - 新华网"
-    },
-    {
-      "event": "沙特王储曾试图劝阻特朗普再袭伊朗 - 新华网",
-      "published": "2027-01-02T06:00:23+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01NFZpWEZpbm9DV1lwTEZIS3NQQWFsc2M0NGVsYUhLWlhtM1JEZFpZZDdiV3daZlg4bjhrVHpGNnhIb04tSXVZcE1ka3lRLVFyNUswRnBsUTZma3J3ZG5fRjZuU1RVUTZlX201ZW1zdUt6bmZhYVpXYWt1NE9NQQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "沙特王储曾试图劝阻特朗普再袭伊朗 - 新华网"
-    },
-    {
-      "event": "新华社快讯：伊朗称击落以色列无人机 - 新华网",
-      "published": "2027-01-02T05:28:08+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4bUdGS0l3R19XVFpBZHl6VWZ3bVVYSjFVSnZHWTJrUWhHbk5BS2VMUi1INmRqb1JDZlRuMzBlLVJwdWdxMzdhaDdQZ1Myd0g3bWJiUUhJLXlWUHVscmdJc0cwN29wb0hCbGo2NmdDOS15UlB6TGs1ZXExZWxpQQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "新华社快讯：伊朗称击落以色列无人机 - 新华网"
-    },
-    {
-      "event": "伊朗对美以目标发动第四轮打击 - 新华网",
-      "published": "2027-01-02T05:09:32+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aemRRNHQwbzA5NDdjQ0FJVzA5cGVoTzV4SldQR0FwU05lM3RXLWt3RWxYaloyU2xnZWhzbW1NajhfV0VOcUd2Sm9BTnkwZEFKNkFCOXpwUVYxRFdFOWM0dHA3V1BCbGRubW1zZDNGbks0dlc4VV9DRzBXbkdYdw?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "伊朗对美以目标发动第四轮打击 - 新华网"
-    },
-    {
-      "event": "产业兴观丨外卖补贴“十条”落地 向平台内卷说“不” - 新华网",
-      "published": "2027-01-02T04:56:30+00:00",
-      "publisher": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGd5VkFJNmItQ0xsbmJjZ0RCaTJEdlg0eV9qbDdVZFcxdFNsNTFLdUMtNnNDYm9GaDFmWENEbnBEZDhQVjY1NGwtaTFpYjE3RnFmaUJyWUUzWDB5ekJTdTM2OHVGeEpOM2JhMjRUdHNyckZoZlA1OU1EZkpCd2lneQ?oc=5",
-      "evidenceLevel": "headline-only",
-      "originalTitle": "产业兴观丨外卖补贴“十条”落地 向平台内卷说“不” - 新华网"
+      "originalTitle": "美以对伊新一轮打击已致至少14死25伤 - 新华网"
     }
   ],
   "quality": {
